@@ -21,10 +21,9 @@ const unitycn = require('../formats/unitycn-bundle');
 const staticText = require('../formats/static-text-config');
 const cameraFade = require('../formats/camera-fade-config');
 const manifest = require('../formats/yooasset-manifest');
-const { replaceBundle } = require('./bundle-output');
+const { crc32 } = require('../formats/crc32');
 const files = require('./locate-game-files');
 const originals = require('./originals-and-backups');
-const hotfixRecovery = require('./hotfix-recovery');
 
 const EDITABLE = ['string-pool', 'static-text-config', 'camera-fade-config'];
 
@@ -48,9 +47,6 @@ async function openGame({ gameDir, dataDir, state, log }) {
     g.manifestT = originals.manifestTarget(gameDir);
     g.manifestOriginal = await originals.originalOf(g.manifestT, dataDir, state, log);
     g.m = manifest.parse(g.manifestOriginal);
-    g.recover = hotfixRecovery.create({ gameDir, dataDir, state, current: g.m, log });
-    const b = manifest.bundleOfAsset(g.m, labelsId);
-    if (b) g.recover(manifest.pack(g.m, b.pack));
     g.labelsT = originals.packTarget(files.findLabels(gameDir, labelsId, g.m));
     g.labelsOriginal = await originals.originalOf(g.labelsT, dataDir, state, log);
   }
@@ -72,20 +68,60 @@ function openBundle(target, original) {
   return { bundle, cipher, payload, node, cab: payload.subarray(node.offset, node.offset + node.size) };
 }
 
-function openCamera(g, { gameDir, dataDir, state, log }) {
+/** The world camera prefab's pack target (null when this game build has none). */
+function cameraTarget(g) {
   const id = pool.find(g.poolPlain, g.info, files.WORLD_CAMERA_ASSET);
-  if (id <= 0) throw new Error('The world camera prefab path was not found; this game build is not supported by No camera fade.');
-  if (!g.m) {
-    g.manifestT = originals.manifestTarget(gameDir);
-    g.manifestOriginal = originals.originalOf(g.manifestT, dataDir, state, log);
-    g.m = manifest.parse(g.manifestOriginal);
-  }
-  if (!g.recover) g.recover = hotfixRecovery.create({ gameDir, dataDir, state, current: g.m, log });
-  const b = manifest.bundleOfAsset(g.m, id);
-  if (b) g.recover(manifest.pack(g.m, b.pack));
-  const target = originals.packTarget(files.findCamera(gameDir, id, g.m));
-  const original = g.labelsT && g.labelsT.file === target.file ? g.labelsOriginal : originals.originalOf(target, dataDir, state, log);
+  if (id <= 0 || !g.m) return null;
+  return originals.packTarget(files.findCamera(g.gameDir, id, g.m));
+}
+
+/** The camera pack and its original (shared with the labels when both are in one pack). */
+async function openCamera(g, { dataDir, state, log }) {
+  const target = cameraTarget(g);
+  if (!target) throw new Error('The world camera prefab was not found; this game build is not supported by the camera fade mod.');
+  const original = g.labelsT && g.labelsT.file === target.file ? g.labelsOriginal : await originals.originalOf(target, dataDir, state, log);
   return { target, original };
+}
+
+/** True when the camera pack is neither the game's original nor a file the mods built (e.g. after an in-game update). */
+function cameraPackDamaged(g, state) {
+  try {
+    const target = cameraTarget(g);
+    if (!target || !fs.existsSync(target.file)) return false;
+    const buf = fs.readFileSync(target.file);
+    const rec = state.files[target.file];
+    return !target.isOriginal(buf) && !(rec && rec.builtSha === files.sha256(buf));
+  } catch {
+    return false;
+  }
+}
+
+/**
+ * Put a rebuilt bundle into its pack (the pack as edited so far, so two mods can share one pack):
+ * in its old place when it fits (the rest of the slot zeroed), else at the end of the pack. The
+ * bundle's and pack's size/CRC in the manifest are updated to match.
+ */
+function replaceBundle(manifestTarget, outputs, target, rebuilt) {
+  const packOutput = outputs.find(([t]) => t.file === target.file);
+  const manifestOutput = outputs.find(([t]) => t.file === manifestTarget.file);
+  if (!packOutput || !manifestOutput) throw new Error('Missing bundle output target.');
+  const current = packOutput[1];
+  const moved = rebuilt.length > target.slot.size;
+  const offset = moved ? current.length : target.slot.offset;
+  let pack;
+  if (moved) {
+    pack = Buffer.concat([current, rebuilt]);
+  } else {
+    pack = Buffer.from(current);
+    rebuilt.copy(pack, offset);
+    pack.fill(0, offset + rebuilt.length, offset + target.slot.size);
+  }
+  const m = manifest.parse(manifestOutput[1]);
+  manifestOutput[1] = manifest.withBundle(m, target.bundleId, { size: rebuilt.length, crc: crc32(rebuilt), offset }, pack.length, crc32(pack));
+  manifestOutput[3] = true;
+  packOutput[1] = pack;
+  packOutput[3] = true;
+  return { moved };
 }
 
 // ---------------------------------------------------------------- editors given to the mods
@@ -175,13 +211,14 @@ async function build(opts) {
   const outputs = [[g.poolT, g.poolOriginal, g.poolOriginal, false]];
   if (g.labelsT) outputs.push([g.labelsT, g.labelsOriginal, g.labelsOriginal, false], [g.manifestT, g.manifestOriginal, g.manifestOriginal, false]);
 
+  // The camera pack takes part when a mod edits it, when a mod edited it last time (so switching
+  // the mod off restores it), or when it is damaged (so Japanese / Remove all mods restore it).
   const cameraUsers = plans.filter((p) => p.edits['camera-fade-config']);
-  // Opening the old target once more restores its original when the toggle is
-  // switched off, even if no other mod uses that pack.
-  const hadCamera = Object.values(state.mods || {}).some((m) => m.stats && m.stats['camera-fade-config']);
+  const hadCamera = Object.values(state.mods || {}).some((m) => m.stats && m.stats['camera-fade-config']) ||
+    Object.values(state.files).some((r) => r.role === 'camera');
   let camera = null;
-  if (cameraUsers.length || hadCamera) {
-    camera = openCamera(g, { gameDir, dataDir, state, log });
+  if (cameraUsers.length || hadCamera || cameraPackDamaged(g, state)) {
+    camera = await openCamera(g, { dataDir, state, log });
     if (!outputs.some(([t]) => t.file === camera.target.file)) outputs.push([camera.target, camera.original, camera.original, false]);
     if (!outputs.some(([t]) => t.file === g.manifestT.file)) outputs.push([g.manifestT, g.manifestOriginal, g.manifestOriginal, false]);
   }
@@ -264,7 +301,7 @@ async function build(opts) {
   return { warnings, mods: modStats };
 }
 
-/** The rebuilt label bundle; bundle-output merges it into its containing pack. */
+/** The rebuilt label bundle; replaceBundle() puts it into its pack. */
 function rebuildLabels(L, changes) {
   const written = staticText.write(L.cab, changes);
   const rebuilt = unitycn.build(L.bundle, L.cipher, [{ path: L.node.path, flags: L.node.flags, data: written.data }], L.payload);

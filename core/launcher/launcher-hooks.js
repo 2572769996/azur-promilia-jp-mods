@@ -20,7 +20,7 @@ const updates = require(path.join(CORE, 'system', 'signed-updates'));
 const discover = require(path.join(CORE, 'system', 'find-launcher-and-game'));
 const builder = require(path.join(CORE, 'game-files', 'build-game-files'));
 const { isGameDir } = require(path.join(CORE, 'game-files', 'locate-game-files'));
-const gameProcess = require('./game-process');
+const { AsyncLocalStorage } = require('async_hooks');
 
 const GAME_EXE = 'AzurPromiliaJP.exe';
 const STARTER = 'windows-install-azuprojp-mods.bat';
@@ -372,6 +372,115 @@ function restartLauncher() {
   electron.app.exit(0);
 }
 
+// ---------------------------------------------------------------- independent game start
+//
+// "Close launcher after starting the game": the official game-start handler (its file checks and
+// arguments) runs unchanged; only the game process it starts is started detached, with no output
+// pipes to the launcher, so the launcher can close while the game keeps running. Only the JP game
+// executable inside that handler is affected (AsyncLocalStorage scope); no shell command is built.
+
+const START_ARG = '-start=azurpromilia_launcher'; // what the game's own game-launcher-config.json passes
+
+function startArgs(args) {
+  const out = [...(args || [])];
+  if (!out.some((v) => typeof v === 'string' && /^-start=/i.test(v))) out.push(START_ARG);
+  return out;
+}
+
+function installGameLaunch() {
+  const scope = new AsyncLocalStorage();
+  const originalSpawn = childProcess.spawn;
+  const originalExecFile = childProcess.execFile;
+  const originalOpenPath = electron.shell.openPath;
+  const normalized = (file) => (typeof file === 'string' ? path.resolve(file).toLowerCase() : '');
+  const context = (file) => {
+    const ctx = scope.getStore();
+    return ctx && normalized(file) === normalized(ctx.exe) ? ctx : null;
+  };
+  const detached = (file, args, options, ctx) => {
+    const child = originalSpawn.call(childProcess, file, startArgs(args), {
+      ...options,
+      cwd: options.cwd || path.dirname(ctx.exe),
+      shell: false,
+      detached: true,
+      stdio: 'ignore',
+      windowsHide: options.windowsHide === true,
+    });
+    child.once('spawn', () => {
+      ctx.started = true;
+      child.unref();
+      log(`Started the game independently of the launcher (pid ${child.pid}).`);
+    });
+    child.on('error', (e) => log(`The game could not start: ${e.message}`));
+    return child;
+  };
+
+  childProcess.spawn = function (file, args, options) {
+    const ctx = context(file);
+    if (!ctx) return originalSpawn.apply(this, arguments);
+    if (!Array.isArray(args)) [options, args] = [args || {}, []];
+    return detached(file, args, options || {}, ctx);
+  };
+  childProcess.execFile = function (file, args, options, callback) {
+    const ctx = context(file);
+    if (!ctx) return originalExecFile.apply(this, arguments);
+    if (!Array.isArray(args)) [callback, options, args] = [options, args, []];
+    if (typeof options === 'function') [callback, options] = [options, {}];
+    const child = detached(file, args, options || {}, ctx);
+    if (typeof callback === 'function') {
+      // no output pipes, so the output is empty
+      let done = false;
+      const finish = (error) => {
+        if (done) return;
+        done = true;
+        const empty = options && options.encoding === 'buffer' ? Buffer.alloc(0) : '';
+        callback(error, empty, empty);
+      };
+      child.once('error', finish);
+      child.once('close', (code, signal) => finish(code || signal ? Object.assign(new Error(`Game exited (${code === null ? signal : code}).`), { code, signal }) : null));
+    }
+    return child;
+  };
+  electron.shell.openPath = function (file) {
+    const ctx = context(file);
+    if (!ctx) return originalOpenPath.apply(this, arguments);
+    return new Promise((resolve) => {
+      let child;
+      try {
+        child = detached(file, [], {}, ctx);
+      } catch (e) {
+        resolve(e.message);
+        return;
+      }
+      child.once('spawn', () => resolve(''));
+      child.once('error', (e) => resolve(e.message));
+    });
+  };
+
+  return {
+    /** Run the official handler; returns { result, started }. */
+    async run(data, listener) {
+      const name = data && typeof data.name === 'string' ? data.name.replace(/\.exe$/i, '') + '.exe' : '';
+      if (name.toLowerCase() !== GAME_EXE.toLowerCase() || !data || typeof data.path !== 'string' || !path.isAbsolute(data.path)) {
+        return { result: await listener(), started: false };
+      }
+      const ctx = { exe: path.join(data.path, GAME_EXE), started: false };
+      const result = await scope.run(ctx, listener);
+      return { result, started: ctx.started };
+    },
+  };
+}
+
+/** Close the launcher 2 s after a successful start, if the option is still on and the game still runs. */
+function closeAfterStart({ result, started }) {
+  if (result !== true || !started || settings().closeLauncherAfterStart !== true) return;
+  setTimeout(() => {
+    if (settings().closeLauncherAfterStart !== true || !gameRunning()) return;
+    log('Closing the launcher after a successful game start.');
+    electron.app.quit();
+  }, 2000).unref();
+}
+
 // ---------------------------------------------------------------- wiring
 
 function hookGameStart() {
@@ -381,12 +490,7 @@ function hookGameStart() {
     return original(channel, async (event, data, ...rest) => {
       const modsReady = await beforeGameStart(data && data.path);
       const launch = await gameLaunch.run(data, () => listener(event, data, ...rest));
-      if (modsReady) gameProcess.closeAfterStart(launch, {
-        app: electron.app,
-        enabled: () => settings().closeLauncherAfterStart === true,
-        gameRunning,
-        log,
-      });
+      if (modsReady) closeAfterStart(launch);
       return launch.result;
     });
   };
@@ -458,7 +562,7 @@ function init(opts) {
   dataDir = folder.dataDir(modDir);
   config = folder.readJson(path.join(CORE, 'config.json'), {});
   mods = loadMods();
-  gameLaunch = gameProcess.install({ childProcess, shell: electron.shell, log });
+  gameLaunch = installGameLaunch();
   log(`Loaded core ${config.version || '?'} with ${mods.map((m) => `${m.id} ${m.meta.version || ''}`.trim()).join(', ') || 'no mods'} (Electron ${process.versions.electron}, launcher ${electron.app.getVersion()}).`);
   hookGameStart();
   electron.app.on('ready', () => {

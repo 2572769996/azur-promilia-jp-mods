@@ -24,28 +24,14 @@ maintained by [aruraune](https://github.com/aruraune).
 Change settings at any time from the same place (close the game first). The original Japanese is
 always available. After a game update, the game files are rebuilt automatically the next time you
 press Start. The mods check for their own updates when the launcher starts and every hour; the
-button then says **Updates available**, and Update in the popup installs them.
-An older signed release never replaces a newer installed core, including local test builds.
-This is checked both when offering updates and again before installing them.
-If an in-game hotfix repacks a modified label or camera cache file, the next mod build can
-recover its original from the previous verified backups and checksum-verified hotfix data
-(including a partial download). Recovery requires complete bundle coverage and a matching
-pack size/CRC. The failed file is preserved; missing or unverified data is never accepted.
+button then says **Updates available**, and Update in the popup installs them (an older release
+never replaces a newer one).
 
-The Mods popup also offers two optional controls, both off by default:
+Also in the popup, both off by default:
 
 - **Disable camera fade** keeps the player visible when the world camera looks up from below.
-  It changes the world camera controller's `void_start_angle` to `-91`, located by its embedded
-  type tree. Turning it off rebuilds the original camera configuration. An unfamiliar prefab
-  layout is rejected before any game files are written.
-- **Close launcher after starting the game** closes the launcher after a successful independent
-  game start. This is a launcher preference: it saves immediately and does not rebuild game
-  files. With it off, the launcher stays open and may be closed manually while the game runs.
-
-The official launcher's game-file checks still run. The game process is detached from the
-launcher and has no launcher-owned output pipes. Existing launch arguments are preserved;
-`-start=azurpromilia_launcher` is supplied when no `-start=` argument is present. Auto-close is
-skipped if the official start handler fails or the game is no longer running.
+- **Close launcher after starting the game** closes the launcher once the game has started; the
+  game keeps running.
 
 **If the Mods button disappears after a launcher update**, run
 `%LOCALAPPDATA%\luk-mods\azur-promilia-jp\windows-install-azuprojp-mods.bat` again. Your
@@ -89,9 +75,10 @@ Set `WINEPREFIX=...` if it cannot find the prefix. *(Not yet tested on Linux.)*
   - the pack holding the fixed menu labels (`default_package`); if the rebuilt label bundle no
     longer fits in its old place it is added at the end of the pack and that bundle's entry in
     `0release_default_package_<build>.bytes` (+ `.hash`) is updated.
-  - the world camera prefab (`default_package`), only when Camera fade is enabled or its
-    previous edit needs restoring. Pack and bundle sizes/CRCs and the manifest hash are updated.
-    Edits to multiple bundles in one pack are merged into one output.
+  - the world camera prefab (`default_package`), only with Disable camera fade: its controller's
+    `void_start_angle` (found through the prefab's own type tree) is set from -38 to -91.
+
+  Bundles edited in one pack are merged, and their sizes/CRCs in the manifest updated.
 
   Originals are saved to `data\backups` first and every build starts from them. Files are told
   apart by the CRC/size in the game's own manifest, so a file changed by another tool is never
@@ -107,30 +94,30 @@ Set `WINEPREFIX=...` if it cannot find the prefix. *(Not yet tested on Linux.)*
 ## Repository
 
 ```
-windows-install-azuprojp-mods.bat / .sh   starter
-windows-remove-azuprojp-mods.bat / .sh                     Remove all mods
+windows-install-azuprojp-mods.bat, linux-install-azuprojp-mods.sh   set up the mods
+windows-remove-azuprojp-mods.bat, linux-remove-azuprojp-mods.sh     remove all mods
 core/
   config.json                       name, version, repository, publisher key
   launcher/   entry-point.js        copied into the launcher as resources\app\main.js
-              launcher-hooks.js     inside the launcher: game-start check, updates, builds
+              launcher-hooks.js     inside the launcher: game start, updates, builds
               page-bridge.js        the only calls the launcher page can make
               mods-window.js        the Mods button and popup
-              game-process.js       scoped independent game launch and optional launcher close
   install/    initialize.js  revert-all.js
   game-files/ build-game-files.js   original file -> every mod's edits -> written once
               originals-and-backups.js
               locate-game-files.js  finds the pool, tables and label bundle via the manifests
               build-worker.js
-              bundle-output.js      merges bundle edits in a shared pack
+              game-server.js        original game files from the game's own servers
   formats/    mmap-cipher.js string-pool.js table-data.js unitycn-bundle.js
               static-text-config.js yooasset-manifest.js lz4.js crc32.js csv.js
-              camera-fade-config.js world-camera field reader/writer (embedded type tree)
+              camera-fade-config.js
   system/     find-launcher-and-game.js signed-updates.js mod-folder.js
 mods/localization/
   mod.json                          what the mod is, which game files it edits, its settings
   translate-game-text.js            language CSV -> edits to the string pool and menu labels
   translations/  languages.json master.csv en.csv
-mods/no-fade/  mod.json no-fade.js   optional world-camera fade control
+mods/camera-fade/
+  mod.json  disable-camera-fade.js   sets the world camera's fade angle out of reach
 maintainer-tools/
 release/  manifest.json manifest.sig
 ```
@@ -162,8 +149,7 @@ Its entry module exports:
 Editors: `string-pool` has `count`, `bytes(id)`, `text(id)`, `set(id, text)`;
 `static-text-config` has `entries`, `get(key)`, `set(key, text)`. `game.tables()` gives the
 decoded table file. The Mods popup draws the settings from `mod.json`, so a mod needs no UI code.
-`camera-fade-config` has `startAngle` and `setStartAngle(number)`; the core reads and rebuilds
-the camera prefab and its containing pack. It never writes a fixed compressed-file offset.
+`camera-fade-config` has `startAngle` and `setStartAngle(angle)`.
 
 ## For translators
 
@@ -218,22 +204,8 @@ After a game update: `node maintainer-tools/update-translations.js` (see *For tr
 To add a language: add `translations/<code>.csv` and an entry in `languages.json`, then sign a
 release. To add a mod: add `mods/<id>/` (see *Writing a mod*), then sign a release.
 
-Code contributions do not replace the publisher key or forge a release signature. Before
-publishing these changes, the maintainer must run `sign-release.js` with the existing signing
-key and commit the resulting release manifest and signature. A source-only PR is not a signed
-player update.
-
-Development checks (Node.js 18 or newer):
-
-```
-node --test tests
-```
-
-The tests use synthetic camera/manifest data and a renamed copy of Node as a dummy game process
-to verify that it survives its parent exiting. They never start the installed game or change
-its files. `LUKMODS_TEST_TEMP=<folder>` chooses where the temporary process test runs.
-Actual in-game camera behavior and launcher auto-close still need a player acceptance check;
-successful format round-trips and dummy-process tests alone do not establish game compatibility.
+Contributions: pull requests change source only; players get them once a maintainer signs a
+release with the publisher key.
 
 Development: `LUKMODS_SOURCE=<path to a checkout>` makes the scripts read from a local folder
 instead of GitHub (and the installed mods keep updating from there); `LUKMODS_HOME=<folder>` uses
