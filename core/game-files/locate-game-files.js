@@ -12,6 +12,7 @@ const manifest = require('../formats/yooasset-manifest');
 const { crc32 } = require('../formats/crc32');
 
 const STATIC_LABELS_ASSET = 'Assets/ResourcesLang/jp/UI/StaticText/ast_staticTextKeyConfig.asset';
+const WORLD_CAMERA_ASSET = 'Assets/ResourcesAssets/Program/Camera/pre_worldVirtualCamera.prefab';
 
 const resDir = (gameDir) => path.join(gameDir, 'AzurPromiliaJP_Data', '.res');
 const cachePath = (gameDir, pkg, name) => path.join(resDir(gameDir), pkg, 'BundleFiles', name + '.r');
@@ -89,6 +90,15 @@ function findLabels(gameDir, labelsPathId, m) {
   return { ...p, file, pkg: 'default_package', role: 'labels', build: m.build, bundleId: b.id, slot: { offset: b.offset, size: b.size, crc: b.crc } };
 }
 
+function findCamera(gameDir, pathId, m) {
+  const b = manifest.bundleOfAsset(m, pathId);
+  if (!b) throw new Error('The world camera prefab is not in the game manifest.');
+  const p = manifest.pack(m, b.pack);
+  const file = cachePath(gameDir, 'default_package', p.name);
+  if (!fs.existsSync(file)) throw new Error('The world camera prefab is not in the download cache. Start the game once to download it.');
+  return { ...p, file, pkg: 'default_package', role: 'camera', build: m.build, bundleId: b.id, slot: { offset: b.offset, size: b.size, crc: b.crc } };
+}
+
 function isOriginal(buf, target) {
   return buf.length === target.size && crc32(buf) === target.crc;
 }
@@ -127,12 +137,14 @@ function writeAtomic(file, data) {
 
 module.exports = {
   STATIC_LABELS_ASSET,
+  WORLD_CAMERA_ASSET,
   resDir,
   cachePath,
   sha256,
   findPool,
   findTables,
   findLabels,
+  findCamera,
   isOriginal,
   manifestBuilds,
   isGameDir,

@@ -224,7 +224,14 @@
     auto.append(el('span', '', 'Auto-update on launcher start'), autoBox);
     auto.title = 'When the launcher starts, check for mod updates and install them.';
 
-    body.append(actions, el('div', 'lukmods-status'), auto, el('div', 'lukmods-hr'), el('div', 'lukmods-mods'));
+    const closeLauncher = el('label', 'lukmods-row lukmods-close-launcher');
+    const closeBox = el('input', 'lukmods-check');
+    closeBox.type = 'checkbox';
+    closeBox.addEventListener('change', () => run(() => api.setCloseLauncherAfterStart(closeBox.checked)));
+    closeLauncher.append(el('span', '', 'Close launcher after starting the game'), closeBox);
+    closeLauncher.title = 'Close after the game starts successfully. The game keeps running independently. Changing this preference does not rebuild game files.';
+
+    body.append(actions, el('div', 'lukmods-status'), auto, closeLauncher, el('div', 'lukmods-hr'), el('div', 'lukmods-mods'));
     popup.append(head, body);
     document.querySelector('.app-container').appendChild(popup);
     document.addEventListener('click', () => toggle(false));
@@ -366,6 +373,7 @@
     main.classList.toggle('lukmods-accent', Boolean(s.needsRestart || s.updates.count));
     main.disabled = Boolean(s.busy || checking);
     popup.querySelector('.lukmods-auto input').checked = Boolean(s.autoUpdate);
+    popup.querySelector('.lukmods-close-launcher input').checked = Boolean(s.closeLauncherAfterStart);
     renderStatus(popup.querySelector('.lukmods-status'), s);
     const list = popup.querySelector('.lukmods-mods');
     list.innerHTML = '';

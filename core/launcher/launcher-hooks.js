@@ -20,6 +20,7 @@ const updates = require(path.join(CORE, 'system', 'signed-updates'));
 const discover = require(path.join(CORE, 'system', 'find-launcher-and-game'));
 const builder = require(path.join(CORE, 'game-files', 'build-game-files'));
 const { isGameDir } = require(path.join(CORE, 'game-files', 'locate-game-files'));
+const gameProcess = require('./game-process');
 
 const GAME_EXE = 'AzurPromiliaJP.exe';
 const STARTER = 'windows-install-azuprojp-mods.bat';
@@ -36,6 +37,7 @@ let status = { busy: false, phase: 'idle', text: '', frac: 0, error: null, warni
 let available = { files: [], checked: null, error: null, version: null };
 let needsRestart = false;
 let lastManifest = null;
+let gameLaunch;
 
 const log = (msg) => folder.logLine(modDir, 'launcher', msg);
 const settings = () => folder.loadSettings(modDir);
@@ -115,6 +117,7 @@ function publicStatus() {
     mods: list,
     updates: { count: available.files.length, checked: available.checked, error: available.error },
     autoUpdate: s.autoUpdate !== false, // on unless the user turned it off
+    closeLauncherAfterStart: s.closeLauncherAfterStart === true, // opt-in; no game rebuild
     needsRestart,
     gameDir: s.gameDir || null,
     modDir,
@@ -334,8 +337,10 @@ async function beforeGameStart(dataPath) {
   if (dataPath && dataPath !== settings().gameDir && isGameDir(dataPath)) saveSettings({ gameDir: dataPath });
   try {
     await applyAll({ reason: 'game start' });
+    return true;
   } catch (e) {
     log(`Starting the game without rebuilding: ${e.message}`);
+    return false;
   }
 }
 
@@ -369,8 +374,15 @@ function hookGameStart() {
   electron.ipcMain.handle = (channel, listener) => {
     if (channel !== 'handle-game-start') return original(channel, listener);
     return original(channel, async (event, data, ...rest) => {
-      await beforeGameStart(data && data.path);
-      return listener(event, data, ...rest);
+      const modsReady = await beforeGameStart(data && data.path);
+      const launch = await gameLaunch.run(data, () => listener(event, data, ...rest));
+      if (modsReady) gameProcess.closeAfterStart(launch, {
+        app: electron.app,
+        enabled: () => settings().closeLauncherAfterStart === true,
+        gameRunning,
+        log,
+      });
+      return launch.result;
     });
   };
 }
@@ -390,6 +402,13 @@ function registerIpc() {
   handle('lukmods:set-auto-update', (on) => {
     saveSettings({ autoUpdate: Boolean(on) });
     log(`Auto-update ${on ? 'on' : 'off'}.`);
+    broadcast();
+    return publicStatus();
+  });
+  handle('lukmods:set-close-launcher-after-start', (on) => {
+    if (typeof on !== 'boolean') throw new Error('The close-launcher preference must be a boolean.');
+    saveSettings({ closeLauncherAfterStart: on });
+    log(`Close launcher after game start ${on ? 'on' : 'off'}.`);
     broadcast();
     return publicStatus();
   });
@@ -434,6 +453,7 @@ function init(opts) {
   dataDir = folder.dataDir(modDir);
   config = folder.readJson(path.join(CORE, 'config.json'), {});
   mods = loadMods();
+  gameLaunch = gameProcess.install({ childProcess, shell: electron.shell, log });
   log(`Loaded core ${config.version || '?'} with ${mods.map((m) => `${m.id} ${m.meta.version || ''}`.trim()).join(', ') || 'no mods'} (Electron ${process.versions.electron}, launcher ${electron.app.getVersion()}).`);
   hookGameStart();
   electron.app.on('ready', () => {
