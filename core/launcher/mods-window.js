@@ -217,14 +217,14 @@
     });
     actions.append(main, folder, remove);
 
-    const auto = el('label', 'lukmods-row lukmods-auto');
+    const auto = el('div', 'lukmods-row lukmods-auto');
     const autoBox = el('input', 'lukmods-check');
     autoBox.type = 'checkbox';
     autoBox.addEventListener('change', () => run(() => api.setAutoUpdate(autoBox.checked)));
     auto.append(el('span', '', 'Auto-update on launcher start'), autoBox);
     auto.title = 'When the launcher starts, check for mod updates and install them.';
 
-    const closeLauncher = el('label', 'lukmods-row lukmods-close-launcher');
+    const closeLauncher = el('div', 'lukmods-row lukmods-close-launcher');
     const closeBox = el('input', 'lukmods-check');
     closeBox.type = 'checkbox';
     closeBox.addEventListener('change', () => run(() => api.setCloseLauncherAfterStart(closeBox.checked)));
