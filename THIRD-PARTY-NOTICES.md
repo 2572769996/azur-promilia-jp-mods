@@ -14,8 +14,7 @@ Parts of `core/formats` are ported from these MIT-licensed projects:
   [torikushiii/AzurPromiliaEnglish](https://github.com/torikushiii/AzurPromiliaEnglish) (`patcher/bundles.py`).
 
 File formats, keys and the string pool / table layouts were documented in aruraune's research
-notes ([aruraune/ap-dev-stuff](https://github.com/aruraune/ap-dev-stuff), `NOTES.md`). No code
-from that repository is included.
+notes. No code from those notes is included.
 
 ---
 

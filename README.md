@@ -194,6 +194,25 @@ launcher start.
 
 ## Credits
 
-See [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md). File formats from aruraune's research
-notes; UnityCN bundle and manifest code ported from ph1-st/ap-mod-launcher (MIT); label table
-approach from torikushiii/AzurPromiliaEnglish (MIT).
+**Special thanks to [aruraune](https://github.com/aruraune)**, who translated the game's text into
+English and whose research into the game's file formats made this project possible.
+
+- UnityCN bundle and manifest code ported from
+  [ph1-st/ap-mod-launcher](https://github.com/ph1-st/ap-mod-launcher) (MIT).
+- Menu label approach from
+  [torikushiii/AzurPromiliaEnglish](https://github.com/torikushiii/AzurPromiliaEnglish) (MIT).
+- Licences and details: [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
+
+### Other Azur Promilia translation projects
+
+Projects studied while building this one; they each take their own approach and are worth a look:
+
+- [aruraune/ap-mixed-translation](https://github.com/aruraune/ap-mixed-translation)
+- [Lani27/azur-promilia-english-patch](https://github.com/Lani27/azur-promilia-english-patch)
+- [torikushiii/AzurPromiliaEnglish](https://github.com/torikushiii/AzurPromiliaEnglish)
+- [sickerine/azurtl](https://github.com/sickerine/azurtl)
+- [ph1-st/ap-mod-launcher](https://github.com/ph1-st/ap-mod-launcher)
+- [KiboTL/text](https://github.com/KiboTL/text)
+- [notnedar/ruza-lang](https://github.com/notnedar/ruza-lang)
+- [wadorudu/i18n](https://github.com/wadorudu/i18n)
+- [kowa-lski/azur-en-patch](https://gitlab.com/kowa-lski/azur-en-patch) (GitLab)
