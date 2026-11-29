@@ -3404,7 +3404,7 @@ EX強度が{0}上昇する。装着者がEXダメージを与えた時、自身�
 依頼-蒼雷の護りⅠ,Request - Azure Thunder Ward I
 依頼-烈炎の護りⅠ,Request - Blazing Ward I
 クールタイム短縮,Cooldown Reduction
-支援,<size=75%>Support</size>
+支援,Support
 星極チャージの回復速度アップ,Star Apex Charge Recovery Rate Up
 チャージ攻撃の会心率アップ,Charged Attack CRIT Rate Up
 全属性ダメージ増幅上昇,All Elemental DMG Amp Up
@@ -6212,7 +6212,7 @@ HP +60"
 他プレイヤーの農園を訪問する,Visit Other Players' Farms
 トップス,Tops
 ボトムス,Bottoms
-生存,<size=75%>Tank</size>
+生存,Tank
 復活,Revival
 合成,Synthesize
 珍品アイテム,Rare Items
@@ -19104,7 +19104,7 @@ Lv.,Lv.
 速さ,Spd
 ファイトへ,Go to Fight
 プリセット,Preset
-[オプション],(Optional)
+[オプション],(Choice)
 今期の購入制限：{0}/{1},Period limit: {0}/{1}
 編成編集,Edit Party
 ダンジョンから退出しますか？,Leave the dungeon?
@@ -43925,21 +43925,21 @@ PrintScreenキー,Print Screen
 ファイトの奇跡,Miracle Match
 終結,Finish
 フリス道場,Fleece Dojo
-近接,<size=75%>Melee</size>
+近接,Melee
 近接攻撃が得意なキボ。,A Kibo that excels at melee attacks.
-遠隔,<size=75%>Ranged</size>
+遠隔,Ranged
 遠隔攻撃が得意なキボ。,A Kibo that excels at ranged attacks.
 生存能力が高いキボ。,A Kibo with high survivability.
 味方を回復できるキボ。,A Kibo that can heal allies.
 味方にさまざまなバフを付与できるキボ。,A Kibo that can apply various buffs to allies.
-持続,<size=75%>Steady</size>
+持続,Steady
 フィールド上で継続的にダメージを与えたり、回復できるキボ。,A Kibo that can deal damage or heal continuously while on the field.
 フィールド上で瞬間的に大ダメージを与えたり、回復できるキボ。,A Kibo that can instantly deal heavy damage or provide a burst of healing while on the field.
-成長,<size=75%>Growth</size>
+成長,Growth
 フィールド上で成長し続けるキボ。,A Kibo that keeps growing while on the field.
 敵に行動妨害効果を付与できるキボ。,A Kibo that can apply effects that disrupt enemy actions.
 味方を強化できるキボ。,A Kibo that can strengthen allies.
-弱体化,<size=75%>Debuff</size>
+弱体化,Debuff
 敵を弱体化できるキボ。,A Kibo that can weaken enemies.
 味方のエネルギーを回復できるキボ。,A Kibo that can restore allies' energy.
 味方に配置コストを提供できるキボ。,A Kibo that can provide Deployment Cost to allies.
@@ -123547,7 +123547,7 @@ and may grant a long-term Chance Encounter.</size>"
 フリスのフレイムラーガを倒す,Defeat the Flame King Raga in Fleece
 輝印の祭壇を自分よりうまく扱える者はいない！,Nobody can work the Luminous Seal Altar better than me!
 勝敗を忘れて楽しむファイト,The Joy of a Good Match
-行動妨害,<size=75%>Hinder</size>
+行動妨害,Hinder
 味方に配置コストを供給できるキボ。,A Kibo that can provide Deployment Cost to allies.
 "……
 『翼形巻』
