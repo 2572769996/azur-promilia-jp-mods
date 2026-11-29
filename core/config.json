@@ -1,0 +1,14 @@
+{
+ "name": "Azur Promilia (JP) mods by LUK.GG",
+ "author": "LUK.GG",
+ "game": "azur-promilia-jp",
+ "repo": "luk-gg/azur-promilia-jp-mods",
+ "branch": "main",
+ "version": "0.2.0",
+ "links": {
+  "website": "https://luk.gg",
+  "discord": "https://discord.gg/luk-gg",
+  "github": "https://github.com/luk-gg"
+ },
+ "publicKey": "MCowBQYDK2VwAyEAJmrQZh8DJ9LPdO39iE206YXKc31VjuJk2cMS7cIkBVo="
+}
