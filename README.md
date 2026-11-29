@@ -27,6 +27,10 @@ press Start. The mods check for their own updates when the launcher starts and e
 button then says **Updates available**, and Update in the popup installs them.
 An older signed release never replaces a newer installed core, including local test builds.
 This is checked both when offering updates and again before installing them.
+If an in-game hotfix repacks a modified label or camera cache file, the next mod build can
+recover its original from the previous verified backups and checksum-verified hotfix data
+(including a partial download). Recovery requires complete bundle coverage and a matching
+pack size/CRC. The failed file is preserved; missing or unverified data is never accepted.
 
 The Mods popup also offers two optional controls, both off by default:
 

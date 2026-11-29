@@ -24,6 +24,7 @@ const manifest = require('../formats/yooasset-manifest');
 const { replaceBundle } = require('./bundle-output');
 const files = require('./locate-game-files');
 const originals = require('./originals-and-backups');
+const hotfixRecovery = require('./hotfix-recovery');
 
 const EDITABLE = ['string-pool', 'static-text-config', 'camera-fade-config'];
 
@@ -48,6 +49,9 @@ function openGame({ gameDir, dataDir, state, log }) {
     g.manifestT = originals.manifestTarget(gameDir);
     g.manifestOriginal = originals.originalOf(g.manifestT, dataDir, state, log);
     g.m = manifest.parse(g.manifestOriginal);
+    g.recover = hotfixRecovery.create({ gameDir, dataDir, state, current: g.m, log });
+    const b = manifest.bundleOfAsset(g.m, labelsId);
+    if (b) g.recover(manifest.pack(g.m, b.pack));
     g.labelsT = originals.packTarget(files.findLabels(gameDir, labelsId, g.m));
     g.labelsOriginal = originals.originalOf(g.labelsT, dataDir, state, log);
   }
@@ -77,6 +81,9 @@ function openCamera(g, { gameDir, dataDir, state, log }) {
     g.manifestOriginal = originals.originalOf(g.manifestT, dataDir, state, log);
     g.m = manifest.parse(g.manifestOriginal);
   }
+  if (!g.recover) g.recover = hotfixRecovery.create({ gameDir, dataDir, state, current: g.m, log });
+  const b = manifest.bundleOfAsset(g.m, id);
+  if (b) g.recover(manifest.pack(g.m, b.pack));
   const target = originals.packTarget(files.findCamera(gameDir, id, g.m));
   const original = g.labelsT && g.labelsT.file === target.file ? g.labelsOriginal : originals.originalOf(target, dataDir, state, log);
   return { target, original };
