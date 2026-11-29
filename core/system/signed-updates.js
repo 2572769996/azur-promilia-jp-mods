@@ -12,6 +12,22 @@ const crypto = require('crypto');
 
 const USER_AGENT = 'luk-mods';
 
+/**
+ * A message when the signed release is older than the installed core (its version x.y.z in
+ * core\config.json), so an update never downgrades the code; null otherwise, and also when either
+ * version cannot be read (then updates work as before).
+ */
+function olderReleaseMessage(installed, offered) {
+  const parse = (v) => (/^(\d+)\.(\d+)\.(\d+)/.exec(String(v || '')) || []).slice(1).map(Number);
+  const a = parse(installed);
+  const b = parse(offered);
+  if (a.length !== 3 || b.length !== 3) return null;
+  for (let i = 0; i < 3; i++) {
+    if (b[i] !== a[i]) return b[i] < a[i] ? `Keeping installed v${installed}; the signed release v${offered} is older.` : null;
+  }
+  return null;
+}
+
 function isUrl(source) {
   return /^https?:\/\//i.test(source);
 }
@@ -107,4 +123,4 @@ async function sync(source, manifest, rel, dest, onProgress) {
   return true;
 }
 
-module.exports = { USER_AGENT, isUrl, sourceOf, fetchFile, fetchManifest, sync, sha256, fileMatches };
+module.exports = { USER_AGENT, olderReleaseMessage, isUrl, sourceOf, fetchFile, fetchManifest, sync, sha256, fileMatches };

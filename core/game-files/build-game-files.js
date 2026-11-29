@@ -8,6 +8,7 @@
 // Game files the mods can edit (all in the download cache, AzurPromiliaJP_Data\.res):
 //   'string-pool'         raw_base_package: every text in the game (story, quests, items, menus)
 //   'static-text-config'  default_package: the fixed interface labels (buttons, toggles)
+//   'camera-fade-config'  default_package: the world-camera fade controller
 // When the rebuilt label bundle no longer fits in its old place it is added at the end of its
 // pack, and its entry in default_package's manifest (+ .hash) is pointed at it.
 // The table file (raw_streaming_package) is only read.
@@ -18,12 +19,13 @@ const mmap = require('../formats/mmap-cipher');
 const pool = require('../formats/string-pool');
 const unitycn = require('../formats/unitycn-bundle');
 const staticText = require('../formats/static-text-config');
+const cameraFade = require('../formats/camera-fade-config');
 const manifest = require('../formats/yooasset-manifest');
 const { crc32 } = require('../formats/crc32');
 const files = require('./locate-game-files');
 const originals = require('./originals-and-backups');
 
-const EDITABLE = ['string-pool', 'static-text-config'];
+const EDITABLE = ['string-pool', 'static-text-config', 'camera-fade-config'];
 
 // ---------------------------------------------------------------- opening the game
 
@@ -53,13 +55,73 @@ async function openGame({ gameDir, dataDir, state, log }) {
 
 /** The label bundle inside its pack: { bundle, cipher, payload, node, cab }. */
 function openLabels(g) {
-  const { offset, size } = g.labelsT.slot;
-  const bundle = unitycn.parse(g.labelsOriginal.subarray(offset, offset + size));
+  return openBundle(g.labelsT, g.labelsOriginal);
+}
+
+function openBundle(target, original) {
+  const { offset, size } = target.slot;
+  const bundle = unitycn.parse(original.subarray(offset, offset + size));
   const cipher = unitycn.makeCipher(bundle.cnBlob);
   const payload = unitycn.payload(bundle, cipher);
   if (bundle.nodes.length !== 1) throw new Error('unexpected bundle layout');
   const node = bundle.nodes[0];
   return { bundle, cipher, payload, node, cab: payload.subarray(node.offset, node.offset + node.size) };
+}
+
+/** The world camera prefab's pack target (null when this game build has none). */
+function cameraTarget(g) {
+  const id = pool.find(g.poolPlain, g.info, files.WORLD_CAMERA_ASSET);
+  if (id <= 0 || !g.m) return null;
+  return originals.packTarget(files.findCamera(g.gameDir, id, g.m));
+}
+
+/** The camera pack and its original (shared with the labels when both are in one pack). */
+async function openCamera(g, { dataDir, state, log }) {
+  const target = cameraTarget(g);
+  if (!target) throw new Error('The world camera prefab was not found; this game build is not supported by the camera fade mod.');
+  const original = g.labelsT && g.labelsT.file === target.file ? g.labelsOriginal : await originals.originalOf(target, dataDir, state, log);
+  return { target, original };
+}
+
+/** True when the camera pack is neither the game's original nor a file the mods built (e.g. after an in-game update). */
+function cameraPackDamaged(g, state) {
+  try {
+    const target = cameraTarget(g);
+    if (!target || !fs.existsSync(target.file)) return false;
+    const buf = fs.readFileSync(target.file);
+    const rec = state.files[target.file];
+    return !target.isOriginal(buf) && !(rec && rec.builtSha === files.sha256(buf));
+  } catch {
+    return false;
+  }
+}
+
+/**
+ * Put a rebuilt bundle into its pack (the pack as edited so far, so two mods can share one pack):
+ * in its old place when it fits (the rest of the slot zeroed), else at the end of the pack. The
+ * bundle's and pack's size/CRC in the manifest are updated to match.
+ */
+function replaceBundle(manifestTarget, outputs, target, rebuilt) {
+  const packOutput = outputs.find(([t]) => t.file === target.file);
+  const manifestOutput = outputs.find(([t]) => t.file === manifestTarget.file);
+  if (!packOutput || !manifestOutput) throw new Error('Missing bundle output target.');
+  const current = packOutput[1];
+  const moved = rebuilt.length > target.slot.size;
+  const offset = moved ? current.length : target.slot.offset;
+  let pack;
+  if (moved) {
+    pack = Buffer.concat([current, rebuilt]);
+  } else {
+    pack = Buffer.from(current);
+    rebuilt.copy(pack, offset);
+    pack.fill(0, offset + rebuilt.length, offset + target.slot.size);
+  }
+  const m = manifest.parse(manifestOutput[1]);
+  manifestOutput[1] = manifest.withBundle(m, target.bundleId, { size: rebuilt.length, crc: crc32(rebuilt), offset }, pack.length, crc32(pack));
+  manifestOutput[3] = true;
+  packOutput[1] = pack;
+  packOutput[3] = true;
+  return { moved };
 }
 
 // ---------------------------------------------------------------- editors given to the mods
@@ -149,6 +211,18 @@ async function build(opts) {
   const outputs = [[g.poolT, g.poolOriginal, g.poolOriginal, false]];
   if (g.labelsT) outputs.push([g.labelsT, g.labelsOriginal, g.labelsOriginal, false], [g.manifestT, g.manifestOriginal, g.manifestOriginal, false]);
 
+  // The camera pack takes part when a mod edits it, when a mod edited it last time (so switching
+  // the mod off restores it), or when it is damaged (so Japanese / Remove all mods restore it).
+  const cameraUsers = plans.filter((p) => p.edits['camera-fade-config']);
+  const hadCamera = Object.values(state.mods || {}).some((m) => m.stats && m.stats['camera-fade-config']) ||
+    Object.values(state.files).some((r) => r.role === 'camera');
+  let camera = null;
+  if (cameraUsers.length || hadCamera || cameraPackDamaged(g, state)) {
+    camera = await openCamera(g, { dataDir, state, log });
+    if (!outputs.some(([t]) => t.file === camera.target.file)) outputs.push([camera.target, camera.original, camera.original, false]);
+    if (!outputs.some(([t]) => t.file === g.manifestT.file)) outputs.push([g.manifestT, g.manifestOriginal, g.manifestOriginal, false]);
+  }
+
   const poolUsers = plans.filter((p) => p.edits['string-pool']);
   if (poolUsers.length) {
     progress(0.3, 'Editing the game text');
@@ -172,15 +246,35 @@ async function build(opts) {
       const editor = labelsEditor(staticText.read(L.cab));
       for (const { mod, edits } of labelUsers) modStats[mod.id]['static-text-config'] = (await edits['static-text-config'](editor)) || null;
       if (editor.changes.size) {
-        const built = rebuildLabels(g, L, editor.changes);
-        log(`Menu labels: ${built.changed} labels changed${built.moved ? ' (the bundle moved to the end of its pack; its manifest entry was updated)' : ''}.`);
-        outputs[1] = [g.labelsT, built.pack, g.labelsOriginal, true];
-        if (built.manifest) outputs[2] = [g.manifestT, built.manifest, g.manifestOriginal, true];
+        const built = rebuildLabels(L, editor.changes);
+        const placed = replaceBundle(g.manifestT, outputs, g.labelsT, built.bundle);
+        log(`Menu labels: ${built.changed} labels changed${placed.moved ? ' (the bundle moved to the end of its pack; its manifest entry was updated)' : ''}.`);
       }
     } catch (e) {
       for (const { mod } of labelUsers) modStats[mod.id]['static-text-config'] = null;
       warnings.push(`Menu labels were left unchanged: ${e.message}`);
       log(`Menu labels were left unchanged: ${e.stack || e.message}`);
+    }
+  }
+
+  if (cameraUsers.length) {
+    progress(0.8, 'Building the world camera');
+    const C = openBundle(camera.target, camera.original);
+    const before = cameraFade.read(C.cab);
+    let startAngle = before.startAngle;
+    const editor = {
+      get startAngle() { return startAngle; },
+      setStartAngle(value) {
+        if (!Number.isFinite(value) || value < -180 || value > 180) throw new Error('Invalid camera fade angle.');
+        startAngle = value;
+      },
+    };
+    for (const { mod, edits } of cameraUsers) modStats[mod.id]['camera-fade-config'] = (await edits['camera-fade-config'](editor)) || null;
+    const patched = cameraFade.write(C.cab, startAngle);
+    if (patched.changed) {
+      const rebuilt = unitycn.build(C.bundle, C.cipher, [{ path: C.node.path, flags: C.node.flags, data: patched.data }], C.payload);
+      replaceBundle(g.manifestT, outputs, camera.target, rebuilt);
+      log(`World camera fade: start angle ${before.startAngle} -> ${startAngle}.`);
     }
   }
 
@@ -207,23 +301,11 @@ async function build(opts) {
   return { warnings, mods: modStats };
 }
 
-/** The label pack (and, when the bundle had to move, the manifest) with the changed labels. */
-function rebuildLabels(g, L, changes) {
-  const { offset, size } = g.labelsT.slot;
+/** The rebuilt label bundle; replaceBundle() puts it into its pack. */
+function rebuildLabels(L, changes) {
   const written = staticText.write(L.cab, changes);
   const rebuilt = unitycn.build(L.bundle, L.cipher, [{ path: L.node.path, flags: L.node.flags, data: written.data }], L.payload);
-  if (rebuilt.length <= size) {
-    // Fits in its old place: zero the rest of the slot; the manifest stays as it is.
-    const pack = Buffer.from(g.labelsOriginal);
-    rebuilt.copy(pack, offset);
-    pack.fill(0, offset + rebuilt.length, offset + size);
-    return { pack, manifest: null, changed: written.changed, moved: false };
-  }
-  // Too large: add it at the end of the pack and point the manifest entry at it.
-  const at = g.labelsOriginal.length;
-  const pack = Buffer.concat([g.labelsOriginal, rebuilt]);
-  const m = manifest.withBundle(g.m, g.labelsT.bundleId, { size: rebuilt.length, crc: crc32(rebuilt), offset: at }, pack.length, crc32(pack));
-  return { pack, manifest: m, changed: written.changed, moved: true };
+  return { bundle: rebuilt, changed: written.changed };
 }
 
 /**

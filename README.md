@@ -24,7 +24,14 @@ maintained by [aruraune](https://github.com/aruraune).
 Change settings at any time from the same place (close the game first). The original Japanese is
 always available. After a game update, the game files are rebuilt automatically the next time you
 press Start. The mods check for their own updates when the launcher starts and every hour; the
-button then says **Updates available**, and Update in the popup installs them.
+button then says **Updates available**, and Update in the popup installs them (an older release
+never replaces a newer one).
+
+Also in the popup, both off by default:
+
+- **Disable camera fade** keeps the player visible when the world camera looks up from below.
+- **Close launcher after starting the game** closes the launcher once the game has started; the
+  game keeps running.
 
 **If the Mods button disappears after a launcher update**, run
 `%LOCALAPPDATA%\luk-mods\azur-promilia-jp\windows-install-azuprojp-mods.bat` again. Your
@@ -68,6 +75,10 @@ Set `WINEPREFIX=...` if it cannot find the prefix. *(Not yet tested on Linux.)*
   - the pack holding the fixed menu labels (`default_package`); if the rebuilt label bundle no
     longer fits in its old place it is added at the end of the pack and that bundle's entry in
     `0release_default_package_<build>.bytes` (+ `.hash`) is updated.
+  - the world camera prefab (`default_package`), only with Disable camera fade: its controller's
+    `void_start_angle` (found through the prefab's own type tree) is set from -38 to -91.
+
+  Bundles edited in one pack are merged, and their sizes/CRCs in the manifest updated.
 
   Originals are saved to `data\backups` first and every build starts from them. Files are told
   apart by the CRC/size in the game's own manifest, so a file changed by another tool is never
@@ -83,12 +94,12 @@ Set `WINEPREFIX=...` if it cannot find the prefix. *(Not yet tested on Linux.)*
 ## Repository
 
 ```
-windows-install-azuprojp-mods.bat / .sh   starter
-windows-remove-azuprojp-mods.bat / .sh                     Remove all mods
+windows-install-azuprojp-mods.bat, linux-install-azuprojp-mods.sh   set up the mods
+windows-remove-azuprojp-mods.bat, linux-remove-azuprojp-mods.sh     remove all mods
 core/
   config.json                       name, version, repository, publisher key
   launcher/   entry-point.js        copied into the launcher as resources\app\main.js
-              launcher-hooks.js     inside the launcher: game-start check, updates, builds
+              launcher-hooks.js     inside the launcher: game start, updates, builds
               page-bridge.js        the only calls the launcher page can make
               mods-window.js        the Mods button and popup
   install/    initialize.js  revert-all.js
@@ -96,13 +107,17 @@ core/
               originals-and-backups.js
               locate-game-files.js  finds the pool, tables and label bundle via the manifests
               build-worker.js
+              game-server.js        original game files from the game's own servers
   formats/    mmap-cipher.js string-pool.js table-data.js unitycn-bundle.js
               static-text-config.js yooasset-manifest.js lz4.js crc32.js csv.js
+              camera-fade-config.js
   system/     find-launcher-and-game.js signed-updates.js mod-folder.js
 mods/localization/
   mod.json                          what the mod is, which game files it edits, its settings
   translate-game-text.js            language CSV -> edits to the string pool and menu labels
   translations/  languages.json master.csv en.csv
+mods/camera-fade/
+  mod.json  disable-camera-fade.js   sets the world camera's fade angle out of reach
 maintainer-tools/
 release/  manifest.json manifest.sig
 ```
@@ -134,6 +149,7 @@ Its entry module exports:
 Editors: `string-pool` has `count`, `bytes(id)`, `text(id)`, `set(id, text)`;
 `static-text-config` has `entries`, `get(key)`, `set(key, text)`. `game.tables()` gives the
 decoded table file. The Mods popup draws the settings from `mod.json`, so a mod needs no UI code.
+`camera-fade-config` has `startAngle` and `setStartAngle(angle)`.
 
 ## For translators
 
@@ -187,6 +203,9 @@ After a game update: `node maintainer-tools/update-translations.js` (see *For tr
 
 To add a language: add `translations/<code>.csv` and an entry in `languages.json`, then sign a
 release. To add a mod: add `mods/<id>/` (see *Writing a mod*), then sign a release.
+
+Contributions: pull requests change source only; players get them once a maintainer signs a
+release with the publisher key.
 
 Development: `LUKMODS_SOURCE=<path to a checkout>` makes the scripts read from a local folder
 instead of GitHub (and the installed mods keep updating from there); `LUKMODS_HOME=<folder>` uses
