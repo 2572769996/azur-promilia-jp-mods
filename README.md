@@ -25,6 +25,8 @@ Change settings at any time from the same place (close the game first). The orig
 always available. After a game update, the game files are rebuilt automatically the next time you
 press Start. The mods check for their own updates when the launcher starts and every hour; the
 button then says **Updates available**, and Update in the popup installs them.
+An older signed release never replaces a newer installed core, including local test builds.
+This is checked both when offering updates and again before installing them.
 
 The Mods popup also offers two optional controls, both off by default:
 

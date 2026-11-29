@@ -293,6 +293,7 @@
       return;
     }
     if (s.updates.error && Date.now() < checkNote) line('lukmods-error-text', `Could not check for updates: ${s.updates.error}`);
+    if (s.updates.held) line('', s.updates.held);
     if (s.error && s.activity !== 'setting') line('lukmods-error-text', s.error);
     for (const w of s.warnings || []) line('lukmods-warn-text', w);
   }
@@ -368,7 +369,7 @@
       a.title = url || 'Address not set yet';
     }
     const main = popup.querySelector('.lukmods-main-action');
-    const upToDate = !s.updates.error && Date.now() < checkNote;
+    const upToDate = !s.updates.error && !s.updates.held && Date.now() < checkNote;
     main.textContent = s.needsRestart ? 'Restart launcher' : s.updates.count ? 'Install updates' : checking ? 'Checking...' : upToDate ? 'Up to date!' : 'Check for updates';
     main.classList.toggle('lukmods-accent', Boolean(s.needsRestart || s.updates.count));
     main.disabled = Boolean(s.busy || checking);

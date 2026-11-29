@@ -34,7 +34,7 @@ let mods = [];
 // activity / activityMod: what started the current (or last) work; see applyAll()
 let status = { busy: false, phase: 'idle', text: '', frac: 0, error: null, warnings: [], activity: null, activityMod: null };
 // files of the newest signed release that differ from this install
-let available = { files: [], checked: null, error: null, version: null };
+let available = { files: [], checked: null, error: null, version: null, held: null };
 let needsRestart = false;
 let lastManifest = null;
 let gameLaunch;
@@ -115,7 +115,7 @@ function publicStatus() {
     ...status,
     warnings: status.warnings.length ? status.warnings : (state.stats && state.stats.warnings) || [],
     mods: list,
-    updates: { count: available.files.length, checked: available.checked, error: available.error },
+    updates: { count: available.files.length, checked: available.checked, error: available.error, held: available.held },
     autoUpdate: s.autoUpdate !== false, // on unless the user turned it off
     closeLauncherAfterStart: s.closeLauncherAfterStart === true, // opt-in; no game rebuild
     needsRestart,
@@ -172,17 +172,19 @@ const needsRestartFor = (rel) => rel.startsWith('core/') || (rel.startsWith('mod
 async function checkForUpdates() {
   try {
     const m = await manifest();
+    const held = updates.olderReleaseMessage(config.version, m.version);
     const files = [];
-    for (const rel of Object.keys(m.files)) {
+    for (const rel of held ? [] : Object.keys(m.files)) {
       const dest = folder.localPath(modDir, rel);
       if (!dest) continue;
       if (!folder.isInstalledByDefault(rel) && !fs.existsSync(dest)) continue;
       if (!updates.fileMatches(dest, m.files[rel])) files.push(rel);
     }
-    available = { files, checked: new Date().toISOString(), error: null, version: m.version };
+    available = { files, checked: new Date().toISOString(), error: null, version: m.version, held };
+    if (held) log(held);
     if (files.length) log(`Updates available (release ${m.version}): ${files.join(', ')}`);
   } catch (e) {
-    available = { ...available, checked: new Date().toISOString(), error: e.message };
+    available = { files: [], checked: new Date().toISOString(), error: e.message, version: null, held: null };
     log(`Update check failed: ${e.message}`);
   }
   broadcast();
@@ -195,6 +197,9 @@ function applyUpdates() {
     setStatus({ busy: true, error: null, warnings: [], phase: 'download', text: 'Downloading updates', frac: 0, activity: 'update', activityMod: null });
     try {
       const m = lastManifest || (await manifest());
+      // Recheck here too: a manual IPC call or a stale update list must not downgrade code.
+      const held = updates.olderReleaseMessage(config.version, m.version);
+      if (held) throw new Error(held);
       const list = available.files.filter((rel) => m.files[rel]);
       let n = 0;
       for (const rel of list) {
