@@ -1,7 +1,7 @@
 jp,translation
 {playerName},{playerName}
 ルミィ,Lumi
-スキル,Skill
+スキル,Skills
 テララ,Terara
 特殊スキル,Special Skill
 シンフォーリア,Symphoria
@@ -36,7 +36,7 @@ HP,HP
 EX強度,EX Power
 回避カウンター,Dodge Counter
 寒悠悠,Han Youyou
-？？？,???
+？？？,？？？
 星響スキル,Star Echo Skill
 通常攻撃,Normal Attack
 ティティ,Tiffy
@@ -340,7 +340,7 @@ ON,ON
 "
 サメイン,Samein
 ダメージ増加,DMG Up
-基本アクション,Basic Action
+基本アクション,Basic Actions
 ブレイク効率アップ,Break Efficiency Up
 陸上,Land
 パッシブ,Passive
@@ -368,7 +368,7 @@ ON,ON
 ","【Not for implementation／【P3】Sprout Valley_Medium Side Story_ Music and the Forest of Bonds Iteration.xlsx】
 "
 ジェフリー,Jeffrey
-採集,Gathering
+採集,Gather
 リンカ,Linka
 登場アクション,Entry Action
 エネミーを攻撃して攻撃力の{0}分の<color=#cfb55d>光属性ダメージ</color>を与える。さらにエネミーの体勢ゲージに大きなダメージを与える。,"Attacks enemies, dealing {0} of ATK as <color=#cfb55d>Light DMG</color> and heavy damage to their Posture Gauge."
@@ -478,7 +478,7 @@ EX会心率,EX CRIT Rate
 採鉱場,Mine
 元素祭壇,Elemental Altar
 パーヴィス,Parvis
-確認する,Confirm
+確認する,View
 前方へ体当たりし、エネミーに攻撃力の{0}分の<color=#d25556>火属性ダメージ</color>を与える。さらにエネミーの体勢ゲージに大きなダメージを与える。,"Rams enemies ahead, dealing {0} of ATK as <color=#d25556>Fire DMG</color> and heavy damage to their Posture Gauges."
 デイブ,Dave
 カルロ,Carlo
@@ -499,7 +499,7 @@ EX会心率,EX CRIT Rate
 はっ！,Hah!
 うーん……,Hmm...
 ナイトフォール,Vespervamp
-クエスト,Quest
+クエスト,Quests
 農園に作業台がありません。,Your Farm has no Workbench.
 製作,Crafting
 ロンク,Ronk
@@ -507,7 +507,7 @@ EX会心率,EX CRIT Rate
 フーキ,Fuki
 フィミー,Phimmy
 防御力が低下する。,DEF decreases.
-戦闘,Combat
+戦闘,Battle
 建設可能数：1,Can build: 1
 達人,Expert
 アカウント設定,Account Settings
@@ -526,7 +526,7 @@ EX会心率,EX CRIT Rate
 書閣の少女,Girl in the Library
 回復効果アップ,Healing Bonus Up
 モフンガ,Mohunga
-調律,Attunement
+調律,Tuning
 星識レベル20で解放,Unlocked at Star Sense Lv. 20
 カイエ,Kaie
 ノーマ,Norma
@@ -835,7 +835,7 @@ HP回復,HP Recovery
 ぷーちゃん,Pu-chan
 トランゴ,Trango
 星の律動,Star Rhythm
-装備,Equipment
+装備,Equip
 120秒以内にクリア,Clear Within 120s
 バルロン,Balron
 新兵,New New Recruit
@@ -878,7 +878,7 @@ A,A
 フレイム,Flame
 ライル,Lyle
 雲三顧,Yun Sangu
-飛行,Fly
+飛行,Flight
 星臨者さまへ,"Dear Starborn,"
 悪い子へのお仕置きよ。受け取ってね。,This is what naughty children get. Here you go.
 目障りな汚れなど、メイドの前に存在を許されない……,A maid doesn't tolerate the sight of dirt...
@@ -916,7 +916,7 @@ X,X
 Y,Y
 本日の追加価格上昇分。詳細は取引所の商品売却にてにて確認可能です。,Today's extra price increase. Check sale prices at the Exchange for details.
 あまキャベツ,Sweet Cabbage
-天性,Innate
+天性,Aptitude
 太古の炎が立ち上り、熱気のなかで勇気が燃え盛る。,"Ancient flames rise, and courage kindles in their heat."
 そよ風が吹き抜け、自由は旅路に乗って遠くへ運ばれていく。,"A breeze sweeps through, carrying freedom far down the road."
 足元の大地が揺れ、太古から続く地脈が呼びかけに応える。,The ground trembles beneath your feet as ancient veins in the earth answer the call.
@@ -1136,7 +1136,7 @@ While active, each hit on an enemy deals 1 additional instance of <color=#ad7d14
 指定の星識レベルに到達すると解放,Unlocks at the required Star Sense level
 すべて,All
 キボ図鑑,Kibo Codex
-キャラクター,Characters
+キャラクター,Character
 360秒以内にクリア,Clear Within 360s
 推奨：Lv.70,Recommended: Lv. 70
 推奨：Lv.80,Recommended: Lv. 80
@@ -2656,7 +2656,7 @@ TINY HERO,TINY HERO
 キャラ説明の設定待ち,Character description pending
 果樹園,Orchard
 スイミツカ,Nectar Melon
-水やり,Watering
+水やり,Water
 星辿る旅路・2,Star Trail: Part 2
 星辿る旅路・4,Star Trail: Part 4
 記憶の弦の響きは、満ちあふれる星脈の力によって、ますます高まっていく。,The strings of memory ring ever louder with the abundant power of the Star Vessel.
@@ -2704,7 +2704,7 @@ EX強度が{0}上昇する。,Increases EX Power by {0}.
 赤蠍団の小隊長,Red Scorpion Squad Leader
 真面目な父,Earnest Father
 取り乱した女性,Distraught Woman
-Lv.MAX,Lv. MAX
+Lv.MAX,Lv.MAX
 神秘的な白い狼について行き、前へ進もう。,Follow the mysterious white wolf.
 畑仕事のスキルに長けたリリカと知り合った。彼女から畑仕事を学び、そのスキルを習得しよう。,"The Starborn met Lilica, an expert farmer. Learn the basics of farming from her."
 扉を開けられるものを周囲で探す。,Search nearby for something that can open the door.
@@ -3082,7 +3082,7 @@ Used to enhance gear."
 依頼-丘陵の辺境Ⅲ,Commission - Hillside Frontier III
 依頼-丘陵の辺境Ⅱ,Commission - Hillside Frontier II
 フリス,Fleece
-防御,Defense
+防御,DEF
 漫遊記追憶,Travel Log Memories
 裂傷,Laceration
 HP上限アップ,Max HP Up
@@ -3159,7 +3159,7 @@ A staple across Promilia, often served with other dishes."
 フレイムラーガ,Flame Raga
 現在、この宝箱を受け取れません。,You can't claim this chest right now.
 現在、この設備は利用できません。,This facility is currently unavailable.
-終了,Quit
+終了,End
 金麦パン,Golden Wheat Bread
 千糸で繋ぐ桃縁,Peach Blossom Bonds
 修行方針が「勇をもちて敵を退く」の時に解放される。,"Unlocks on the ""Drive Back Foes with Courage"" training path."
@@ -4944,9 +4944,9 @@ HPが継続的に減少する。,Drains HP over time.
 青華の幼狐,Bluebloom Kit
 ドラグブレイズ,Drablaze
 イエローダ,Yellowda
-お気に入り,Favorite
+お気に入り,Favorites
 『朝露の贈りもの』イベントで獲得,Gifts of Morning Dew event reward
-武器,Weapon
+武器,Weapons
 桃色うさぎの宴,Pink Bunny Banquet
 一般的な石材。農園での加工に使える。,An ordinary stone used in processing on the Farm.
 農園-餌やり場,Farm - Feeding Area
@@ -5009,7 +5009,7 @@ HPが継続的に減少する。,Drains HP over time.
 星識レベル45で解放,Unlocks at Star Sense Lv. 45
 農園に調理場がありません。,Your Farm has no Kitchen.
 フレンド追加,Add Friend
-装飾,Decoration
+装飾,Decorations
 農牧,Farming & Ranching
 活躍,Activity
 旅路,Journey
@@ -5221,7 +5221,7 @@ HP +800."
 塗山小玉・桃色うさぎの宴,Xiaoyu: Pink Bunny Banquet
 アビィ・羽夢の頌歌,Abby: Ode to Dreams of Flight
 おすすめ,Recommended
-乗りもの,Mounts
+乗りもの,Mount
 伝書契約,Messenger Contract
 滑空翼,Glider Wings
 飛行/陸上,Flight / Land
@@ -5642,7 +5642,7 @@ I can't leave this cauldron. Would you gather it for me?"
 エリア3,Area 3
 エリア4,Area 4
 アイテムの詳細を確認,View Item Details
-残り,Remaining
+残り,Left
 受取済み,Claimed
 {0}へ移動,Go to {0}
 {0}分,{0} min
@@ -5655,7 +5655,7 @@ I can't leave this cauldron. Would you gather it for me?"
 クエスト情報,Quest Info
 {0}日{1}時間,{0}d {1}h
 ステータス上昇,Stat Increase
-所持:,Possession:
+所持:,Owned:
 削除,Delete
 {0}時間{1}分,{0}h {1}m
 挑戦放棄,Abandon Challenge
@@ -6023,7 +6023,7 @@ I've got a feeling something strange is bound to happen if we stick together."
 チャット背景,Chat Background
 チャット吹き出し,Chat Bubble
 ありがとう,Thanks!
-フレンド,Friends
+フレンド,Friend
 衣装,Outfit
 ツルハシ,Pickaxe
 春還る花亭,Springbloom Pavilion
@@ -6213,7 +6213,7 @@ HP +60"
 トップス,Tops
 ボトムス,Bottoms
 生存,Tank
-復活,Revival
+復活,Revive
 合成,Synthesize
 珍品アイテム,Rare Items
 キボ育成,Kibo Growth
@@ -6224,7 +6224,7 @@ HP +60"
 パス経験値,Pass EXP
 対応するエリアの市場で取引を完了すると、その市場の評判ポイントを獲得できる。,Complete trades in a region's market to earn Renown Points for that market.
 各エリアの市場での注文と誠実な取引を通して、すこしずつ積み重ねられていく評価。誠意をもって接すれば、必ず信用が返ってくるものだ。,A reputation built little by little through market orders and honest dealings across the regions. Treat people sincerely and they'll return your trust.
-地元素の微粒子,Earth Elemental Particles
+地元素の微粒子,Earth Particles
 大地の元素の力が集まった微粒子。,Particles formed from concentrated Earth energy.
 メイン依頼3-6,Main Request 3-6
 メイン依頼4-5,Main Request 4-5
@@ -6322,7 +6322,7 @@ His entire body was covered in a black-red mane flowing like lava, his fangs sha
 報告の理由を選択してから送信してください。,Select a reason before submitting the report.
 羽夢の頌歌,Ode to Dreams of Flight
 堅岩の隧道,Hardrock Tunnel
-お知らせ,Notice
+お知らせ,Notices
 <color=#3f892e>元素の微粒子</color>の毎日の産出量が増加,Increases daily <color=#3f892e>Elemental Particles</color> output.
 撮影スポット,Photo Spot
 キボとスターリンクする,Star-Link with Kibo
@@ -7755,10 +7755,10 @@ Break Efficiency +8%."
 ピクセルの奇想,Pixel Whimsy
 農園の装飾,Farm Decorations
 追憶観測,Reminiscence Observation
-推奨,  Top Pick
-厳選星品,Handpicked Star Items
+推奨,Recommended
+厳選星品,Featured Star Items
 伝書契約・余韻,Courier Contract: Afterglow
-異脈の星巣,Variant Nest
+異脈の星巣,Variant Star Nest
 基本操作,Basic Controls
 インタラクト,Interact
 キャラ3に切り替え,Switch to Character 3
@@ -7834,7 +7834,7 @@ Break Efficiency +8%."
 コボルターグ系,Cobaltag series
 ドラグブレイズ系,Drablaze series
 フレイムラーガ系,Flame Raga series
-フィルター,Filter
+フィルター,Filters
 アクション,Action
 表情,Expression
 喜ぶ,Rejoice
@@ -8518,11 +8518,11 @@ that she wanted you to sort it out for her."
 "
 水上,On Water
 滑空,Soar
-チーム,Team
+チーム,Party
 プロフィールカード,Profile Card
 図鑑,Codex
 パミー通信,Pammy Messages
-探索度,Exploration
+探索度,Exploration Progress
 アニマ切り替え,Switch Anima
 アニマ強化,Enhance Anima
 キボお別れ,Release Kibo
@@ -8535,8 +8535,8 @@ that she wanted you to sort it out for her."
 チーム名を変更,Rename Team
 キボファイト手帳,Kibo Duel Handbook
 アニマ図鑑,Anima Codex
-ゲーム終了,Exit Game
-クイック編成,Quick Party
+ゲーム終了,Quit Game
+クイック編成,Quick Party Setup
 キボ餌やり,Kibo Feeding
 星識レベルが15に到達し、「星旅の記録」クエスト「農園に慣れる」を達成すると解放,"Unlocked upon reaching Star Sense Level 15 and completing the ""Star Journey Record"" Quest ""Getting Used to the Farm""."
 怪しい者にはキツネのしっぽが生えていた。塗山小玉の変装だ！逃がすわけにはいかない、追いかけよう。,The suspicious person had a fox tail. It was Tushan Xiaoyu in disguise! Give chase before Xiaoyu gets away.
@@ -8699,7 +8699,7 @@ The sealed Karma flows into the hourglass and activates the energy core."
 全選択,Select All
 ニックネーム変更,Change Nickname
 挑戦を終了,End Challenge
-外見変更,Edit Appearance
+外見変更,Change Appearance
 縁起,Origins
 能力,Abilities
 剣技,Sword Skills
@@ -8707,7 +8707,7 @@ The sealed Karma flows into the hourglass and activates the energy core."
 肌の色,Skin Color
 マッチング,Matchmaking
 お試し編成,Trial Party
-適用中,Currently Applied
+適用中,Active
 素材返却,Material Refund
 ボーナス一覧,Bonuses
 残り時間：{0},Time left: {0}
@@ -8720,7 +8720,7 @@ The sealed Karma flows into the hourglass and activates the energy core."
 {0}秒以内にすべてのドゥルを連れ戻す,Bring Back All Dur Within {0}s
 キボの数が上限に達しました。,You've reached the Kibo limit.
 サポート仲間,Support Companion
-獲得,Obtain
+獲得,Obtained
 試練開始,Start Trial
 選択中,Selected
 チャレンジ終了,End Challenge
@@ -9040,7 +9040,7 @@ EX会心率が15%上昇する。,EX CRIT Rate increases by 15%.
 特殊スキルのダメージとエネルギー回復量が増加する。,Special Skill DMG and energy recovery increase.
 蓄風,Stored Wind
 砕氷,Icebreaker
-縁結び,Fate Binding
+縁結び,Bonds
 竜の怒り,Dragon's Wrath
 厚い毛皮,Thick Fur
 苗,Seedling
@@ -11065,7 +11065,7 @@ Everlight Icescale Eggs, Everlight Golden Grain Eggs, and Everlight Sweet Rain E
 現在は用途なし,No Current Use
 キャラクター突破｜アニマ突破｜スキルレベルアップ,Character Breakthrough / Anima Breakthrough / Skill Level-Up
 キャラクター突破素材,Character Breakthrough Materials
-お別れ,Farewell
+お別れ,Release
 農園に溶鉱炉がありません。,Your Farm has no Blast Furnace.
 農園に錬金台がありません。,Your Farm has no Alchemy Table.
 農園に調理鍋がありません。,Your Farm has no Cooking Pot.
@@ -11119,7 +11119,7 @@ Everlight Icescale Eggs, Everlight Golden Grain Eggs, and Everlight Sweet Rain E
 リナ,Lina
 シャーマンの手記,A Shaman's Notes
 大狼伝説,Great Wolf Legend
-確率,Chance
+確率,Rate
 低確率,Low Chance
 討伐,Slay
 メインストーリー依頼,Story Requests
@@ -12047,7 +12047,7 @@ The Pammies tell a story about a Furrian hunt."
 導きの道,Path of Guidance
 修行試験,Training Trial
 修行の旅跡,Training Journal
-星識レベル,Star Sense
+星識レベル,Star Sense Level
 火属性のキボが孵化するタマゴ。青華の幼狐の気配を帯びているようだ。,Hatches a Fire Kibo. It seems to carry the presence of a Bluebloom Kit.
 火属性のキボが孵化するタマゴ。ドラフィの気配を帯びているようだ。,Hatches a Fire Kibo. It seems to carry the presence of a Draphy.
 水属性のキボが孵化するタマゴ。ラズリンの気配を帯びているようだ。,Hatches a Water Kibo. It seems to carry the presence of a Lazulin.
@@ -12939,7 +12939,7 @@ Please accept it!"
 "1,200星虹","1,200 Starbow"
 "2,000星虹","2,000 Starbow"
 "4,000星虹","4,000 Starbow"
-旅立ち補給,Journey Supplies
+旅立ち補給,Departure Supplies
 空晶の凝縮,Sky Crystal Condensation
 期間限定,Limited Time
 +{0},+{0}
@@ -13468,7 +13468,7 @@ Unlocked by obtaining the ""Vow on a Glittering Night"" decoration"
 称号,Title
 スタンプ,Stamp
 無垢の海,Sea of Innocence
-ステッカー,Sticker
+ステッカー,Stickers
 無限氷結,Endless Freeze
 茨の茂み,Thorn Thicket
 岩石スパイク,Rock Spikes
@@ -18353,7 +18353,7 @@ You little rascals, no more running off on your own."
 職種,Job
 戦闘タイプ,Combat Type
 レベル順,By Level
-レアリティ順,Sort by Rarity
+レアリティ順,By Rarity
 物理防御,Physical DEF
 魔法防御,Magic DEF
 星ランク順,Star Rank
@@ -18960,7 +18960,7 @@ Head for the tavern and look for anyone suspicious."
 より多くの希少な果実を手に入れたいなら、農園で対応する果樹を植えてみるのがおすすめです。,Want more rare fruit? Try planting the corresponding fruit trees on your farm.
 アマルテイアやセレーシャなどの特別な存在は、自然に輝く姿になることはありません。,Special beings like Amaltheia and Seresha never appear in Shiny form naturally.
 キャラクター訓練,Character Training
-追跡ターゲット,Tracking Target
+追跡ターゲット,Track Target
 装備確認,Equipment Check
 既読メールを削除,Delete Read Mail
 メール削除,Delete Mail
@@ -18975,7 +18975,7 @@ Head for the tavern and look for anyone suspicious."
 星旅の記録のアニマ受け取り,Claim Anima
 ピックアップ,Rate Up
 外見はキボのタマゴを参考にした乗りもの。奇妙な見た目だが、長い歴史を持っているらしい。塗装は違うが、形状はまったく同じ乗りものがさまざまな地域で見つかっている。,"A mount modeled on a Kibo egg. Strange as it looks, it seems to have a long history. Mounts of the exact same shape have turned up in several regions, each with different paintwork."
-耳,Ear
+耳,Ears
 チャンネル切り替え,Switch Channel
 バッグに切り替え,Switch to Bag
 座標にNaNまたはInfinityが含まれています。,Coordinates contain NaN or Infinity.
@@ -19055,7 +19055,7 @@ Lv.,Lv.
 現在、キボはチームに入っています。派遣しますか？,This Kibo is in a party. Dispatch it anyway?
 本日の残り行動回数,Actions Left Today
 まだ装備を入手していません。,You haven't obtained this gear yet.
-一括投入,All
+一括投入,Add All
 ネットワーク接続に失敗しました。,Couldn't connect to the network.
 五,Five
 追跡ターゲットを切り替えると、NPCの位置が変更される可能性があります。,Changing the tracked target may move the NPC.
@@ -19101,9 +19101,9 @@ Lv.,Lv.
 判定難易度,Check Difficulty
 簡易,Simple
 四,Four
-速さ,Spd
+速さ,SPD
 ファイトへ,Go to Fight
-プリセット,Preset
+プリセット,Presets
 [オプション],(Choice)
 今期の購入制限：{0}/{1},Period limit: {0}/{1}
 編成編集,Edit Party
@@ -19167,7 +19167,7 @@ ErrCodeID,ErrCodeID
 キャラクターの衝突判定が有効になっていません。,Character collision isn't enabled.
 {0}後に解放,Unlocks in {0}
 長押し：,Hold:
-強化済み,Upgraded
+強化済み,Enhanced
 条件を満たすキボをすべて選択しました。,All eligible Kibo selected.
 キボ対戦編成,Kibo Duel Party
 チーム内,On the Team
@@ -30540,7 +30540,7 @@ The rich soil nourishes the seeds and brings them to life."
 農業ポイント,Farming Points
 『心得』の習得に使用できる能力ポイント。畑仕事の心得の熟練度が上昇することで入手できる。,"Ability points used to learn ""Mastery."" Earned by raising Farming Mastery."
 畑仕事の心得の熟練度上昇で入手,Raise Farming Mastery
-採集ポイント,Gathering Points
+採集ポイント,Gathering Node
 『心得』の習得に使用できる能力ポイント。収穫の心得の熟練度が上昇することで入手できる。,"Ability points used to learn ""Mastery."" Earned by raising Gathering Mastery."
 収穫の心得の熟練度上昇で入手,Raise Gathering Mastery
 牧畜ポイント,Ranching Points
@@ -30839,7 +30839,7 @@ Chp.Ⅲ,Chp.Ⅲ
 Chp.Ⅳ,Chp.Ⅳ
 狂風来たりて,A Mad Wind Rises
 少量,Small Qty
-大量,Large Qty
+大量,Large Amount
 危険度高,High Risk
 星協集会,Star Gathering
 往厄の残影,Echoes of Past Calamity
@@ -37961,7 +37961,7 @@ Metal prices are still climbing. Buy prices for goods made by processing </color
 野外伐採,Field Logging
 野外採掘,Field Mining
 点火,Kindling
-手作業,Handiwork
+手作業,Manual Work
 種まき時に果樹以外の種を消費しない確率が{0}上昇する,Chance to save seeds when sowing increases by {0} for crops other than fruit trees.
 収穫時に追加で果樹以外の種を獲得する確率が{0}上昇する,Chance to gain extra seeds when harvesting increases by {0} for crops other than fruit trees.
 畑小屋に派遣すると種まきを手伝い、<color=#767770>{0}</color>の確率で果樹以外の種を消費しない,"When dispatched to a Field Hut, helps sow crops with a <color=#767770>{0}</color> chance to save seeds other than fruit tree seeds."
@@ -48266,7 +48266,7 @@ GI品質,GI Quality
 味見してみて,Try a Bite
 難しいだろうか……,Am I Hard to Understand...?
 パミー武館,Pammy Martial Arts School
-噂,Rumor
+噂,Rumors
 方術,Esoteric Arts
 超記憶,Perfect Recall
 探検,Exploration
@@ -51541,7 +51541,7 @@ Unlocked by obtaining ""Lan Xiangzi"""
 プロフィールカード装飾,Profile Card Decor
 ドロップグループ,Drop Group
 図鑑アイテム,Codex Items
-評判,Renown
+評判,Reputation
 カスタムキボ（相棒キボはここから配布）,Custom Kibo (grants partner Kibo)
 特注装備,Custom Gear
 主人公の装飾,Starborn Accessory
@@ -63387,7 +63387,7 @@ Something's wrong with it!"
 急いで道を探しましょう。","The workshop seems to be right under that huge ore deposit.
 We'd better find a way there quickly."
 さっきトロッコで塞がれてる道を見かけたよ。こっち！,I saw a path blocked by minecarts earlier. This way!
-ここだよ！,Over here!
+ここだよ！,Right here!
 またアルマロの出番なのだ！,Time for Almaro to shine again!
 "ありがとう。
 急いで仲間を助けに行こう！","Thanks.
@@ -69856,7 +69856,7 @@ And how are you two so relaxed right now?!"
 これを飲めば、キノコの胞子も怖くありませんよ！","Here you go, Starborn.
 Drink this and the mushroom spores won't hurt you!"
 一気に飲み干す,Drink it all in one go
-やめておく,Leave it
+やめておく,Cancel
 虹色に輝く薬を受け取り、覚悟を決めて一気に飲み干す。,"I took the rainbow-colored medicine, steeled myself, and downed it in one gulp."
 おい、星臨者！大丈夫か？,"Hey, Starborn! You all right?"
 妙な味はまだ口内に残っているが、次第に体がぽかぽかしてきた。,"The strange taste lingered in my mouth, but I started to feel warm all over."
@@ -99765,7 +99765,7 @@ Lv.MAX未満,Below Max Lv.
 未ロック,Unlocked
 コンプリート,Complete
 収集中,In Progress
-未収集,Not collected
+未収集,Uncollected
 凡庸,Average
 有望,Promising
 秀才,Gifted
@@ -102315,13 +102315,13 @@ Try it out."
 システム,System
 探索,Explore
 全解除,Clear All
-一括編成,Auto-Formation
+一括編成,Quick Formation
 切り替え,Switch
 キャラクターレベルアップ1,Character Level Up 1
 次へ,Next
 スタミナ回復,Restore Stamina
 キー設定,Key Settings
-精算して退出,Settle and Exit
+精算して退出,Claim and Exit
 ステージ再挑戦,Retry Stage
 星祝情報,Star Blessing
 ワールドマップ,World Map
@@ -102333,7 +102333,7 @@ Try it out."
 星砂の通路,Star Sand Path
 ファイトセンター,Fight Center
 労働管理,Work Management
-設備管理,Facilities
+設備管理,Manage Facilities
 マルチ挑戦,Co-op Challenge
 御霊の戦歌,Elder Spirit Ode
 ランキング,Ranking
@@ -102413,7 +102413,7 @@ Any excess will be lost."
 装備へ移動,Go to Gear
 プレイヤーの詳細を見る,View Player Details
 ボスダメージ,Boss Damage
-推奨レベル：,Rec. Lv.
+推奨レベル：,"Recommended Level: "
 {0}：開始地点のGeometryが無効です：{1},{0}: Invalid start point Geometry: {1}
 現在はマッチング受付時間外です。,Matchmaking is closed right now.
 購入分{0}+おまけ分{1},Purchased: {0} + Bonus: {1}
@@ -102489,7 +102489,7 @@ Any excess will be lost."
 取り外し成功,Removed.
 石臼を修復する,Repair the Millstone
 実績獲得,Achievement Earned
-体型,Size
+体型,Body Type
 {0}（未建設）,{0} (Not Built)
 キボの詳細,Kibo Details
 アニマが選択されていません。{0}回の観測でランダムな★5アニマを必ず獲得できます。,"No Anima selected. Within {0} pulls, you'll get a random ★5 Anima."
@@ -102622,7 +102622,7 @@ Frontend:"
 作物を栽培すると、収穫量が25%アップする。","Fertile land for crops and fruit trees.
 Crops grown here yield 25% more."
 {0}クリアで解放,Unlocks after clearing {0}.
-選択済み：,Selected:
+選択済み：,"Selected: "
 戦闘中はホイールを編集できません。,You can't edit the wheel during combat.
 遠,Far
 このアイテムは所持しています。,You already own this item.
@@ -102807,11 +102807,11 @@ Check it soon!"
 料理レシピ「{0}」を入手しました。料理画面で作成できます。,"You learned the ""{0}"" recipe. Make it from the Cooking screen."
 期間限定：{0},Limited time: {0}
 わかったぞ、これが鍵なのだ！,"I've got it, this is the key!"
-手がかり,Clue
+手がかり,Clues
 合計{0}{1}必要です。現在{2}{3}所持しています。{4}{5}を消費して購入しますか？,Requires {0}{1} total. You have {2}{3}. Spend {4}{5} to buy it?
 星極スキルを発動し、チーム全体のHPを継続的に回復する {0}/{1},Use a Star Apex Skill to heal the whole party over time. {0}/{1}
 星旅の記録の新しい段階が解放されました。,New Star Journey Log tier unlocked
-身長,Ht.
+身長,Height
 キボに与える実の数が上限に達しており、これ以上追加できません,You've reached the limit for fruit fed to this Kibo.
 星識レベルが {0} に達すると、レベル上限がアップします。,Reach Star Sense Level {0} to raise the level cap.
 メールなし,No Mail
@@ -102923,7 +102923,7 @@ Check it soon!"
 キボは装備中です。マウントホイールに追加してもよろしいですか？,This Kibo is equipped. Add it to the Mount Wheel anyway?
 予想収入,Estimated Income
 ここに隠れる？,Hide here?
-耕作中止,Stop Farming
+耕作中止,Stop Cultivation
 精錬すると以下のアイテムを獲得できます。,Refine to obtain the items below.
 職種経験値を獲得不可,Can't Earn Job EXP
 テンプレート管理,Manage Templates
@@ -103163,7 +103163,7 @@ UIDをコピー,Copy UID
 凶獣をすべて倒しました,All fiendbeasts defeated.
 キボ因子,Kibo Factor
 現在のステージの推奨レベル：Lv.%s,Current Stage Recommended Lv.: %s
-身長：,Ht.:
+身長：,Height:
 チームがいっぱいのため、これ以上編成できません。,The party is full. You can't add anyone else.
 相手をブロックリストから削除しました。,Removed the player from your blocklist.
 料理【{0}】を使用しました。,Used [{0}].
@@ -103362,7 +103362,7 @@ The resulting Factor will be lower quality."
 フロントライン,Front Line
 食事をとりに向かっています……,On the way to eat...
 職種評価が高いほど、得られる生産ボーナス効果が強くなります。,Higher Job Ratings grant bigger production bonuses.
-旅を始める,Begin Your Journey
+旅を始める,The Journey Begins
 編成コストが上限を超えています。,Party cost exceeds the limit.
 現在の状態では騎乗を解除できません。,You can't dismount right now.
 ～欲しいものリスト {0}/{1}～,~ Wishlist {0}/{1} ~
@@ -103387,7 +103387,7 @@ The resulting Factor will be lower quality."
 トーテムの上限：{0}/{1},Totem limit: {0}/{1}
 このキボは牧場に放牧されています。切り替えますか？,This Kibo is grazing in the pasture. Swap it?
 キャラクター満腹度+,Character Satiety+
-挑戦目標,Challenge Goals
+挑戦目標,Challenge Goal
 ふ化の状況に応じて農園へ移動するか判断されます.gif,Hatch status determines whether to go to the farm.gif
 対戦相手の公平モード有効化の確認を待っています（廃棄）,Waiting for your opponent to confirm enabling Fair Mode. (Unused)
 {0}後にアップグレードを再開,Upgrade resumes in {0}
@@ -103697,7 +103697,7 @@ KIBODUEL_DEBUG,KIBODUEL_DEBUG
 スタイル6,Style 6
 現在のエリアではキボを配置できません。,You can't place Kibo in this area.
 天賦スキル,Talent Skill
-報酬放棄,Skip Rewards
+報酬放棄,Forfeit Rewards
 データ更新中,Updating Data
 キボはロックされています。選択できません。ロックを解除しますか？,This Kibo is locked and can't be selected. Unlock it?
 双方のキボが戦闘不能になりました……（廃棄）,Both Kibo are unable to fight... (Unused)
@@ -103713,7 +103713,7 @@ KIBODUEL_DEBUG,KIBODUEL_DEBUG
 星響スキルを発動し、木棺を召喚する {0}/{1},Use a Star Echo Skill to summon the coffin. {0}/{1}
 目標地点へ向かう,Go to the marked location
 監修中,Under Review
-秒,sec
+秒,s
 初期バフ,Starting Buff
 数を追加,Increase Quantity
 素材が不足しています。手動で選択してください。,Not enough materials. Select them manually.
@@ -104213,7 +104213,7 @@ NPCの昼夜の出現時間帯に、インタラクト可能な時間帯が含�
 1回の生産上限：{0},Production Cap per Batch: {0}
 「縁結び」を獲得するまで、チャージ攻撃で「縁結び値」を貯める {0}/{1},"Use charged attacks to build ""Fate Binding Points"" until you gain ""Fate Binding."" {0}/{1}"
 余剰の資源やアイテムは統一価格で行商人に売却できます。,You can sell surplus resources and items to the peddler at fixed prices.
-失敗,Failure
+失敗,Failed
 メイン元素属性,Main Element
 {0}を消費して、漫遊記追憶を1回解放しますか？,Spend {0} to unlock Travel Log Memories once?
 農園本部がいっぱいです。既存のキボと入れ替えますか？,Farm HQ is full. Replace an existing Kibo?
@@ -104253,7 +104253,7 @@ Password: {1}"
 残高,Balance
 趣味係数,Hobby Multiplier
 ファイト開始,Start Fight
-上昇率順に並べ替え,Sort by Price Rise
+上昇率順に並べ替え,Sort by Increase
 右目の色,Right Eye Color
 ズームアウト,Zoom Out
 推奨： <color={0}CC>境界{1}</color>,Recommended: <color={0}CC>Realm {1}</color>
@@ -104319,7 +104319,7 @@ Cancel anyway?"
 千代はハンターレベルの上限に達しました！","Total across 4 elements: {0}
 Chiyo has reached the Hunter Level cap!"
 今回の孵化には{0}{1}×1を消費します。孵化を確定しますか？,Use {0}{1} x1 to hatch this egg?
-新シーズン開幕,New Season Begins
+新シーズン開幕,New season begins!
 {0}秒以内にチャレンジを完了してください。,Complete the challenge within {0}s.
 中央を守る,Defend the Center
 戦闘可能,Ready for Battle
@@ -104604,7 +104604,7 @@ To reach Hunter Lv. {1}, raise the total by {2}."
 新規因子,New Factor
 切り替えが頻繁すぎます。{0}秒待ってから切り替えてください。,You're switching too quickly. Wait {0}s and try again.
 地点が地面または足場の端に近すぎます。,Too close to the edge of the ground or platform.
-キボ戦闘スキル,Kibo Combat Skill
+キボ戦闘スキル,Kibo Combat Skills
 星祝が不足しているため授与できません。,Not enough Star Blessings to bestow.
 戻って調整する,Go Back and Adjust
 スパイトホーンを終点まで誘導する,Guide Spithorn to the Finish
@@ -104641,7 +104641,7 @@ To reach Hunter Lv. {1}, raise the total by {2}."
 新規クエスト,New Quest
 不明なキャラクター,Unknown Character
 キボの練習相手としての役目が終了しました。,This Kibo has finished serving as a training partner.
-幼体期,Juvenile
+幼体期,Young Form
 修正完了,Fix Complete
 現在の観測は未解放です。,This banner is still locked.
 農園に入りますか？,Enter the farm?
@@ -104836,7 +104836,7 @@ NORMALSKILL,NORMALSKILL
 {0}が不足しているため、購入できません。,Not enough {0} to buy this.
 他の元素のキボが必要です,A Kibo of a different element is required.
 果実,Fruit
-読み込み,Load
+読み込み,Loading
 固定スロット,Fixed Slot
 現在のチームプリセットはまだ出撃チームに設定されていません。このまま退出してもよろしいですか？,This preset isn't assigned to your active party. Exit anyway?
 星魂レベルアップ,Star Soul Level Up
@@ -104877,7 +104877,7 @@ ProximaInspectorを終了しました。,ProximaInspector closed.
 {0}を所持していないため開けられません。,You need {0} to open this.
 上限に達しました。,Limit reached.
 指定の場所へ移動し、チュートリアルを完了する,Go to the marked location and complete the tutorial.
-第,No.
+第,#
 依頼ショップ,Request Shop
 「陰陽合一」がある間に強化チャージ攻撃を4段目まで発動する {0}/{1},"With ""Yin-Yang Unity"" active, take the enhanced Charged Attack to stage 4. {0}/{1}"
 この編成には作業中のキボが含まれており、設定できません。,This party includes Kibo that are working and can't be set.
@@ -104966,7 +104966,7 @@ Star Vessel Activity doesn't affect enemy levels or drops in dungeons or quests.
 ステッカーを拡大/縮小,Resize Sticker
 施設の資源産出プランを選択してください。,Select a resource production plan for this facility.
 リセットまで残り時間：,Resets in:
-Lv.100 名前テキスト,Lv. 100 Name Text
+Lv.100 名前テキスト,Lv.100 Name Text
 使用すると{1}の生産量が{0}%アップする,Increases {1} production by {0}%.
 現在出撃中のキボが上限に達しています。<color=#96F9FF>数字キー</color>を押して対応するキボを置き換えてください。,You've reached the active Kibo limit. Press a <color=#96F9FF>number key</color> to replace the Kibo in that slot.
 金属質の竜王時代の彫像。雷が落ちたらどうなるか……？,A metal statue from the Dragon King's era. What would happen if lightning struck it...?
@@ -105630,7 +105630,7 @@ Did you check today's login reward?"
 現在のスターリンク完了数 <color=#fff68E>（{0}/{1}+）</color>,Star Links Completed <color=#fff68E>({0}/{1}+)</color>
 これ以上、原初の潮を増やすことはできません。,You can't gain any more Primordial Tide.
 キボとのお別れは取り消せません。慎重に操作してください。,Parting with a Kibo can't be undone. Proceed with care.
-初期設定に戻す,Reset to Default
+初期設定に戻す,Restore Defaults
 購入後、以下のアイテムを獲得,Purchase grants the items below.
 %sが不足しているため、回復できません。,Not enough %s to recover.
 入力可能文字数の上限に達しました。最大{0}文字まで入力可能です。,Character limit reached. Enter up to {0} characters.
@@ -105649,7 +105649,7 @@ FINALSKILL,FINALSKILL
 空き枠がありません。先にマウントを1つ外してください。,No free slots. Remove a mount first.
 {0}適用中…,Applying {0}...
 この衣装を使用できるキボを所持していません。購入しますか？,You don't own a Kibo that can wear this outfit. Buy it anyway?
-総合評価,Rating
+総合評価,Overall Rating
 同名キボボーナス,Same-Name Kibo Bonus
 採集の心得システムで高品質な採集道具を獲得でき、採集効率を上げられます。,Unlock higher-quality tools through Gathering Mastery to gather more efficiently.
 欲しいものリスト：{0}×{1}　素材収集完了,Wishlist: {0} x{1}. Materials gathered.
@@ -105959,7 +105959,7 @@ TRACE,TRACE
 記録上書き,Overwrite Record
 能力アップ,Stat Boost
 前の階層に戻る,Return to Previous Floor
-授与,Grant
+授与,Award
 素材補充,Restock Materials
 現在の待ちリスト,Current Queue
 このキャラクターを操作中です。,You're playing as this character.
@@ -119197,7 +119197,7 @@ Link Power can be increased by the following methods:
 このキボは<color=#DD6868>連結の乱れ</color>状態になっており、全ステータスが{0}%ダウンしています。,"This Kibo is in the <color=#DD6868>Link Disturbance</color> state, and all stats are reduced by {0}%."
 プレミアム漫遊記を解放,Unlock Premium Wandering Journal
 漫遊記追憶を解放する,Unlock Wandering Journal Recollections
-漫遊記レベルを購入,Purchase Wandering Journal levels
+漫遊記レベルを購入,Buy Travel Log Levels
 アップ先,Upgrade target
 すぐにアップ,Upgrade Now
 受け取るアニマを1つ選択してください。,Please select one Anima to receive.
@@ -120884,7 +120884,7 @@ HP上限が{0}低下し、防御貫通が{1}上昇する。,Changes Max HP by {0
 装着者が火の刻印を消費した時、自身の通常攻撃の会心率が<color=#4d92e7>{0}</color>上昇する（効果時間：20秒）。通常攻撃を行うたび、自身の通常攻撃の会心ダメージが<color=#4d92e7>{1}</color>増加する（最大5スタック、効果時間：5秒）。,"When the wearer consumes a Fire Mark, increases the wearer's Normal Attack CRIT Rate by <color=#4d92e7>{0}</color> for 20s. Each Normal Attack increases the wearer's Normal Attack CRIT DMG by <color=#4d92e7>{1}</color> for 5s. Max 5 stacks."
 水属性ダメージ増加,Water DMG Up
 氷属性耐性低下,Ice RES Down
-固有演出,Exclusive Animation
+固有演出,Unique Animation
 闇属性耐性低下,Dark RES Down
 地属性ダメージ増加,Earth DMG Up
 闇属性ダメージ増加,Dark DMG Up
@@ -126149,7 +126149,7 @@ Complete 1 order on the Order Board."
 以下の素材と、それを使って作った中間素材・完成品の売値が上がります！,The materials below and any components or finished goods made from them sell for more!
 より品質の高い装備は存在しません,No higher-quality gear is available.
 継承の対象となる装備を選択してください。,Select gear for rank transfer.
-継承を行う同名装備を選択してください。,Select gear with the same name for inheritance.
+継承を行う同名装備を選択してください。,Select gear of the same name to inherit from.
 レベルアップすると経験値上限超過,Leveling up will exceed the EXP cap.
 ランクアップするとランク上限超過,Ranking up would exceed the rank cap.
 マウントの試練・激流,Mount Trial: Rapids
