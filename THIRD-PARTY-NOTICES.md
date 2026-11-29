@@ -16,6 +16,11 @@ Parts of `core/formats` are ported from these MIT-licensed projects:
 File formats, keys and the string pool / table layouts were documented in aruraune's research
 notes. No code from those notes is included.
 
+The SerializedFile v22 and blob type-tree layouts used by `camera-fade-config.js` were checked
+against [UnityPy](https://github.com/K0lb3/UnityPy) (`SerializedFile.py`, `TypeTreeNode.py`, MIT).
+The small common-string offset map describes Unity's file format. The reader/writer here is
+implemented for this prefab's embedded tree and does not bundle UnityPy or a Python runtime.
+
 ---
 
 **ph1-st/ap-mod-launcher**

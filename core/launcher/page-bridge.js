@@ -9,6 +9,7 @@ contextBridge.exposeInMainWorld('lukMods', {
   checkUpdates: () => ipcRenderer.invoke('lukmods:check-updates'),
   applyUpdates: () => ipcRenderer.invoke('lukmods:apply-updates'),
   setAutoUpdate: (on) => ipcRenderer.invoke('lukmods:set-auto-update', on),
+  setCloseLauncherAfterStart: (on) => ipcRenderer.invoke('lukmods:set-close-launcher-after-start', on),
   restart: () => ipcRenderer.invoke('lukmods:restart'),
   openFolder: () => ipcRenderer.invoke('lukmods:open-folder'),
   openLink: (name) => ipcRenderer.invoke('lukmods:open-link', name),

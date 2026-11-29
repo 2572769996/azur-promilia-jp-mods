@@ -1,0 +1,11 @@
+{
+ "id": "no-fade",
+ "name": "Camera fade",
+ "description": "Keep the player visible when the world camera looks up from below.",
+ "version": "0.1.0",
+ "entry": "no-fade.js",
+ "edits": ["camera-fade-config"],
+ "settings": [
+  { "key": "enabled", "type": "toggle", "label": "Disable camera fade", "default": false }
+ ]
+}

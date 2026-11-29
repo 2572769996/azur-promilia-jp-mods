@@ -12,6 +12,35 @@ const crypto = require('crypto');
 
 const USER_AGENT = 'luk-mods';
 
+/** SemVer precedence, including prereleases; hashes may differ within one release version. */
+function compareVersions(a, b) {
+  const parse = (v) => {
+    const m = typeof v === 'string' && /^(0|[1-9]\d*)\.(0|[1-9]\d*)\.(0|[1-9]\d*)(?:-([0-9A-Za-z-]+(?:\.[0-9A-Za-z-]+)*))?(?:\+[0-9A-Za-z-]+(?:\.[0-9A-Za-z-]+)*)?$/.exec(v);
+    if (!m) throw new Error(`Invalid release version: ${String(v)}.`);
+    const pre = m[4] === undefined ? null : m[4].split('.');
+    if (pre && pre.some((s) => /^0\d+$/.test(s))) throw new Error(`Invalid release version: ${v}.`);
+    return { core: m.slice(1, 4).map(BigInt), pre };
+  };
+  const x = parse(a), y = parse(b);
+  const cmp = (p, q) => p < q ? -1 : p > q ? 1 : 0;
+  for (let i = 0; i < 3; i++) if (x.core[i] !== y.core[i]) return cmp(x.core[i], y.core[i]);
+  if (!x.pre || !y.pre) return x.pre === y.pre ? 0 : x.pre ? -1 : 1;
+  for (let i = 0; i < Math.max(x.pre.length, y.pre.length); i++) {
+    if (x.pre[i] === undefined || y.pre[i] === undefined) return x.pre[i] === undefined ? -1 : 1;
+    const p = x.pre[i], q = y.pre[i];
+    if (p === q) continue;
+    const pn = /^\d+$/.test(p), qn = /^\d+$/.test(q);
+    return pn && qn ? cmp(BigInt(p), BigInt(q)) : pn !== qn ? pn ? -1 : 1 : cmp(p, q);
+  }
+  return 0;
+}
+
+function olderReleaseMessage(installed, offered) {
+  return compareVersions(offered, installed) < 0
+    ? `Keeping installed v${installed}; the signed release v${offered} is older.`
+    : null;
+}
+
 function isUrl(source) {
   return /^https?:\/\//i.test(source);
 }
@@ -107,4 +136,4 @@ async function sync(source, manifest, rel, dest, onProgress) {
   return true;
 }
 
-module.exports = { USER_AGENT, isUrl, sourceOf, fetchFile, fetchManifest, sync, sha256, fileMatches };
+module.exports = { USER_AGENT, compareVersions, olderReleaseMessage, isUrl, sourceOf, fetchFile, fetchManifest, sync, sha256, fileMatches };

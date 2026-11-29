@@ -224,7 +224,14 @@
     auto.append(el('span', '', 'Auto-update on launcher start'), autoBox);
     auto.title = 'When the launcher starts, check for mod updates and install them.';
 
-    body.append(actions, el('div', 'lukmods-status'), auto, el('div', 'lukmods-hr'), el('div', 'lukmods-mods'));
+    const closeLauncher = el('label', 'lukmods-row lukmods-close-launcher');
+    const closeBox = el('input', 'lukmods-check');
+    closeBox.type = 'checkbox';
+    closeBox.addEventListener('change', () => run(() => api.setCloseLauncherAfterStart(closeBox.checked)));
+    closeLauncher.append(el('span', '', 'Close launcher after starting the game'), closeBox);
+    closeLauncher.title = 'Close after the game starts successfully. The game keeps running independently. Changing this preference does not rebuild game files.';
+
+    body.append(actions, el('div', 'lukmods-status'), auto, closeLauncher, el('div', 'lukmods-hr'), el('div', 'lukmods-mods'));
     popup.append(head, body);
     document.querySelector('.app-container').appendChild(popup);
     document.addEventListener('click', () => toggle(false));
@@ -286,6 +293,7 @@
       return;
     }
     if (s.updates.error && Date.now() < checkNote) line('lukmods-error-text', `Could not check for updates: ${s.updates.error}`);
+    if (s.updates.held) line('', s.updates.held);
     if (s.error && s.activity !== 'setting') line('lukmods-error-text', s.error);
     for (const w of s.warnings || []) line('lukmods-warn-text', w);
   }
@@ -361,11 +369,12 @@
       a.title = url || 'Address not set yet';
     }
     const main = popup.querySelector('.lukmods-main-action');
-    const upToDate = !s.updates.error && Date.now() < checkNote;
+    const upToDate = !s.updates.error && !s.updates.held && Date.now() < checkNote;
     main.textContent = s.needsRestart ? 'Restart launcher' : s.updates.count ? 'Install updates' : checking ? 'Checking...' : upToDate ? 'Up to date!' : 'Check for updates';
     main.classList.toggle('lukmods-accent', Boolean(s.needsRestart || s.updates.count));
     main.disabled = Boolean(s.busy || checking);
     popup.querySelector('.lukmods-auto input').checked = Boolean(s.autoUpdate);
+    popup.querySelector('.lukmods-close-launcher input').checked = Boolean(s.closeLauncherAfterStart);
     renderStatus(popup.querySelector('.lukmods-status'), s);
     const list = popup.querySelector('.lukmods-mods');
     list.innerHTML = '';
