@@ -1,0 +1,134 @@
+# Contributing
+
+Short rules so a pull request can be merged as it is. If you use an AI assistant, give it this
+file first.
+
+## Keep it small
+
+- **One feature or fix per pull request.** Small diffs get merged; large ones get rewritten.
+- **Edit existing files before adding new ones.** A new file is only right for a new mod
+  (`mods/<id>/`) or a new game file format (`core/formats/<format>.js`).
+- **No new top-level folders**, no `tests/`, `scripts/`, `docs/`, `examples/` or notes.
+- **No dependencies.** No `package.json`, no `node_modules`. Plain CommonJS JavaScript.
+
+## Where things go
+
+```
+windows-/linux-install-azuprojp-mods   set up the mods (download -> %LOCALAPPDATA%\luk-mods\azur-promilia-jp)
+windows-/linux-remove-azuprojp-mods    remove them
+core/launcher/     inside the launcher: entry point, Mods button and popup, game start, updates
+core/game-files/   build: originals -> every mod's edits -> each game file written once; backups
+core/formats/      the game's file formats (string pool, tables, bundles, manifests, labels, camera)
+core/install/      what the install / remove scripts run
+core/system/       finding the launcher and game, signed updates, the mod folder
+mods/<id>/         one folder per mod: mod.json + one .js
+maintainer-tools/  update-translations, sign-release, create-signing-key, set-repository
+```
+
+| Change | File |
+|---|---|
+| A new mod | `mods/<id>/mod.json` + one entry `.js` (see *Writing a mod*) |
+| Reading/writing a game file format | `core/formats/` |
+| Building, originals, backups | `core/game-files/` |
+| The Mods button and popup | `core/launcher/mods-window.js` (+ `page-bridge.js` for a new call) |
+| Inside the launcher (game start, updates) | `core/launcher/launcher-hooks.js` |
+| English text | `mods/localization/translations/en.csv` (see *Translations*) |
+
+## Writing a mod
+
+`mods/<id>/mod.json` (the folder name is the id):
+
+```json
+{
+ "id": "camera-fade",
+ "name": "Disable camera fade",
+ "version": "0.1.0",
+ "entry": "disable-camera-fade.js",
+ "edits": ["camera-fade-config"],
+ "settings": [{ "key": "enabled", "type": "toggle", "label": "Disable camera fade", "default": false }]
+}
+```
+
+Settings are `toggle` (checkbox) or `choice` (radios); the Mods popup draws them, so a mod has no
+UI code. The entry file exports:
+
+| Export | Does |
+|---|---|
+| `edits({ settings, inputs, game, log })` | returns `{ '<game file>': (editor) => stats }`; nothing to change: `{}` |
+| `prepare({ settings, dir, fetch, log })` | optional, runs before a build: download what it needs (`fetch('translations/en.csv')` gets `mods/<id>/translations/en.csv`, signature checked); returns `{ inputs, fingerprint }` |
+| `options(key, { dir })` | optional: the choices of a `choice` setting, `[{ value, label }]` |
+| `summary(...)`, `badge(...)` | optional: text for the popup and the line above the game version |
+
+Game files and their editors (add a new one in `core/game-files/build-game-files.js`):
+
+- `string-pool`: all game text. `count`, `bytes(id)`, `text(id)`, `set(id, text)`.
+- `static-text-config`: the fixed menu labels. `entries`, `get(key)`, `set(key, text)`.
+- `camera-fade-config`: the world camera. `startAngle`, `setStartAngle(angle)`.
+- `game.tables()` gives the decoded table file (read only).
+
+`mods/camera-fade/` is a small complete example.
+
+## Never commit
+
+- `release/manifest.json`, `release/manifest.sig`: the maintainer signs releases.
+- `core/config.json`'s `version` or `publicKey`: the maintainer bumps the version.
+- `mods/localization/translations/master.csv` (generated) and `translations/todo/`.
+- Game files, extracted assets, backups, `data/`, `log.txt`, keys, `.env`, editor settings.
+
+## Rules for the code
+
+- **It runs in the launcher's Electron 22 (Node.js 16).** No newer Node APIs (no global `fetch`,
+  no `structuredClone`), no ES modules, no TypeScript.
+- **Mods never write game files.** A mod's `edits()` returns functions that change the editor it
+  is given; the core writes each file once and can always put the original back.
+- **Never hard-code byte offsets** into game files. Find data through the game's manifests and the
+  file's own structure, and fail with a clear message when it doesn't match.
+- **Await the async core functions** (`originalOf`, `build`, `readOriginalText` …).
+- Don't touch login, accounts or the launcher's own network traffic.
+- Match the surrounding style: `'use strict'`, 2-space indent, short comments that say *why*.
+
+## Translations
+
+`mods/localization/translations/`: `en.csv` has two columns, `jp,translation`, one row per
+Japanese text, used wherever the game shows it. Keep `{placeholders}` and `<tags>` exactly. UTF-8.
+`master.csv` lists every Japanese text in the game (generated, don't edit); `languages.json` the
+languages offered in the launcher.
+
+Edit `en.csv` directly, or let the script find what's missing:
+
+```
+node maintainer-tools/update-translations.js
+```
+
+1. merges finished lines from `translations/todo/en.csv` into `en.csv` (and flags lines whose
+   placeholders or tags differ from the Japanese),
+2. rebuilds `master.csv` from the installed game (`--no-game` skips this),
+3. writes a new `translations/todo/en.csv` with what is still untranslated and shows the progress.
+
+Fill in the todo file, run it again. To add a language: `translations/<code>.csv` and an entry in
+`languages.json`.
+
+## Before opening a pull request
+
+1. `node --check` every `.js` file you changed.
+2. Try it: run `windows-install-azuprojp-mods.bat` from your checkout (it installs from that
+   folder and keeps updating from it), use the feature in the launcher, then **Remove all mods**
+   and check the game is back to normal.
+3. Describe in the pull request, in a few lines: what it does, why, which files it touches, and
+   how you tested it.
+
+## For maintainers
+
+```
+node maintainer-tools/sign-release.js    # after every change: signs release/manifest.json
+git add -A && git commit && git push
+```
+
+Players only get files that match a manifest signed with the publisher key. First time:
+`create-signing-key.js` (key in `~/.luk-mods/`, keep it secret and backed up) and
+`set-repository.js <user>/<repo>`. Bump `version` in `core/config.json` for a new release; an
+installed copy never accepts an older version.
+
+Development switches: `LUKMODS_SOURCE=<folder>` (install/update from a checkout),
+`LUKMODS_HOME=<folder>` (another mod folder), `LUKMODS_LAUNCHER=<exe>` (another launcher copy),
+`LUKMODS_TEST_USERDATA=<folder>`, `LUKMODS_DEV_SKIP_PROCESS_CHECK`, `LUKMODS_DEV_NO_START`.

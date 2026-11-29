@@ -2,8 +2,8 @@
  "format": 1,
  "name": "Azur Promilia (JP) mods by LUK.GG",
  "version": "0.3.0",
- "serial": 1795944372365,
- "created": "2026-11-29T09:26:12.365Z",
+ "serial": 1795947215430,
+ "created": "2026-11-29T10:13:35.430Z",
  "files": {
   "core/config.json": {
    "sha256": "ec88f6b63571518dae59d46c9b3d5d0c0f2891cd3d21260bcf3f36a162162e29",
@@ -142,8 +142,8 @@
    "size": 6545
   },
   "windows-remove-azuprojp-mods.bat": {
-   "sha256": "dddc7b56c17e260e6ec0e5ff22b31a98a5cf62fee3f6b58069d028aa3f63c268",
-   "size": 3729
+   "sha256": "39931dcb2ebb8972ec2fb33345227c6a28f48e08f8ff90222e6d6623a57f709e",
+   "size": 4007
   }
  }
 }

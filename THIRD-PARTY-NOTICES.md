@@ -1,9 +1,7 @@
 # Third-party notices
 
 The English translation (`mods/localization/translations/en.csv`) is by
-[aruraune](https://github.com/aruraune), who maintains it in this repository (it started from their
-[ap-mixed-translation](https://github.com/aruraune/ap-mixed-translation)). It is not covered by this
-repository's licence.
+[aruraune](https://github.com/aruraune) ([ap-mixed-translation](https://github.com/aruraune/ap-mixed-translation)). It is not covered by this repository's licence.
 
 Parts of `core/formats` are ported from these MIT-licensed projects:
 

@@ -22,8 +22,12 @@ rem ============================================================================
 set "PIDARG=-"
 if /i "%~1"=="/fromlauncher" set "PIDARG=%~2"
 
+rem Run from a download (no mods' code next to it): use the installed mod folder.
+set "INSTALLED=%LOCALAPPDATA%\luk-mods\azur-promilia-jp"
+if defined LUKMODS_HOME set "INSTALLED=%LUKMODS_HOME%"
+if not exist "%MODDIR%\core\install\revert-all.js" set "MODDIR=%INSTALLED%"
 if not exist "%MODDIR%\core\install\revert-all.js" (
-  echo  The mods' code is not in this folder, so there is nothing to revert here.
+  echo  The mods are not installed ^(no %INSTALLED%^), so there is nothing to remove.
   goto :finish
 )
 
