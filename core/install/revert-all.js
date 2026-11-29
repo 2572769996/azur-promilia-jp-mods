@@ -55,7 +55,22 @@ async function run({ modDir, fromLauncherPid }) {
 
   step(2, 'Putting the original game files back');
   const restored = modDir ? originals.restoreAll({ dataDir: folder.dataDir(modDir), log: say }) : 0;
-  say(restored ? `Restored ${restored} file(s).` : 'Nothing to restore (the game already has its original files).');
+  say(restored ? `Restored ${restored} file(s).` : 'Nothing to restore from the saved originals.');
+  // Then every game file the mods work on, as the game uses it now: after an in-game update a
+  // pack the mods had changed can come back patched under a new name, which no saved original
+  // covers; its original is downloaded from the game's server.
+  const gameDir = modDir && folder.loadSettings(modDir).gameDir;
+  if (gameDir && fs.existsSync(gameDir)) {
+    try {
+      const builder = require(path.join(codeDir, 'core', 'game-files', 'build-game-files.js'));
+      const changed = [];
+      await builder.build({ gameDir, dataDir: folder.dataDir(modDir), mods: [], log: (m) => (/^(Writing|Downloading)/.test(m) ? changed.push(m) : null) });
+      for (const m of changed) say(m);
+      say(changed.length ? 'The game files are the originals again.' : 'The game files are the originals.');
+    } catch (e) {
+      say(`Some game files could not be checked: ${e.message}`);
+    }
+  }
 
   step(3, `Removing the Mods button from the launcher (${launcherDir})`);
   const res = path.join(launcherDir, 'resources');

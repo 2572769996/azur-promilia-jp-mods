@@ -72,7 +72,7 @@ function parse(buf) {
 
 function load(resDir, pkg) {
   const file = manifestFile(resDir, pkg);
-  if (!file) throw new Error(`The game's ${pkg} manifest was not found.`);
+  if (!file) throw new Error(`The game has not downloaded its data yet (no ${pkg} manifest). Start the game once and let it finish downloading, then close it and try again.`);
   return { file, ...parse(fs.readFileSync(file)) };
 }
 

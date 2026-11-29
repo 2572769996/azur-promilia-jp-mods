@@ -71,8 +71,11 @@ Set `WINEPREFIX=...` if it cannot find the prefix. *(Not yet tested on Linux.)*
 
   Originals are saved to `data\backups` first and every build starts from them. Files are told
   apart by the CRC/size in the game's own manifest, so a file changed by another tool is never
-  taken for an original. After a game update the backups of files the game no longer uses are
-  deleted. Remove all mods writes the originals back byte for byte.
+  taken for an original. When a pack is neither the original nor a file the mods built (an
+  in-game update can patch a changed pack into a new one; another tool may have changed it), its
+  original is downloaded from the game's own servers (`gameServers` in `core/config.json`) and used
+  only if it matches the manifest. After a game update the backups of files the game no longer
+  uses are deleted. Remove all mods writes the originals back byte for byte.
 - **Updates.** Every published file is listed with its SHA-256 in `release/manifest.json`, signed
   with the publisher's Ed25519 key. The mods only use files that match a manifest signed with the
   key they were installed with.

@@ -42,15 +42,15 @@ function saveState(dataDir, state) {
 
 const backupRel = (target) => path.join(BACKUPS, target.pkg, target.backupName);
 
-/** A pack file, checked against its entry in the original manifest. */
+/** A pack file, checked against its entry in the original manifest (and downloadable from the game's server). */
 function packTarget(t) {
-  return { ...t, backupName: t.name + '.r', isOriginal: (buf) => files.isOriginal(buf, t) };
+  return { ...t, backupName: t.name + '.r', downloadable: true, isOriginal: (buf) => files.isOriginal(buf, t) };
 }
 
 /** The default_package manifest; its .hash file holds the MD5 of the manifest. */
 function manifestTarget(gameDir) {
   const file = manifest.manifestFile(files.resDir(gameDir), 'default_package');
-  if (!file) throw new Error("The game's default_package manifest was not found.");
+  if (!file) throw new Error('The game has not downloaded its data yet (no default_package manifest). Start the game once and let it finish downloading, then close it and try again.');
   const hashFile = file.replace(/\.bytes$/, '.hash');
   return {
     file,
@@ -71,48 +71,67 @@ function manifestTarget(gameDir) {
 
 // ---------------------------------------------------------------- originals
 
-/** The original bytes of a target file (see the top of this file). */
-function originalOf(target, dataDir, state, log) {
+/** Keep `buf` as the backup of `target`'s original (written only when it differs). */
+function saveBackup(target, dataDir, buf, log) {
+  const backup = path.join(dataDir, backupRel(target));
+  let saved = null;
+  try {
+    saved = fs.readFileSync(backup);
+  } catch {}
+  if (!saved || !saved.equals(buf)) {
+    log(`Saving a copy of the original ${path.basename(target.file)} to data\\${backupRel(target)}`);
+    fs.mkdirSync(path.dirname(backup), { recursive: true });
+    files.writeAtomic(backup, buf);
+  }
+}
+
+/**
+ * The original bytes of a target file (see the top of this file). When neither the file nor a
+ * saved backup is the original (an in-game update patched a pack the mods had changed, another
+ * tool changed it, a backup went missing), a pack's original is downloaded from the game's server.
+ */
+async function originalOf(target, dataDir, state, log) {
   const cur = fs.readFileSync(target.file);
   const backup = path.join(dataDir, backupRel(target));
   const rec = state.files[target.file];
   const ours = rec && rec.builtSha === files.sha256(cur);
   if (!ours && target.isOriginal(cur)) {
+    saveBackup(target, dataDir, cur, log);
+    return cur;
+  }
+  if (ours) {
     let saved = null;
     try {
       saved = fs.readFileSync(backup);
     } catch {}
-    if (!saved || !saved.equals(cur)) {
-      log(`Saving a copy of the original ${path.basename(target.file)} to data\\${backupRel(target)}`);
-      fs.mkdirSync(path.dirname(backup), { recursive: true });
-      files.writeAtomic(backup, cur);
-    }
-    return cur;
+    if (saved && files.sha256(saved) === rec.originalSha) return saved;
   }
-  if (ours) {
-    let saved;
-    try {
-      saved = fs.readFileSync(backup);
-    } catch {
-      throw new Error(`The saved original of ${path.basename(target.file)} is missing. To get it back, ${REPAIR_HINT}, then try again.`);
+  if (target.downloadable) {
+    const downloaded = await require('./game-server').downloadOriginal(target, log);
+    if (downloaded) {
+      saveBackup(target, dataDir, downloaded, log);
+      return downloaded;
     }
-    if (files.sha256(saved) !== rec.originalSha) throw new Error(`The saved original of ${path.basename(target.file)} is damaged. To get it back, ${REPAIR_HINT}.`);
-    return saved;
   }
+  if (ours) throw new Error(`The saved original of ${path.basename(target.file)} is missing or damaged. To get it back, ${REPAIR_HINT}, then try again.`);
   throw new ForeignFileError(
     `${path.basename(target.file)} (${target.pkg}) has been changed by another tool or is damaged. ` +
       `Remove other translation patches or mods first (or ${REPAIR_HINT}), then try again.`,
   );
 }
 
-/** A file the game reads only (never changed by a build) must still be the original. */
-function requireOriginal(target, buf) {
-  if (!files.isOriginal(buf, target)) {
-    throw new ForeignFileError(
-      `The game's ${path.basename(target.file)} (${target.pkg}) has been changed by another tool. The mods never change it. ` +
-        `Remove other translation patches or mods first (or ${REPAIR_HINT}), then try again.`,
-    );
-  }
+/**
+ * A file the mods only read (never change): its bytes when it is the original, else the original
+ * downloaded from the game's server (only read here, never written to the game folder).
+ */
+async function readOnlyOriginal(target, buf, log) {
+  if (files.isOriginal(buf, target)) return buf;
+  const downloaded = await require('./game-server').downloadOriginal(target, log);
+  if (downloaded) return downloaded;
+  throw new ForeignFileError(
+    `The game's ${path.basename(target.file)} (${target.pkg}) has been changed by another tool. The mods never change it. ` +
+      `Remove other translation patches or mods first (or ${REPAIR_HINT}), then try again.`,
+  );
 }
 
 /** Record a file a build wrote, so the next build recognises it and can restore its original. */
@@ -233,7 +252,7 @@ module.exports = {
   packTarget,
   manifestTarget,
   originalOf,
-  requireOriginal,
+  readOnlyOriginal,
   recordBuilt,
   writeGameFile,
   restoreAll,

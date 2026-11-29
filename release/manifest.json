@@ -2,12 +2,12 @@
  "format": 1,
  "name": "Azur Promilia (JP) mods by LUK.GG",
  "version": "0.2.0",
- "serial": 1795930103375,
- "created": "2026-11-29T05:28:23.375Z",
+ "serial": 1795942652493,
+ "created": "2026-11-29T08:57:32.493Z",
  "files": {
   "core/config.json": {
-   "sha256": "1430b570a0a4174e18c4a9f773b1aee81023f5feb68861b60fbf57279b02d34e",
-   "size": 409
+   "sha256": "3e31671b5595ac6a9effad2d85562727375a64ba88573cf198e9489407b75252",
+   "size": 557
   },
   "core/formats/crc32.js": {
    "sha256": "1d2d01d3b0c38bf834ad08349f71b90c8f289a54c9513e26af6267b4cc7b5261",
@@ -42,32 +42,36 @@
    "size": 9561
   },
   "core/formats/yooasset-manifest.js": {
-   "sha256": "c6dfd816eda01aeb85a0dc5ba404940c5c005e0ec439db0dfc14548a18108091",
-   "size": 4019
+   "sha256": "f2bc7f5c1d1cbbdced568e1632b159c0f6fbd15ad7988fe0d6aa99bda11c77aa",
+   "size": 4120
   },
   "core/game-files/build-game-files.js": {
-   "sha256": "1e4aaaf7fadc770725d4c71a0db8771edee152700b7d94a6fa60e0d4ce21768e",
-   "size": 12150
+   "sha256": "e3d5f17cb93ed8ab5cea67e5e52d42508cc4c7532875333e19e8bb6329d5581c",
+   "size": 12191
   },
   "core/game-files/build-worker.js": {
    "sha256": "3673e6436140df269e78df370efac09c04f04b1a0f6a9eaaa1bf0b7afa2fa572",
    "size": 1189
+  },
+  "core/game-files/game-server.js": {
+   "sha256": "56967541a08ae6d1c1931bc8f3051ab49ae8ea920c00adba2c2f0d414e0e6f30",
+   "size": 2612
   },
   "core/game-files/locate-game-files.js": {
    "sha256": "b454050d30c81059a59abefc0d5409e85c34ac70e5ff5aacedacc06ba87ab449",
    "size": 5344
   },
   "core/game-files/originals-and-backups.js": {
-   "sha256": "22c7433e0dc36614171141812aa0fc597c2ded20a958ecc019bf130306400ccb",
-   "size": 8665
+   "sha256": "18d28893ee1fe406e5aab21f7b45b035d90310921f900a991749d4a71ba215c1",
+   "size": 9649
   },
   "core/install/initialize.js": {
    "sha256": "bb416f5ee4e0dd86e00b0087c1d75ba04d2ff4c8c5c6e79fca5aaa1ae863bb37",
    "size": 14464
   },
   "core/install/revert-all.js": {
-   "sha256": "1efb1c1b57d1b6df9111960bafd068b96b1041d415c9178b89c89a4f7643237a",
-   "size": 5004
+   "sha256": "f1e837c6beb9028e19e6d6994b8e67db451062f3b6c85b3505ef4e001ad6e3c5",
+   "size": 5878
   },
   "core/launcher/entry-point.js": {
    "sha256": "c1f57a5ca4d85450f4a5add82770e7568d815f28feb67874a3e33e9ab8529e6e",

@@ -28,12 +28,11 @@ const EDITABLE = ['string-pool', 'static-text-config'];
 // ---------------------------------------------------------------- opening the game
 
 /** The originals of every file a build may change, plus lazy access to the tables. */
-function openGame({ gameDir, dataDir, state, log }) {
+async function openGame({ gameDir, dataDir, state, log }) {
   const poolT = originals.packTarget(files.findPool(gameDir));
   const tableT = files.findTables(gameDir);
-  const tablesRaw = fs.readFileSync(tableT.file);
-  originals.requireOriginal(tableT, tablesRaw);
-  const poolOriginal = originals.originalOf(poolT, dataDir, state, log);
+  const tablesRaw = await originals.readOnlyOriginal(tableT, fs.readFileSync(tableT.file), log);
+  const poolOriginal = await originals.originalOf(poolT, dataDir, state, log);
   const { seed: poolSeed, data: poolPlain } = mmap.decode(poolOriginal);
   const info = pool.parse(poolPlain);
 
@@ -44,10 +43,10 @@ function openGame({ gameDir, dataDir, state, log }) {
   const labelsId = pool.find(poolPlain, info, files.STATIC_LABELS_ASSET);
   if (labelsId > 0) {
     g.manifestT = originals.manifestTarget(gameDir);
-    g.manifestOriginal = originals.originalOf(g.manifestT, dataDir, state, log);
+    g.manifestOriginal = await originals.originalOf(g.manifestT, dataDir, state, log);
     g.m = manifest.parse(g.manifestOriginal);
     g.labelsT = originals.packTarget(files.findLabels(gameDir, labelsId, g.m));
-    g.labelsOriginal = originals.originalOf(g.labelsT, dataDir, state, log);
+    g.labelsOriginal = await originals.originalOf(g.labelsT, dataDir, state, log);
   }
   return g;
 }
@@ -132,7 +131,7 @@ async function build(opts) {
   const modStats = {};
 
   progress(0.02, 'Reading the game files');
-  const g = openGame({ gameDir, dataDir, state, log });
+  const g = await openGame({ gameDir, dataDir, state, log });
   const ctx = gameContext(g);
 
   // Ask every mod what it wants to change.
@@ -251,9 +250,9 @@ function isCurrent({ gameDir, dataDir, fingerprint }) {
  * Read-only access to the game's original text, for maintainer tools:
  * { game, pool (editor), labels (editor or null) }. Uses saved originals when a build changed the files.
  */
-function readOriginalText({ gameDir, dataDir, log = () => {} }) {
+async function readOriginalText({ gameDir, dataDir, log = () => {} }) {
   const state = originals.loadState(dataDir);
-  const g = openGame({ gameDir, dataDir, state, log });
+  const g = await openGame({ gameDir, dataDir, state, log });
   let labels = null;
   if (g.labelsT) labels = labelsEditor(staticText.read(openLabels(g).cab));
   return { game: gameContext(g), pool: poolEditor(g), labels };

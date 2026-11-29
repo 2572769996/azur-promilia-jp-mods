@@ -98,7 +98,7 @@ function merge(lang) {
 
 // ---------------------------------------------------------------- 2. game text
 
-function refreshMaster() {
+async function refreshMaster() {
   const builder = require('../core/game-files/build-game-files');
   const discover = require('../core/system/find-launcher-and-game');
   const localization = require('../mods/localization/translate-game-text');
@@ -106,7 +106,7 @@ function refreshMaster() {
   if (!gameDir) throw new Error('The game folder was not found; pass it with --game <folder>.');
   const dataDir = option('--data') || folder.dataDir(folder.defaultModDir());
   console.log(`  Reading ${gameDir}`);
-  const { rows, labelCount } = localization.extractJapaneseText(builder.readOriginalText({ gameDir, dataDir }));
+  const { rows, labelCount } = localization.extractJapaneseText(await builder.readOriginalText({ gameDir, dataDir, log: (m) => console.log(`  ${m}`) }));
   const before = new Set(read(MASTER).map((r) => r.jp));
   write(MASTER, ['jp', 'count', 'where'], rows);
   const added = rows.filter((r) => !before.has(r.jp)).length;
@@ -170,7 +170,7 @@ async function main() {
   if (flag('--no-game')) console.log('  Skipped (--no-game); using the current master.csv.');
   else {
     try {
-      refreshMaster();
+      await refreshMaster();
     } catch (e) {
       console.log(`  Could not read the game (${e.message}). Using the current master.csv.`);
     }
