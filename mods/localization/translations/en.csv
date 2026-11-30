@@ -140,7 +140,7 @@ EX強度,EX Power
 地属性ダメージ,Earth DMG
 240秒以内にクリア,Clear Within 240s
 ジャストパリィ,Perfect Parry
-領主ヘルウェン,Lord Helwen
+領主ヘルウェン,Lady Helwen
 メインストーリーを進めてください。,Progress through the main story.
 "【実装対象外／【P3】弗利斯_中支线_万物的熔炉.xlsx】
 ","【Not for implementation／【P3】Fulis_Mid Side Quest_The Furnace of All Things.xlsx】
@@ -3105,7 +3105,7 @@ HP上限アップ,Max HP Up
 気をつけて！,Be careful!
 レインエル,Rainel
 マグマロス,Magmalos
-フォローグ,Followg
+フォローグ,Folrog
 ハーチャ,Harcha
 ホーミィ,Homey
 ガドリ,Gadori
@@ -5142,7 +5142,7 @@ Q,Q
 宝箱,Treasure Chest
 ライドラン,Ridedran
 器に隠れる・ウミィ,Umi in Hiding: Vessel
-クロディーメを数える,Count the Cloudy
+クロディーメを数える,Count the Clodime
 騎乗,Mount
 レアなキボ,Rare Kibo
 <color={highlight}>農園本部</color>ボタンを押してください,Tap <color={highlight}>Farm HQ</color>.
@@ -7058,9 +7058,9 @@ Visit every tile <color={highlight}>without retracing your route</color> to clea
 <color={highlight}>隣接していないマス</color>や<color={highlight}>一度通ったマス</color>を踏んでしまうと、そのマスは赤くなります。,Stepping on a <color={highlight}>nonadjacent tile</color> or <color={highlight}>a tile you've already visited</color> turns that tile red.
 ルートを引き直したい場合は、<color={highlight}>直前に正しく種を蒔いたマス</color>に「除去」を使用すると、先ほどの種まきをリセットできます。,"To redo your route, use ""Remove"" on the <color={highlight}>last tile you successfully sowed</color> to undo that step."
 "キボの中からすべての<color={highlight}>クロディーメを見つけよう！</color>
-クロディーメを<color={highlight}>タップ</color>すると、スコアを獲得できます","<color={highlight}>Find every Cloudy</color> among the Kibo!
-<color={highlight}>Tap</color> each Cloudy to score points."
-できるだけ<color={highlight}>クロディーメ以外のキボは避けて</color>ね,Try to <color={highlight}>avoid tapping Kibo other than Cloudy</color>.
+クロディーメを<color={highlight}>タップ</color>すると、スコアを獲得できます","<color={highlight}>Find every Clodime</color> among the Kibo!
+<color={highlight}>Tap</color> each Clodime to score points."
+できるだけ<color={highlight}>クロディーメ以外のキボは避けて</color>ね,Try to <color={highlight}>avoid tapping Kibo other than Clodime</color>.
 "ヘルプの項目はフィールドを探索するにつれて<color={highlight}>徐々に増えていきます。</color>
 忘れずに定期的に確認してください。","More help topics <color={highlight}>unlock as you explore</color>.
 Check back regularly."
@@ -7124,7 +7124,7 @@ Try the different camera features to take great photos!"
 キボファイトの時は、できるだけキボの長所を活かすようにするといいぞ。,Play to your Kibo's strengths in a Kibo Duel.
 じゃあ、<color={highlight}>遠距離タグ</color>を持つ<color={highlight}>クローネック</color>を配置してみよう。,Try deploying the <color={highlight}>Ranged-tagged</color> <color={highlight}>Kronek</color>.
 防御型と火力型のキボが揃えば、自然と<color={highlight}>回復</color>担当のキボも必要になる！,"Once you've got defense and damage covered, you'll want a Kibo to <color={highlight}>heal</color> them!"
-<color={highlight}>回復タグ</color>を持つクロディーメを配置しよう！,"Deploy Cloudy, the Kibo with the <color={highlight}>Healing tag</color>!"
+<color={highlight}>回復タグ</color>を持つクロディーメを配置しよう！,"Deploy Clodime, the Kibo with the <color={highlight}>Healing tag</color>!"
 これで、防御、攻撃、回復の鉄板トリオの完成だ！,"There you go! Defense, offense, and healing. Can't go wrong with that trio!"
 回復タイプのキボはスキルを使用することで、ダメージを受けたキボのHPを回復できる。,Kibo with healing skills can restore HP to injured Kibo.
 相手の出撃してる2体のキボはどちらも<color={highlight}>風属性</color>だ。,Both of your opponent's Kibo are <color={highlight}>Wind</color>.
@@ -11470,12 +11470,12 @@ Reason: {0}"
 トマトミートボール,Tomato Meatballs
 トマトと肉のシチュー,Tomato and Meat Stew
 シャルル流串焼き,Charlulu-Style Skewers
-蜜漬けピクルス,Honeyed Pickles
+蜜漬けピクルス,Honey Pickles
 濃厚トマトパスタ,Rich Tomato Pasta
 紅あまコンソメスープ,Sweet Red Radish Consomme
 たっぷり卵トースト,Eggy Toast
 ポポクッキー（小）,Popo Cookies (Small)
-クロディキャンディ,Chlodie Candy
+クロディキャンディ,Clodi Candy
 ハニーハーベスト,Honey Harvest
 うっとりカボチャパン,Dreamy Pumpkin Bread
 二色のペペアメ,Two-Toned Pepe Candy
@@ -12953,7 +12953,7 @@ Please accept it!"
 後へ移動,Move Backward
 左へ移動,Move Left
 右へ移動,Move Right
-ダッシュ／回避,Dash／Dodge
+ダッシュ／回避,Dash / Dodge
 歩き／走りの切り替え,Toggle Walk/Run
 キャラ1に切り替え,Switch to Character 1
 キャラ2に切り替え,Switch to Character 2
@@ -12962,17 +12962,17 @@ Please accept it!"
 30FPS,30 FPS
 60FPS,60 FPS
 カスタム,Custom
-オリジナル画質,Original Image Quality
-レンダリング比率,Render Ratio
+オリジナル画質,Original Quality
+レンダリング比率,Render Scale
 シャドウ品質,Shadow Quality
 モデル品質,Model Quality
 アンチエイリアス,Anti-Aliasing
 TAA,TAA
 BGM,BGM
-原初の潮 最大回復時,Primordial Tide at Max Recovery
+原初の潮 最大回復時,Primordial Tide Fully Recovered
 ボイス言語,Voice Language
 『アズールプロミリア』利用規約,"""Azur Promilia"" Terms of Use"
-ミニマップの回転,Minimap Rotation
+ミニマップの回転,Rotate Minimap
 方向固定,Fixed Direction
 カメラの向き,Camera Orientation
 チェックを開始する,Start Check
@@ -12989,48 +12989,48 @@ BGM,BGM
 敵のマーク,Enemy Markers
 垂直同期,V-Sync
 戦闘カメラの自動リセット,Auto-Reset Combat Camera
-キャラスキル使用時のカメラ演出,Camera Effects When Using Character Skill
-キボスキル使用時のカメラ演出,Camera Effects When Using Kibo Skill
-キボ召喚時のカメラ演出,Camera Effects When Summoning Kibo
-ブレイク時のカメラ演出,Camera Effects on Break
-キャラ切り替え時のカメラ演出,Camera Effects on Character Switch
-キボ協力攻撃時のカメラ演出,Camera Effects on Kibo Co-op Attack
+キャラスキル使用時のカメラ演出,Character Skill Camera
+キボスキル使用時のカメラ演出,Kibo Skill Camera
+キボ召喚時のカメラ演出,Kibo Summon Camera
+ブレイク時のカメラ演出,Break Camera
+キャラ切り替え時のカメラ演出,Character Switch Camera
+キボ協力攻撃時のカメラ演出,Kibo Co-op Attack Camera
 『アズールプロミリア』プライバシーポリシー,"""Azur Promilia"" Privacy Policy"
 『アズールプロミリア』お子様向けプライバシーポリシー,"""Azur Promilia"" Privacy Policy for Children"
 『アズールプロミリア』第三者共有個人情報リスト,"""Azur Promilia"" Third-Party Data Sharing List"
 マウントを召喚,Summon Mount
-チーム編成変更時のキボ入れ替えを確認,Confirm Kibo Swap When Changing Team
+チーム編成変更時のキボ入れ替えを確認,Confirm Kibo Swap on Team Change
 SSAA,SSAA
 DLSS,DLSS
 FSR,FSR
 XeSS,XeSS
-SSAA精度,SSAA Precision
+SSAA精度,SSAA Quality
 クオリティ,Quality
 DLAA,DLAA
 表示モード,Display Mode
 ウィンドウ,Windowed
 フルスクリーン,Fullscreen
-シーン内のNPC密度,NPC Density in Scene
+シーン内のNPC密度,NPC Density
 低密度,Low Density
 中密度,Medium Density
 高密度,High Density
 NVIDIA DLSS,NVIDIA DLSS
 テクスチャ品質,Texture Quality
 追跡用の誘導線,Tracking Guide Line
-集中時のみオン,On only during Focus
+集中時のみオン,On During Focus Only
 常時オン,Always On
 カスタマーサポート,Customer Support
 キボの食堂が空です,Kibo Dining Hall Empty
 キャラクターのシャドウ品質,Character Shadow Quality
 AO品質,Ambient Occlusion
 反射品質,Reflection Quality
-スキン精度,Skin Precision
+スキン精度,Skinning Quality
 None,None
 Onebone,One Bone
 TwoBone,Two Bones
 FourBone,Four Bones
 Ultimate,Ultimate
-フィールドボスの登場演出,Field Boss Entrance Cutscene
+フィールドボスの登場演出,Field Boss Intro
 群衆の密度,Crowd Density
 VRAM使用状況,VRAM Usage
 キャラクタースキルの不透明度,Character Skill Opacity
@@ -13055,7 +13055,7 @@ CSM,CSM
 カメラ方向優先,Camera Direction Priority
 距離優先,Distance Priority
 連続ジャンプ,Continuous Jump
-長押しジャンプ,Long-Press Jump
+長押しジャンプ,Hold to Jump
 1倍で受取,Receive at 1x
 2倍で受取,Receive at 2x
 3倍で受取,Receive at 3x
@@ -30525,7 +30525,7 @@ The rich soil nourishes the seeds and brings them to life."
 絆を結んだキボと別れるときにもらうささやかな贈りもの。ショップでさまざまな商品と交換できる。,A small gift from a Kibo you've bonded with when you release it. Exchange it for various goods in the shop.
 かつて絆を結んだ相棒たちからの別れの贈りもの。離れても力になろうとしてくれたに違いない。ありがたく使わせてもらおう。,A parting gift from a former partner. The Kibo must have wanted to help even after you went your separate ways. Put it to good use.
 キボとお別れすることで入手,Obtained by releasing Kibo
-輝くコイン,Shiny Coin
+輝くコイン,Shining Coin
 煌めく珍品ショップでさまざまな商品と交換できる通貨。,A currency exchangeable for various goods at the Glittering Finds shop.
 取引所の通貨として使われる、キラキラ光るかわいい硬貨。その輝きは、一生懸命流した汗を映し出しており、農園を耕した豊かな成果そのものである。,"A cute, glittering coin used at the Exchange. Its shine reflects your hard work and the bountiful fruits of tending the farm."
 農園の取引所で獲得,Farm Exchange
@@ -48090,19 +48090,19 @@ SMAA,SMAA
 キボを召喚／呼び戻す,Summon / Recall Kibo
 削除する,Delete
 明度,Brightness
-ダメージ表示,Damage Display
+ダメージ表示,Damage Numbers
 アクション・エモート,Actions & Emotes
 グローバルイルミネーション,Global Illumination
 ブルーム効果,Bloom Effect
 キボファイトの招待,Kibo Duel Invitation
-同時表示人数,Simultaneous Display Count
+同時表示人数,Visible Players
 デバイス負荷,Device Load
 ダウンロードへ,Go to Download
 ダウンロード完了,Download Complete
-キャラダメージ表示の不透明度,Character Damage Display Opacity
-キボダメージ表示の不透明度,Kibo Damage Display Opacity
-味方ダメージ表示の不透明度,Ally Damage Display Opacity
-敵ダメージ表示の不透明度,Enemy Damage Display Opacity
+キャラダメージ表示の不透明度,Character Damage Number Opacity
+キボダメージ表示の不透明度,Kibo Damage Number Opacity
+味方ダメージ表示の不透明度,Ally Damage Number Opacity
+敵ダメージ表示の不透明度,Enemy Damage Number Opacity
 キボホイール,Kibo Wheel
 キーボード配列,Keyboard Layout
 標準キーボード,Standard Keyboard
@@ -48110,31 +48110,31 @@ SMAA,SMAA
 ドイツ語キーボード,German Keyboard
 スペイン語キーボード,Spanish Keyboard
 ロシア語キーボード,Russian Keyboard
-自動（システム準拠）,Auto (Follow System)
+自動（システム準拠）,Auto (System)
 他プレイヤーのキボを非表示,Hide Other Players' Kibo
-他のユニットのエフェクトを非表示,Hide Other Units' Effects
+他のユニットのエフェクトを非表示,Hide Others' Effects
 マルチモード時のメインエリア内の群衆密度,Crowd Density in Multiplayer Main Areas
 エフェクト品質,Effect Quality
 入力操作,Input Controls
 ターゲット方式,Targeting Mode
-夜間プッシュ通知（原初の潮プッシュ通知オン時に有効）,Nighttime Push Notifications (Enabled when Primordial Tide Push Notifications are on)
+夜間プッシュ通知（原初の潮プッシュ通知オン時に有効）,Nighttime Push Notifications (requires Primordial Tide notifications)
 飛行騎乗ショートカット操作,Flying Mount Shortcut Controls
 オートプレイ獲得報酬倍率,Auto-Play Reward Multiplier
 音声出力デバイス,Audio Output Device
 テレビ,TV
 携帯,Mobile
-画質自動調整,Auto-Adjust Graphics Quality
-星絆エイムモード照準アシスト,Star Link Aim Mode Aim Assist
+画質自動調整,Auto Graphics Quality
+星絆エイムモード照準アシスト,Star Link Aim Assist
 照準アシスト強度,Aim Assist Strength
 耕作をはじめる,Edit Farmland
-飛行モードで高度を上げる,Ascend in Flight Mode
-飛行モードで高度を下げる,Descend in Flight Mode
-コントローラー振動強度,Controller Vibration Intensity
-デッドゾーン範囲設定,Dead Zone Range Setting
-カメラ水平反転,Invert camera horizontally
-カメラ垂直反転,Invert camera vertically
-HUD右側のボタンガイドを非表示,Hide Button Guide on Right Side of HUD
-キーコンフィグ,Key configuration
+飛行モードで高度を上げる,Ascend While Flying
+飛行モードで高度を下げる,Descend While Flying
+コントローラー振動強度,Vibration Strength
+デッドゾーン範囲設定,Dead Zone
+カメラ水平反転,Invert Camera X-Axis
+カメラ垂直反転,Invert Camera Y-Axis
+HUD右側のボタンガイドを非表示,Hide HUD Button Hints (Right)
+キーコンフィグ,Key Bindings
 コントローラーのスピーカー音量,Controller Speaker Volume
 UIレイアウトの設定,UI Layout
 キャラ4に切り替え,Switch to Character 4
@@ -100590,7 +100590,7 @@ Kibo are vulnerable when they molt. They're so focused on shedding that they can
 数輪のウィンベル,A Few Windbells
 美しい調べを奏でるウィンベル。,Windbells that play a beautiful melody.
 風が草の『弦』を爪弾き、花びらと葉を揺らして、生命のなかに生まれた調和の調べを奏でる。,"The wind plucks the grass's ""strings,"" shaking petals and leaves into a melody woven from the harmony of living things."
-ハルシヨンの粉,Lepidelic Powder
+ハルシヨンの粉,Lepidelic Dust
 ハルシヨンが撒き散らした幻想的な粉塵。,An otherworldly powder scattered by a Lepidelic.
 舞い上がるハルシヨンが華麗な鱗翅を羽ばたかせ、星屑のような粉塵で、植物さえも柔らかな眠りへと誘う夢を織りなす。,"Lepidelic rises on radiant wings and scatters a dust like stardust, weaving a dream that lulls even plants into a gentle sleep."
 紅熱の土,Red-Hot Soil
@@ -102328,7 +102328,7 @@ Try it out."
 寮入居,Move In
 巣穴報酬プレビュー,Burrow Rewards
 星砂の通路,Star Sand Path
-ファイトセンター,Fight Center
+ファイトセンター,Kibo Duel Center
 労働管理,Work Management
 設備管理,Manage Facilities
 マルチ挑戦,Co-op Challenge
@@ -102722,7 +102722,7 @@ IPアドレスを手入力,Enter IP Address Manually
 タップしてキボを確認（{0}秒）,Tap to view your Kibo ({0}s)
 お気に入りのスタンプ数の上限に達しています,Favorite stamp limit reached.
 造影を使って閉ざされた門を開ける,Use Projection to open the sealed gate
-フォローグを倒す,Defeat Followg
+フォローグを倒す,Defeat Folrog
 装備指定,Assigned Gear
 "リンリン！
 重要なメールが届きました。
@@ -103315,7 +103315,7 @@ Password: {1}"
 資質,Aptitude
 資金不足,Not Enough Funds
 正しいプレイヤーIDを入力してください。,Enter a valid Player ID.
-すべてのクロディーメを数える,Count all the Cloudy
+すべてのクロディーメを数える,Count all the Clodime
 キャラクターが装備していないため、保存できません。,Can't save because the character hasn't equipped it.
 合計更新回数：{0},Total refreshes: {0}
 正しい招待コードを入力して農園に入ってください,Enter a valid invitation code to join the farm
@@ -103914,7 +103914,7 @@ subworldmap flow taskのアンロード中にエラーが発生しました！,E
 キャラクターの満腹度が{0}の時、2秒ごとに{0}%のHPを回復,"At {0} character Fullness, restore {0}% HP every 2s."
 チーム4,Party 4
 {0}の産出プランを選択してください。,Select a production plan for {0}.
-押してクロディーメを数える,Press to count Cloudy
+押してクロディーメを数える,Press to count Clodime
 飛空船の帆の残骸？？,Remains of an airship sail??
 ATTACK,ATTACK
 シーンに配置されたキャラクターを先に回収してください。,Recall the characters placed in the scene first.
@@ -104152,7 +104152,7 @@ NPCの昼夜の出現時間帯に、インタラクト可能な時間帯が含�
 クイックロック解除,Quick Unlock
 進行中の挑戦があります。保存されている進行度から挑戦を再開しますか？,You have a challenge in progress. Resume from your saved progress?
 1日後、スコア上限が{0}に解放されます。,"In 1 day, the score cap increases to {0}."
-クロディーメを{0}体、正しく数える,Correctly count {0} Cloudy
+クロディーメを{0}体、正しく数える,Correctly count {0} Clodime
 返し刀修行施設のレベルアップ,Upgrade the Counterstrike Training Facility
 商品の情報を更新してください。,Refresh the product information.
 回復回数が更新されました。画面を再読み込みしてください。,Recovery attempts updated. Reload the screen.
@@ -105116,7 +105116,7 @@ pageFps（無視）,pageFps (ignore)
 すでに{0}チャンネルにいます。,You're already on channel {0}.
 すべてクリア,Clear All
 "クロディーメが他のキボたちと混ざってしまいました。クロディーメが全部で何体いるか、コロコロのために数えてあげましょう。
-他のキボを驚かせないように気をつけてください。","The Cloudy have blended in with the other Kibo. Count all the Cloudy for Korokoro.
+他のキボを驚かせないように気をつけてください。","The Clodime have blended in with the other Kibo. Count all the Clodime for Korokoro.
 Be careful not to startle the other Kibo."
 満腹度が不足しているため、ジャンプできません。,Fullness is too low to jump.
 設備レベル{0},Facility Lv. {0}
@@ -105783,7 +105783,7 @@ PERFECT,PERFECT
 ランクアップ確率：,Rank-Up Chance:
 必要な水量：{0}/{1},Water Required: {0}/{1}
 収集進捗{0}{1},Collection Progress: {0}{1}
-クロディーメを全体の半分まで数える,Count Half the Cloudy
+クロディーメを全体の半分まで数える,Count Half the Clodime
 "水やりを待っているのは作物だけじゃない――
 さぼり癖のあるキャバードも待ってるよ。","Crops aren't the only ones waiting to be watered...
 That lazy Cabbird is waiting, too."
@@ -106715,7 +106715,7 @@ Everyone has their own troubles and wishes. Find a lost shell, watch over a Kibo
 普通のキボのタマゴ-ハルウ,Ordinary Kibo Egg Halu
 普通のキボのタマゴ-ドロゲコ,Common Kibo Egg: Drogeco
 普通のキボのタマゴ-ピーチィ,Common Kibo Egg: Peachy
-普通のキボのタマゴ-ルビッツ,Regular Kibo Eggs - Rubitz
+普通のキボのタマゴ-ルビッツ,Common Kibo Egg - Rubitz
 普通のキボのタマゴ-ロッコロ,Common Kibo Egg: Roccolo
 普通のキボのタマゴ-グルル,Common Kibo Egg: Gururu
 普通のキボのタマゴ-モフンガ,Common Kibo Egg: Mohunga
@@ -106730,10 +106730,10 @@ Everyone has their own troubles and wishes. Find a lost shell, watch over a Kibo
 普通のキボのタマゴ-リーモ,Common Kibo Egg: Reemo
 普通のキボのタマゴ-ツーモ,Common Kibo Egg: Tsumo
 普通のキボのタマゴ-レイニィ,Common Kibo Egg: Rainy
-普通のキボのタマゴ-シードロ,Regular Kibo Egg - Seadro
+普通のキボのタマゴ-シードロ,Common Kibo Egg - Seadro
 普通のキボのタマゴ-ピョンルー,Common Kibo Egg: Pyonru
 普通のキボのタマゴ-ブルーダ,Common Kibo Egg: Bluda
-普通のキボのタマゴ-クック,Regular Kibo Eggs - Kuku
+普通のキボのタマゴ-クック,Common Kibo Egg - Kuku
 普通のキボのタマゴ-アイロ,Common Kibo Egg: Airo
 普通のキボのタマゴ-ガドリ,Common Kibo Egg: Gadori
 普通のキボのタマゴ-ホーミィ,Common Kibo Egg: Homey
@@ -108453,7 +108453,7 @@ One holds that you gain the nutrition of whatever part you eat, so eating leg me
 無垢なる記憶の痕跡 交換,Trace of Innocent Memory Exchange
 スタミナ回復薬,Stamina Recovery Potion
 個人チャットブロック,Personal Chat Block
-リンクの力,Power of Link
+リンクの力,Link Power
 ショップで「幻彩のスターリンクカード」と交換できます。,"Can be exchanged for a ""Prismatic Star Link Card"" at the shop."
 幾多の冒険、生産、修練のなかで得た様々な心得。,"Assorted know-how gained through countless adventures, crafting, and training."
 "危機討伐でボスを倒した際にドロップする宝物の受け取りに使用します。
@@ -114188,35 +114188,35 @@ Unlocked by obtaining ""Peipei"""
 スタンド「羽夢の賛歌」,"Stand ""Hymn of the Feathered Dream"""
 スタンド「幽夜の礼儀」,"Stand ""Etiquette of the Gloomy Night"""
 開始済み,Started
-エイプルを使用しました。チーム全員の攻撃力が30アップする（300秒間）。,Used Aple. All team members' ATK increases by 30 (for 300 seconds).
-ムーンベリーを使用しました。チーム全員の攻撃力が30アップする（300秒間）。,Used Moonberry. All team members' ATK increases by 30 (for 300 seconds).
-ユースベリーを使用しました。チーム全員の攻撃力が30アップする（300秒間）。,Used Youth Berry. All team members' ATK increases by 30 (for 300 seconds).
-リッチモモを使用しました。チーム全員の攻撃力が30アップする（300秒間）。,Used Rich Momo. All team members' ATK increases by 30 (for 300 seconds).
-チシキを使用しました。チーム全員の攻撃力が30アップする（300秒間）。,Used Chishiki Nut. All team members' ATK increases by 30 (for 300 seconds).
-普通のマダラキノコを使用しました。チーム全員の攻撃力が30アップする（300秒間）。,Used a normal Speckled Mushroom. All team members' ATK increases by 30 (for 300 seconds).
-タカ豆を使用しました。チーム全員の攻撃力が30アップする（300秒間）。,Used Hawk Bean. All team members' ATK increases by 30 (for 300 seconds).
-マンドラゴンを使用しました。チーム全員のブレイク効率が10%上昇する（300秒間）。,Used Mandragon. All team members' Break Efficiency increases by 10% (for 300 seconds).
-シーリリィを使用しました。チーム全員のダメージが8%増幅する（300秒間）。,Used Sea Lily. All team members' Damage is amplified by 8% (for 300 seconds).
-フラムールを使用しました。チーム全員の攻撃力が10%アップする（300秒間）。,Used Flamur. All team members' ATK increases by 10% (for 300 seconds).
-アエルータを使用しました。チーム全員のEX強度が80アップする（300秒間）。,Used Aeruta. All team members' EX Strength increases by 80 (for 300 seconds).
-フロストカヤを使用しました。チーム全員の防御貫通が6%上昇する（300秒間）。,Used Frostgrass. All team members' DEF Penetration increases by 6% (for 300 seconds).
-スタンシアを使用しました。チーム全員の会心率が4%、会心ダメージが8%上昇する（300秒間）。,Used Stancia. All team members' Crit Rate increases by 4% and CRIT DMG by 8% (for 300 seconds).
-ネコヒゲ草を使用しました。チーム全員のEX会心率が6%上昇する（300秒間）。,Used Whisker Grass. All team members' EX Crit Rate increases by 6% (for 300 seconds).
-アルブタケを使用しました。チーム全員の攻撃力が50、防御力が50アップする（300秒間）。,Used Arbu Mushroom. All team members' ATK increases by 50 and DEF by 50 (for 300 seconds).
-ダロマグラスを使用しました。チーム全員の全属性ダメージが8%増加する（300秒間）。,Used Daroma Grass. All team members' All-Attribute Damage increased by 8% (for 300 seconds).
-ミッシュルームを使用しました。チーム全員の攻撃力が30アップする（300秒間）。,Used Mistshroom. All team members' ATK increases by 30 (for 300 seconds).
-赤チシキを使用しました。チーム全員の攻撃力が30アップする（300秒間）。,Used Red Chishiki Nut. All team members' ATK increased by 30 (for 300 seconds).
-アウラルベリーを使用しました。チーム全員の攻撃力が30アップする（300秒間）。,Used Aural Berry. All team members' ATK increased by 30 (for 300 seconds).
-普通のさっぱりリーフサラダを使用しました。チーム全員の攻撃力が10%アップし、300秒間継続します。,"Used a Normal Refreshing Leaf Salad. All team members' ATK increased by 10%, lasting 300 seconds."
-上質なさっぱりリーフサラダを使用しました。チーム全員の攻撃力が10%アップし、325秒間継続します。,"Used a Fine Refreshing Leaf Salad. All team members' ATK increased by 10%, lasting 325 seconds."
-極上のさっぱりリーフサラダを使用しました。チーム全員の攻撃力が10%アップし、350秒間継続します。,Used Superb Refreshing Leaf Salad. Team-wide ATK +10% for 350 sec.
-特上のさっぱりリーフサラダを使用しました。チーム全員の攻撃力が10%アップし、375秒間継続します。,Used Premium Refreshing Leaf Salad. Team-wide ATK +10% for 375 sec.
-逸品のさっぱりリーフサラダを使用しました。チーム全員の攻撃力が10%アップし、400秒間継続します。,Used Masterpiece Refreshing Leaf Salad. Team-wide ATK +10% for 400 sec.
-普通の豊作の悦びを使用しました。チーム全員のブレイク値が340アップし、300秒間継続します。,Used Plain Joy of the Harvest. Boosts the whole team's Break value by 340 for 300 seconds.
-上質な豊作の悦びを使用しました。チーム全員のブレイク値が340アップし、325秒間継続します。,Used Fine Joy of the Harvest. Boosts the whole team's Break value by 340 for 325 seconds.
-極上の豊作の悦びを使用しました。チーム全員のブレイク値が340アップし、350秒間継続します。,Used Superb Joy of the Harvest. Boosts the whole team's Break value by 340 for 350 seconds.
-特上の豊作の悦びを使用しました。チーム全員のブレイク値が340アップし、375秒間継続します。,Used Premium Joy of the Harvest. Boosts the whole team's Break value by 340 for 375 seconds.
-逸品の豊作の悦びを使用しました。チーム全員のブレイク値が340アップし、400秒間継続します。,Used Masterwork Joy of the Harvest. Boosts the whole team's Break value by 340 for 400 seconds.
+エイプルを使用しました。チーム全員の攻撃力が30アップする（300秒間）。,Used Aple. Party ATK +30 for 300s.
+ムーンベリーを使用しました。チーム全員の攻撃力が30アップする（300秒間）。,Used Moonberry. Party ATK +30 for 300s.
+ユースベリーを使用しました。チーム全員の攻撃力が30アップする（300秒間）。,Used Youth Berry. Party ATK +30 for 300s.
+リッチモモを使用しました。チーム全員の攻撃力が30アップする（300秒間）。,Used Rich Momo. Party ATK +30 for 300s.
+チシキを使用しました。チーム全員の攻撃力が30アップする（300秒間）。,Used Chishiki Nut. Party ATK +30 for 300s.
+普通のマダラキノコを使用しました。チーム全員の攻撃力が30アップする（300秒間）。,Used Plain Speckled Mushroom. Party ATK +30 for 300s.
+タカ豆を使用しました。チーム全員の攻撃力が30アップする（300秒間）。,Used Hawk Beans. Party ATK +30 for 300s.
+マンドラゴンを使用しました。チーム全員のブレイク効率が10%上昇する（300秒間）。,Used Mandragon. Party Break Efficiency +10% for 300s.
+シーリリィを使用しました。チーム全員のダメージが8%増幅する（300秒間）。,Used Sea Lily. Party DMG Amp +8% for 300s.
+フラムールを使用しました。チーム全員の攻撃力が10%アップする（300秒間）。,Used Flamur. Party ATK +10% for 300s.
+アエルータを使用しました。チーム全員のEX強度が80アップする（300秒間）。,Used Aeruta. Party EX Power +80 for 300s.
+フロストカヤを使用しました。チーム全員の防御貫通が6%上昇する（300秒間）。,Used Frostgrass. Party DEF Penetration +6% for 300s.
+スタンシアを使用しました。チーム全員の会心率が4%、会心ダメージが8%上昇する（300秒間）。,Used Stancia. Party CRIT Rate +4% and CRIT DMG +8% for 300s.
+ネコヒゲ草を使用しました。チーム全員のEX会心率が6%上昇する（300秒間）。,Used Cat's Whisker Grass. Party EX CRIT Rate +6% for 300s.
+アルブタケを使用しました。チーム全員の攻撃力が50、防御力が50アップする（300秒間）。,Used Arbu Mushroom. Party ATK +50 and DEF +50 for 300s.
+ダロマグラスを使用しました。チーム全員の全属性ダメージが8%増加する（300秒間）。,Used Daroma Grass. Party All Elemental DMG +8% for 300s.
+ミッシュルームを使用しました。チーム全員の攻撃力が30アップする（300秒間）。,Used Mistshroom. Party ATK +30 for 300s.
+赤チシキを使用しました。チーム全員の攻撃力が30アップする（300秒間）。,Used Red Chishiki Nut. Party ATK +30 for 300s.
+アウラルベリーを使用しました。チーム全員の攻撃力が30アップする（300秒間）。,Used Aural Berry. Party ATK +30 for 300s.
+普通のさっぱりリーフサラダを使用しました。チーム全員の攻撃力が10%アップし、300秒間継続します。,Used Plain Fresh Leaf Salad. Party ATK +10% for 300s.
+上質なさっぱりリーフサラダを使用しました。チーム全員の攻撃力が10%アップし、325秒間継続します。,Used Fine Fresh Leaf Salad. Party ATK +10% for 325s.
+極上のさっぱりリーフサラダを使用しました。チーム全員の攻撃力が10%アップし、350秒間継続します。,Used Superior Fresh Leaf Salad. Party ATK +10% for 350s.
+特上のさっぱりリーフサラダを使用しました。チーム全員の攻撃力が10%アップし、375秒間継続します。,Used Premium Fresh Leaf Salad. Party ATK +10% for 375s.
+逸品のさっぱりリーフサラダを使用しました。チーム全員の攻撃力が10%アップし、400秒間継続します。,Used Exquisite Fresh Leaf Salad. Party ATK +10% for 400s.
+普通の豊作の悦びを使用しました。チーム全員のブレイク値が340アップし、300秒間継続します。,Used Plain Harvest Delight. Party Break Value +340 for 300s.
+上質な豊作の悦びを使用しました。チーム全員のブレイク値が340アップし、325秒間継続します。,Used Fine Harvest Delight. Party Break Value +340 for 325s.
+極上の豊作の悦びを使用しました。チーム全員のブレイク値が340アップし、350秒間継続します。,Used Superior Harvest Delight. Party Break Value +340 for 350s.
+特上の豊作の悦びを使用しました。チーム全員のブレイク値が340アップし、375秒間継続します。,Used Premium Harvest Delight. Party Break Value +340 for 375s.
+逸品の豊作の悦びを使用しました。チーム全員のブレイク値が340アップし、400秒間継続します。,Used Exquisite Harvest Delight. Party Break Value +340 for 400s.
 散らばった,Scattered
 魅惑的な,Bewitching
 疎遠な,Distant
@@ -119199,7 +119199,7 @@ Link Power can be increased by the following methods:
 すぐにアップ,Upgrade Now
 受け取るアニマを1つ選択してください。,Please select one Anima to receive.
 伝書契約の期間中：取引所での{0}収益がアップ,During the Letter Contract period: {0} earnings at the Exchange are increased
-リンクの力 {0},Power of Link {0}
+リンクの力 {0},Link Power {0}
 因子の果実,Factor Fruit
 キボの因子の数が上限に達するため、これ以上因子の果実を与えることはできません。,"This Kibo's factors have reached the limit, so no more Factor Fruit can be given."
 因子数が上限に達しました。因子の果実を与えると、既存の因子と入れ替えることができます。,Factor limit reached. Giving a Factor Fruit will replace an existing factor.
@@ -119238,7 +119238,7 @@ Rのアニマを自動でスタックする,Automatically stack R Anima
 "クロディーメが他のキボたちと混ざってしまいました。クロディーメが全部で何匹いるか、グァグァのために数えてあげましょう。
 他のキボを驚かせないように気をつけてください。","The Clodime have gotten mixed in with the other Kibo. Let's count how many Clodime there are in total for Guagua.
 Be careful not to startle the other Kibo."
-クロディーメを{0}匹、正しく数える,Correctly count {0} Cloudys
+クロディーメを{0}匹、正しく数える,Correctly count {0} Clodime
 装飾チェンジ,Change Decoration
 返し技修行施設のレベルアップ,Counterattack Training Facility Level Up
 修行が行き詰まっています。バイトをして気分転換しましょう。,Your training has hit a wall. Take a part-time job to refresh yourself.
@@ -124885,186 +124885,186 @@ Unlocked by reaching ""Legend"" rank in the Star Crown Cup. (Expires at the end 
 普通の金麦パンを使用しました。チーム全員の防御力が40上昇し、300秒間継続します。,Used Plain Golden Wheat Bread. Party DEF +40 for 300s.
 上質な金麦パンを使用しました。チーム全員の防御力が40上昇し、325秒間継続します。,Used Fine Golden Wheat Bread. Party DEF +40 for 325s.
 極上の金麦パンを使用しました。チーム全員の防御力が40上昇し、350秒間継続します。,Used Superior Golden Wheat Bread. Party DEF +40 for 350s.
-逸品の金麦パンを使用しました。チーム全員の防御力が40上昇し、375秒間継続します。,Used Premium Golden Wheat Bread. Party DEF +40 for 375s.
-至高の金麦パンを使用しました。チーム全員の防御力が40上昇し、400秒間継続します。,Used Exquisite Golden Wheat Bread. Party DEF +40 for 400s.
+逸品の金麦パンを使用しました。チーム全員の防御力が40上昇し、375秒間継続します。,Used Exquisite Golden Wheat Bread. Party DEF +40 for 375s.
+至高の金麦パンを使用しました。チーム全員の防御力が40上昇し、400秒間継続します。,Used Supreme Golden Wheat Bread. Party DEF +40 for 400s.
 普通のコーンクラッカーを使用しました。チーム全員の防御力が30上昇し、300秒間継続します。,Used Plain Corn Crackers. Party DEF +30 for 300s.
 上質なコーンクラッカーを使用しました。チーム全員の防御力が30上昇し、325秒間継続します。,Used Fine Corn Crackers. Party DEF +30 for 325s.
 極上のコーンクラッカーを使用しました。チーム全員の防御力が30上昇し、350秒間継続します。,Used Superior Corn Crackers. Party DEF +30 for 350s.
-逸品のコーンクラッカーを使用しました。チーム全員の防御力が30上昇し、375秒間継続します。,Used Premium Corn Crackers. Party DEF +30 for 375s.
-至高のコーンクラッカーを使用しました。チーム全員の防御力が30上昇し、400秒間継続します。,Used Exquisite Corn Crackers. Party DEF +30 for 400s.
+逸品のコーンクラッカーを使用しました。チーム全員の防御力が30上昇し、375秒間継続します。,Used Exquisite Corn Crackers. Party DEF +30 for 375s.
+至高のコーンクラッカーを使用しました。チーム全員の防御力が30上昇し、400秒間継続します。,Used Supreme Corn Crackers. Party DEF +30 for 400s.
 普通の弾けるどっきりコーンを使用しました。チーム全員の防御力が20上昇し、300秒間継続します。,Used Plain Popcorn Surprise. Party DEF +20 for 300s.
 上質な弾けるどっきりコーンを使用しました。チーム全員の防御力が20上昇し、325秒間継続します。,Used Fine Popcorn Surprise. Party DEF +20 for 325s.
 極上の弾けるどっきりコーンを使用しました。チーム全員の防御力が20上昇し、350秒間継続します。,Used Superior Popcorn Surprise. Party DEF +20 for 350s.
-逸品の弾けるどっきりコーンを使用しました。チーム全員の防御力が20上昇し、375秒間継続します。,Used Premium Popcorn Surprise. Party DEF +20 for 375s.
-至高の弾けるどっきりコーンを使用しました。チーム全員の防御力が20上昇し、400秒間継続します。,Used Exquisite Popcorn Surprise. Party DEF +20 for 400s.
+逸品の弾けるどっきりコーンを使用しました。チーム全員の防御力が20上昇し、375秒間継続します。,Used Exquisite Popcorn Surprise. Party DEF +20 for 375s.
+至高の弾けるどっきりコーンを使用しました。チーム全員の防御力が20上昇し、400秒間継続します。,Used Supreme Popcorn Surprise. Party DEF +20 for 400s.
 普通の若鳥のブリトーを使用しました。チーム全員の攻撃力が70上昇し、300秒間継続します。,Used Plain Tender Chicken Burrito. Party ATK +70 for 300s.
 上質な若鳥のブリトーを使用しました。チーム全員の攻撃力が70上昇し、325秒間継続します。,Used Fine Tender Chicken Burrito. Party ATK +70 for 325s.
 極上の若鳥のブリトーを使用しました。チーム全員の攻撃力が70上昇し、350秒間継続します。,Used Superior Tender Chicken Burrito. Party ATK +70 for 350s.
-逸品の若鳥のブリトーを使用しました。チーム全員の攻撃力が70上昇し、375秒間継続します。,Used Premium Tender Chicken Burrito. Party ATK +70 for 375s.
-至高の若鳥のブリトーを使用しました。チーム全員の攻撃力が70上昇し、400秒間継続します。,Used Exquisite Tender Chicken Burrito. Party ATK +70 for 400s.
+逸品の若鳥のブリトーを使用しました。チーム全員の攻撃力が70上昇し、375秒間継続します。,Used Exquisite Tender Chicken Burrito. Party ATK +70 for 375s.
+至高の若鳥のブリトーを使用しました。チーム全員の攻撃力が70上昇し、400秒間継続します。,Used Supreme Tender Chicken Burrito. Party ATK +70 for 400s.
 普通のがっつり炭火炙り肉を使用しました。チーム全員の攻撃力が80上昇し、300秒間継続します。,Used Plain Hearty Charcoal Roast. Party ATK +80 for 300s.
 上質ながっつり炭火炙り肉を使用しました。チーム全員の攻撃力が80上昇し、325秒間継続します。,Used Fine Hearty Charcoal Roast. Party ATK +80 for 325s.
 極上のがっつり炭火炙り肉を使用しました。チーム全員の攻撃力が80上昇し、350秒間継続します。,Used Superior Hearty Charcoal Roast. Party ATK +80 for 350s.
-逸品のがっつり炭火炙り肉を使用しました。チーム全員の攻撃力が80上昇し、375秒間継続します。,Used Premium Hearty Charcoal Roast. Party ATK +80 for 375s.
-至高のがっつり炭火炙り肉を使用しました。チーム全員の攻撃力が80上昇し、400秒間継続します。,Used Exquisite Hearty Charcoal Roast. Party ATK +80 for 400s.
+逸品のがっつり炭火炙り肉を使用しました。チーム全員の攻撃力が80上昇し、375秒間継続します。,Used Exquisite Hearty Charcoal Roast. Party ATK +80 for 375s.
+至高のがっつり炭火炙り肉を使用しました。チーム全員の攻撃力が80上昇し、400秒間継続します。,Used Supreme Hearty Charcoal Roast. Party ATK +80 for 400s.
 普通の卵くるくる巻きを使用しました。チーム全員の防御力が50上昇し、300秒間継続します。,Used Plain Rolled Omelet. Party DEF +50 for 300s.
 上質な卵くるくる巻きを使用しました。チーム全員の防御力が50上昇し、325秒間継続します。,Used Fine Rolled Omelet. Party DEF +50 for 325s.
 極上の卵くるくる巻きを使用しました。チーム全員の防御力が50上昇し、350秒間継続します。,Used Superior Rolled Omelet. Party DEF +50 for 350s.
-逸品の卵くるくる巻きを使用しました。チーム全員の防御力が50上昇し、375秒間継続します。,Used Premium Rolled Omelet. Party DEF +50 for 375s.
-至高の卵くるくる巻きを使用しました。チーム全員の防御力が50上昇し、400秒間継続します。,Used Exquisite Rolled Omelet. Party DEF +50 for 400s.
+逸品の卵くるくる巻きを使用しました。チーム全員の防御力が50上昇し、375秒間継続します。,Used Exquisite Rolled Omelet. Party DEF +50 for 375s.
+至高の卵くるくる巻きを使用しました。チーム全員の防御力が50上昇し、400秒間継続します。,Used Supreme Rolled Omelet. Party DEF +50 for 400s.
 普通のクリーミーポテトを使用しました。チーム全員の木属性ダメージが10%増加し、300秒間継続します。,Used Plain Creamy Potatoes. Party Wood DMG +10% for 300s.
 上質なクリーミーポテトを使用しました。チーム全員の木属性ダメージが10%増加し、325秒間継続します。,Used Fine Creamy Potatoes. Party Wood DMG +10% for 325s.
 極上のクリーミーポテトを使用しました。チーム全員の木属性ダメージが10%増加し、350秒間継続します。,Used Superior Creamy Potatoes. Party Wood DMG +10% for 350s.
-逸品のクリーミーポテトを使用しました。チーム全員の木属性ダメージが10%増加し、375秒間継続します。,Used Premium Creamy Potatoes. Party Wood DMG +10% for 375s.
-至高のクリーミーポテトを使用しました。チーム全員の木属性ダメージが10%増加し、400秒間継続します。,Used Exquisite Creamy Potatoes. Party Wood DMG +10% for 400s.
+逸品のクリーミーポテトを使用しました。チーム全員の木属性ダメージが10%増加し、375秒間継続します。,Used Exquisite Creamy Potatoes. Party Wood DMG +10% for 375s.
+至高のクリーミーポテトを使用しました。チーム全員の木属性ダメージが10%増加し、400秒間継続します。,Used Supreme Creamy Potatoes. Party Wood DMG +10% for 400s.
 普通の潤いトマトジュースを使用しました。チーム全員の攻撃力が250上昇し、攻撃力が5%上昇し、300秒間継続します。,Used Plain Juicy Tomato Juice. Party ATK +250 and +5% for 300s.
 上質な潤いトマトジュースを使用しました。チーム全員の攻撃力が250上昇し、攻撃力が5%上昇し、325秒間継続します。,Used Fine Juicy Tomato Juice. Party ATK +250 and +5% for 325s.
 極上の潤いトマトジュースを使用しました。チーム全員の攻撃力が250上昇し、攻撃力が5%上昇し、350秒間継続します。,Used Superior Juicy Tomato Juice. Party ATK +250 and +5% for 350s.
-逸品の潤いトマトジュースを使用しました。チーム全員の攻撃力が250上昇し、攻撃力が5%上昇し、375秒間継続します。,Used Premium Juicy Tomato Juice. Party ATK +250 and +5% for 375s.
-至高の潤いトマトジュースを使用しました。チーム全員の攻撃力が250上昇し、攻撃力が5%上昇し、400秒間継続します。,Used Exquisite Juicy Tomato Juice. Party ATK +250 and +5% for 400s.
+逸品の潤いトマトジュースを使用しました。チーム全員の攻撃力が250上昇し、攻撃力が5%上昇し、375秒間継続します。,Used Exquisite Juicy Tomato Juice. Party ATK +250 and +5% for 375s.
+至高の潤いトマトジュースを使用しました。チーム全員の攻撃力が250上昇し、攻撃力が5%上昇し、400秒間継続します。,Used Supreme Juicy Tomato Juice. Party ATK +250 and +5% for 400s.
 普通のトマトミートボールを使用しました。チーム全員のEX強度が50上昇し、EX会心率が4%上昇し、300秒間継続します。,Used Plain Tomato Meatballs. Party EX Power +50 and EX CRIT Rate +4% for 300s.
 上質なトマトミートボールを使用しました。チーム全員のEX強度が50上昇し、EX会心率が4%上昇し、325秒間継続します。,Used Fine Tomato Meatballs. Party EX Power +50 and EX CRIT Rate +4% for 325s.
 極上のトマトミートボールを使用しました。チーム全員のEX強度が50上昇し、EX会心率が4%上昇し、350秒間継続します。,Used Superior Tomato Meatballs. Party EX Power +50 and EX CRIT Rate +4% for 350s.
-逸品のトマトミートボールを使用しました。チーム全員のEX強度が50上昇し、EX会心率が4%上昇し、375秒間継続します。,Used Premium Tomato Meatballs. Party EX Power +50 and EX CRIT Rate +4% for 375s.
-至高のトマトミートボールを使用しました。チーム全員のEX強度が50上昇し、EX会心率が4%上昇し、400秒間継続します。,Used Exquisite Tomato Meatballs. Party EX Power +50 and EX CRIT Rate +4% for 400s.
+逸品のトマトミートボールを使用しました。チーム全員のEX強度が50上昇し、EX会心率が4%上昇し、375秒間継続します。,Used Exquisite Tomato Meatballs. Party EX Power +50 and EX CRIT Rate +4% for 375s.
+至高のトマトミートボールを使用しました。チーム全員のEX強度が50上昇し、EX会心率が4%上昇し、400秒間継続します。,Used Supreme Tomato Meatballs. Party EX Power +50 and EX CRIT Rate +4% for 400s.
 普通のポカポカポトフを使用しました。チーム全員の会心率が10%上昇し、会心ダメージが20%増加し、300秒間継続します。,Used Plain Cozy Pot-au-Feu. Party CRIT Rate +10% and CRIT DMG +20% for 300s.
 上質なポカポカポトフを使用しました。チーム全員の会心率が10%上昇し、会心ダメージが20%増加し、325秒間継続します。,Used Fine Cozy Pot-au-Feu. Party CRIT Rate +10% and CRIT DMG +20% for 325s.
 極上のポカポカポトフを使用しました。チーム全員の会心率が10%上昇し、会心ダメージが20%増加し、350秒間継続します。,Used Superior Cozy Pot-au-Feu. Party CRIT Rate +10% and CRIT DMG +20% for 350s.
-逸品のポカポカポトフを使用しました。チーム全員の会心率が10%上昇し、会心ダメージが20%増加し、375秒間継続します。,Used Premium Cozy Pot-au-Feu. Party CRIT Rate +10% and CRIT DMG +20% for 375s.
-至高のポカポカポトフを使用しました。チーム全員の会心率が10%上昇し、会心ダメージが20%増加し、400秒間継続します。,Used Exquisite Cozy Pot-au-Feu. Party CRIT Rate +10% and CRIT DMG +20% for 400s.
+逸品のポカポカポトフを使用しました。チーム全員の会心率が10%上昇し、会心ダメージが20%増加し、375秒間継続します。,Used Exquisite Cozy Pot-au-Feu. Party CRIT Rate +10% and CRIT DMG +20% for 375s.
+至高のポカポカポトフを使用しました。チーム全員の会心率が10%上昇し、会心ダメージが20%増加し、400秒間継続します。,Used Supreme Cozy Pot-au-Feu. Party CRIT Rate +10% and CRIT DMG +20% for 400s.
 普通のトマトと肉のシチューを使用しました。チーム全員の会心率が6%上昇し、300秒間継続します。,Used Plain Tomato and Meat Stew. Party CRIT Rate +6% for 300s.
 上質なトマトと肉のシチューを使用しました。チーム全員の会心率が6%上昇し、325秒間継続します。,Used Fine Tomato and Meat Stew. Party CRIT Rate +6% for 325s.
 極上のトマトと肉のシチューを使用しました。チーム全員の会心率が6%上昇し、350秒間継続します。,Used Superior Tomato and Meat Stew. Party CRIT Rate +6% for 350s.
-逸品のトマトと肉のシチューを使用しました。チーム全員の会心率が6%上昇し、375秒間継続します。,Used Premium Tomato and Meat Stew. Party CRIT Rate +6% for 375s.
-至高のトマトと肉のシチューを使用しました。チーム全員の会心率が6%上昇し、400秒間継続します。,Used Exquisite Tomato and Meat Stew. Party CRIT Rate +6% for 400s.
+逸品のトマトと肉のシチューを使用しました。チーム全員の会心率が6%上昇し、375秒間継続します。,Used Exquisite Tomato and Meat Stew. Party CRIT Rate +6% for 375s.
+至高のトマトと肉のシチューを使用しました。チーム全員の会心率が6%上昇し、400秒間継続します。,Used Supreme Tomato and Meat Stew. Party CRIT Rate +6% for 400s.
 普通のシンゲツイモの煮込みを使用しました。チーム全員の闇属性ダメージが10%増加し、300秒間継続します。,Used Plain New Moon Potato Stew. Party Dark DMG +10% for 300s.
 上質なシンゲツイモの煮込みを使用しました。チーム全員の闇属性ダメージが10%増加し、325秒間継続します。,Used Fine New Moon Potato Stew. Party Dark DMG +10% for 325s.
 極上のシンゲツイモの煮込みを使用しました。チーム全員の闇属性ダメージが10%増加し、350秒間継続します。,Used Superior New Moon Potato Stew. Party Dark DMG +10% for 350s.
-逸品のシンゲツイモの煮込みを使用しました。チーム全員の闇属性ダメージが10%増加し、375秒間継続します。,Used Premium New Moon Potato Stew. Party Dark DMG +10% for 375s.
-至高のシンゲツイモの煮込みを使用しました。チーム全員の闇属性ダメージが10%増加し、400秒間継続します。,Used Exquisite New Moon Potato Stew. Party Dark DMG +10% for 400s.
+逸品のシンゲツイモの煮込みを使用しました。チーム全員の闇属性ダメージが10%増加し、375秒間継続します。,Used Exquisite New Moon Potato Stew. Party Dark DMG +10% for 375s.
+至高のシンゲツイモの煮込みを使用しました。チーム全員の闇属性ダメージが10%増加し、400秒間継続します。,Used Supreme New Moon Potato Stew. Party Dark DMG +10% for 400s.
 普通のウルフリットを使用しました。チーム全員のEX強度が72上昇し、300秒間継続します。,Used Plain Wolf Frites. Party EX Power +72 for 300s.
 上質なウルフリットを使用しました。チーム全員のEX強度が72上昇し、325秒間継続します。,Used Fine Wolf Frites. Party EX Power +72 for 325s.
 極上のウルフリットを使用しました。チーム全員のEX強度が72上昇し、350秒間継続します。,Used Superior Wolf Frites. Party EX Power +72 for 350s.
-逸品のウルフリットを使用しました。チーム全員のEX強度が72上昇し、375秒間継続します。,Used Premium Wolf Frites. Party EX Power +72 for 375s.
-至高のウルフリットを使用しました。チーム全員のEX強度が72上昇し、400秒間継続します。,Used Exquisite Wolf Frites. Party EX Power +72 for 400s.
+逸品のウルフリットを使用しました。チーム全員のEX強度が72上昇し、375秒間継続します。,Used Exquisite Wolf Frites. Party EX Power +72 for 375s.
+至高のウルフリットを使用しました。チーム全員のEX強度が72上昇し、400秒間継続します。,Used Supreme Wolf Frites. Party EX Power +72 for 400s.
 普通のシャルル流串焼きを使用しました。チーム全員の攻撃力が10%上昇し、300秒間継続します。,Used Plain Charlulu-Style Skewers. Party ATK +10% for 300s.
 上質なシャルル流串焼きを使用しました。チーム全員の攻撃力が10%上昇し、325秒間継続します。,Used Fine Charlulu-Style Skewers. Party ATK +10% for 325s.
 極上のシャルル流串焼きを使用しました。チーム全員の攻撃力が10%上昇し、350秒間継続します。,Used Superior Charlulu-Style Skewers. Party ATK +10% for 350s.
-逸品のシャルル流串焼きを使用しました。チーム全員の攻撃力が10%上昇し、375秒間継続します。,Used Premium Charlulu-Style Skewers. Party ATK +10% for 375s.
-至高のシャルル流串焼きを使用しました。チーム全員の攻撃力が10%上昇し、400秒間継続します。,Used Exquisite Charlulu-Style Skewers. Party ATK +10% for 400s.
+逸品のシャルル流串焼きを使用しました。チーム全員の攻撃力が10%上昇し、375秒間継続します。,Used Exquisite Charlulu-Style Skewers. Party ATK +10% for 375s.
+至高のシャルル流串焼きを使用しました。チーム全員の攻撃力が10%上昇し、400秒間継続します。,Used Supreme Charlulu-Style Skewers. Party ATK +10% for 400s.
 普通の蜜漬けピクルスを使用しました。チーム全員の回復効果が8%上昇し、300秒間継続します。,Used Plain Honey Pickles. Party Healing Bonus +8% for 300s.
 上質な蜜漬けピクルスを使用しました。チーム全員の回復効果が8%上昇し、325秒間継続します。,Used Fine Honey Pickles. Party Healing Bonus +8% for 325s.
 極上の蜜漬けピクルスを使用しました。チーム全員の回復効果が8%上昇し、350秒間継続します。,Used Superior Honey Pickles. Party Healing Bonus +8% for 350s.
-逸品の蜜漬けピクルスを使用しました。チーム全員の回復効果が8%上昇し、375秒間継続します。,Used Premium Honey Pickles. Party Healing Bonus +8% for 375s.
-至高の蜜漬けピクルスを使用しました。チーム全員の回復効果が8%上昇し、400秒間継続します。,Used Exquisite Honey Pickles. Party Healing Bonus +8% for 400s.
+逸品の蜜漬けピクルスを使用しました。チーム全員の回復効果が8%上昇し、375秒間継続します。,Used Exquisite Honey Pickles. Party Healing Bonus +8% for 375s.
+至高の蜜漬けピクルスを使用しました。チーム全員の回復効果が8%上昇し、400秒間継続します。,Used Supreme Honey Pickles. Party Healing Bonus +8% for 400s.
 普通の濃厚トマトパスタを使用しました。チーム全員の防御力が40上昇し、防御力が20%上昇し、300秒間継続します。,Used Plain Rich Tomato Pasta. Party DEF +40 and DEF +20% for 300s.
 上質な濃厚トマトパスタを使用しました。チーム全員の防御力が40上昇し、防御力が20%上昇し、325秒間継続します。,Used Fine Rich Tomato Pasta. Party DEF +40 and DEF +20% for 325s.
 極上の濃厚トマトパスタを使用しました。チーム全員の防御力が40上昇し、防御力が20%上昇し、350秒間継続します。,Used Superior Rich Tomato Pasta. Party DEF +40 and DEF +20% for 350s.
-逸品の濃厚トマトパスタを使用しました。チーム全員の防御力が40上昇し、防御力が20%上昇し、375秒間継続します。,Used Premium Rich Tomato Pasta. Party DEF +40 and DEF +20% for 375s.
-至高の濃厚トマトパスタを使用しました。チーム全員の防御力が40上昇し、防御力が20%上昇し、400秒間継続します。,Used Exquisite Rich Tomato Pasta. Party DEF +40 and DEF +20% for 400s.
+逸品の濃厚トマトパスタを使用しました。チーム全員の防御力が40上昇し、防御力が20%上昇し、375秒間継続します。,Used Exquisite Rich Tomato Pasta. Party DEF +40 and DEF +20% for 375s.
+至高の濃厚トマトパスタを使用しました。チーム全員の防御力が40上昇し、防御力が20%上昇し、400秒間継続します。,Used Supreme Rich Tomato Pasta. Party DEF +40 and DEF +20% for 400s.
 普通の紅あまコンソメスープを使用しました。チーム全員の会心率が4%上昇し、300秒間継続します。,Used Plain Sweet Red Radish Consomme. Party CRIT Rate +4% for 300s.
 上質な紅あまコンソメスープを使用しました。チーム全員の会心率が4%上昇し、325秒間継続します。,Used Fine Sweet Red Radish Consomme. Party CRIT Rate +4% for 325s.
 極上の紅あまコンソメスープを使用しました。チーム全員の会心率が4%上昇し、350秒間継続します。,Used Superior Sweet Red Radish Consomme. Party CRIT Rate +4% for 350s.
-逸品の紅あまコンソメスープを使用しました。チーム全員の会心率が4%上昇し、375秒間継続します。,Used Premium Sweet Red Radish Consomme. Party CRIT Rate +4% for 375s.
-至高の紅あまコンソメスープを使用しました。チーム全員の会心率が4%上昇し、400秒間継続します。,Used Exquisite Sweet Red Radish Consomme. Party CRIT Rate +4% for 400s.
+逸品の紅あまコンソメスープを使用しました。チーム全員の会心率が4%上昇し、375秒間継続します。,Used Exquisite Sweet Red Radish Consomme. Party CRIT Rate +4% for 375s.
+至高の紅あまコンソメスープを使用しました。チーム全員の会心率が4%上昇し、400秒間継続します。,Used Supreme Sweet Red Radish Consomme. Party CRIT Rate +4% for 400s.
 普通の金麦とハムのサンドを使用しました。チーム全員のEX強度が100上昇し、EX会心率が8%上昇し、300秒間継続します。,Used Plain Golden Wheat and Ham Sandwich. Party EX Power +100 and EX CRIT Rate +8% for 300s.
 上質な金麦とハムのサンドを使用しました。チーム全員のEX強度が100上昇し、EX会心率が8%上昇し、325秒間継続します。,Used Fine Golden Wheat and Ham Sandwich. Party EX Power +100 and EX CRIT Rate +8% for 325s.
 極上の金麦とハムのサンドを使用しました。チーム全員のEX強度が100上昇し、EX会心率が8%上昇し、350秒間継続します。,Used Superior Golden Wheat and Ham Sandwich. Party EX Power +100 and EX CRIT Rate +8% for 350s.
-逸品の金麦とハムのサンドを使用しました。チーム全員のEX強度が100上昇し、EX会心率が8%上昇し、375秒間継続します。,Used Premium Golden Wheat and Ham Sandwich. Party EX Power +100 and EX CRIT Rate +8% for 375s.
-至高の金麦とハムのサンドを使用しました。チーム全員のEX強度が100上昇し、EX会心率が8%上昇し、400秒間継続します。,Used Exquisite Golden Wheat and Ham Sandwich. Party EX Power +100 and EX CRIT Rate +8% for 400s.
+逸品の金麦とハムのサンドを使用しました。チーム全員のEX強度が100上昇し、EX会心率が8%上昇し、375秒間継続します。,Used Exquisite Golden Wheat and Ham Sandwich. Party EX Power +100 and EX CRIT Rate +8% for 375s.
+至高の金麦とハムのサンドを使用しました。チーム全員のEX強度が100上昇し、EX会心率が8%上昇し、400秒間継続します。,Used Supreme Golden Wheat and Ham Sandwich. Party EX Power +100 and EX CRIT Rate +8% for 400s.
 普通のたっぷり卵トーストを使用しました。チーム全員の風属性ダメージが10%増加し、300秒間継続します。,Used Plain Eggy Toast. Party Wind DMG +10% for 300s.
 上質なたっぷり卵トーストを使用しました。チーム全員の風属性ダメージが10%増加し、325秒間継続します。,Used Fine Eggy Toast. Party Wind DMG +10% for 325s.
 極上のたっぷり卵トーストを使用しました。チーム全員の風属性ダメージが10%増加し、350秒間継続します。,Used Superior Eggy Toast. Party Wind DMG +10% for 350s.
-逸品のたっぷり卵トーストを使用しました。チーム全員の風属性ダメージが10%増加し、375秒間継続します。,Used Premium Eggy Toast. Party Wind DMG +10% for 375s.
-至高のたっぷり卵トーストを使用しました。チーム全員の風属性ダメージが10%増加し、400秒間継続します。,Used Exquisite Eggy Toast. Party Wind DMG +10% for 400s.
+逸品のたっぷり卵トーストを使用しました。チーム全員の風属性ダメージが10%増加し、375秒間継続します。,Used Exquisite Eggy Toast. Party Wind DMG +10% for 375s.
+至高のたっぷり卵トーストを使用しました。チーム全員の風属性ダメージが10%増加し、400秒間継続します。,Used Supreme Eggy Toast. Party Wind DMG +10% for 400s.
 普通のポポクッキー（小）を使用しました。チーム全員の回復効果が3%上昇し、300秒間継続します。,Used Plain Popo Cookies (Small). Party Healing Bonus +3% for 300s.
 上質なポポクッキー（小）を使用しました。チーム全員の回復効果が3%上昇し、325秒間継続します。,Used Fine Popo Cookies (Small). Party Healing Bonus +3% for 325s.
 極上のポポクッキー（小）を使用しました。チーム全員の回復効果が3%上昇し、350秒間継続します。,Used Superior Popo Cookies (Small). Party Healing Bonus +3% for 350s.
-逸品のポポクッキー（小）を使用しました。チーム全員の回復効果が3%上昇し、375秒間継続します。,Used Premium Popo Cookies (Small). Party Healing Bonus +3% for 375s.
-至高のポポクッキー（小）を使用しました。チーム全員の回復効果が3%上昇し、400秒間継続します。,Used Exquisite Popo Cookies (Small). Party Healing Bonus +3% for 400s.
+逸品のポポクッキー（小）を使用しました。チーム全員の回復効果が3%上昇し、375秒間継続します。,Used Exquisite Popo Cookies (Small). Party Healing Bonus +3% for 375s.
+至高のポポクッキー（小）を使用しました。チーム全員の回復効果が3%上昇し、400秒間継続します。,Used Supreme Popo Cookies (Small). Party Healing Bonus +3% for 400s.
 普通のさっぱりリーフサラダを使用しました。チーム全員の攻撃力が80上昇し、300秒間継続します。,Used Plain Fresh Leaf Salad. Party ATK +80 for 300s.
 上質なさっぱりリーフサラダを使用しました。チーム全員の攻撃力が80上昇し、325秒間継続します。,Used Fine Fresh Leaf Salad. Party ATK +80 for 325s.
 極上のさっぱりリーフサラダを使用しました。チーム全員の攻撃力が80上昇し、350秒間継続します。,Used Superior Fresh Leaf Salad. Party ATK +80 for 350s.
-逸品のさっぱりリーフサラダを使用しました。チーム全員の攻撃力が80上昇し、375秒間継続します。,Used Premium Fresh Leaf Salad. Party ATK +80 for 375s.
-至高のさっぱりリーフサラダを使用しました。チーム全員の攻撃力が80上昇し、400秒間継続します。,Used Exquisite Fresh Leaf Salad. Party ATK +80 for 400s.
+逸品のさっぱりリーフサラダを使用しました。チーム全員の攻撃力が80上昇し、375秒間継続します。,Used Exquisite Fresh Leaf Salad. Party ATK +80 for 375s.
+至高のさっぱりリーフサラダを使用しました。チーム全員の攻撃力が80上昇し、400秒間継続します。,Used Supreme Fresh Leaf Salad. Party ATK +80 for 400s.
 普通のウィンドフィールパイを使用しました。チーム全員のEX会心率が5%上昇し、300秒間継続します。,Used Plain Windfeel Pie. Party EX CRIT Rate +5% for 300s.
 上質なウィンドフィールパイを使用しました。チーム全員のEX会心率が5%上昇し、325秒間継続します。,Used Fine Windfeel Pie. Party EX CRIT Rate +5% for 325s.
 極上のウィンドフィールパイを使用しました。チーム全員のEX会心率が5%上昇し、350秒間継続します。,Used Superior Windfeel Pie. Party EX CRIT Rate +5% for 350s.
-逸品のウィンドフィールパイを使用しました。チーム全員のEX会心率が5%上昇し、375秒間継続します。,Used Premium Windfeel Pie. Party EX CRIT Rate +5% for 375s.
-至高のウィンドフィールパイを使用しました。チーム全員のEX会心率が5%上昇し、400秒間継続します。,Used Exquisite Windfeel Pie. Party EX CRIT Rate +5% for 400s.
+逸品のウィンドフィールパイを使用しました。チーム全員のEX会心率が5%上昇し、375秒間継続します。,Used Exquisite Windfeel Pie. Party EX CRIT Rate +5% for 375s.
+至高のウィンドフィールパイを使用しました。チーム全員のEX会心率が5%上昇し、400秒間継続します。,Used Supreme Windfeel Pie. Party EX CRIT Rate +5% for 400s.
 普通のハーベストグリルを使用しました。チーム全員の会心率が5%上昇し、会心ダメージが10%増加し、300秒間継続します。,Used Plain Harvest Grill. Party CRIT Rate +5% and CRIT DMG +10% for 300s.
 上質なハーベストグリルを使用しました。チーム全員の会心率が5%上昇し、会心ダメージが10%増加し、325秒間継続します。,Used Fine Harvest Grill. Party CRIT Rate +5% and CRIT DMG +10% for 325s.
 極上のハーベストグリルを使用しました。チーム全員の会心率が5%上昇し、会心ダメージが10%増加し、350秒間継続します。,Used Superior Harvest Grill. Party CRIT Rate +5% and CRIT DMG +10% for 350s.
-逸品のハーベストグリルを使用しました。チーム全員の会心率が5%上昇し、会心ダメージが10%増加し、375秒間継続します。,Used Premium Harvest Grill. Party CRIT Rate +5% and CRIT DMG +10% for 375s.
-至高のハーベストグリルを使用しました。チーム全員の会心率が5%上昇し、会心ダメージが10%増加し、400秒間継続します。,Used Exquisite Harvest Grill. Party CRIT Rate +5% and CRIT DMG +10% for 400s.
+逸品のハーベストグリルを使用しました。チーム全員の会心率が5%上昇し、会心ダメージが10%増加し、375秒間継続します。,Used Exquisite Harvest Grill. Party CRIT Rate +5% and CRIT DMG +10% for 375s.
+至高のハーベストグリルを使用しました。チーム全員の会心率が5%上昇し、会心ダメージが10%増加し、400秒間継続します。,Used Supreme Harvest Grill. Party CRIT Rate +5% and CRIT DMG +10% for 400s.
 普通のカボチャ霊のケーキを使用しました。チーム全員の防御力が30上昇し、回復効果が25%上昇し、300秒間継続します。,Used Plain Pumpkin Spirit Cake. Party DEF +30 and Healing Bonus +25% for 300s.
 上質なカボチャ霊のケーキを使用しました。チーム全員の防御力が30上昇し、回復効果が25%上昇し、325秒間継続します。,Used Fine Pumpkin Spirit Cake. Party DEF +30 and Healing Bonus +25% for 325s.
 極上のカボチャ霊のケーキを使用しました。チーム全員の防御力が30上昇し、回復効果が25%上昇し、350秒間継続します。,Used Superior Pumpkin Spirit Cake. Party DEF +30 and Healing Bonus +25% for 350s.
-逸品のカボチャ霊のケーキを使用しました。チーム全員の防御力が30上昇し、回復効果が25%上昇し、375秒間継続します。,Used Premium Pumpkin Spirit Cake. Party DEF +30 and Healing Bonus +25% for 375s.
-至高のカボチャ霊のケーキを使用しました。チーム全員の防御力が30上昇し、回復効果が25%上昇し、400秒間継続します。,Used Exquisite Pumpkin Spirit Cake. Party DEF +30 and Healing Bonus +25% for 400s.
+逸品のカボチャ霊のケーキを使用しました。チーム全員の防御力が30上昇し、回復効果が25%上昇し、375秒間継続します。,Used Exquisite Pumpkin Spirit Cake. Party DEF +30 and Healing Bonus +25% for 375s.
+至高のカボチャ霊のケーキを使用しました。チーム全員の防御力が30上昇し、回復効果が25%上昇し、400秒間継続します。,Used Supreme Pumpkin Spirit Cake. Party DEF +30 and Healing Bonus +25% for 400s.
 普通のクロディキャンディを使用しました。チーム全員の回復効果が10%上昇し、300秒間継続します。,Used Plain Clodi Candy. Party Healing Bonus +10% for 300s.
 上質なクロディキャンディを使用しました。チーム全員の回復効果が10%上昇し、325秒間継続します。,Used Fine Clodi Candy. Party Healing Bonus +10% for 325s.
 極上のクロディキャンディを使用しました。チーム全員の回復効果が10%上昇し、350秒間継続します。,Used Superior Clodi Candy. Party Healing Bonus +10% for 350s.
-逸品のクロディキャンディを使用しました。チーム全員の回復効果が10%上昇し、375秒間継続します。,Used Premium Clodi Candy. Party Healing Bonus +10% for 375s.
-至高のクロディキャンディを使用しました。チーム全員の回復効果が10%上昇し、400秒間継続します。,Used Exquisite Clodi Candy. Party Healing Bonus +10% for 400s.
+逸品のクロディキャンディを使用しました。チーム全員の回復効果が10%上昇し、375秒間継続します。,Used Exquisite Clodi Candy. Party Healing Bonus +10% for 375s.
+至高のクロディキャンディを使用しました。チーム全員の回復効果が10%上昇し、400秒間継続します。,Used Supreme Clodi Candy. Party Healing Bonus +10% for 400s.
 普通のハニーハーベストを使用しました。チーム全員の氷属性ダメージが10%増加し、300秒間継続します。,Used Plain Honey Harvest. Party Ice DMG +10% for 300s.
 上質なハニーハーベストを使用しました。チーム全員の氷属性ダメージが10%増加し、325秒間継続します。,Used Fine Honey Harvest. Party Ice DMG +10% for 325s.
 極上のハニーハーベストを使用しました。チーム全員の氷属性ダメージが10%増加し、350秒間継続します。,Used Superior Honey Harvest. Party Ice DMG +10% for 350s.
-逸品のハニーハーベストを使用しました。チーム全員の氷属性ダメージが10%増加し、375秒間継続します。,Used Premium Honey Harvest. Party Ice DMG +10% for 375s.
-至高のハニーハーベストを使用しました。チーム全員の氷属性ダメージが10%増加し、400秒間継続します。,Used Exquisite Honey Harvest. Party Ice DMG +10% for 400s.
+逸品のハニーハーベストを使用しました。チーム全員の氷属性ダメージが10%増加し、375秒間継続します。,Used Exquisite Honey Harvest. Party Ice DMG +10% for 375s.
+至高のハニーハーベストを使用しました。チーム全員の氷属性ダメージが10%増加し、400秒間継続します。,Used Supreme Honey Harvest. Party Ice DMG +10% for 400s.
 普通のうっとりカボチャパンを使用しました。チーム全員の会心ダメージが12%増加し、300秒間継続します。,Used Plain Dreamy Pumpkin Bread. Party CRIT DMG +12% for 300s.
 上質なうっとりカボチャパンを使用しました。チーム全員の会心ダメージが12%増加し、325秒間継続します。,Used Fine Dreamy Pumpkin Bread. Party CRIT DMG +12% for 325s.
 極上のうっとりカボチャパンを使用しました。チーム全員の会心ダメージが12%増加し、350秒間継続します。,Used Superior Dreamy Pumpkin Bread. Party CRIT DMG +12% for 350s.
-逸品のうっとりカボチャパンを使用しました。チーム全員の会心ダメージが12%増加し、375秒間継続します。,Used Premium Dreamy Pumpkin Bread. Party CRIT DMG +12% for 375s.
-至高のうっとりカボチャパンを使用しました。チーム全員の会心ダメージが12%増加し、400秒間継続します。,Used Exquisite Dreamy Pumpkin Bread. Party CRIT DMG +12% for 400s.
+逸品のうっとりカボチャパンを使用しました。チーム全員の会心ダメージが12%増加し、375秒間継続します。,Used Exquisite Dreamy Pumpkin Bread. Party CRIT DMG +12% for 375s.
+至高のうっとりカボチャパンを使用しました。チーム全員の会心ダメージが12%増加し、400秒間継続します。,Used Supreme Dreamy Pumpkin Bread. Party CRIT DMG +12% for 400s.
 普通の二色のペペアメを使用しました。チーム全員の防御力が30上昇し、300秒間継続します。,Used Plain Two-Toned Pepe Candy. Party DEF +30 for 300s.
 上質な二色のペペアメを使用しました。チーム全員の防御力が30上昇し、325秒間継続します。,Used Fine Two-Toned Pepe Candy. Party DEF +30 for 325s.
 極上の二色のペペアメを使用しました。チーム全員の防御力が30上昇し、350秒間継続します。,Used Superior Two-Toned Pepe Candy. Party DEF +30 for 350s.
-逸品の二色のペペアメを使用しました。チーム全員の防御力が30上昇し、375秒間継続します。,Used Premium Two-Toned Pepe Candy. Party DEF +30 for 375s.
-至高の二色のペペアメを使用しました。チーム全員の防御力が30上昇し、400秒間継続します。,Used Exquisite Two-Toned Pepe Candy. Party DEF +30 for 400s.
+逸品の二色のペペアメを使用しました。チーム全員の防御力が30上昇し、375秒間継続します。,Used Exquisite Two-Toned Pepe Candy. Party DEF +30 for 375s.
+至高の二色のペペアメを使用しました。チーム全員の防御力が30上昇し、400秒間継続します。,Used Supreme Two-Toned Pepe Candy. Party DEF +30 for 400s.
 ルルカの真心薬膳（改）を使用しました。チーム全員の回復効果が4%上昇し、300秒間継続します。,Used Luruka's Heartfelt Healing Dish (Improved). Party Healing Bonus +4% for 300s.
 普通のルルカの特製料理を使用しました。チーム全員の回復効果が6%上昇し、300秒間継続します。,Used Plain Luruka's Special Dish. Party Healing Bonus +6% for 300s.
 上質なルルカの特製料理を使用しました。チーム全員の回復効果が6%上昇し、325秒間継続します。,Used Fine Luruka's Special Dish. Party Healing Bonus +6% for 325s.
 極上のルルカの特製料理を使用しました。チーム全員の回復効果が6%上昇し、350秒間継続します。,Used Superior Luruka's Special Dish. Party Healing Bonus +6% for 350s.
-逸品のルルカの特製料理を使用しました。チーム全員の回復効果が6%上昇し、375秒間継続します。,Used Premium Luruka's Special Dish. Party Healing Bonus +6% for 375s.
-至高のルルカの特製料理を使用しました。チーム全員の回復効果が6%上昇し、400秒間継続します。,Used Exquisite Luruka's Special Dish. Party Healing Bonus +6% for 400s.
+逸品のルルカの特製料理を使用しました。チーム全員の回復効果が6%上昇し、375秒間継続します。,Used Exquisite Luruka's Special Dish. Party Healing Bonus +6% for 375s.
+至高のルルカの特製料理を使用しました。チーム全員の回復効果が6%上昇し、400秒間継続します。,Used Supreme Luruka's Special Dish. Party Healing Bonus +6% for 400s.
 普通の星臨者の野菜肉団子を使用しました。チーム全員の防御力が20上昇し、300秒間継続します。,Used Plain Starborn's Vegetable Meatballs. Party DEF +20 for 300s.
 上質な星臨者の野菜肉団子を使用しました。チーム全員の防御力が20上昇し、325秒間継続します。,Used Fine Starborn's Vegetable Meatballs. Party DEF +20 for 325s.
 極上の星臨者の野菜肉団子を使用しました。チーム全員の防御力が20上昇し、350秒間継続します。,Used Superior Starborn's Vegetable Meatballs. Party DEF +20 for 350s.
-逸品の星臨者の野菜肉団子を使用しました。チーム全員の防御力が20上昇し、375秒間継続します。,Used Premium Starborn's Vegetable Meatballs. Party DEF +20 for 375s.
-至高の星臨者の野菜肉団子を使用しました。チーム全員の防御力が20上昇し、400秒間継続します。,Used Exquisite Starborn's Vegetable Meatballs. Party DEF +20 for 400s.
+逸品の星臨者の野菜肉団子を使用しました。チーム全員の防御力が20上昇し、375秒間継続します。,Used Exquisite Starborn's Vegetable Meatballs. Party DEF +20 for 375s.
+至高の星臨者の野菜肉団子を使用しました。チーム全員の防御力が20上昇し、400秒間継続します。,Used Supreme Starborn's Vegetable Meatballs. Party DEF +20 for 400s.
 普通の蜜焼き潤いトマトを使用しました。チーム全員の攻撃力が90上昇し、300秒間継続します。,Used Plain Honey-Roasted Juicy Tomatoes. Party ATK +90 for 300s.
 上質な蜜焼き潤いトマトを使用しました。チーム全員の攻撃力が90上昇し、325秒間継続します。,Used Fine Honey-Roasted Juicy Tomatoes. Party ATK +90 for 325s.
 極上の蜜焼き潤いトマトを使用しました。チーム全員の攻撃力が90上昇し、350秒間継続します。,Used Superior Honey-Roasted Juicy Tomatoes. Party ATK +90 for 350s.
-逸品の蜜焼き潤いトマトを使用しました。チーム全員の攻撃力が90上昇し、375秒間継続します。,Used Premium Honey-Roasted Juicy Tomatoes. Party ATK +90 for 375s.
-至高の蜜焼き潤いトマトを使用しました。チーム全員の攻撃力が90上昇し、400秒間継続します。,Used Exquisite Honey-Roasted Juicy Tomatoes. Party ATK +90 for 400s.
+逸品の蜜焼き潤いトマトを使用しました。チーム全員の攻撃力が90上昇し、375秒間継続します。,Used Exquisite Honey-Roasted Juicy Tomatoes. Party ATK +90 for 375s.
+至高の蜜焼き潤いトマトを使用しました。チーム全員の攻撃力が90上昇し、400秒間継続します。,Used Supreme Honey-Roasted Juicy Tomatoes. Party ATK +90 for 400s.
 金紅のスウィーティを使用しました。チーム全員の回復効果が4%上昇し、300秒間継続します。,Used Crimson-Gold Sweetie. Party Healing Bonus +4% for 300s.
 普通のホロホロ肉煮込みを使用しました。チーム全員の火属性ダメージが10%増加し、300秒間継続します。,Used Plain Tender Meat Stew. Party Fire DMG +10% for 300s.
 上質なホロホロ肉煮込みを使用しました。チーム全員の火属性ダメージが10%増加し、325秒間継続します。,Used Fine Tender Meat Stew. Party Fire DMG +10% for 325s.
 極上のホロホロ肉煮込みを使用しました。チーム全員の火属性ダメージが10%増加し、350秒間継続します。,Used Superior Tender Meat Stew. Party Fire DMG +10% for 350s.
-逸品のホロホロ肉煮込みを使用しました。チーム全員の火属性ダメージが10%増加し、375秒間継続します。,Used Premium Tender Meat Stew. Party Fire DMG +10% for 375s.
-至高のホロホロ肉煮込みを使用しました。チーム全員の火属性ダメージが10%増加し、400秒間継続します。,Used Exquisite Tender Meat Stew. Party Fire DMG +10% for 400s.
+逸品のホロホロ肉煮込みを使用しました。チーム全員の火属性ダメージが10%増加し、375秒間継続します。,Used Exquisite Tender Meat Stew. Party Fire DMG +10% for 375s.
+至高のホロホロ肉煮込みを使用しました。チーム全員の火属性ダメージが10%増加し、400秒間継続します。,Used Supreme Tender Meat Stew. Party Fire DMG +10% for 400s.
 スイフトスフレを使用しました。チーム全員の防御力が25上昇し、300秒間継続します。,Used Swift Souffle. Party DEF +25 for 300s.
 普通のペペパイを使用しました。チーム全員の光属性ダメージが10%増加し、300秒間継続します。,Used Plain Pepe Pie. Party Light DMG +10% for 300s.
 上質なペペパイを使用しました。チーム全員の光属性ダメージが10%増加し、325秒間継続します。,Used Fine Pepe Pie. Party Light DMG +10% for 325s.
 極上のペペパイを使用しました。チーム全員の光属性ダメージが10%増加し、350秒間継続します。,Used Superior Pepe Pie. Party Light DMG +10% for 350s.
-逸品のペペパイを使用しました。チーム全員の光属性ダメージが10%増加し、375秒間継続します。,Used Premium Pepe Pie. Party Light DMG +10% for 375s.
-至高のペペパイを使用しました。チーム全員の光属性ダメージが10%増加し、400秒間継続します。,Used Exquisite Pepe Pie. Party Light DMG +10% for 400s.
+逸品のペペパイを使用しました。チーム全員の光属性ダメージが10%増加し、375秒間継続します。,Used Exquisite Pepe Pie. Party Light DMG +10% for 375s.
+至高のペペパイを使用しました。チーム全員の光属性ダメージが10%増加し、400秒間継続します。,Used Supreme Pepe Pie. Party Light DMG +10% for 400s.
 普通の真珠ポテトピュレを使用しました。チーム全員の攻撃力が350上昇し、防御力が100上昇し、300秒間継続します。,Used Plain Pearl Potato Puree. Party ATK +350 and DEF +100 for 300s.
 上質な真珠ポテトピュレを使用しました。チーム全員の攻撃力が350上昇し、防御力が100上昇し、325秒間継続します。,Used Fine Pearl Potato Puree. Party ATK +350 and DEF +100 for 325s.
 極上の真珠ポテトピュレを使用しました。チーム全員の攻撃力が350上昇し、防御力が100上昇し、350秒間継続します。,Used Superior Pearl Potato Puree. Party ATK +350 and DEF +100 for 350s.
-逸品の真珠ポテトピュレを使用しました。チーム全員の攻撃力が350上昇し、防御力が100上昇し、375秒間継続します。,Used Premium Pearl Potato Puree. Party ATK +350 and DEF +100 for 375s.
-至高の真珠ポテトピュレを使用しました。チーム全員の攻撃力が350上昇し、防御力が100上昇し、400秒間継続します。,Used Exquisite Pearl Potato Puree. Party ATK +350 and DEF +100 for 400s.
+逸品の真珠ポテトピュレを使用しました。チーム全員の攻撃力が350上昇し、防御力が100上昇し、375秒間継続します。,Used Exquisite Pearl Potato Puree. Party ATK +350 and DEF +100 for 375s.
+至高の真珠ポテトピュレを使用しました。チーム全員の攻撃力が350上昇し、防御力が100上昇し、400秒間継続します。,Used Supreme Pearl Potato Puree. Party ATK +350 and DEF +100 for 400s.
 普通の俊足焼きを使用しました。チーム全員の雷属性ダメージが10%増加し、300秒間継続します。,Used Plain Swiftfoot Roast. Party Lightning DMG +10% for 300s.
 上質な俊足焼きを使用しました。チーム全員の雷属性ダメージが10%増加し、325秒間継続します。,Used Fine Swiftfoot Roast. Party Lightning DMG +10% for 325s.
 極上の俊足焼きを使用しました。チーム全員の雷属性ダメージが10%増加し、350秒間継続します。,Used Superior Swiftfoot Roast. Party Lightning DMG +10% for 350s.
-逸品の俊足焼きを使用しました。チーム全員の雷属性ダメージが10%増加し、375秒間継続します。,Used Premium Swiftfoot Roast. Party Lightning DMG +10% for 375s.
-至高の俊足焼きを使用しました。チーム全員の雷属性ダメージが10%増加し、400秒間継続します。,Used Exquisite Swiftfoot Roast. Party Lightning DMG +10% for 400s.
+逸品の俊足焼きを使用しました。チーム全員の雷属性ダメージが10%増加し、375秒間継続します。,Used Exquisite Swiftfoot Roast. Party Lightning DMG +10% for 375s.
+至高の俊足焼きを使用しました。チーム全員の雷属性ダメージが10%増加し、400秒間継続します。,Used Supreme Swiftfoot Roast. Party Lightning DMG +10% for 400s.
 普通の蜜がけシンゲツイモを使用しました。チーム全員の回復効果が6%上昇し、300秒間継続します。,Used Plain Honey-Drizzled New Moon Potatoes. Party Healing Bonus +6% for 300s.
 上質な蜜がけシンゲツイモを使用しました。チーム全員の回復効果が6%上昇し、325秒間継続します。,Used Fine Honey-Drizzled New Moon Potatoes. Party Healing Bonus +6% for 325s.
 極上の蜜がけシンゲツイモを使用しました。チーム全員の回復効果が6%上昇し、350秒間継続します。,Used Superior Honey-Drizzled New Moon Potatoes. Party Healing Bonus +6% for 350s.
-逸品の蜜がけシンゲツイモを使用しました。チーム全員の回復効果が6%上昇し、375秒間継続します。,Used Premium Honey-Drizzled New Moon Potatoes. Party Healing Bonus +6% for 375s.
-至高の蜜がけシンゲツイモを使用しました。チーム全員の回復効果が6%上昇し、400秒間継続します。,Used Exquisite Honey-Drizzled New Moon Potatoes. Party Healing Bonus +6% for 400s.
+逸品の蜜がけシンゲツイモを使用しました。チーム全員の回復効果が6%上昇し、375秒間継続します。,Used Exquisite Honey-Drizzled New Moon Potatoes. Party Healing Bonus +6% for 375s.
+至高の蜜がけシンゲツイモを使用しました。チーム全員の回復効果が6%上昇し、400秒間継続します。,Used Supreme Honey-Drizzled New Moon Potatoes. Party Healing Bonus +6% for 400s.
 スリーフラワーデューを使用しました。チーム全員の回復効果が15%上昇し、300秒間継続します。,Used Three-Flower Dew. Party Healing Bonus +15% for 300s.
 普通の宵越しの金麦を使用しました。チーム全員の水属性ダメージが10%増加し、300秒間継続します。,Used Plain Overnight Golden Wheat. Party Water DMG +10% for 300s.
 上質な宵越しの金麦を使用しました。チーム全員の水属性ダメージが10%増加し、325秒間継続します。,Used Fine Overnight Golden Wheat. Party Water DMG +10% for 325s.
@@ -125074,13 +125074,13 @@ Unlocked by reaching ""Legend"" rank in the Star Crown Cup. (Expires at the end 
 普通の超激辛エイプルを使用しました。チーム全員の地属性ダメージが10%増加し、300秒間継続します。,Used Plain Super-Spicy Aple. Party Earth DMG +10% for 300s.
 上質な超激辛エイプルを使用しました。チーム全員の地属性ダメージが10%増加し、325秒間継続します。,Used Fine Super-Spicy Aple. Party Earth DMG +10% for 325s.
 極上の超激辛エイプルを使用しました。チーム全員の地属性ダメージが10%増加し、350秒間継続します。,Used Superior Super-Spicy Aple. Party Earth DMG +10% for 350s.
-逸品の超激辛エイプルを使用しました。チーム全員の地属性ダメージが10%増加し、375秒間継続します。,Used Premium Super-Spicy Aple. Party Earth DMG +10% for 375s.
-至高の超激辛エイプルを使用しました。チーム全員の地属性ダメージが10%増加し、400秒間継続します。,Used Exquisite Super-Spicy Aple. Party Earth DMG +10% for 400s.
+逸品の超激辛エイプルを使用しました。チーム全員の地属性ダメージが10%増加し、375秒間継続します。,Used Exquisite Super-Spicy Aple. Party Earth DMG +10% for 375s.
+至高の超激辛エイプルを使用しました。チーム全員の地属性ダメージが10%増加し、400秒間継続します。,Used Supreme Super-Spicy Aple. Party Earth DMG +10% for 400s.
 普通の豊作の悦びを使用しました。チーム全員のブレイク値が60増加し、300秒間継続します。,Used Plain Harvest Delight. Party Break Value +60 for 300s.
 上質な豊作の悦びを使用しました。チーム全員のブレイク値が60増加し、325秒間継続します。,Used Fine Harvest Delight. Party Break Value +60 for 325s.
 極上の豊作の悦びを使用しました。チーム全員のブレイク値が60増加し、350秒間継続します。,Used Superior Harvest Delight. Party Break Value +60 for 350s.
-逸品の豊作の悦びを使用しました。チーム全員のブレイク値が60増加し、375秒間継続します。,Used Premium Harvest Delight. Party Break Value +60 for 375s.
-至高の豊作の悦びを使用しました。チーム全員のブレイク値が60増加し、400秒間継続します。,Used Exquisite Harvest Delight. Party Break Value +60 for 400s.
+逸品の豊作の悦びを使用しました。チーム全員のブレイク値が60増加し、375秒間継続します。,Used Exquisite Harvest Delight. Party Break Value +60 for 375s.
+至高の豊作の悦びを使用しました。チーム全員のブレイク値が60増加し、400秒間継続します。,Used Supreme Harvest Delight. Party Break Value +60 for 400s.
 ジュージュー塩焼き肉を使用しました。チーム全員の攻撃力が110上昇し、300秒間継続します。,Used Sizzling Salt-Grilled Meat. Party ATK +110 for 300s.
 普通の友愛団子を使用しました。30秒間、チーム全員の攻撃で野生のキボのHPが1%未満になることはありません。,Used Plain Friendship Dumplings. Party attacks can't reduce wild Kibo below 1% HP for 30s.
 上質な友愛団子を使用しました。35秒間、チーム全員の攻撃で野生のキボのHPが1%未満になることはありません。,Used Fine Friendship Dumplings. Party attacks can't reduce wild Kibo below 1% HP for 35s.
@@ -125090,22 +125090,22 @@ Unlocked by reaching ""Legend"" rank in the Star Crown Cup. (Expires at the end 
 普通の幸運の蒸しパンを使用しました。チーム全員のスターリンク成功率が少し上昇し、60秒間継続します。,Used Plain Lucky Steamed Bread. Slightly increases Star Link success rate for 60s.
 上質な幸運の蒸しパンを使用しました。チーム全員のスターリンク成功率が少し上昇し、65秒間継続します。,Used Fine Lucky Steamed Bread. Slightly increases Star Link success rate for 65s.
 極上の幸運の蒸しパンを使用しました。チーム全員のスターリンク成功率が少し上昇し、70秒間継続します。,Used Superior Lucky Steamed Bread. Slightly increases Star Link success rate for 70s.
-逸品の幸運の蒸しパンを使用しました。チーム全員のスターリンク成功率が少し上昇し、75秒間継続します。,Used Premium Lucky Steamed Bread. Slightly increases Star Link success rate for 75s.
-至高の幸運の蒸しパンを使用しました。チーム全員のスターリンク成功率が少し上昇し、80秒間継続します。,Used Exquisite Lucky Steamed Bread. Slightly increases Star Link success rate for 80s.
+逸品の幸運の蒸しパンを使用しました。チーム全員のスターリンク成功率が少し上昇し、75秒間継続します。,Used Exquisite Lucky Steamed Bread. Slightly increases Star Link success rate for 75s.
+至高の幸運の蒸しパンを使用しました。チーム全員のスターリンク成功率が少し上昇し、80秒間継続します。,Used Supreme Lucky Steamed Bread. Slightly increases Star Link success rate for 80s.
 普通の潤いトマトのオムレツを使用しました。チーム全員の水・光属性ダメージが10%増加し、300秒間継続します。,Used Plain Juicy Tomato Omelet. Party Water and Light DMG +10% for 300s.
 上質な潤いトマトのオムレツを使用しました。チーム全員の水・光属性ダメージが10%増加し、325秒間継続します。,Used Fine Juicy Tomato Omelet. Party Water and Light DMG +10% for 325s.
 極上の潤いトマトのオムレツを使用しました。チーム全員の水・光属性ダメージが10%増加し、350秒間継続します。,Used Superior Juicy Tomato Omelet. Party Water and Light DMG +10% for 350s.
-逸品の潤いトマトのオムレツを使用しました。チーム全員の水・光属性ダメージが10%増加し、375秒間継続します。,Used Premium Juicy Tomato Omelet. Party Water and Light DMG +10% for 375s.
-至高の潤いトマトのオムレツを使用しました。チーム全員の水・光属性ダメージが10%増加し、400秒間継続します。,Used Exquisite Juicy Tomato Omelet. Party Water and Light DMG +10% for 400s.
+逸品の潤いトマトのオムレツを使用しました。チーム全員の水・光属性ダメージが10%増加し、375秒間継続します。,Used Exquisite Juicy Tomato Omelet. Party Water and Light DMG +10% for 375s.
+至高の潤いトマトのオムレツを使用しました。チーム全員の水・光属性ダメージが10%増加し、400秒間継続します。,Used Supreme Juicy Tomato Omelet. Party Water and Light DMG +10% for 400s.
 普通のハチミツパンケーキを使用しました。チーム全員の防御力が5%上昇し、300秒間継続します。,Used Plain Honey Pancakes. Party DEF +5% for 300s.
 上質なハチミツパンケーキを使用しました。チーム全員の防御力が5%上昇し、325秒間継続します。,Used Fine Honey Pancakes. Party DEF +5% for 325s.
 極上のハチミツパンケーキを使用しました。チーム全員の防御力が5%上昇し、350秒間継続します。,Used Superior Honey Pancakes. Party DEF +5% for 350s.
-逸品のハチミツパンケーキを使用しました。チーム全員の防御力が5%上昇し、375秒間継続します。,Used Premium Honey Pancakes. Party DEF +5% for 375s.
-至高のハチミツパンケーキを使用しました。チーム全員の防御力が5%上昇し、400秒間継続します。,Used Exquisite Honey Pancakes. Party DEF +5% for 400s.
+逸品のハチミツパンケーキを使用しました。チーム全員の防御力が5%上昇し、375秒間継続します。,Used Exquisite Honey Pancakes. Party DEF +5% for 375s.
+至高のハチミツパンケーキを使用しました。チーム全員の防御力が5%上昇し、400秒間継続します。,Used Supreme Honey Pancakes. Party DEF +5% for 400s.
 普通の金麦ミルクの朝食を使用しました。チーム全員の回復効果が15%上昇し、300秒間継続します。,Used Plain Golden Wheat and Milk Breakfast. Party Healing Bonus +15% for 300s.
 上質な金麦ミルクの朝食を使用しました。チーム全員の回復効果が15%上昇し、325秒間継続します。,Used Fine Golden Wheat and Milk Breakfast. Party Healing Bonus +15% for 325s.
 極上の金麦ミルクの朝食を使用しました。チーム全員の回復効果が15%上昇し、350秒間継続します。,Used Superior Golden Wheat and Milk Breakfast. Party Healing Bonus +15% for 350s.
-至高の金麦ミルクの朝食を使用しました。チーム全員の回復効果が15%上昇し、400秒間継続します。,Used Exquisite Golden Wheat and Milk Breakfast. Party Healing Bonus +15% for 400s.
+至高の金麦ミルクの朝食を使用しました。チーム全員の回復効果が15%上昇し、400秒間継続します。,Used Supreme Golden Wheat and Milk Breakfast. Party Healing Bonus +15% for 400s.
 星旅の記録のポイントが100に達する,Earn 100 points in the Star Journey Log
 ボスまたは特異体のキボ2体に挑戦するか、スターリンクする,Challenge or Star-Link with 2 bosses or Alpha Kibo
 星旅の記録のポイントが150に達する,Earn 150 points in the Star Journey Log
@@ -127336,7 +127336,7 @@ APPVER:',APPVER:'
 インタビューの合間に、『踊る小桃』の作者が駆け寄ってきて、
 「あれは小玉じゃなくて小桃だ！あの枝も余分なものじゃない！小桃の触手を抽象的に表現したものなんだ！」
 激しい言い争いに、周囲のほかの選手とコンテストを見に来た観客たちが次々と振り返った。おっと、また殴り合いが始まったようだ。これなら次号のネタには困らなそうだ。
-とにかく、優勝は実質三位だった――フリス在住の少年ポールに決定した。彼の作品は『燃ゆる芸術』と題されて、非常に独創的で園芸ハサミを使わず、炎で低木を剪定するという手法で作り上げたもの。青々と茂った低木に点在する焦げ跡は、炎の中で植物が引き裂かれた傷跡で、傷と共に上へ伸びる残された枝葉は、不屈の生命力を示し、見る者に強い衝撃を与えた。この作品はまさに、成長の痛みを最も具体的に表現したものだ。","The annual Fleece amateur pruning contest went ahead as planned, until something extraordinary happened. For a rookie reporter like me, the scoop was a gift from above. I flew to the scene like a Followg pouncing on bait.
+とにかく、優勝は実質三位だった――フリス在住の少年ポールに決定した。彼の作品は『燃ゆる芸術』と題されて、非常に独創的で園芸ハサミを使わず、炎で低木を剪定するという手法で作り上げたもの。青々と茂った低木に点在する焦げ跡は、炎の中で植物が引き裂かれた傷跡で、傷と共に上へ伸びる残された枝葉は、不屈の生命力を示し、見る者に強い衝撃を与えた。この作品はまさに、成長の痛みを最も具体的に表現したものだ。","The annual Fleece amateur pruning contest went ahead as planned, until something extraordinary happened. For a rookie reporter like me, the scoop was a gift from above. I flew to the scene like a Folrog pouncing on bait.
 Palm, from the Rosia Empire, entered at a friend's urging and won with a record score for ""Perfect Square."" The moment he got his prize, he rushed at the runner-up's entry with his shears. Three snips turned ""Dancing Chimomo"" into ""Smooth Little Ball."" Every branch was gone. The shrub was a perfect sphere.
 Palm was disqualified and stripped of his win for deliberately damaging another entry.
 Afterward, I asked why. He said he was a little particular...
