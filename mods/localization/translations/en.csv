@@ -19345,7 +19345,7 @@ systemId:{0} は解放済みです。解放条件を表示する必要はあり�
 原点の星溯,First Star Headwaters
 沈黙,Silence
 活発,Lively
-天道の余塵・天道の塔の遺跡,Heavenly Dust: Tower of the Heavenly Path Ruins
+天道の余塵・天道の塔の遺跡,Heavenly Dust: Tower of the Heavenly Dust
 未知のチャレンジ。たどり着いてクリアすれば、豪華な報酬がもらえる。,An unknown challenge. Find it and clear it to earn generous rewards.
 吉兆の星の明滅地点,Shining Variant Sighting
 {1},{1}
@@ -110860,7 +110860,7 @@ Take a look!"
 サポートキャラクターの<color={highlight}>好感度レベルが1以上</color>の時、確率で該当キャラクターの<color={highlight}>修習サポート</color>が発生します,"When a support character's <color={highlight}>Affinity Level is 1 or higher</color>, there is a chance that character's <color={highlight}>Training Support</color> will trigger."
 修行サポートは、今回の<color={highlight}>修習効果</color>を<color={highlight}>大幅に上昇</color>させます。,Training support will <color={highlight}>greatly increase</color> the <color={highlight}>training effects</color> of this session.
 仲間の協力で、小玉さんがどんな修行成果を得たか見てみよう！,Let's see what training results Xiaoyu achieved with the help of companions!
-星臨者！『天道の余塵』が開放されたのだ！さっそく見てみよう！,"Starborn! ""Remnants of the Heavenly Path"" has been unlocked! Let's take a look!"
+星臨者！『天道の余塵』が開放されたのだ！さっそく見てみよう！,"Starborn! ""Heavenly Dust"" has been unlocked! Let's take a look!"
 いまいるステージをクリアすると報酬を獲得できて、より難易度の高いステージが解放される。,Clear your current stage to earn rewards and unlock a tougher one.
 『悠久の円環』のすべてのステージをクリアすると、さらに『潮汐の円環』も解放される。,"Clear all stages of ""Eternal Ring"" to unlock ""Tidal Ring"" as well."
 『潮汐の円環』は常時解放されていて、一定周期でステージと報酬が入れ替わるのだ！,"""Tidal Ring"" is always available, and its stages and rewards rotate at regular intervals!"
@@ -111280,10 +111280,10 @@ Starborn who have already cleared that character's introductory training stage c
 
 【潮汐の円環のルール】
 潮汐の円環は不定期に開催され、悠久の円環をクリアすると参加できます。開催期間中にステージへ挑戦し、さまざまなクリア条件を満たすことで報酬を獲得できます。開催期間が終了すると、クリア報酬や★累計報酬は獲得できなくなりますので、期間内に該当ステージへ挑戦してください。","【Participation Conditions】
-Clear Main Story 【Chapter 1: Fledgling Wings】 to unlock Remnants of the Heavenly Path.
+Clear Main Story 【Chapter 1: Fledgling Wings】 to unlock Heavenly Dust.
 
 【How to Play】
-In Remnants of the Heavenly Path, powerful foes from history are recreated. Take on challenges repeatedly to earn rewards, and each clear unlocks a higher-difficulty challenge. The Endless Ring is unlocked after clearing the Origin Ring.
+In Heavenly Dust, powerful foes from history are recreated. Take on challenges repeatedly to earn rewards, and each clear unlocks a higher-difficulty challenge. The Endless Ring is unlocked after clearing the Origin Ring.
 
 【Tidal Ring Rules】
 The Tidal Ring is held irregularly, and you can participate after clearing the Endless Ring. During the event period, challenge stages and fulfill various clear conditions to earn rewards. Once the event period ends, clear rewards and ★ cumulative rewards can no longer be obtained, so please challenge the relevant stages within the period."
