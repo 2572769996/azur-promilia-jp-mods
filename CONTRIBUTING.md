@@ -49,8 +49,9 @@ maintainer-tools/  update-translations, sign-release, create-signing-key, set-re
 }
 ```
 
-Settings are `toggle` (checkbox) or `choice` (radios); the Mods popup draws them, so a mod has no
-UI code. The entry file exports:
+Settings are `toggle` (checkbox), `choice` (radios for two options, a list for more) or `range`
+(a slider: `min`, `max`, `step`, optional `prefix`, `suffix`, `offLabel`). The Mods popup draws them,
+so a mod has no UI code. The entry file exports:
 
 | Export | Does |
 |---|---|

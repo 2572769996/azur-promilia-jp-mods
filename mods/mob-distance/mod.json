@@ -1,0 +1,12 @@
+{
+ "id": "mob-distance",
+ "name": "Mob rendering distance",
+ "description": "Show monsters and Kibo from farther away, and show the ones you only see while flying on foot as well.",
+ "version": "0.1.0",
+ "entry": "mob-rendering-distance.js",
+ "edits": ["string-pool"],
+ "settings": [
+  { "key": "increase", "type": "range", "label": "Extra distance", "min": 0, "max": 250, "step": 10, "prefix": "+", "suffix": " m", "offLabel": "Off", "default": 0 },
+  { "key": "matchFlying", "type": "toggle", "label": "On foot, see as far as when flying", "default": false }
+ ]
+}

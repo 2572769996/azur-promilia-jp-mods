@@ -9,8 +9,8 @@
 //           length, fingerprint, the three header rows, then the data.
 // Japanese text tables have two columns (id int64, value string). Their data is:
 //   u32 row width (12), u32 id-list bytes, int64[n] sorted ids, n x (int64 id, u32 string ID)
-// The string ID points into the string pool. This module only reads; the patch never changes
-// this file.
+// The string ID points into the string pool. All-string tables (stringTable) store one u32
+// string ID per column instead. This module only reads; the patch never changes this file.
 const { BODY_START } = require('./mmap-cipher');
 
 function readName(buf, p) {
@@ -92,4 +92,50 @@ function stringRefs(tables) {
   return refs;
 }
 
-module.exports = { parseIndex, langRows, japaneseTables, stringRefs };
+/** One header row: 0x16, a 7-bit varint length, UTF-8 text, per column. */
+function headerRow(buf, at, end) {
+  const out = [];
+  while (at < end) {
+    if (buf[at++] !== 0x16) throw new Error('Unexpected table header row.');
+    let n = 0;
+    for (let shift = 0; ; shift += 7) {
+      const b = buf[at++];
+      n |= (b & 0x7f) << shift;
+      if (!(b & 0x80)) break;
+    }
+    out.push(buf.toString('utf8', at, at + n));
+    at += n;
+  }
+  return out;
+}
+
+/**
+ * A table whose columns are all strings (e.g. "game": title, type, value), keyed by its first
+ * column: { names, rows: [{ at, ids: [string ID per column] }] }. `at` is the row's byte offset.
+ */
+function stringTable(buf, offset) {
+  if (buf.toString('latin1', offset + 4, offset + 12) !== 'LRGB1001') throw new Error('Unexpected table header.');
+  const columns = buf.readUInt32BE(offset + 12);
+  const rows = buf.readUInt32BE(offset + 16) - 3;
+  const fp = buf.readUInt32BE(offset + 20);
+  const lens = [buf.readUInt32BE(offset + 24), buf.readUInt32BE(offset + 28), buf.readUInt32BE(offset + 32)];
+  const typesAt = offset + 40 + fp + lens[0];
+  const types = headerRow(buf, typesAt, typesAt + lens[1]);
+  const names = headerRow(buf, typesAt + lens[1], typesAt + lens[1] + lens[2]);
+  if (types.length !== columns || names.length !== columns || types.some((x) => x !== 'string')) throw new Error('Not an all-string table.');
+  const data = typesAt + lens[1] + lens[2];
+  const width = buf.readUInt32LE(data);
+  const keyBytes = buf.readUInt32LE(data + 4);
+  if (width !== 4 * columns || keyBytes !== 4 * rows) throw new Error('Unexpected string table layout.');
+  const base = data + 8 + keyBytes;
+  const out = new Array(rows);
+  for (let r = 0; r < rows; r++) {
+    const at = base + width * r;
+    const ids = new Array(columns);
+    for (let c = 0; c < columns; c++) ids[c] = buf.readUInt32LE(at + 4 * c);
+    out[r] = { at, ids };
+  }
+  return { names, rows: out };
+}
+
+module.exports = { parseIndex, langRows, japaneseTables, stringRefs, stringTable };

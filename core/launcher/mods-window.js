@@ -11,7 +11,8 @@
 //       (a status line, only for progress or errors)
 //       Auto-update on launcher start                                       [x]
 //       ─────────────────────────────────────────────────────────────────────
-//       one row per mod setting: its name on the left, radios or a checkbox on the right
+//       one row per mod setting: its name on the left, its control on the right (a checkbox,
+//       radios for one or two choices, a list for more, a slider for a range)
 //   - a line above the game version with each mod's short status (e.g. "Text: English").
 // All actions go through window.lukMods (page-bridge.js).
 (() => {
@@ -39,13 +40,13 @@
 
 .lukmods-popup { --surface:#1c1d22; --border:#2f3138; --line:rgba(255,255,255,.07); --text:#e7e8ec; --dim:#8d909b;
   --control:#2b2d34; --control-hover:#34363e; --accent:#7cc4ff;
-  position:absolute; left:28px; bottom:128px; width:410px; max-height:calc(100% - 170px); overflow:auto; z-index:40; box-sizing:border-box;
+  position:absolute; left:28px; bottom:128px; width:max-content; min-width:410px; max-width:calc(100% - 56px); max-height:calc(100% - 170px); overflow:auto; z-index:40; box-sizing:border-box;
   padding:8px 8px 12px; border-radius:8px; background:var(--surface); border:1px solid var(--border); color:var(--text);
   box-shadow:0 8px 24px rgba(0,0,0,.45),0 1px 3px rgba(0,0,0,.4); font-family:Inter,sans-serif; font-weight:600; font-size:12px; line-height:1.35;
   color-scheme:dark; accent-color:var(--accent); }
 .lukmods-popup[hidden] { display:none; }
 .lukmods-popup::-webkit-scrollbar { width:6px; } .lukmods-popup::-webkit-scrollbar-thumb { background:var(--border); border-radius:3px; }
-.lukmods-popup button, .lukmods-popup input { font:inherit; }
+.lukmods-popup button, .lukmods-popup input, .lukmods-popup select { font:inherit; }
 
 .lukmods-head { display:flex; align-items:center; gap:4px; color:var(--dim); }
 .lukmods-head h1 { margin:0; padding:0 4px; font:inherit; color:inherit; }
@@ -75,14 +76,21 @@
 .lukmods-error-text { color:#fca5a5; }
 .lukmods-warn-text { color:#fcd34d; }
 .lukmods-row { display:flex; align-items:center; gap:8px; }
-.lukmods-row > :first-child { flex:1; min-width:0; }
+.lukmods-row > :first-child { flex:1; min-width:0; white-space:nowrap; }
 .lukmods-controls { display:grid; grid-auto-flow:column; grid-auto-columns:minmax(64px,auto); gap:16px; padding:0 8px; }
 .lukmods-controls.lukmods-single { display:flex; justify-content:flex-end; }
 .lukmods-popup label { display:flex; align-items:center; gap:6px; cursor:pointer; }
 .lukmods-popup input { margin:0; cursor:pointer; }
 .lukmods-popup .lukmods-check { margin:0 8px; }
 .lukmods-busy label { cursor:default; opacity:.6; }
-.lukmods-busy input { cursor:default; }
+.lukmods-busy input, .lukmods-busy select { cursor:default; }
+.lukmods-select { min-width:120px; padding:4px 8px; border-radius:6px; color:var(--text); background:var(--control); border:1px solid rgba(255,255,255,.06); cursor:pointer; }
+.lukmods-select:hover:not([disabled]) { background:var(--control-hover); }
+.lukmods-select[disabled] { opacity:.6; }
+.lukmods-range { display:flex; align-items:center; gap:10px; }
+.lukmods-range input { width:150px; }
+.lukmods-range output { min-width:52px; text-align:right; color:var(--dim); font-variant-numeric:tabular-nums; }
+.lukmods-busy .lukmods-range { opacity:.6; }
 .lukmods-hr { height:1px; background:var(--line); }
 .lukmods-row-status { margin-top:-6px; color:var(--dim); font-weight:450; }
 .lukmods-badge.lukmods-working { animation:lukmods-breathe 1.4s ease-in-out infinite; }
@@ -307,6 +315,7 @@
   }
 
   let pending = null; // { mod, key, value } being applied
+  let dragging = false; // a slider is held: redrawing now would drop it
 
   /** One row per setting: the mod's name (or the setting's label) on the left, its control on the right. */
   function settingRows(mod, s) {
@@ -326,7 +335,20 @@
       };
       // while a choice is being applied, show it as selected already
       const shown = pending && pending.mod === mod.id && pending.key === setting.key ? pending.value : setting.value;
-      if (setting.type === 'choice') {
+      if (setting.type === 'choice' && setting.options.length > 2) {
+        // three or more choices: a list
+        const select = el('select', 'lukmods-select');
+        for (const opt of setting.options) {
+          const option = el('option', '', opt.label);
+          option.value = opt.value;
+          select.appendChild(option);
+        }
+        select.value = shown;
+        select.disabled = s.busy;
+        select.addEventListener('change', () => change(setting.options.find((o) => o.value === select.value).value));
+        controls.classList.add('lukmods-single');
+        controls.appendChild(select);
+      } else if (setting.type === 'choice') {
         const group = `lukmods-${mod.id}-${setting.key}`;
         for (const opt of setting.options) {
           const label = el('label');
@@ -340,6 +362,32 @@
           label.title = opt.label;
           controls.appendChild(label);
         }
+      } else if (setting.type === 'range') {
+        // a slider: { min, max, step, prefix, suffix, offLabel }; applied when it is let go
+        const box = el('div', 'lukmods-range');
+        const input = el('input');
+        input.type = 'range';
+        input.min = setting.min;
+        input.max = setting.max;
+        input.step = setting.step || 1;
+        input.value = Number(shown) || 0;
+        input.disabled = s.busy;
+        const out = el('output');
+        const show = () => {
+          const v = Number(input.value);
+          out.textContent = v === Number(setting.min) && setting.offLabel ? setting.offLabel : `${setting.prefix || ''}${v}${setting.suffix || ''}`;
+        };
+        show();
+        input.addEventListener('input', show);
+        input.addEventListener('pointerdown', () => (dragging = true));
+        input.addEventListener('change', () => {
+          dragging = false;
+          change(Number(input.value));
+        });
+        input.addEventListener('pointerup', () => setTimeout(() => (dragging = false), 0));
+        box.append(input, out);
+        controls.classList.add('lukmods-single');
+        controls.appendChild(box);
       } else if (setting.type === 'toggle') {
         const label = el('label');
         const input = el('input');
@@ -360,7 +408,7 @@
   }
 
   function renderPopup() {
-    if (!popup || popup.hidden || !status) return;
+    if (!popup || popup.hidden || !status || dragging) return;
     const s = status;
     popup.querySelector('.lukmods-version').textContent = s.version ? `— v${s.version}` : '';
     for (const a of popup.querySelectorAll('.lukmods-site-link')) {
