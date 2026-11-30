@@ -1,17 +1,14 @@
 'use strict';
-// Mob rendering distance mod: how far away the game shows monsters and Kibo.
+// Mob rendering distance mod: how far away the game loads monsters and Kibo.
 //
 // The game's config table ("game": title, type, value) has one row per graphics quality,
 // BIG_WORLD_AOI2D_<LOW|MIDDLE|HIGH|BEST>_PC on foot and ..._PCFly while flying. Each value is a
 // list of 15 distances, one per kind of world object, -1 for none ("56|56|...|-1|80|...").
-// Some flying distances are longer than on foot (70 vs 56 on Best), so a few Kibo are only seen
-// while flying. This mod rewrites those value strings in the string pool:
-//   matchFlying   on foot, each distance is at least the flying one
-//   increase      every distance (on foot and flying) gets +N
-// The table itself is never changed. A value string that the game also uses somewhere else is
-// left alone, since changing it would change that place too.
-// Map markers (eggs, chests, rare Kibo) show while their object is loaded, so they follow these
-// distances too; the spawners' own aoiRange (20 m for eggs) does not limit them.
+// This mod rewrites those value strings in the string pool: every distance (on foot and flying)
+// gets +N. The table itself is never changed. A value string that the game also uses somewhere
+// else is left alone, since changing it would change that place too.
+// Map marker detection has its own range, which these distances do not change. (Raising the
+// on-foot distances to the flying ones did nothing visible in-game, so that option was removed.)
 // The distance rows were found through Lani27's English patcher (its Mob Rendering Distance mod).
 const tables = require('../../core/formats/table-data');
 
@@ -20,19 +17,15 @@ const ROW = /^BIG_WORLD_AOI2D_(LOW|MIDDLE|HIGH|BEST)_PC(Fly)?$/;
 
 function plan(settings) {
   const n = Math.round(Number(settings.increase));
-  const increase = Number.isFinite(n) ? Math.min(MAX_INCREASE, Math.max(0, n)) : 0;
-  return { increase, matchFlying: settings.matchFlying === true };
+  return { increase: Number.isFinite(n) ? Math.min(MAX_INCREASE, Math.max(0, n)) : 0 };
 }
 
-/** On while the distance is raised or on-foot distances match flying. */
-function active({ settings }) {
-  const { increase, matchFlying } = plan(settings);
-  return increase > 0 || matchFlying;
-}
+/** On while the distance is raised. */
+const active = ({ settings }) => plan(settings).increase > 0;
 
 function prepare({ settings }) {
-  const { increase, matchFlying } = plan(settings);
-  return { fingerprint: increase || matchFlying ? `aoi2d-pc:+${increase}${matchFlying ? ':match-flying' : ''}` : null };
+  const { increase } = plan(settings);
+  return { fingerprint: increase ? `aoi2d-pc:+${increase}` : null };
 }
 
 function parseList(text) {
@@ -41,8 +34,8 @@ function parseList(text) {
 }
 
 function edits({ settings, game, log }) {
-  const { increase, matchFlying } = plan(settings);
-  if (!increase && !matchFlying) return {};
+  const { increase } = plan(settings);
+  if (!increase) return {};
   return {
     'string-pool': (pool) => {
       const buf = game.tables();
@@ -75,43 +68,36 @@ function edits({ settings, game, log }) {
         if (results.has(id) && results.get(id) !== text) return skipped.push(`${what} (shares its value with another row)`);
         results.set(id, text);
       };
+      const add = (v) => (v > 0 ? v + increase : v);
       for (const [quality, q] of Object.entries(found)) {
-        const ground = q.ground && parseList(pool.text(q.ground.id));
-        const fly = q.fly && parseList(pool.text(q.fly.id));
-        if (q.ground && !ground) skipped.push(`${quality} on foot (not a list)`);
-        if (q.fly && !fly) skipped.push(`${quality} flying (not a list)`);
-        const add = (v) => (v > 0 ? v + increase : v);
-        if (ground) {
-          const out = ground.map((v, i) => (matchFlying && fly && fly.length === ground.length && v >= 0 && fly[i] > v ? fly[i] : v)).map(add);
-          if (usedElsewhere(q.ground.id)) skipped.push(`${quality} on foot (value used elsewhere)`);
-          else put(q.ground.id, out, `${quality} on foot`);
-        }
-        if (fly && increase) {
-          if (usedElsewhere(q.fly.id)) skipped.push(`${quality} flying (value used elsewhere)`);
-          else put(q.fly.id, fly.map(add), `${quality} flying`);
+        for (const [side, what] of [['ground', 'on foot'], ['fly', 'flying']]) {
+          if (!q[side]) continue;
+          const list = parseList(pool.text(q[side].id));
+          if (!list) skipped.push(`${quality} ${what} (not a list)`);
+          else if (usedElsewhere(q[side].id)) skipped.push(`${quality} ${what} (value used elsewhere)`);
+          else put(q[side].id, list.map(add), `${quality} ${what}`);
         }
       }
       if (!Object.keys(found).length) log('Mob rendering distance: the distance rows were not found in this game build; nothing changed.');
       for (const s of skipped) log(`Mob rendering distance: left ${s} unchanged.`);
       for (const [id, text] of results) pool.set(id, text);
-      return { increase, matchFlying, changed: results.size, skipped };
+      return { increase, changed: results.size, skipped };
     },
   };
 }
 
 function summary({ settings }) {
-  const { increase, matchFlying } = plan(settings);
-  if (!increase && !matchFlying) return 'The game\'s original distances.';
-  return [increase ? `Monsters, Kibo and their markers show up ${increase} m farther away.` : '', matchFlying ? 'On foot you see as far as when flying.' : ''].filter(Boolean).join(' ');
+  const { increase } = plan(settings);
+  return increase ? `Monsters and Kibo load ${increase} m farther away.` : "The game's original distances.";
 }
 /** A few words for its collapsed section. */
 const brief = ({ settings }) => {
-  const { increase, matchFlying } = plan(settings);
-  return [increase ? `+${increase} m` : '', matchFlying ? 'flying range on foot' : ''].filter(Boolean).join(', ');
+  const { increase } = plan(settings);
+  return increase ? `+${increase} m` : '';
 };
 const badge = ({ settings }) => {
-  const { increase, matchFlying } = plan(settings);
-  return increase || matchFlying ? `Mob distance${increase ? ` +${increase}` : ''}` : '';
+  const { increase } = plan(settings);
+  return increase ? `Mob distance +${increase}` : '';
 };
 
 module.exports = { active, prepare, edits, summary, brief, badge };

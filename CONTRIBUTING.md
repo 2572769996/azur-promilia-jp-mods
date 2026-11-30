@@ -68,7 +68,7 @@ the group's `cols` — the same value as the table. Set `"simpleOnly": true` to 
 the grouped checkboxes and hide the switch. The Mods popup draws the settings in the
 collapsible `section` (sections sorted by `order`), so a mod has no UI code. A setting alone
 in its section shows no label (the section title says it) unless it has `"labelled": true`.
-A setting's `"hint"` is the tooltip over its row.
+A setting's `"hint"` is the tooltip over its row (`\n` starts a new line).
 Changes are staged and built together when the player clicks Apply changes. The entry file exports:
 
 | Export | Does |

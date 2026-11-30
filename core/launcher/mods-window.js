@@ -6,7 +6,7 @@
 //     images (its baked-in text is covered and our label drawn on top). It says "Mods",
 //     "Updates available" or "Restart to finish";
 //   - a compact popup above it:
-//       LUK.GG Mods — v0.4.0  (Up to date)                    (Discord) (GitHub) ×
+//       LUK.GG Mods — v0.5.0  (Up to date)                    (Discord) (GitHub) ×
 //       ▸ General                                    Auto-update, auto-close
 //       ▸ Game text language                                          English
 //       ▸ Graphics                                                    No fade
@@ -237,7 +237,7 @@
     popup.hidden = true;
     popup.addEventListener('click', (e) => e.stopPropagation());
 
-    // LUK.GG Mods — v0.4.0  (pill)                          (Discord) (GitHub) ×
+    // LUK.GG Mods — v0.5.0  (pill)                          (Discord) (GitHub) ×
     const head = el('header', 'lukmods-head');
     const title = el('h1');
     title.append(siteLink('website', '', 'LUK.GG'), ' Mods ', el('span', 'lukmods-version'));
@@ -422,7 +422,7 @@
         dragging = false;
         stage(mod, setting, Number(input.value));
       });
-      box.append(input, out);
+      box.append(out, input); // the value left of the slider
       row.appendChild(box);
     } else if (setting.type === 'matrix') {
       return matrixField(mod, setting, shown, labelled, busy);

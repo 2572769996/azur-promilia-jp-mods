@@ -1,14 +1,13 @@
 {
  "id": "mob-distance",
  "name": "Mob rendering distance",
- "description": "Show monsters and Kibo from farther away, and show the ones you only see while flying on foot as well.",
+ "description": "Load monsters and Kibo from farther away.",
  "section": "Graphics",
  "order": 25,
- "version": "0.1.0",
+ "version": "0.2.0",
  "entry": "mob-rendering-distance.js",
  "edits": ["string-pool"],
  "settings": [
-  { "key": "increase", "type": "range", "label": "Object render distance", "hint": "Raises how far away monsters and Kibo are loaded. Objects have to load before their map markers can appear. While riding, mounts have a passive that detects certain markers from farther away. Markers also disappear after a while when you move out of range.", "min": 0, "max": 250, "step": 10, "prefix": "+", "suffix": " m", "offLabel": "Off", "default": 0 },
-  { "key": "matchFlying", "type": "toggle", "label": "On foot, see as far as when flying", "default": false }
+  { "key": "increase", "type": "range", "label": "Entity render distance increase", "hint": "May impact performance.\nRaises how far away monsters and Kibo are loaded.\nDoes not affect map marker detection range.\nMounts have a passive to detect certain markers.\nMarkers disappear after a short duration when they are out of range.", "min": 0, "max": 250, "step": 10, "prefix": "+", "suffix": " m", "default": 0 }
  ]
 }
