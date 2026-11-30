@@ -749,7 +749,7 @@ VI,VI
 使用,Use
 ショップ,Shop
 採石場,Quarry
-星輝採鉱場,Starshine Mining Site
+星輝採鉱場,Starglow Mine
 縁結び試験,Fate Binding Check
 <color=#ef903d>{0}</color>の保管上限を<color=#ef903d>{1}</color>マス増やす,<color=#ef903d>{0}</color> storage slots <color=#ef903d>+{1}</color>
 モリーン,Moleen
@@ -839,7 +839,7 @@ HP回復,HP Recovery
 120秒以内にクリア,Clear Within 120s
 バルロン,Balron
 新兵,New New Recruit
-桃花の御札,Peach Blossom Talisman
+桃花の御札,Peach Blossom Charm
 B,B
 A,A
 <cspace=-0.06em><b><color=#bd5576>塗山小玉：</color></b></cspace>,<cspace=-0.06em><b><color=#bd5576>Tushan Xiaoyu:</color></b></cspace>
@@ -1143,7 +1143,7 @@ While active, each hit on an enemy deals 1 additional instance of <color=#ad7d14
 探索チャレンジ,Exploration Challenge
 エンディング「万物を剣とする」達成後に解放,"Unlocks after reaching the ""All Things Are Swords"" ending"
 星識レベル15で解放,Unlocks at Star Sense Lv. 15
-星輝鉱,Starshine Ore
+星輝鉱,Starglow Ore
 パイオニア,Pioneer
 小食の頼れる味方,Reliable Light Eater
 星々と共に歩み、戦闘と星脈の鍛錬を経て、さらなる高みへ。,Walk with the stars. Battle and train with the Star Vessel to reach new heights.
@@ -6727,7 +6727,7 @@ Accept the mutation or keep the original Factor. This Kibo <color={highlight}>ca
 "テララが星閃スキル、星響スキルを発動すると、火の刻印を獲得できます。
 通常攻撃の5段目、派生チャージ攻撃、星極スキルを発動すると、火の刻印を消費し、火属性のEXダメージを与えます。","Terara gains Fire Marks by using Starflash and Star Echo Skills.
 The fifth hit of her Normal Attack, Follow-Up Charged Attacks, and Star Apex Ultimates consume Fire Marks to deal Fire EX Damage."
-テララの通常攻撃第5段、星響スキル、星極スキルまたは星閃スキルが敵に命中すると、自身が<color={highlight}>「燃焼」</color>効果を獲得します。効果中に<color={highlight}>攻撃ボタンを長押し</color>すると、派生チャージ攻撃を発動できます。,"When Terara's fifth Normal Attack hit, Star Echo Skill, Star Apex Ultimate, or Starflash Switch hits an enemy, Terara gains <color={highlight}>""Burning""</color>. While active, <color={highlight}>hold the attack button</color> to use a Follow-Up Charged Attack."
+テララの通常攻撃第5段、星響スキル、星極スキルまたは星閃スキルが敵に命中すると、自身が<color={highlight}>「燃焼」</color>効果を獲得します。効果中に<color={highlight}>攻撃ボタンを長押し</color>すると、派生チャージ攻撃を発動できます。,"When Terara's fifth Normal Attack hit, Star Echo Skill, Star Apex Ultimate, or Starflash Switch hits an enemy, Terara gains <color={highlight}>""Burn""</color>. While active, <color={highlight}>hold the attack button</color> to use a Follow-Up Charged Attack."
 通常攻撃またはダッシュ攻撃が敵に命中すると、<color={highlight}>「風語」</color>効果を1スタック獲得します。10スタックに達すると、<color={highlight}>「風の息吹」</color>効果を獲得します。,"Hitting an enemy with a Normal or Dash Attack grants one stack of <color={highlight}>""Wind Words""</color>. At 10 stacks, gain <color={highlight}>""Breath of Wind""</color>."
 <color={highlight}>「風の息吹」</color>効果を獲得している間、チャージ攻撃が4回命中するたび、追加で1回の<color={highlight}>木属性範囲攻撃</color>を行います。,"While <color={highlight}>""Breath of Wind""</color> is active, every fourth Charged Attack hit triggers an extra <color={highlight}>area attack that deals Wood damage</color>."
 <color={highlight}>星響スキル</color>を発動すると、ルミィが強力なダメージを与えます。,Use the <color={highlight}>Star Echo Skill</color> to have Lumi deal heavy damage.
@@ -6860,7 +6860,7 @@ Interact when the timing line <color={highlight}>overlaps</color> the unlock zon
 蘭香子が星響スキルまたは星極スキルを発動した後、<color={highlight}>棺</color>を召喚して継続的に攻撃を行うことができます。,"After using a Star Echo Skill or Star Apex Ultimate, Lan Xiangzi can summon a <color={highlight}>coffin</color> that attacks repeatedly."
 棺がフィールドにいる間、通常攻撃の4連撃、または星響スキル、星閃スキル、星極スキルを発動するたびに、棺は<color={highlight}>強化</color>を獲得し、最大で<color={highlight}>第3形態</color>までアップグレードします。,"While the coffin is on the field, each four-hit Normal Attack combo, Star Echo Skill, Starflash Switch, or Star Apex Ultimate gives it a <color={highlight}>boost</color>. The coffin can upgrade to <color={highlight}>Form III</color>."
 メイプルがチャージ攻撃を発動すると、<color={highlight}>「ニャンニャンラッシュ」</color>効果を獲得します。,"Using a Charged Attack grants Maple <color={highlight}>""Meow Rush""</color>."
-「ニャンニャンラッシュ」効果中、攻撃が敵に命中するたびに、追加で<color={highlight}>確定ダメージ</color>を1回与えます。,"While ""Kitty Rush"" is active, each attack that hits an enemy also deals <color={highlight}>guaranteed damage</color> once."
+「ニャンニャンラッシュ」効果中、攻撃が敵に命中するたびに、追加で<color={highlight}>確定ダメージ</color>を1回与えます。,"While ""Meow Rush"" is active, each attack that hits an enemy also deals <color={highlight}>guaranteed damage</color> once."
 星響スキル発動時、すでに「ニャンニャンラッシュ」効果を獲得している場合、<color={highlight}>星響スキル2段目の攻撃</color>を発動できます。,"If ""Meow Rush"" is already active when you use the Star Echo Skill, you can use the <color={highlight}>second hit of the Star Echo Skill</color>."
 敵が特定の強力な攻撃を繰り出す際、<color={highlight}>赤い光</color>のエフェクトが表示されます。,A <color={highlight}>red flash</color> warns you when an enemy is about to use certain powerful attacks.
 赤い光のエフェクトが出た時、<color={highlight}>タイミングよく回避する</color>と、ジャスト回避が発動し攻撃を避けることができます。,"When you see a red flash, <color={highlight}>time your dodge</color> to trigger a Perfect Dodge and evade the attack."
@@ -7352,7 +7352,7 @@ They're a bargain, so come back anytime."
 なんどもプレイして、小玉さんにたくさんの仲間と縁を結んでもらおう！,Play again to help Xiaoyu bond with more friends!
 『試練』では、達成済みエンディングのデータを使って、より強い敵に挑戦できるの！,"In ""Trials,"" use the data from an ending you've reached to fight stronger enemies!"
 最終的な試練のポイントはランキングに記録されるよ。最終順位も忘れずに確認してね！,Your final trial score goes on the leaderboard. Remember to check your rank!
-今回は、<color={highlight}>『勇をもちて敵を退く』</color>を選択するにゃ！,"This time, let's choose <color={highlight}>""Face the Enemy with Courage""</color>!"
+今回は、<color={highlight}>『勇をもちて敵を退く』</color>を選択するにゃ！,"This time, let's choose <color={highlight}>""Drive Back Foes with Courage""</color>!"
 縁を結んだ仲間も増えてるからね！,"You've bonded with more friends, too!"
 出発前に、忘れずに仲間を呼んで、手伝ってもらうにゃ！,"Before leaving, remember to call your friends for help!"
 見て。小玉さんと縁を結んだ仲間が助けに来てくれたにゃ！,Look! The friends Xiaoyu bonded with came to help!
@@ -7433,7 +7433,7 @@ for rewards in the shop!"
 もう<color={highlight}>出征日</color>がやって来ちゃったね！,It's <color={highlight}>expedition day</color> already!
 今日は千代さんが腕前を披露し、『凶獣』を狩る日！,Today's the day Chiyo shows what all that training can do and hunts the fiendbeast!
 修行を続けると、千代さんは<color={highlight}>新しい剣技を次々と習得</color>する。ここで詳細を確認できるにゃ。,"As training continues, Chiyo <color={highlight}>learns new sword techniques</color>. Check their details here."
-今回は、まずここを押して<color={highlight}>『抜刀』</color>エンディングを確認しよう。,"First, press here to view the <color={highlight}>""Sword Draw""</color> ending."
+今回は、まずここを押して<color={highlight}>『抜刀』</color>エンディングを確認しよう。,"First, press here to view the <color={highlight}>""Blade Drawn""</color> ending."
 ハンター大会への参加を通じて、千代さんはたくさんのよき友と巡り会った。,Chiyo made lots of close friends during the Hunter Tournament.
 <color={highlight}>『狩猟ポイント』</color>で、よき友たちに教えを請うことができるよ。,"Spend <color={highlight}>""Hunting Points""</color> to learn from your close friends."
 初期ステータスのアップ、よき友の初期好感度の増加、新たなサポートのよき友の解放,"Raise starting stats and starting Affinity with close friends, and unlock new friends who can help."
@@ -20952,7 +20952,7 @@ next？,"""Next?"""
 特異体のキボを3体、倒すかスターリンクする,Defeat or Star-Link with 3 Alpha Kibo
 メインストーリークエスト「森と霧のガーデン」をクリアする,"Complete the main story quest ""The Garden of Forest and Mist"""
 メインストーリークエスト「あなたに星の輝きを」をクリアする,"Complete the main story quest ""Starlight for You"""
-メインストーリークエスト「亡霊はここに沈む」をクリアする,"Complete the main story quest ""Here the Ghosts Lie"""
+メインストーリークエスト「亡霊はここに沈む」をクリアする,"Complete the main story quest ""Where Ghosts Lie Beneath"""
 天道の余塵「悠久の円環VII」をクリアする,"Clear Heavenly Dust: ""Ring of Eternity VII"""
 観測を40回行う,Pull 40 Times
 "「流光の欠片」を20,000個消費する","Spend 20,000 Gleam Shards"
@@ -28046,7 +28046,7 @@ EXダメージの会心率が上昇する。ステータスが高いほどEXダ�
 二日目「大空の飛翔」×1、「流光のステラカード」×5
 三日目「秘虹晶」×300、「ユニ」×30000","After purchasing ""Departure Trunk: Travel Light,"" log in on 3 days to claim the corresponding rewards.
 Day One: ""Companion Invitation: Star Crown"" x1, ""Bright Star Vessel Crystal"" x5
-Day Two: ""Flight Across the Sky"" x1, ""Flowing Light Stella Card"" x5
+Day Two: ""Soaring High"" x1, ""Flowing Light Stella Card"" x5
 Day Three: ""Rainbow Crystal"" x300, ""Uni"" x30000"
 以下のアイテムの中からランダムで1つ獲得できる：ユニ×1000、星祝ボックス・初級×1、綺麗な星脈結晶×1,"Randomly grants 1 of the following: Uni x1000, Beginner Star Blessing Box x1, Bright Star Vessel Crystal x1."
 翼人の贈りもの,Wingfolk Gift
@@ -30496,7 +30496,7 @@ The rich soil nourishes the seeds and brings them to life."
 悪質行為,Abusive Behavior
 チート行為,Cheating
 クイック生産,Quick Craft
-秘虹晶,Secret Rainbow Crystal
+秘虹晶,Rainbow Crystal
 光の隙間に散らばる星空の塵は、輝く願いによって集まり、暁の星のように澄みきっている。,A shining wish gathers stardust scattered in the gaps between rays of light. The result is as clear as the morning star.
 ユニ,Uni
 貴金属を含んだ実物貨幣。偽造防止のため、鋳造の際に少量の星脈エネルギーを加えて『極印』を施す必要がある。,"A coin containing precious metal. A little Star Vessel energy is added during minting to give it a ""mint mark"" that prevents counterfeiting."
@@ -37570,7 +37570,7 @@ Fire DMG Amp +8%."
 DEF Penetration +4%.
 DMG Dealt +3%."
 スーパーアーティスト,Super Artist
-魔導と魔法の狭間で、未来への号令を詠唱する『連邦のレジェンド級武器アーティスト』。きらめく光が世界を照らす――ルビーナ！,"Where magic meets machinery, the ""Union's Legendary Weapons Artist"" casts a spell to usher in the future. Lighting up the world in a shower of sparks, it's Ruby!"
+魔導と魔法の狭間で、未来への号令を詠唱する『連邦のレジェンド級武器アーティスト』。きらめく光が世界を照らす――ルビーナ！,"Where magic meets machinery, the ""Legendary Weapon Artist of the Union"" casts a spell to usher in the future. Lighting up the world in a shower of sparks, it's Ruby!"
 って、あれれ？来てたんだ！ねぇねぇ、そこにある本を取ってくれない？そう！その10冊全部――ふふん、インスピレーションの泉を泳ぐわよ！,"Huh? When did you get here? Hey, could you pass me those books? Yup, all 10! Hehe, I'm diving headfirst into inspiration!"
 "ルビーナの強化通常攻撃のダメージ倍率が15%上昇する。
 この戦闘中、強化通常攻撃を行った後は毎回、自身の防御貫通が0.6%上昇する（最大50スタック）。戦闘終了まで続く。","Increases Ruby's enhanced Normal Attack DMG multiplier by 15%.
@@ -42624,10 +42624,10 @@ Make good use of the ""Funds"" on hand while keeping future ""Debt"" in mind,
 to strengthen Chiyo further, earn more Expedition Points, and win a bigger prize!</size>
 
 <size=26>◆Mei Mei House◆</size>
-<size=24>Each day, Chiyo can purchase one ""Sweets"" and one ""Cooking"" dish at ""Mei Mei House.""
+<size=24>Each day, Chiyo can purchase one ""Desserts"" and one ""Cooking"" dish at ""Mei Mei House.""
 They're delicious, but be careful not to overeat~
 
-""Sweets"" and ""Cooking"" restore Chiyo's Focus,
+""Desserts"" and ""Cooking"" restore Chiyo's Focus,
 and may also grant other buffs.</size>
 
 <size=26>◆Colorful Parade Troupe◆</size>
@@ -47325,7 +47325,7 @@ Don't worry—Karakuri Master will challenge again without giving up!"
 ""I'll show you the magic of the moon.""
 The invitation, steeped in the sweetness of candy, closed. Beneath the pitch-black curtain of night, Fleece was still ablaze with lights. Its residents were surely asleep already, making the silence all the more striking. A crisp click of heels rang out, and a girl came to meet the Starborn. Warm orange light outlined her face and made her amber eyes shine. But the sky was overcast, and there was no moon.
 ""Right on time."" The girl sounded quite undaunted. ""I'd be in a real bind if my only spectator didn't show up."" Proud that the Starborn had come as promised, she wore the look she always got just before showing what she could do.
-""Hmph! I know what you're worried about. The Darkest King plucked the moon out of the sky with those wicked hands of his, didn't he? But a little thing like that is nothing to the 'Scarlet Flame and Thunder,' right?"" She spread her arms before the Starborn, her red coat fluttering in the wind.
+""Hmph! I know what you're worried about. The Darkest King plucked the moon out of the sky with those wicked hands of his, didn't he? But a little thing like that is nothing to the 'Crimson Fire and Thunder,' right?"" She spread her arms before the Starborn, her red coat fluttering in the wind.
 ""And besides, I've got you. 'The Night's Brightest Star.' No matter how deep anyone else sinks into darkness, you never give in. You shine with hope.""
 ""Keep your eyes on me. Lend me your power and let me breathe life into this night again.""
 The girl stood there, with the curtain of night almost upon her.
@@ -47359,19 +47359,19 @@ The girl took a grand bow.
 ","""Ladies and gentlemen! Welcome to today's show. Our guest is none other than the Starmy of the Falling Light!""
 ""Anyone with a Kibo friend knows how endearing these little companions can be. That intent stare when they spot a tasty treat, the way they sway when they're sleepy, those innocent smiles when they're happy. Everything they do tugs at our hearts.""
 ""Of course, we're also the first to laugh when they make a little blunder. Sometimes we'll even play a harmless prank on a Kibo we've Star-Linked with just to see them flustered, and take their little revenge in stride.""
-""And now for our next act, the Starmy of the Falling Light falls to the Scarlet Flame and Thunder!""
-""Look. The Starmy of the Falling Light walks along with its chest held high. The orb on its breast sparkles with all the starlight it's absorbed. How graceful! How refined its step! But all this is about to be shattered by the evil Scarlet Flame and Thunder! She'll spring from the shadows and frighten the poor little thing...""
+""And now for our next act, the Starmy of the Falling Light falls to the Crimson Fire and Thunder!""
+""Look. The Starmy of the Falling Light walks along with its chest held high. The orb on its breast sparkles with all the starlight it's absorbed. How graceful! How refined its step! But all this is about to be shattered by the evil Crimson Fire and Thunder! She'll spring from the shadows and frighten the poor little thing...""
 ""Ruby? What are you muttering about?""
 ""Huh?! Th-The Night's Brightest Star?! How long have you been there?!"" Jolted out of her fantasy, the girl tried to explain but couldn't gather her thoughts.
 ""Oh, j-just... shh..."" First, the girl asked the Starborn to keep quiet.
 ""Meow!"" But feline Kibo have especially sharp senses. ""Wicked crimson shadow, how long hast thou lurked there? What plot dost thou hatch?""
 ""Looks like she was trying to scare you.""
 ""No, I... I wasn't..."" But Ruby had forgotten to lower the hands she'd curled into sharp claws.
-""Hmph! Thy plot has failed! Now it is the Scarlet Flame and Thunder who is flustered. Thus are good and evil repaid, meow."" The Starmy of the Falling Light walked to the Starborn's feet and licked a forepaw elegantly.
+""Hmph! Thy plot has failed! Now it is the Crimson Fire and Thunder who is flustered. Thus are good and evil repaid, meow."" The Starmy of the Falling Light walked to the Starborn's feet and licked a forepaw elegantly.
 ""...The Night's Brightest Star and the Starmy of the Falling Light were in on it together? When did you two team up?!""
 ""'Tis the work of justice, meow. Come."" The Starmy traced a graceful arc with the tip of its tail. The girl sat there dumbfounded, cheeks burning as she watched her two best friends walk away.
 ""Huh...?""
-""Ladies and gentlemen, wicked deeds bring their own reward. Let the Scarlet Flame and Thunder be your example. Heed the lesson well!""
+""Ladies and gentlemen, wicked deeds bring their own reward. Let the Crimson Fire and Thunder be your example. Heed the lesson well!""
 "
 "森には、思わず足音を忍ばせたくなる静けさがある。
 午後の光が枝葉の間を抜け、土と苔に細かくこぼれていた。ときおり風が吹いても、梢をそっと揺らし、小さな葉擦れの音を立てるだけ。こんな場所なら、言葉を交わさなくてもいい。ただゆっくり歩くだけで、心もすこしずつ穏やかになっていく。
@@ -49671,7 +49671,7 @@ Oh! If you ever come to Lebe, drop by. I get the feeling all kinds of new ideas 
 "今日、武器博覧会のチケットを2枚もらったの。それで思い出したんだけど、あたしの新作を今回の展示会でお披露目してほしいって、主催者から招待されてたのよね。展示ホールの中心エリアに展示するって言うから、引き受けちゃった。
 いつか自分の個展を開けたらいいな。そのときは星臨者にパートナーになってもらって……うん、決めた！今後の勉強のために、今回の展示会は一緒に行きましょ！","I got 2 tickets to the weapons expo today. It reminded me that the organizers invited me to unveil my latest work there. They told me they'd give me a spot in the middle of the exhibition hall, so I said yes.
 I'd love to have a solo show someday. And you could be my partner, Starborn... Right, it's settled! Let's go to this expo together and see what we can learn!"
-紅き炎雷,Scarlet Flame and Thunder
+紅き炎雷,Crimson Fire and Thunder
 このまえあたしがおすすめした『異世界の迷宮でデッドエンドに迷い込む100の方法』、読んでくれた！？まだならはやく読んで！じゃないと一生後悔するよ！物語が超おもしろくて、あたしは『迷宮のベール』の章がいちばんいちばんいちばん好きなんだけど、門番のセリフが本当に超クールなの！「死夜の影はお前の足元で這い泣く赤子の魂。眠れ、深淵に棄てられることこそ、迷宮が空想者に与える慈悲だ」……って駄目、このあとの内容はネタバレしちゃ駄目だから、とにかくはやく読んでよ！この本についてもっと語り合いたいんだから！,"Did you read ""100 Ways to Hit a Dead End in an Otherworldly Maze,"" the book I recommended last time?! If you haven't, hurry up and read it or you'll regret it forever! It's SO good. My absolute, absolute, absolute favorite chapter is ""The Maze's Veil."" The gatekeeper has the coolest line! ""The shadow of death's night is the soul of a babe crawling and crying at your feet. Sleep. To be cast into the abyss is the mercy the maze grants to dreamers."" ...No, no, I can't spoil what happens next. Just hurry up and read it! I want to talk about it with you!"
 魔眼を封じし者,Sealer of the Evil Eye
 "新作のデザイン画がついに決定したの！本当はすべて完了してから通知しようと思ってたんだけど、どうしても待ちきれなくて――今回の作品のインスピレーションは、すべてあなたから得たものなのよ！あなたのためだけに作られたアート作品と言ってもいいわね。びっくりしたかしら？
@@ -50979,15 +50979,15 @@ If you seek a place in bloom, the peach blossoms here will open for you."
 「プロミリア漫遊記」報酬","A fox's tail brushes a thousand-year dream. A smiling girl asks about an old bond.
 If you seek a place in bloom, the peach blossoms here will open for you.
 Reward from ""Promilia Travel Log"""
-「制覇！芽吹の谷」,"""Sprout Valley Conquered!"""
-アイコンフレーム「制覇！芽吹の谷」,"Icon Frame: ""Sprout Valley Conquered!"""
+「制覇！芽吹の谷」,"""Sprout Valley Champion!"""
+アイコンフレーム「制覇！芽吹の谷」,"Icon Frame: ""Sprout Valley Champion!"""
 芽吹の谷地区のキボファイトレベルMAXで解放,Unlocks at max Kibo Duel level in Sprout Valley
 芽吹の谷を制覇した証,Sprout Valley Completion Badge
 "芽吹の谷を制覇した証
 芽吹の谷エリアのキボファイトレベルが最大になると解放","Sprout Valley Completion Badge
 Unlocked at max Kibo Duel level in Sprout Valley."
-「フリスのファイトアイドル」,"""Fleece's Fight Idol"""
-アイコンフレーム「フリスのファイトアイドル」,"Icon Frame: ""Fleece's Fight Idol"""
+「フリスのファイトアイドル」,"""Fleece's Kibo Duel Idol"""
+アイコンフレーム「フリスのファイトアイドル」,"Icon Frame: ""Fleece's Kibo Duel Idol"""
 都市国家フリス地区のキボファイトレベルがMAXになると解放,Unlocked at max Kibo Duel level in Fleece City.
 フリスで輝いた証,Fleece Distinction Badge
 "フリスで輝いた証
@@ -107941,7 +107941,7 @@ Don't tell me a Federation agent has been secretly tampering with it!?"
 That's it! If there were a gun that could teleport bullets――"
 次はどこに行こう？,Where should we go next?
 チーモ,Chimo
-メーガルム,Megalm
+メーガルム,Megalum
 "キボは好き。
 観察するたびに、いろんなアイデアが湧いてくる。
 おかげで新しい「機関獣」に使えそうなアイデアもたくさんあるんだ！","I like Kibo.
@@ -108308,7 +108308,7 @@ Whoa... Peipei, I planted my feet firmly!"
 From ""Korokoro's Notes: Starfilled Fruit"""
 はじまりのキボの反響,Kibo's Echo of Beginnings
 星臨者が選んだモーモ、ビリバー、リーフォに応じて、対応するキボの反響アイテムを獲得できる。,"Depending on the Moomo, Billiver, or Leafo chosen by the Starborn, you can obtain the corresponding Kibo's Echo item."
-メーフォンがメーガルムに成長するための重要アイテム。,A key item for evolving Maefon into Maegalm.
+メーフォンがメーガルムに成長するための重要アイテム。,A key item for evolving Maefon into Megalum.
 ネビュリオンが残した不思議な晶石。表面には固有の刻印が刻まれており、二人の約束の証となっている。,"A mysterious crystal left behind by Nebulion. A unique engraving is carved on its surface, serving as proof of the promise between the two."
 "大通りを歩く時、ちょうどできたての桃花餅に出会えますように。
 夜の雨のなかで泊まった宿でえ、旅の疲れを洗い流すような、温かいお湯が用意されていますように。
@@ -108405,7 +108405,7 @@ May there always be a road home when you look back, and a new road always stretc
 バッティの反響,Batty's Echo
 ライドンの反響,Raithump's Echo
 メーフィの反響,Mephi's Echo
-メーフィ、メーフォン、メーガルムの源脈の育成に使用できる。,"Can be used to nurture the source veins of Mephi, Maefon, and Megalm."
+メーフィ、メーフォン、メーガルムの源脈の育成に使用できる。,"Can be used to nurture the source veins of Mephi, Maefon, and Megalum."
 ミミックの反響,Mimic's Echo
 ツイーチの反響,Tweech's Echo
 青華の幼狐の反響,Bluebloom Kit's Echo
@@ -109455,7 +109455,7 @@ Bond Assist activation chance +20%.
 Bond Assist effect +20%.
 Stat gain for ""Mind's Eye"" during training +1 additional.
 Slightly increases the chance of helping with training.
-As Bond Level rises, you can obtain the Chance Encounter ""Officer's Acuity,"" which increases ""Mind's Eye"" stat gain during training."
+As Bond Level rises, you can obtain the Chance Encounter ""A Sheriff's Eye,"" which increases ""Mind's Eye"" stat gain during training."
 千代の実力はシロロに認められた。シロロはより多くの、容疑者を捕らえる実戦的な技を千代に教えてもよいと言った。,Shiroro recognized Chiyo's skill and offered to teach her practical techniques for catching more suspects.
 "修行時のステータス獲得量+20%。
 絆アシストの発動確率+40%。
@@ -109467,7 +109467,7 @@ Bond Assist activation chance +40%.
 Bond Assist effect +25%.
 Stat gain for ""Mind's Eye"" during training +2 additional.
 Slightly increases the chance of helping with training.
-As Bond Level rises, you can obtain the Chance Encounter ""Officer's Acuity,"" which increases ""Mind's Eye"" stat gain during training."
+As Bond Level rises, you can obtain the Chance Encounter ""A Sheriff's Eye,"" which increases ""Mind's Eye"" stat gain during training."
 "修行時のステータス獲得量+28%。
 絆アシストの発動確率+60%。
 絆アシストの効果+30%。
@@ -109726,28 +109726,28 @@ Dessert purchase limit +1.
 Slightly increases the chance of receiving help with training."
 "修行時のステータス獲得量+6%。
 絆レベルが上がると、機縁「メーガルムの協力」を獲得でき、出征時のステータス獲得量が増加する。","Status gain during training +6%.
-When Bond Level increases, you can obtain the Chance Encounter ""Megalm's Help"", increasing status gain when deploying."
-千代の懸命な修行に鼓舞され、『メーフォン』は『メーガルム』へと成長した！,"Inspired by Chiyo's earnest training, Maefon has grown into Megalm!"
+When Bond Level increases, you can obtain the Chance Encounter ""Megalum's Help"", increasing status gain when deploying."
+千代の懸命な修行に鼓舞され、『メーフォン』は『メーガルム』へと成長した！,"Inspired by Chiyo's earnest training, Maefon has grown into Megalum!"
 "修行時のステータス獲得量+9%。
 絆レベルが上がると、機縁「メーガルムの協力」を獲得でき、出征時のステータス獲得量が増加する。","Status gain during training +9%.
-When Bond Level increases, you can obtain the Chance Encounter ""Megalm's Help"", increasing status gain when deploying."
-メーガルム Lv.Max,Megalm Lv.Max
-千代の懸命な修行に鼓舞され、『メーガルム』は『メーガルム Lv.Max』へと成長した！,"Inspired by Chiyo's diligent training, ""Megalm"" has grown into ""Megalm Lv.Max""!"
+When Bond Level increases, you can obtain the Chance Encounter ""Megalum's Help"", increasing status gain when deploying."
+メーガルム Lv.Max,Megalum Lv.Max
+千代の懸命な修行に鼓舞され、『メーガルム』は『メーガルム Lv.Max』へと成長した！,"Inspired by Chiyo's diligent training, ""Megalum"" has grown into ""Megalum Lv.Max""!"
 「輝く薄金鬼」は千代がぶつかった困難を黙って見過ごしたりはしない。修行なら……薄金鬼だって手伝えるのだ！,"""Shiny Goldleaf Oni"" wasn't about to stand by while Chiyo struggled. Training was something even Goldleaf Oni could help with!"
 "修行時のステータス獲得量+6%。
 修行を手伝ってくれる確率が上昇する。
 絆レベルが上がると、機縁「メーガルムの協力」を獲得でき、出征時のステータス獲得量が増加する。","Status gain during training +6%.
 Increases the chance of receiving help with training.
-When Bond Level increases, you can obtain the Chance Encounter ""Megalm's Help"", increasing status gain when deploying."
-輝くメーガルム,Shiny Megalm
-千代の懸命な修行に鼓舞され、『輝くメーフォン』は『輝くメーガルム』へと成長した！,"Inspired by Chiyo's earnest training, Shiny Maefon has grown into Shiny Megalm!"
+When Bond Level increases, you can obtain the Chance Encounter ""Megalum's Help"", increasing status gain when deploying."
+輝くメーガルム,Shiny Megalum
+千代の懸命な修行に鼓舞され、『輝くメーフォン』は『輝くメーガルム』へと成長した！,"Inspired by Chiyo's earnest training, Shiny Maefon has grown into Shiny Megalum!"
 "修行時のステータス獲得量+9%。
 修行を手伝ってくれる確率が上昇する。
 絆レベルが上がると、機縁「メーガルムの協力」を獲得でき、出征時のステータス獲得量が増加する。","Stat gain during training +9%.
 Increases the chance of helping with training.
-When Bond Level rises, you can obtain the Chance Encounter ""Maegalum's Help,"" which increases stat gain during expeditions."
-輝くメーガルム Lv.Max,Shiny Maegalum Lv.Max
-千代の懸命な修行に鼓舞され、『輝くメーガルム』は『輝くメーガルム Lv.Max』へと成長した！,"Inspired by Chiyo's diligent training, ""Shiny Megalm"" has grown into ""Shiny Megalm Lv.Max""!"
+When Bond Level rises, you can obtain the Chance Encounter ""Megalum's Help,"" which increases stat gain during expeditions."
+輝くメーガルム Lv.Max,Shiny Megalum Lv.Max
+千代の懸命な修行に鼓舞され、『輝くメーガルム』は『輝くメーガルム Lv.Max』へと成長した！,"Inspired by Chiyo's diligent training, ""Shiny Megalum"" has grown into ""Shiny Megalum Lv.Max""!"
 「縁結び」ステータスがSランクに達すると解放される。,"Unlocked when the ""Fate Binding"" stat reaches S rank."
 他のエンディングをクリアし、「法力」ステータスがSランクに達すると解放される。,"Unlocked after clearing another ending and when the ""Magic Power"" stat reaches S rank."
 心の迷いを無くしてはじめて、『朧影』の勢いを制御できる。,Only once the doubts in your heart are gone can you control the force of Oborokage.
@@ -110596,8 +110596,8 @@ Blessed by the ""Fairy Fox"" herself~"
 縁結びのお守り,Bonding Charm
 燃運のお守り,Blaze Charm
 エピスの協力。修行時のユニ消費量-15%。,Epy's Help. Uni consumption during training -15%.
-メーガルムの協力,Megalm's Help
-メーガルムの協力。出征時のステータス獲得量+10%。,Megalm's Help. Stats gained during expeditions +10%.
+メーガルムの協力,Megalum's Help
+メーガルムの協力。出征時のステータス獲得量+10%。,Megalum's Help. Stats gained during expeditions +10%.
 法力の修習,Mana Training
 縁結びの修習,Matchmaking Training
 25回訓練する,Train 25 times
@@ -111115,8 +111115,8 @@ To use it smoothly, please be sure to read the following basic rules.
 
 <size=26><b>◆How to Play◆</b></size>
 <size=24>Target Bond Value — Press the screen within the stage and Xiaoyu will release her fan in the specified direction. Collect various items and accumulate Bond Value.
-Collecting Peach Blossom Talismans — Some items include the special item ""Peach Blossom Talisman""; collecting them lets you read the story.
-Clear the stage by reaching the target Bond Value and collecting all the Peach Blossom Talismans.</size>
+Collecting Peach Blossom Charms — Some items include the special item ""Peach Blossom Charm""; collecting them lets you read the story.
+Clear the stage by reaching the target Bond Value and collecting all the Peach Blossom Charms.</size>
 
 <size=26><b>◆Event Content◆</b></size>
 <size=24>This event features 6 stages. For 3 days from the event's start, 2 new stages will be unlocked each day at 04:00 and become available to challenge.</size>"
@@ -111137,7 +111137,7 @@ Clear the stage by reaching the target Bond Value and collecting all the Peach B
 ※イベントで「修行クエスト」を完了すると、アイテム報酬と「流光の欠片」を獲得できます。「流光の欠片」は「星灯り交換所」で豪華な報酬と交換できます。</size>
 
 ","<size=26><b>◆Event Info◆</b></size>
-<size=24>A Peach Blossom Talisman has arrived from Qinghua Village. The day of the foxfolk clan's training trial is drawing near. Tushan Xiaoyu had been neglecting her training, and lately she could barely even maintain her human form...
+<size=24>A Peach Blossom Charm has arrived from Qinghua Village. The day of the foxfolk clan's training trial is drawing near. Tushan Xiaoyu had been neglecting her training, and lately she could barely even maintain her human form...
 At this critical juncture, it is urgent that the Starborn train Xiaoyu and forge a bond with her, so that she can pass the trial!</size>
 
 <size=26><b>◆Participation Requirements◆</b></size>
@@ -111149,8 +111149,8 @@ During training, Xiaoyu learns various abilities, which will have different effe
 Choose different training plans for Tushan Xiaoyu, unlock various endings, and earn lavish rewards.</size>
 
 <size=26><b>◆Event Rewards◆</b></size>
-<size=24>※Unlocking different endings in the Event grants the version-exclusive Anima ""The Wind Is Calm Again Today"" and Secret Rainbow Crystals.
-※Completing ""Training Quests"" in the Event grants item rewards and Flowing Light Fragments. Flowing Light Fragments can be exchanged for lavish rewards at the ""Starlight Exchange"".</size>
+<size=24>※Unlocking different endings in the Event grants the version-exclusive Anima ""The Wind Is Calm Again Today"" and Rainbow Crystals.
+※Completing ""Training Quests"" in the Event grants item rewards and Gleam Shards. Gleam Shards can be exchanged for lavish rewards at the ""Starlight Exchange"".</size>
 
 "
 "<size=26><b>◆開催期間◆</b></size>
@@ -111294,7 +111294,7 @@ The Tidal Ring is held irregularly, and you can participate after clearing the E
 マンスリーパスの残り有効期間が150日以下の場合は、伝書契約の継続が可能で、有効期間が30日延長されます。
 伝書契約の有効期間が150日を超えている場合は、継続できません。","Upon signing the Courier Contract, you immediately receive ""Star Rainbow Crystal ×300"".
 During the Courier Contract's valid period, when submitting orders at the Exchange, your ""Shining Coin"" earnings increase by 5%.
-During the Courier Contract's valid period, logging in daily grants ""Secret Rainbow Crystal ×90"", ""Condensed Primordial Droplet"", and ""Ordinary Popo Cookie (Small) ×20"". Rewards for days you do not log in are not compensated, so please be aware.
+During the Courier Contract's valid period, logging in daily grants ""Rainbow Crystal ×90"", ""Condensed Primordial Droplet"", and ""Ordinary Popo Cookie (Small) ×20"". Rewards for days you do not log in are not compensated, so please be aware.
 The daily login reward count resets at 4:00 server time.
 If the Monthly Pass has 150 days or fewer remaining, you can renew the Courier Contract, extending its valid period by 30 days.
 If the Courier Contract's valid period exceeds 150 days, it cannot be renewed."
@@ -111386,8 +111386,8 @@ Through training and travels, Chiyo gains various opportunities that produce dif
 Choose different training policies for Minamoto Chiyo, unlock various endings, and earn lavish rewards.</size>
 
 <size=26><b>◆Event Rewards◆</b></size>
-<size=24>※Unlocking different endings in the event grants the version-exclusive Anima ""The Wind Is Calm Again Today"" and Secret Rainbow Crystals.
-※Completing ""Tournament Quests"" in the event grants item rewards and Flowing Light Fragments. Flowing Light Fragments can be exchanged for lavish rewards at the ""Starlight Exchange"".</size>"
+<size=24>※Unlocking different endings in the event grants the version-exclusive Anima ""The Wind Is Calm Again Today"" and Rainbow Crystals.
+※Completing ""Tournament Quests"" in the event grants item rewards and Gleam Shards. Gleam Shards can be exchanged for lavish rewards at the ""Starlight Exchange"".</size>"
 "<size=26>◆お買い物のコツ◆</size>
 <size=24>遊歴中、千代は遊歴ショップで様々な実用アイテムを購入できます。
 手元の「資金」を上手く利用し、今後の「負債」も見越して、
@@ -111498,11 +111498,11 @@ and may also grant long-term ""Chance Encounter"".</size>"
 メインクエスト／サブクエストをクリアする,Clear Main Quests / Sub Quests
 フィールドに出現する幻域兽に挑戦して勝利すると、スターリンクできるチャンスがあります。幻域には星彩や輝くキボは出現せず、毎週最大1体の幻域キボとスターリンクできます,"Challenge and defeat Phantom Realm beasts in the field for a chance to Star-Link with them. No Starlit or Shiny Kibo appear in Phantom Realms, and you can Star-Link with up to 1 Phantom Realm Kibo per week."
 珍跡キボの獲得,Obtaining Rare Trace Kibo
-「農園本部」-「キラキラ珍品」で、輝くコインを使用して必要な商品を購入しよう,"Use Shining Coins to buy what you need at ""Farm HQ"" - ""Sparkle Curios"""
-「農園本部」-「キラキラ珍品」で、輝くコインを使用してトーテムを購入・アップグレードできます。購入後はステータスを強化できます。,"At ""Farm HQ"" - ""Sparkle Curios,"" you can use Shining Coins to buy and upgrade Totems. Once purchased, they can boost your stats."
+「農園本部」-「キラキラ珍品」で、輝くコインを使用して必要な商品を購入しよう,"Use Shining Coins to buy what you need at ""Farm HQ"" - ""Sparkling Curio"""
+「農園本部」-「キラキラ珍品」で、輝くコインを使用してトーテムを購入・アップグレードできます。購入後はステータスを強化できます。,"At ""Farm HQ"" - ""Sparkling Curio,"" you can use Shining Coins to buy and upgrade Totems. Once purchased, they can boost your stats."
 「キボ」-「エサやり」画面でキボに因子の果実を与えて対応する因子を獲得するか、キボを出撃させて原初の潮を消費しキボの因子変異を発生させることで、キボの戦闘ステータスを強化できます。,"On the ""Kibo"" - ""Feeding"" screen, feed Factor Fruit to a Kibo to gain the corresponding Factor, or send a Kibo out to battle to consume Primal Tide and trigger Factor Mutation, strengthening the Kibo's combat stats."
 旅路クエスト「{0}」をクリアで解放,"Unlocks after completing Journey Quest ""{0}"""
-キラキラ珍品の解放後に利用可能,Available after Sparkle Curios is unlocked
+キラキラ珍品の解放後に利用可能,Available after Sparkling Curio is unlocked
 メインクエスト「{0}」をクリアすると解放,"Unlocks after completing Main Quest ""{0}"""
 芽吹の谷との出会い,Encounter with Sprout Valley
 メインストーリー依頼「{0}」をクリア,"Complete Main Story Request ""{0}"""
@@ -111593,7 +111593,7 @@ and may also grant long-term ""Chance Encounter"".</size>"
 因子を8個持ったキボを1匹所持する,Possess 1 Kibo with 8 Factors
 紫色の因子を4個持ったキボを1匹所持する,Own 1 Kibo with 4 purple factors
 紫色の因子を6個持ったキボを1匹所持する,Possess 1 Kibo with 6 purple Factors
-フリスのボス・メーガルムを倒す,"Defeat Fleece's Boss, Megalm"
+フリスのボス・メーガルムを倒す,"Defeat Fleece's Boss, Megalum"
 メーガルムよ、勝負だ！,"Megalum, let's settle this!"
 ごろごろグラゴを1回クリアする,Clear Rolling Grago once
 キャバードに変身を1回クリアする,Clear Transform into a Cabbird once
@@ -113666,7 +113666,7 @@ I remember feeling the same way ages ago, when I'd just arrived in Jinghua Cape 
 You're always off adventuring somewhere, Wanderer. I bet you come across all sorts of rare things, don't you?
 Come to think of it... I'm really glad fate brought us together so we can explore the world side by side!"
 "つぎの天花祭のときはさ、一緒に木の下で桃花の御札を書こうよ？あのとき感じた『特別な縁』がなんだったのか……うちの答えはもう決まってるんだ。もしうち自身の手で御札に書くとしたら、そこには絶対、あんたの名前があるはずだよ。それがあんたの想像してる意味と同じかどうかは――会ったときに、直接うちの口から教えるよ。
-でね、このまえはうちが好きじゃないお話のことを教えたから、今度は大好きな読みものを持って行くよ。安心して、どれもみんなが幸せになる気持ちのいい物語なんだから！そのなかのいくつかの場面を、うちとあんたで試してみてもいいかも、なんて……とにかく！くわしい話は会ったときに教えるよ！","Next time the Peach Blossom Festival comes around, let's write Peach Blossom Talismans together under the tree, okay? That ""special bond"" I felt back then... I've already decided what my answer is. If I were to write a talisman with my own hands, your name would absolutely be on it. Whether that means the same thing as what you're imagining—I'll tell you straight from my own mouth when we meet.
+でね、このまえはうちが好きじゃないお話のことを教えたから、今度は大好きな読みものを持って行くよ。安心して、どれもみんなが幸せになる気持ちのいい物語なんだから！そのなかのいくつかの場面を、うちとあんたで試してみてもいいかも、なんて……とにかく！くわしい話は会ったときに教えるよ！","Next time the Peach Blossom Festival comes around, let's write Peach Blossom Charms together under the tree, okay? That ""special bond"" I felt back then... I've already decided what my answer is. If I were to write a talisman with my own hands, your name would absolutely be on it. Whether that means the same thing as what you're imagining—I'll tell you straight from my own mouth when we meet.
 And hey, last time I told you about a story I didn't like, so this time I'll bring you my favorite reads. Don't worry, they're all pleasant stories where everyone ends up happy! Maybe we could even try acting out a few scenes together, you and me... Anyway! I'll tell you the details when we meet!"
 "申し訳ありません！このまえ郵便局で連絡先を書くとき、うっかり星臨者さまの住所を記入してしまいました。
 ロースランサからの小包が届いたら、預かっておいていただけますか？お渡しいただくのは、つぎにお会いしたときで構いません。
@@ -113918,7 +113918,7 @@ Whenever it sees something new, it tilts its head and studies it with curiosity,
 "メーガルムは目と爪を覆ってしまうほどの長い毛を持っている。その身から放たれる危険な気配により、多くのキボは恐れて近づこうとしない。夜になるとメーガルムは真の姿を現し、長くてサラサラの毛が逆立ち、凶悪な目つきと鋭い爪をあらわにする。その爪撃は凄まじく、獲物と定められた者が生き延びる術はほとんどない。
 不思議なことに、これほど凶暴なメーガルムであっても、生息地付近にいるクロディーメの群れを襲うことは決してない。","Megarm has long hair that covers its eyes and claws. Many Kibo fear the dangerous aura it gives off and refuse to approach. At night, Megarm reveals its true form: its long, silky fur bristles, exposing a vicious gaze and sharp claws. Its claw strikes are fearsome, and those marked as its prey have almost no way to survive.
 Strangely, even a creature as ferocious as Megarm never attacks the herds of Clodime living near its habitat."
-星彩のメーガルム,Starlit Megalm
+星彩のメーガルム,Starlit Megalum
 "青華の幼狐は小柄で、毛並みも柔らかい。しっぽの先にある炎のようなピンク色の毛束が一番の特徴だ。
 幼体期の青華の幼狐は、もっとも活発でいたずら好きな時期だ。遊び好きの食いしん坊で、ゆっくりと舞い落ちる桃の花びらであれ、せいろに入ったほかほかの包子であれ、すぐさま熱い視線を向けてしまう。綺華の霊狐や夢華の九尾が目を光らせていなければ、あっという間につぎからつぎへと騒動を引き起こすだろう。","The Bluebloom Kit is small in stature with soft fur. Its most distinctive feature is the flame-like tuft of pink fur at the tip of its tail.
 In its Young Form, the Bluebloom Kit is at its most active and mischievous. A playful glutton, it will immediately fix a heated gaze on anything—whether slowly drifting peach petals or piping-hot buns in a steamer basket. If the Silkbloom Spiritfox and the Dreambloom Nine-Tail were not keeping watch, it would surely cause one commotion after another in no time."
@@ -114040,10 +114040,10 @@ Obtained by unlocking Metsa's Chord Rank ""Fruit Ripened Through the Years"""
 "「アビィ、どれくらいぐーぐーしてた？ずっとアビィのそばに、いてくれたの……？」
 アビィの弦位「アビィは大食い」を解放すると獲得","""How long did Abby sleep? You stayed right by Abby's side the whole time...?""
 Obtained by unlocking Abby's Chord Rank ""Abby the Glutton"""
-テララの弦位「シャルルの牙」を解放で獲得,"Obtained by unlocking Terara's Chord Rank ""Fang of Charlulu"""
+テララの弦位「シャルルの牙」を解放で獲得,"Obtained by unlocking Terara's Chord Rank ""Charlulu's Fang"""
 "「へへ、びっくりした？気づかないうちにすぐそばまで近づく……これがハンターの技ってやつだ！」
 テララの弦位「シャルルの牙」を解放すると獲得","""Heh heh, surprised? Sneaking right up beside you before you notice... That's a Hunter's trick!""
-Obtained by unlocking Terara's Chord Rank ""Fang of Charlulu"""
+Obtained by unlocking Terara's Chord Rank ""Charlulu's Fang"""
 ルルカの弦位「すべてが安らぐまで」を解放で獲得,"Obtained by unlocking Luruka's Chord Position ""Until All Is at Peace"""
 "「あ……起こしてしましましたか？今日は御霊さまをお祭りする日なので、遅刻は駄目ですよ？そうですね……しっかり起きられたら、ご褒美を差し上げます――悪い子にはあげませんから、ふふ」
 ルルカの弦位「すべてが安らぐまで」を解放すると獲得","""Oh... Did I wake you? Today is the day we honor the Elder Spirits, so you mustn't be late, all right? Let me see... If you get up properly, I'll give you a reward. I won't give one to bad children, though. Hehe.""
@@ -114056,34 +114056,34 @@ Obtained by unlocking Mitty's String Rank ""Beyond the Sky"""
 "「うぅ……わ、わたしって、クモノワタみたいにふわふわしてて頼りなさそうに見えるのかな？でもね……わたし、すっごく粘り強いんだよ！」
 カタルの弦位「きらめく瞳」を解放すると獲得","""Ugh... d-do I really look all fluffy and unreliable, like Cloud Cotton? But you know... I'm actually super tenacious!""
 Obtained by unlocking Katalua's String Position ""Sparkling Eyes."""
-モーレンの弦位「幻惑」を解放で獲得,"Obtained by unlocking Morwyn's Chord Position ""Fascination"""
+モーレンの弦位「幻惑」を解放で獲得,"Obtained by unlocking Morwyn's Chord Position ""Dazzle"""
 "「一緒にいると、いつも自然と気が緩んでしまうの。これは……どうしてなのかしら？」
 モーレンの弦位「幻惑」を解放すると獲得","""Whenever I'm with you, I always find myself relaxing without meaning to. Why... do you suppose that is?""
-Obtained by unlocking Morwyn's Chord Position ""Fascination"""
-シャルの弦位「栄光の名を戴く」を解放で獲得,"Obtained by unlocking Shalle's String Rank ""Bearing a Glorious Name"""
+Obtained by unlocking Morwyn's Chord Position ""Dazzle"""
+シャルの弦位「栄光の名を戴く」を解放で獲得,"Obtained by unlocking Shalle's String Rank ""Take Up a Name of Glory"""
 "「お目覚めですか？よく眠れたでしょうか？ふふ、悪夢なんて見るはずがありませんよ。私がここにいるのですから。安心してお眠りください」
 シャルの弦位「栄光の名を戴く」を解放すると獲得","""Are you awake? Did you sleep well? Hehe, there's no way you'd have nightmares. I'm right here, after all. Rest easy.""
-Obtained by unlocking Shalle's String Rank ""Bearing a Glorious Name"""
-ファランタの弦位「鷹主の決意」を解放で獲得,"Obtained by unlocking Faridah's String Rank ""Hawk Lord's Resolve"""
+Obtained by unlocking Shalle's String Rank ""Take Up a Name of Glory"""
+ファランタの弦位「鷹主の決意」を解放で獲得,"Obtained by unlocking Faridah's String Rank ""Hawkguard's Resolve"""
 "「休みは却下する。暑いからといって、敵が攻撃を諦めることはないからな。だが……仕方ない。人間と翼人の身体構造の違いを考慮し、私の翼の下に入ることを許そう。すこしの間だけだからな！」
 ファランタの弦位「鷹主の決意」を解放すると獲得","""Rest is denied. Just because it's hot doesn't mean the enemy will give up their attack. But... very well. Considering the difference in build between humans and Wingfolk, I will permit you beneath my wing. Only for a little while, mind you!""
-Obtained by unlocking Faridah's String Rank ""Hawk Lord's Resolve"""
+Obtained by unlocking Faridah's String Rank ""Hawkguard's Resolve"""
 キャスベルの弦位「めしあがれ」を解放で獲得,"Obtained by unlocking Cathbelle's String Rank ""Bon Appétit"""
 「申し訳ございません、すこし手伝っていただけますか？ これは、私にはあまりに脆すぎて……」,"""My apologies, but could you lend me a hand? This is much too fragile for me..."""
 "「失礼かもしれませんが、すこし手伝っていただけますか？ 私にとってはあまりにも脆すぎて……」
 キャスベルの弦位「め・し・あ・が・れ」を解放すると獲得","""This may be rude of me, but could you lend me a hand for a moment? It's far too fragile for me to...""
 Obtained by unlocking Cathbelle's Chord Position ""P-l-e-a-s-e E-a-t U-p"""
-アニスの弦位「チッチのお母さん探し」を解放で獲得,"Obtained by unlocking Anais's String Rank ""Chitchi's Search for Mom"""
+アニスの弦位「チッチのお母さん探し」を解放で獲得,"Obtained by unlocking Anais's String Rank ""Finding Chitchi's Mother"""
 "そこは、星臨者が思わず安心と不安を同時に感じてしまう場所だ。
 アニスの弦位「チッチのお母さん探し」を解放すると獲得","A place that makes the Starborn feel both reassured and uneasy at once.
-Obtained by unlocking Anais's String Rank ""Chitchi's Search for Mom"""
-星臨者の弦位「薄明の星灯り」を解放で獲得,"Obtained by unlocking the Starborn's String Rank ""Starlight at Twilight"""
+Obtained by unlocking Anais's String Rank ""Finding Chitchi's Mother"""
+星臨者の弦位「薄明の星灯り」を解放で獲得,"Obtained by unlocking the Starborn's String Rank ""Twilight Starlight"""
 "予言の通り、流星はこの大地に降臨した。彼女の行く先には、どのような結末が待っているのだろうか？
 星臨者の弦位「星序の微明」を解放すると獲得","As prophesied, the shooting star descended upon this land. What kind of ending awaits her on her path?
 Obtained by unlocking the Starborn's String Rank ""Dawn of the Star Order"""
 "予言の通り、流星はこの大地に降臨した。彼の行く先には、どのような結末が待っているのだろうか？
 星臨者の弦位「薄明の星灯り」を解放で獲得","As prophesied, the shooting star descended upon this land. What kind of ending awaits him on his path?
-Obtained by unlocking the Starborn's String Rank ""Starlight at Twilight"""
+Obtained by unlocking the Starborn's String Rank ""Twilight Starlight"""
 ノノの弦位「キラキラの黄金」を解放で獲得,"Obtained by unlocking Nono's String Position ""Sparkling Gold"""
 "彼女はずっと、宝物の方から自分の懐に飛び込んでくると信じていた。
 ノノの弦位「黄金色」を解放すると獲得","She always believed that treasure would come leaping into her arms on its own.
@@ -114294,7 +114294,7 @@ Unlocked by obtaining ""Peipei"""
 茨の領域,Domain of Thorns
 フォーリーンの重撃,Forin's Heavy Strike
 吸魂の結界,Soul-Draining Barrier
-メーガルムの猛撃,Megalm's Fierce Strike
+メーガルムの猛撃,Megalum's Fierce Strike
 十字アサルト,Cross Assault
 ファウンディの祝福,Foundy's Blessing
 シャドウハーベスト,Shadow Harvest
@@ -114350,8 +114350,8 @@ Burn: Deals {2} of ATK as <color=#d25556>Fire DMG</color> every 1 second (durati
 前方へ水流の光線を4本放ち、乱れ撃ちで攻撃力の{0}分の<color=#02a0e9>水属性ダメージ</color>を与える。エネミーに「水属性の被ダメージ増加・大」を付与し、受ける水属性ダメージを{1}増加させる（効果時間：16秒）。,"Fires 4 water beam rays forward, dealing {0} of ATK as <color=#02a0e9>Water DMG</color> with a scattered barrage. Inflicts the enemy with ""Water DMG Taken Increase - Large"", increasing Water DMG taken by {1} (Duration: 16 sec)."
 前方へ激しい水流を放ち続け、攻撃力の{0}分の<color=#02a0e9>水属性ダメージ</color>を与える。エネミーに「水属性の被ダメージ増加・大」を付与し、受ける水属性ダメージを{1}増加させる（効果時間：16秒）。,"Continuously fires fierce streams of water forward, dealing {0} of ATK as <color=#02a0e9>Water DMG</color>. Inflicts the enemy with ""Water DMG Taken Increase - Large"", increasing Water DMG taken by {1} (Duration: 16 sec)."
 一定時間、エネミーの近くのランダムな位置に水柱を繰り返し噴き上げ、攻撃力の{0}分の<color=#02a0e9>水属性ダメージ</color>を与える。,"For a set time, repeatedly erupts water pillars at random positions near the enemy, dealing {0} of ATK as <color=#02a0e9>Water DMG</color>."
-エネミーに小型バブルを3個放つ。バブルはゆっくり漂いながらエネミーを追尾し、攻撃力の{0}分の<color=#02a0e9>水属性ダメージ</color>を与える。エネミーに「攻撃力低下・小」を付与し、攻撃力を{1}低下させる（効果時間：16秒）。,"Fires 3 small bubbles at the enemy. The bubbles drift slowly while homing in on the enemy, dealing {0} of ATK as <color=#02a0e9>Water DMG</color>. Inflicts the enemy with ""ATK Down - Small"", reducing ATK by {1} (Duration: 16 sec)."
-エネミーに小型バブルを6個放つ。バブルはゆっくり漂いながらエネミーを追尾し、攻撃力の{0}分の<color=#02a0e9>水属性ダメージ</color>を与える。エネミーに「攻撃力低下・小」を付与し、攻撃力を{1}低下させる（効果時間：16秒）。,"Fires 6 small bubbles at the enemy. The bubbles drift slowly while homing in on the enemy, dealing {0} of ATK as <color=#02a0e9>Water DMG</color>. Inflicts the enemy with ""ATK Down - Small"", reducing ATK by {1} (Duration: 16 sec)."
+エネミーに小型バブルを3個放つ。バブルはゆっくり漂いながらエネミーを追尾し、攻撃力の{0}分の<color=#02a0e9>水属性ダメージ</color>を与える。エネミーに「攻撃力低下・小」を付与し、攻撃力を{1}低下させる（効果時間：16秒）。,"Fires 3 small bubbles at the enemy. The bubbles drift slowly while homing in on the enemy, dealing {0} of ATK as <color=#02a0e9>Water DMG</color>. Inflicts the enemy with ""ATK Down (S)"", reducing ATK by {1} (Duration: 16 sec)."
+エネミーに小型バブルを6個放つ。バブルはゆっくり漂いながらエネミーを追尾し、攻撃力の{0}分の<color=#02a0e9>水属性ダメージ</color>を与える。エネミーに「攻撃力低下・小」を付与し、攻撃力を{1}低下させる（効果時間：16秒）。,"Fires 6 small bubbles at the enemy. The bubbles drift slowly while homing in on the enemy, dealing {0} of ATK as <color=#02a0e9>Water DMG</color>. Inflicts the enemy with ""ATK Down (S)"", reducing ATK by {1} (Duration: 16 sec)."
 エネミーの近くに、空中を漂うバブルを複数呼び出す。エネミーに命中した後に爆発し、攻撃力の{0}分の<color=#02a0e9>水属性ダメージ</color>を与える。エネミーに「攻撃力低下・大」を付与し、攻撃力を{1}低下させる（効果時間：16秒）。,"Summons multiple bubbles that drift through the air near the enemy. They explode after hitting the enemy, dealing {0} of ATK as <color=#02a0e9>Water DMG</color>. Inflicts the enemy with ""ATK Down (L)"", reducing ATK by {1} (Duration: 16 sec)."
 一定時間、エネミーの近くのランダムな位置に、空中を漂うバブルを次々と出す。エネミーに命中した後に爆発し、攻撃力の{0}分の<color=#02a0e9>水属性ダメージ</color>を与える。エネミーに「攻撃力低下・大」を付与し、攻撃力を{1}低下させる（効果時間：16秒）。,"For a set time, sends out bubbles that drift through the air one after another at random positions near the enemy. They explode after hitting the enemy, dealing {0} of ATK as <color=#02a0e9>Water DMG</color>. Inflicts the enemy with ""ATK Down (L)"", reducing ATK by {1} (Duration: 16 sec)."
 周囲へ水の波動を3回放ち、エネミーを撃退して攻撃力の{0}分の<color=#02a0e9>水属性ダメージ</color>を与える。,"Releases 3 waves of water around you, repelling enemies and dealing {0} of ATK as <color=#02a0e9>Water DMG</color>."
@@ -114511,7 +114511,7 @@ When dealing damage to an enemy, inflicts 1 stack of ""Corrosion"" on itself and
 翼を広げて前方へ素早く体当たりし、命中したエネミーに攻撃力の{0}分の<color=#d58a6c>地属性ダメージ</color>を与える。,"Spreads its wings and quickly rams forward, dealing <color=#d58a6c>Earth DMG</color> equal to {0} of ATK to the enemy hit."
 硬い頭部の甲殻で前方へ強く体当たりし、前方のエネミーに攻撃力の{0}分の<color=#d58a6c>地属性ダメージ</color>を4回与える。さらに味方全員の防御力を{1}上昇させる。このキボのHP上限が1000あるごとに上昇量が{2}上乗せされ、最大{3}まで上昇する（効果時間：16秒）。,"Charges forward with its hard head carapace, dealing <color=#d58a6c>Earth DMG</color> equal to {0} of ATK to enemies in front 4 times. Additionally, increases the DEF of all allies by {1}. For every 1000 of this Kibo's max HP, the increase is boosted by an additional {2}, up to a maximum of {3} (Duration: 16 seconds)."
 硬い頭部の甲殻で前方へ強く体当たりし、前方のエネミーに攻撃力の{0}分の<color=#d58a6c>地属性ダメージ</color>を4回与える。範囲内のエネミーを挑発する（効果時間：8秒）。さらに味方全員の防御力を{1}上昇させる。このキボのHP上限が1000あるごとに上昇量が{2}上乗せされ、最大{3}まで上昇する（効果時間：16秒）。,"Charges forward with its hard head carapace, dealing <color=#d58a6c>Earth DMG</color> equal to {0} of ATK to enemies in front 4 times. Taunts enemies within the area (Duration: 8 seconds). Additionally, increases the DEF of all allies by {1}. For every 1000 of this Kibo's max HP, the increase is boosted by an additional {2}, up to a maximum of {3} (Duration: 16 seconds)."
-前方へ羽を6枚放ち、1枚につきエネミーに攻撃力の{0}分の<color=#d2915d>風属性ダメージ</color>を与える。さらに自身とパートナーに「会心率上昇・小」を付与し、自身の会心率を{1}上昇させる（効果時間：16秒）。,"Fires 6 feathers forward, each dealing <color=#d2915d>Wind DMG</color> equal to {0} of ATK to enemies. Additionally, grants ""CRIT Rate Up: Small"" to self and Partner, increasing own CRIT Rate by {1} (Duration: 16 seconds)."
+前方へ羽を6枚放ち、1枚につきエネミーに攻撃力の{0}分の<color=#d2915d>風属性ダメージ</color>を与える。さらに自身とパートナーに「会心率上昇・小」を付与し、自身の会心率を{1}上昇させる（効果時間：16秒）。,"Fires 6 feathers forward, each dealing <color=#d2915d>Wind DMG</color> equal to {0} of ATK to enemies. Additionally, grants ""CRIT Rate Up (S)"" to self and Partner, increasing own CRIT Rate by {1} (Duration: 16 seconds)."
 前方へ羽を9枚放ち、1枚につきエネミーに攻撃力の{0}分の<color=#d2915d>風属性ダメージ</color>を与えてフィールドに残す。短い遅延の後に力を解放し、自身とパートナーに「会心率上昇・大」を付与する。自身の会心率が{1}上昇する（効果時間：16秒）。同時にフィールド上の羽を爆発させ、1枚につきエネミーに最大で攻撃力の{2}分の<color=#d2915d>風属性ダメージ</color>を与える。,"Fires 9 feathers forward, each dealing <color=#d2915d>Wind DMG</color> equal to {0} of ATK to enemies and leaving them on the field. After a short delay, releases their power, granting ""CRIT Rate Up: Large"" to self and Partner. Increases own CRIT Rate by {1} (Duration: 16 seconds). Simultaneously detonates the feathers on the field, each dealing up to <color=#d2915d>Wind DMG</color> equal to {2} of ATK to enemies."
 前方へ大きなファイアボールを放ち、エネミーに攻撃力の{0}分の<color=#d25556>火属性ダメージ</color>を与える。,"Fires a large fireball forward, dealing <color=#d25556>Fire DMG</color> equal to {0} of ATK to enemies."
 自身を回転させ、周囲の敵に最大で攻撃力の{0}の<color=#6f75d4>雷属性ダメージ</color>を与える。さらに、雷属性のパートナーのEX会心率が{1}上昇する。このキボのEX強度100につき、追加で{2}上昇し、最大{3}まで（16秒間）。,"Spins in place, dealing up to <color=#6f75d4>Lightning DMG</color> equal to {0} of ATK to surrounding enemies. Additionally, increases the EX Crit Rate of Lightning-type Partners by {1}. For every 100 of this Kibo's EX Strength, increases by an additional {2}, up to a maximum of {3} (16 seconds)."
@@ -114582,7 +114582,7 @@ When dealing damage to an enemy, inflicts 1 stack of ""Corrosion"" on itself and
 ""Bond"": Each stack increases Fire DMG dealt by {2}. For every 100 EX Strength of the inflicting Kibo, the increase is raised by {3}, up to a maximum of {4} (duration: 16 seconds).
 ""Interwoven Bonds"": Gained after ""Bond"" reaches 9 stacks; further increases Fire DMG dealt by {5}."
 ファイアボールを放ってエネミーを攻撃する。さらに自身もファイアボールに変わってエネミーへ突進し、<color=#d25556>火属性ダメージ</color>を与える。自身のHPが高い時は会心率が上昇する。,"Fires a Fireball at enemies, then becomes a Fireball and charges at enemies, dealing <color=#d25556>Fire DMG</color>. Gains CRIT Rate while this Kibo's HP is high."
-ファイアボールを放ってエネミーに攻撃力の{0}分の<color=#d25556>火属性ダメージ</color>を与える。さらに自身もファイアボールに変わってエネミーへ突進し、攻撃力の{1}分の<color=#d25556>火属性ダメージ</color>を与える。自身のHPが80%を超えている時、「会心率上昇・小」を獲得し、会心率が{2}上昇する（効果時間：16秒）。,"Launches a fireball to deal <color=#d25556>Fire DMG</color> equal to {0} of ATK to enemies. Then transforms itself into a fireball and charges at enemies, dealing <color=#d25556>Fire DMG</color> equal to {1} of ATK. When its own HP is above 80%, gains ""CRIT Rate Up - Small"", increasing CRIT Rate by {2} (Duration: 16s)."
+ファイアボールを放ってエネミーに攻撃力の{0}分の<color=#d25556>火属性ダメージ</color>を与える。さらに自身もファイアボールに変わってエネミーへ突進し、攻撃力の{1}分の<color=#d25556>火属性ダメージ</color>を与える。自身のHPが80%を超えている時、「会心率上昇・小」を獲得し、会心率が{2}上昇する（効果時間：16秒）。,"Launches a fireball to deal <color=#d25556>Fire DMG</color> equal to {0} of ATK to enemies. Then transforms itself into a fireball and charges at enemies, dealing <color=#d25556>Fire DMG</color> equal to {1} of ATK. When its own HP is above 80%, gains ""CRIT Rate Up (S)"", increasing CRIT Rate by {2} (Duration: 16s)."
 ファイアボールを放った後、敵に突進し、<color=#d25556>火属性ダメージ</color>を与える。,"After launching a fireball, charges at enemies and deals <color=#d25556>Fire DMG</color>."
 "味方全員に付与されている継続ダメージ効果をすぐに解除し、与える木属性ダメージを{0}増加させる。このキボのEX強度が100あるごとに増加量が{1}上乗せされ、最大{2}まで増加する（効果時間：16秒）。味方全員に<img name=""tex_icon_skilldesc_wood"" /><link=explain#5><color=#74bc74>木の刻印</color></link>を1つ付与する。","Immediately removes the Damage Over Time effects applied to all allies and increases Wood Attribute DMG dealt by {0}. For every 100 EX Strength this Kibo has, an additional {1} is added to the increase, up to a maximum of {2} (Duration: 16s). Grants 1 <img name=""tex_icon_skilldesc_wood"" /><link=explain#5><color=#74bc74>Wood Sigil</color></link> to all allies."
 炎で範囲を掃射し、エネミーに最大で攻撃力の{0}分の<color=#d25556>火属性ダメージ</color>を与える。炎が通った場所には残り火が残り、掃射が終わった後、爆発し、範囲内のエネミーに攻撃力の{1}分の<color=#d25556>火属性ダメージ</color>を追加で与える。,"Sprays flames over an area, dealing up to <color=#d25556>Fire DMG</color> equal to {0} of ATK to enemies. Embers remain where the flames passed, and after the spray ends, they explode, dealing additional <color=#d25556>Fire DMG</color> equal to {1} of ATK to enemies within the area."
@@ -119053,7 +119053,7 @@ To find Han Youyou and Xiaoyu, we have no choice but to leave Lan Xiangzi waitin
 アインスの向こう見ずな行動が原因で、アインスとエリナは言い争いを続けていた。星臨者は自分が領主と少し面識があることを伝え、兄妹3人のためにとりなすことを申し出る。思い悩んだ末、エリナはその助けを受け入れることにしたのだった。,"Eins's reckless actions had kept him and Elina arguing. The Starborn mentioned being slightly acquainted with the Lord and offered to mediate for the three siblings. After much thought, Elina decided to accept the help."
 星臨者がナナチャに用件を説明すると、ナナチャは、領主も以前から3兄妹のことを気にかけていたと明かした。領主は金麦穂カーニバルの期間中、彼らをゲストの出演者として招き、試演会を手配したいと考えているという。そして、戻ってエリナに詳細を確認するよう星臨者に伝えた。,"When the Starborn explained the matter to Nanacha, Nanacha revealed that the lord had also been concerned about the three siblings for some time. The lord is thinking of inviting them as guest performers during the Golden Wheat Carnival and arranging a trial performance. She then told the Starborn to go back and confirm the details with Elina."
 エリナは領主からゲスト出演者としての招待と前金を受け取った。これでついに妹を療養院に入れることができる。ただし、まずは試演会を成功させなければならない。星臨者は彼女の代わりに、領主邸宅へ受諾の返事をするのだった。,"Elina received the invitation as a guest performer and an advance payment from the lord. Now she can finally put her little sister in the sanatorium. However, the trial performance must succeed first. The Starborn went to the lord's mansion in her place to give their acceptance."
-塗山小玉について望郷沢へやって来ると、桃花の御札が掛けられているのを見つけた――それはエヴィナが書いたもので、ふたりへの感謝がびっしりと綴られていた。こんなにも情熱あふれる言葉を前にして、塗山小玉も照れくさそうに――それは「私たちが一緒にやったことだから」と強調するほかないのだった。,"Following Tushan Xiaoyu to Homesick Marsh, you found a Peach Blossom Talisman hanging there. Evina had written it, and it was packed with thanks to the two of you. Faced with such heartfelt words, Tushan Xiaoyu could only blush and insist, ""We did it together."""
+塗山小玉について望郷沢へやって来ると、桃花の御札が掛けられているのを見つけた――それはエヴィナが書いたもので、ふたりへの感謝がびっしりと綴られていた。こんなにも情熱あふれる言葉を前にして、塗山小玉も照れくさそうに――それは「私たちが一緒にやったことだから」と強調するほかないのだった。,"Following Tushan Xiaoyu to Homesick Marsh, you found a Peach Blossom Charm hanging there. Evina had written it, and it was packed with thanks to the two of you. Faced with such heartfelt words, Tushan Xiaoyu could only blush and insist, ""We did it together."""
 ラル隊長を訪ね、アビィの「リハビリ訓練」を手伝う。,"Visit Captain Ral and help with Abby's ""Rehab Training."""
 どうやらさらに農園を広げる時が来たようだ。この日をずっと待ち望んでいたリリカと話してみよう。,"It seems the time has come to expand the farm further. Let's talk with Lilica, who has been looking forward to this day all along."
 マスター挑戦受付と話し、ジム挑戦の旅を始めよう。,Talk to the Master Challenge receptionist and begin your gym challenge journey.
@@ -119594,8 +119594,8 @@ Through training and roaming, Chiyo will gain various opportunities and display 
 Choose different training policies for Minamoto Chiyo, unlock various endings, and obtain lavish rewards.</size>
 
 <size=26><b>◆Event Rewards◆</b></size>
-<size=24>※Unlocking different endings in the event earns you the version-exclusive Anima ""A Calm Day"" and Secret Rainbow Crystals.
-※Completing ""Tournament Quests"" in the event earns you item rewards and ""Flowing Light Fragments"". ""Flowing Light Fragments"" can be exchanged for lavish rewards at the ""Starlight Exchange"".</size>"
+<size=24>※Unlocking different endings in the event earns you the version-exclusive Anima ""A Calm Day"" and Rainbow Crystals.
+※Completing ""Tournament Quests"" in the event earns you item rewards and ""Gleam Shards"". ""Gleam Shards"" can be exchanged for lavish rewards at the ""Starlight Exchange"".</size>"
 天道の余塵・恒溯圜影で★12を獲得する,Earn ★12 in Heavenly Remnants: Everflowing Ring Shadow
 天道の余塵・恒溯圜影で★21を獲得する,Earn ★21 in Heavenly Remnants: Everflowing Ring Shadow
 天道の余塵・汐変圜影で★12を獲得する,Earn ★12 in Echoes of the Heavenly Way: Tidal Shift Illusion
@@ -120037,7 +120037,7 @@ Slightly raises the chance of helping with training."
 スイーツの購入上限+1。
 修行を手伝ってくれる確率がわずかに上昇する。","Stat gain during training +16%. Bond Assist trigger chance +60%.
 Bond Assist effect +15%.
-Sweets purchase limit +1.
+Desserts purchase limit +1.
 Slightly raises the chance of helping with training."
 "道端でだれかがもどかしげにうろうろとしながら、なにかを呟いている。「これじゃない……こっちでもない……だれか助けてくれないか！」
 ――忘れっぽいクリスだ。外出のたびに鍵を忘れるため、家のまえの石の下に予備の鍵を隠しているのだが、今度はその隠し場所の石を忘れてしまったらしい。
@@ -120206,8 +120206,8 @@ Through training and travel, Chiyo gains various opportunities and unleashes dif
 Choose different training directions for Minamoto Chiyo, unlock various endings, and earn lavish rewards.</size>
 
 <size=26><b>◆Event Rewards◆</b></size>
-<size=24>* Unlocking different endings in the Event earns you the version-exclusive Anima ""A Calm Day"" and Secret Rainbow Crystals.
-* Completing ""Tournament Quests"" in the Event earns you item rewards and Flowing Light Fragments. Flowing Light Fragments can be exchanged for lavish rewards at the ""Starlight Exchange"".</size>"
+<size=24>* Unlocking different endings in the Event earns you the version-exclusive Anima ""A Calm Day"" and Rainbow Crystals.
+* Completing ""Tournament Quests"" in the Event earns you item rewards and Gleam Shards. Gleam Shards can be exchanged for lavish rewards at the ""Starlight Exchange"".</size>"
 "わたしたちは『実なるもの』の世界に生きています。しかし、神秘は決して遠いものではありません。たとえば、昨夜やそのまえの夜にも、この大地のどこかではタナへの祈りが捧げられたことでしょう。先祖の祈りはいまも日常的な呪術として受け継がれています……ですが、これらは真なる領域へ届くことはありません。元素こそ万物の根源であり、世界を動かすものなのです。流転するエネルギーである元素は絶えず変化し続けています。形あるものの世界では、元素が流れ、流転し、相互に作用しあうことで生命の静寂を打ち破り、世界を巡る理を形作っているのです。
 
 わたしたちは自然や魂、御霊さまとの交感を通じて、水、火、氷、地、雷、風、草の元素を感じてきました。草木は口をきかず、枝葉と根で吹き荒れる風に抗います。しかし、厳しい氷雪や野を焼く炎には抗いきれません。大地は万物を支え、遠くの山や丘は襲い来る雷や山火事をものともせず飲み込みますが、暴風や洪水には抗いがたいのです。暴風は土を巻き上げて塵にし、洪水は土を濡らして泥に変えます。烈火は氷を溶かし、溶け出した水は炎を消す……こうした現象は、自然が元素の接触、融合、分離、破壊の中で均衡を保つ知恵を持ち、その神秘を惜しみなく示している証なのです。
