@@ -50,6 +50,8 @@ function loadMods() {
   const root = path.join(modDir, 'mods');
   const out = [];
   for (const id of fs.existsSync(root) ? fs.readdirSync(root).sort() : []) {
+    // Installed updates can leave the retired camera-fade mod on disk.
+    if (id === 'camera-fade' && out.some((mod) => mod.id === 'camera')) continue;
     const dir = path.join(root, id);
     const meta = folder.readJson(path.join(dir, 'mod.json'), null);
     if (!meta) continue;

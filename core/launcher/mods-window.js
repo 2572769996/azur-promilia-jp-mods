@@ -16,6 +16,10 @@
 //     restart). Sections come from each mod's mod.json ("section", "order"); a collapsed section
 //     shows its mods' brief state. Game-file settings are staged and built together with Apply
 //     changes; the launcher preferences in General apply at once;
+//   - a setting may be a matrix instead: a table of checkboxes (rows x cols; a cell is off
+//     when unset), staged like everything else. Its `simple` list adds a Simple / Advanced
+//     switch to the section heading: one checkbox per group, each covering every row of the
+//     group's cols — the same value as the table;
 //   - a line above the game version with each mod's short status (e.g. "Text: English").
 // All actions go through window.lukMods (page-bridge.js).
 (() => {
@@ -80,7 +84,12 @@
 .lukmods-chevron { width:16px; height:16px; color:var(--dim); }
 .lukmods-section[open] .lukmods-chevron { transform:rotate(180deg); }
 .lukmods-brief { margin-left:auto; padding-left:16px; color:var(--dim); font-size:11px; white-space:nowrap; }
+.lukmods-section[data-section="Graphics"] .lukmods-brief { text-transform:capitalize; }
 .lukmods-section[open] .lukmods-brief { display:none; }
+.lukmods-mode { margin-left:auto; padding:2px 8px; border:0; border-radius:999px; background:none; color:var(--dim);
+  font-size:11px !important; white-space:nowrap; cursor:pointer; }
+.lukmods-mode:hover { color:var(--text); background:var(--line); }
+.lukmods-section:not([open]) .lukmods-mode { display:none; }
 .lukmods-fields { display:grid; gap:8px; }
 .lukmods-field { display:flex; align-items:center; gap:12px; min-height:20px; }
 .lukmods-field > .lukmods-field-label { flex:1; white-space:nowrap; }
@@ -95,6 +104,13 @@
 .lukmods-range input { width:150px; }
 .lukmods-range output { min-width:52px; text-align:right; color:var(--dim); font-variant-numeric:tabular-nums; }
 .lukmods-busy .lukmods-range, .lukmods-busy .lukmods-select { opacity:.6; }
+
+.lukmods-matrix-block { display:grid; gap:6px; overflow-x:auto; }
+.lukmods-matrix { width:100%; border-collapse:collapse; }
+.lukmods-matrix th, .lukmods-matrix td { padding:3px 6px; text-align:center; font-weight:600; }
+.lukmods-matrix thead th { font-weight:600; font-size:11px; line-height:1.25; color:var(--text); max-width:110px; }
+.lukmods-matrix tbody th { text-align:left; white-space:nowrap; padding-right:8px; }
+.lukmods-busy .lukmods-matrix-block { opacity:.6; }
 .lukmods-actions { display:grid; grid-template-columns:1fr 1fr; gap:8px; margin-top:8px; }
 
 .lukmods-btn { white-space:nowrap; padding:8px; border-radius:6px; cursor:pointer; color:var(--text); background:var(--control);
@@ -318,6 +334,18 @@
     } catch {}
   };
 
+  // Sections shown in their Advanced form (a mod's `simple` list folds the table behind it).
+  const MODE_KEY = 'lukmods-advanced-sections';
+  let advanced = new Set();
+  try {
+    advanced = new Set(JSON.parse(localStorage.getItem(MODE_KEY) || '[]') || []);
+  } catch {}
+  const saveAdvanced = () => {
+    try {
+      localStorage.setItem(MODE_KEY, JSON.stringify([...advanced]));
+    } catch {}
+  };
+
   function stage(mod, setting, value) {
     const k = pendingKey(mod, setting);
     if (value === setting.value) pending.delete(k);
@@ -394,18 +422,146 @@
       });
       box.append(input, out);
       row.appendChild(box);
+    } else if (setting.type === 'matrix') {
+      return matrixField(mod, setting, shown, labelled, busy);
     } else {
       return null;
     }
     return row;
   }
 
-  function section(name, brief, fill) {
+  /**
+   * A matrix setting: rows x cols of checkboxes, staged like every other setting (the global
+   * Apply changes button builds them). A checked cell is `true`; an unchecked one is unset.
+   * A `simple` list gives the section its Simple form (a switch in the heading): one
+   * checkbox per group, each covering every row of the group's cols.
+   */
+  function matrixField(mod, setting, shown, labelled, busy) {
+    const cells = shown || {};
+    if (setting.simple && (setting.simpleOnly || !advanced.has(mod.section))) return simpleField(mod, setting, cells, busy);
+    const root = el('div', 'lukmods-matrix-block');
+    if (labelled) root.appendChild(el('span', 'lukmods-field-label', setting.label || mod.name));
+    const table = el('table', 'lukmods-matrix');
+    const headRow = el('tr');
+    headRow.appendChild(el('th'));
+    for (const col of setting.cols || []) {
+      const th = el('th', '', col.label || col.value);
+      th.title = col.hint || '';
+      headRow.appendChild(th);
+    }
+    const thead = el('thead');
+    thead.appendChild(headRow);
+    const tbody = el('tbody');
+    for (const row of setting.rows || []) {
+      const tr = el('tr');
+      const rowHead = el('th', '', row.label || row.value);
+      rowHead.title = row.hint || '';
+      tr.appendChild(rowHead);
+      for (const col of setting.cols || []) tr.appendChild(matrixCell(mod, setting, row, col, cells, busy));
+      tbody.appendChild(tr);
+    }
+    table.append(thead, tbody);
+    root.appendChild(table);
+    return root;
+  }
+
+  /** Deep-equal matrix values: { row: { col: true } }, key order ignored. */
+  function sameCells(a, b) {
+    a = a || {};
+    b = b || {};
+    const ra = Object.keys(a);
+    if (ra.length !== Object.keys(b).length) return false;
+    return ra.every((r) => {
+      const ca = a[r] || {};
+      const cb = b[r] || {};
+      const cols = Object.keys(ca);
+      if (cols.length !== Object.keys(cb).length) return false;
+      return cols.every((c) => ca[c] === cb[c]);
+    });
+  }
+
+  /** Stage a matrix's whole cells value (back at the saved value means nothing staged). */
+  function stageCells(mod, setting, cells) {
+    const k = pendingKey(mod, setting);
+    if (sameCells(cells, setting.value)) pending.delete(k);
+    else pending.set(k, cells);
+    renderPopup(true);
+  }
+
+  /** One checkbox cell of a matrix. */
+  function matrixCell(mod, setting, row, col, cells, busy) {
+    const td = el('td');
+    const input = el('input');
+    input.type = 'checkbox';
+    input.checked = (cells[row.value] || {})[col.value] === true;
+    input.disabled = busy;
+    input.addEventListener('change', () => {
+      const next = { ...cells };
+      const cols = { ...(next[row.value] || {}) };
+      if (input.checked) cols[col.value] = true;
+      else delete cols[col.value];
+      if (Object.keys(cols).length) next[row.value] = cols;
+      else delete next[row.value];
+      stageCells(mod, setting, next);
+    });
+    td.appendChild(input);
+    return td;
+  }
+
+  /**
+   * The Simple form of a matrix with a `simple` list: one checkbox per group, each covering
+   * every row of the group's cols — the same cells value, viewed as a whole.
+   */
+  function simpleField(mod, setting, cells, busy) {
+    const rows = setting.rows || [];
+    const root = el('div', 'lukmods-fields');
+    for (const group of setting.simple || []) {
+      const cols = group.cols || [];
+      const row = el('label', 'lukmods-field');
+      const input = el('input');
+      input.type = 'checkbox';
+      input.checked = rows.every((r) => cols.every((c) => (cells[r.value] || {})[c] === true));
+      input.disabled = busy;
+      input.addEventListener('change', () => {
+        const next = { ...cells };
+        for (const r of rows) {
+          const was = { ...(next[r.value] || {}) };
+          for (const c of cols) {
+            if (input.checked) was[c] = true;
+            else delete was[c];
+          }
+          if (Object.keys(was).length) next[r.value] = was;
+          else delete next[r.value];
+        }
+        stageCells(mod, setting, next);
+      });
+      row.append(input, group.label);
+      root.appendChild(row);
+    }
+    return root;
+  }
+
+  function section(name, brief, fill, modes) {
     const d = el('details', 'lukmods-section');
+    d.dataset.section = name;
     d.open = Boolean(open[name]);
     const summary = el('summary');
     summary.append(el('span', '', name));
     summary.insertAdjacentHTML('beforeend', ICONS.chevron);
+    if (modes) {
+      // a section whose mod has a `simple` list: the heading's Simple / Advanced switch
+      const btn = el('button', 'lukmods-mode', advanced.has(name) ? 'Simple' : 'Advanced');
+      btn.title = advanced.has(name) ? 'Back to the all-cameras checkboxes' : 'The per-camera table';
+      btn.addEventListener('click', (e) => {
+        e.preventDefault(); // a click in the heading must not also collapse the section
+        e.stopPropagation();
+        if (advanced.has(name)) advanced.delete(name);
+        else advanced.add(name);
+        saveAdvanced();
+        renderPopup(true);
+      });
+      summary.appendChild(btn);
+    }
     summary.appendChild(el('span', 'lukmods-brief', brief));
     d.addEventListener('toggle', () => {
       open[name] = d.open;
@@ -456,7 +612,7 @@
   function modSections(s) {
     const groups = new Map();
     for (const mod of s.mods) {
-      if (!mod.settings.some((x) => ['toggle', 'choice', 'range'].includes(x.type))) continue;
+      if (!mod.settings.some((x) => ['toggle', 'choice', 'range', 'matrix'].includes(x.type))) continue;
       if (!groups.has(mod.section)) groups.set(mod.section, { order: mod.order, mods: [] });
       const g = groups.get(mod.section);
       g.order = Math.min(g.order, mod.order);
@@ -467,6 +623,7 @@
       .map(([name, g]) => {
         const brief = g.mods.map((m) => m.brief).filter(Boolean).join(', ') || 'Off';
         const count = g.mods.reduce((n, m) => n + m.settings.length, 0);
+        const modes = g.mods.some((m) => m.settings.some((x) => x.type === 'matrix' && x.simple && !x.simpleOnly));
         return section(name, brief, (body) => {
           for (const mod of g.mods) {
             for (const setting of mod.settings) {
@@ -475,7 +632,7 @@
             }
           }
           if (s.busy) body.classList.add('lukmods-busy');
-        });
+        }, modes);
       });
   }
 

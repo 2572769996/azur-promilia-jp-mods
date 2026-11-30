@@ -1,0 +1,70 @@
+{
+ "id": "camera",
+ "name": "Camera",
+ "section": "Graphics",
+ "order": 20,
+ "description": "Options for the game's cameras: keep the player and NPCs visible at any angle or distance, and lift the vertical angle limits.",
+ "version": "0.4.0",
+ "entry": "camera.js",
+ "edits": ["camera-config"],
+ "settings": [
+  {
+   "key": "cells",
+   "type": "matrix",
+   "label": "Camera",
+   "simpleOnly": true,
+   "simple": [
+    {
+     "label": "Disable fading for players, mounts, and NPCs",
+     "brief": "No-fade",
+     "cols": ["noPlayerPitchFade", "noPlayerDistanceFade", "noMountFade", "noNpcFade"]
+    },
+    {
+     "label": "Let the camera look straight up or straight down",
+     "brief": "enhanced angles",
+     "cols": ["noPitchClamp"]
+    }
+   ],
+   "rows": [
+    {
+     "value": "pre_worldVirtualCamera.prefab",
+     "label": "World",
+     "hint": "The camera used in normal gameplay."
+    },
+    {
+     "value": "pre_photoCamera.prefab",
+     "label": "Photo Mode",
+     "hint": "The camera used in photo mode."
+    }
+   ],
+   "cols": [
+    {
+     "value": "noPlayerPitchFade",
+     "label": "No Player Pitch Fade",
+     "hint": "Keep your character visible even when the camera is looking up."
+    },
+    {
+     "value": "noPlayerDistanceFade",
+     "label": "No Player Distance Fade",
+     "hint": "Keep your character visible even when the camera is close."
+    },
+    {
+     "value": "noMountFade",
+     "label": "No Mount Fade",
+     "hint": "Keep your character and mount visible even when the camera is close or looking up."
+    },
+    {
+     "value": "noNpcFade",
+     "label": "No NPC Fade",
+     "hint": "Keep nearby NPCs visible even when the camera is close or looking up."
+    },
+    {
+     "value": "noPitchClamp",
+     "label": "No Pitch Clamp",
+     "hint": "Let the camera look straight up or straight down."
+    }
+   ],
+   "default": {}
+  }
+ ]
+}
