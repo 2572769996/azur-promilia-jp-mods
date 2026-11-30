@@ -24,20 +24,35 @@ function defaultModDir() {
 /** Top-level scripts are published next to core\ and mods\. */
 const isScript = (rel) => !rel.includes('/') && /\.(bat|sh)$/i.test(rel);
 
+/** A mod's file as { id, sub } (mods/<id>/<sub>), else null. */
+function modFileOf(rel) {
+  const m = /^mods\/([^/]+)\/(.+)$/.exec(rel);
+  return m ? { id: m[1], sub: m[2] } : null;
+}
+
 /**
- * Files every install gets: core, each mod's code and mod.json, the scripts. A mod's CSV files
- * (translations) are downloaded only when they are picked; master.csv is never downloaded.
+ * The shell every install gets: core, the scripts, and for each mod what its settings need before
+ * it is turned on: mod.json, its entry file and the files mod.json lists in "always". The rest of a
+ * mod downloads when it is turned on (Apply changes); its CSV files (translations) when they are
+ * picked. `metaOf(id)` is the mod's mod.json as downloaded here (null when it is not yet).
  */
-const isInstalledByDefault = (rel) =>
-  rel.startsWith('core/') || isScript(rel) || (rel.startsWith('mods/') && !rel.toLowerCase().endsWith('.csv'));
+function isShellFile(rel, metaOf) {
+  if (rel.startsWith('core/') || isScript(rel)) return true;
+  const f = modFileOf(rel);
+  if (!f) return false;
+  if (f.sub === 'mod.json') return true;
+  const meta = metaOf(f.id);
+  return !!meta && (f.sub === meta.entry || (meta.always || []).includes(f.sub));
+}
+
+/** A mod's files that download when it is turned on: all but its CSV files. */
+const isModBody = (rel, id) => rel.startsWith(`mods/${id}/`) && !rel.toLowerCase().endsWith('.csv');
 
 /** Where a published file goes in the mod folder (null: not part of an install). */
 function localPath(modDir, rel) {
   if (rel.startsWith('core/') || rel.startsWith('mods/') || isScript(rel)) return path.join(modDir, ...rel.split('/'));
   return null;
 }
-
-const codeFiles = (manifest) => Object.keys(manifest.files).filter(isInstalledByDefault);
 
 function readJson(file, fallback) {
   try {
@@ -77,4 +92,7 @@ function logLine(modDir, tag, msg) {
   } catch {}
 }
 
-module.exports = { GAME_ID, defaultModDir, isScript, isInstalledByDefault, localPath, codeFiles, readJson, writeJson, dataDir, loadSettings, saveSettings, logLine };
+/** metaOf for isShellFile: the mod.json files downloaded into this mod folder. */
+const localMeta = (modDir) => (id) => readJson(path.join(modDir, 'mods', id, 'mod.json'), null);
+
+module.exports = { GAME_ID, defaultModDir, isScript, modFileOf, isShellFile, isModBody, localMeta, localPath, readJson, writeJson, dataDir, loadSettings, saveSettings, logLine };

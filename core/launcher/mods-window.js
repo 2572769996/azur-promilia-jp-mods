@@ -6,13 +6,20 @@
 //     images (its baked-in text is covered and our label drawn on top). It says "Mods",
 //     "Updates available" or "Restart to finish";
 //   - a compact popup above it:
-//       LUK.GG Mods — v0.2.0                                (Discord) (GitHub) ×
-//       [Check for updates] [Open mods folder] [Remove all mods]
-//       (a status line, only for progress or errors)
-//       Auto-update on launcher start                                       [x]
-//       ─────────────────────────────────────────────────────────────────────
-//       one row per mod setting: its name on the left, its control on the right (a checkbox,
-//       radios for one or two choices, a list for more, a slider for a range)
+//       LUK.GG Mods — v0.4.0  (Up to date)                    (Discord) (GitHub) ×
+//       ▸ General                                    Auto-update, auto-close
+//       ▸ Game text language                                          English
+//       ▸ Graphics                                                    No fade
+//       (a status line, only for progress or problems)
+//       [Discard changes] [Apply changes]
+//     The pill in the header shows the update state and is the update button (check, install,
+//     restart). Sections come from each mod's mod.json ("section", "order"); a collapsed section
+//     shows its mods' brief state. Game-file settings are staged and built together with Apply
+//     changes; the launcher preferences in General apply at once;
+//   - a setting may be a matrix instead: a table of checkboxes (rows x cols; a cell is off
+//     when unset), staged like everything else. Its `simple` list adds a Simple / Advanced
+//     switch to the section heading: one checkbox per group, each covering every row of the
+//     group's cols — the same value as the table;
 //   - a line above the game version with each mod's short status (e.g. "Text: English").
 // All actions go through window.lukMods (page-bridge.js).
 (() => {
@@ -38,21 +45,29 @@
 .lukmods-launch.lukmods-notify .lukmods-label-main { font-size:14px; color:#c8f2ff; animation:lukmods-glow 1.8s ease-in-out infinite; }
 @keyframes lukmods-glow { 0%,100% { text-shadow:0 0 6px rgba(120,190,255,.55) } 50% { text-shadow:0 0 12px rgba(127,240,253,1),0 0 3px #fff } }
 
-.lukmods-popup { --surface:#1c1d22; --border:#2f3138; --line:rgba(255,255,255,.07); --text:#e7e8ec; --dim:#8d909b;
-  --control:#2b2d34; --control-hover:#34363e; --accent:#7cc4ff;
-  position:absolute; left:28px; bottom:128px; width:max-content; min-width:410px; max-width:calc(100% - 56px); max-height:calc(100% - 170px); overflow:auto; z-index:40; box-sizing:border-box;
-  padding:8px 8px 12px; border-radius:8px; background:var(--surface); border:1px solid var(--border); color:var(--text);
+.lukmods-popup { --surface:#1c1d22; --section:#22242a; --border:#2f3138; --line:rgba(255,255,255,.07); --text:#e7e8ec; --dim:#8d909b;
+  --control:#2b2d34; --control-hover:#34363e; --accent:#7cc4ff; --raised:inset 0 1px 0 rgba(255,255,255,.05),0 1px 2px rgba(0,0,0,.35);
+  position:absolute; left:28px; bottom:128px; width:max-content; min-width:380px; max-width:calc(100% - 56px); max-height:calc(100% - 170px);
+  overflow:auto; z-index:40; box-sizing:border-box; border-radius:8px; background:var(--surface); border:1px solid var(--border); color:var(--text);
   box-shadow:0 8px 24px rgba(0,0,0,.45),0 1px 3px rgba(0,0,0,.4); font-family:Inter,sans-serif; font-weight:600; font-size:12px; line-height:1.35;
   color-scheme:dark; accent-color:var(--accent); }
 .lukmods-popup[hidden] { display:none; }
+.lukmods-popup *, .lukmods-popup *::before, .lukmods-popup *::after { box-sizing:border-box; }
 .lukmods-popup::-webkit-scrollbar { width:6px; } .lukmods-popup::-webkit-scrollbar-thumb { background:var(--border); border-radius:3px; }
 .lukmods-popup button, .lukmods-popup input, .lukmods-popup select { font:inherit; }
 
-.lukmods-head { display:flex; align-items:center; gap:4px; color:var(--dim); }
-.lukmods-head h1 { margin:0; padding:0 4px; font:inherit; color:inherit; }
+.lukmods-head { display:flex; align-items:center; gap:4px; padding:8px; color:var(--dim); }
+.lukmods-head h1 { margin:0; padding:0 4px; font:inherit; color:inherit; white-space:nowrap; }
 .lukmods-head h1 a { color:inherit; text-decoration:none; cursor:pointer; }
 .lukmods-head h1 a:hover { color:var(--text); }
 .lukmods-version { font-size:11px; }
+.lukmods-pill { display:flex; align-items:center; margin:-4px 0; padding:3px 7px; border:0; border-radius:999px; background:none; color:var(--dim);
+  font-size:11px !important; white-space:nowrap; cursor:pointer; }
+.lukmods-pill:hover:not([disabled]) { color:var(--text); }
+.lukmods-pill[disabled] { cursor:default; }
+.lukmods-pill.lukmods-blue { background:rgba(59,130,246,.2); color:#93c5fd; }
+.lukmods-pill.lukmods-blue:hover:not([disabled]) { background:rgba(59,130,246,.3); color:#bfdbfe; }
+.lukmods-pill.lukmods-warn { color:#fcd34d; }
 .lukmods-icon { display:flex; align-items:center; justify-content:center; width:24px; height:24px; margin:-4px 0; border-radius:6px; color:var(--dim); cursor:pointer; }
 .lukmods-icon:hover { color:var(--text); background:var(--line); }
 .lukmods-icon svg { width:20px; height:20px; }
@@ -60,51 +75,74 @@
 .lukmods-icon.lukmods-unset { opacity:.4; cursor:default; }
 .lukmods-icon.lukmods-unset:hover { color:var(--dim); background:none; }
 
-.lukmods-body { margin-top:20px; padding:0 4px; display:grid; gap:12px; }
-.lukmods-actions { display:grid; grid-template-columns:repeat(3,1fr); gap:8px; }
-.lukmods-btn { white-space:nowrap; padding:6px 8px; border-radius:6px; cursor:pointer; color:var(--text); background:var(--control);
-  border:1px solid rgba(255,255,255,.06); box-shadow:inset 0 1px 0 rgba(255,255,255,.05),0 1px 2px rgba(0,0,0,.35); transition:background .12s; }
+.lukmods-body { display:grid; gap:8px; padding:0 8px 8px; }
+.lukmods-sections { display:grid; gap:8px; }
+.lukmods-section { padding:10px; border-radius:8px; background:var(--section); border:1px solid var(--border); box-shadow:var(--raised); }
+.lukmods-section > summary { display:flex; align-items:center; gap:4px; list-style:none; cursor:pointer; user-select:none; }
+.lukmods-section > summary::-webkit-details-marker { display:none; }
+.lukmods-section[open] > summary { margin-bottom:12px; }
+.lukmods-chevron { width:16px; height:16px; color:var(--dim); }
+.lukmods-section[open] .lukmods-chevron { transform:rotate(180deg); }
+.lukmods-brief { margin-left:auto; padding-left:16px; color:var(--dim); font-size:11px; white-space:nowrap; }
+.lukmods-section[data-section="Graphics"] .lukmods-brief { text-transform:capitalize; }
+.lukmods-section[open] .lukmods-brief { display:none; }
+.lukmods-mode { margin-left:auto; padding:2px 8px; border:0; border-radius:999px; background:none; color:var(--dim);
+  font-size:11px !important; white-space:nowrap; cursor:pointer; }
+.lukmods-mode:hover { color:var(--text); background:var(--line); }
+.lukmods-section:not([open]) .lukmods-mode { display:none; }
+.lukmods-fields { display:grid; gap:8px; }
+.lukmods-field { display:flex; align-items:center; gap:12px; min-height:20px; }
+.lukmods-field > .lukmods-field-label { flex:1; white-space:nowrap; }
+.lukmods-options { display:flex; flex-wrap:wrap; gap:16px; }
+.lukmods-popup label { display:flex; align-items:center; gap:6px; cursor:pointer; white-space:nowrap; }
+.lukmods-popup input { margin:0; cursor:pointer; }
+.lukmods-popup input[disabled], .lukmods-popup select[disabled] { cursor:default; }
+.lukmods-busy label { cursor:default; opacity:.6; }
+.lukmods-select { min-width:120px; padding:4px 8px; border-radius:6px; color:var(--text); background:var(--control); border:1px solid rgba(255,255,255,.06); cursor:pointer; }
+.lukmods-select:hover:not([disabled]) { background:var(--control-hover); }
+.lukmods-range { display:flex; align-items:center; gap:10px; }
+.lukmods-range input { width:150px; }
+.lukmods-range output { min-width:52px; text-align:right; color:var(--dim); font-variant-numeric:tabular-nums; }
+.lukmods-busy .lukmods-range, .lukmods-busy .lukmods-select { opacity:.6; }
+
+.lukmods-matrix-block { display:grid; gap:6px; overflow-x:auto; }
+.lukmods-matrix { width:100%; border-collapse:collapse; }
+.lukmods-matrix th, .lukmods-matrix td { padding:3px 6px; text-align:center; font-weight:600; }
+.lukmods-matrix thead th { font-weight:600; font-size:11px; line-height:1.25; color:var(--text); max-width:110px; }
+.lukmods-matrix tbody th { text-align:left; white-space:nowrap; padding-right:8px; }
+.lukmods-busy .lukmods-matrix-block { opacity:.6; }
+.lukmods-actions { display:grid; grid-template-columns:1fr 1fr; gap:8px; margin-top:8px; }
+
+.lukmods-btn { white-space:nowrap; padding:8px; border-radius:6px; cursor:pointer; color:var(--text); background:var(--control);
+  border:1px solid rgba(255,255,255,.06); box-shadow:var(--raised); transition:background .12s,opacity .12s; }
+.lukmods-section .lukmods-btn { padding:6px 8px; }
 .lukmods-btn:hover:not([disabled]) { background:var(--control-hover); }
-.lukmods-btn[disabled] { opacity:.55; cursor:default; }
-.lukmods-btn.lukmods-accent { color:var(--accent); }
+.lukmods-btn[disabled] { opacity:.4; cursor:default; }
 .lukmods-btn.lukmods-danger { background:rgba(248,113,113,.1); color:#fecaca; border-color:rgba(248,113,113,.1); }
 .lukmods-btn.lukmods-danger:hover:not([disabled]) { background:rgba(248,113,113,.18); }
-.lukmods-status { margin-top:-4px; color:var(--dim); font-weight:450; }
-.lukmods-status:empty { display:none; }
+.lukmods-btn.lukmods-primary { background:#fafafa; color:#000; border-color:#fafafa; }
+.lukmods-btn.lukmods-primary:hover:not([disabled]) { background:#fff; }
+.lukmods-footer { display:grid; grid-template-columns:1fr 1fr; gap:8px; }
+
+.lukmods-note { display:grid; gap:4px; padding:0 2px; color:var(--dim); font-weight:450; }
+.lukmods-note:empty { display:none; }
 .lukmods-progress { height:3px; margin-top:5px; border-radius:2px; background:var(--line); overflow:hidden; }
 .lukmods-progress span { display:block; height:100%; width:0; background:var(--accent); transition:width .2s; }
 .lukmods-error-text { color:#fca5a5; }
 .lukmods-warn-text { color:#fcd34d; }
-.lukmods-row { display:flex; align-items:center; gap:8px; }
-.lukmods-row > :first-child { flex:1; min-width:0; white-space:nowrap; }
-.lukmods-controls { display:grid; grid-auto-flow:column; grid-auto-columns:minmax(64px,auto); gap:16px; padding:0 8px; }
-.lukmods-controls.lukmods-single { display:flex; justify-content:flex-end; }
-.lukmods-popup label { display:flex; align-items:center; gap:6px; cursor:pointer; }
-.lukmods-popup input { margin:0; cursor:pointer; }
-.lukmods-popup .lukmods-check { margin:0 8px; }
-.lukmods-busy label { cursor:default; opacity:.6; }
-.lukmods-busy input, .lukmods-busy select { cursor:default; }
-.lukmods-select { min-width:120px; padding:4px 8px; border-radius:6px; color:var(--text); background:var(--control); border:1px solid rgba(255,255,255,.06); cursor:pointer; }
-.lukmods-select:hover:not([disabled]) { background:var(--control-hover); }
-.lukmods-select[disabled] { opacity:.6; }
-.lukmods-range { display:flex; align-items:center; gap:10px; }
-.lukmods-range input { width:150px; }
-.lukmods-range output { min-width:52px; text-align:right; color:var(--dim); font-variant-numeric:tabular-nums; }
-.lukmods-busy .lukmods-range { opacity:.6; }
-.lukmods-hr { height:1px; background:var(--line); }
-.lukmods-row-status { margin-top:-6px; color:var(--dim); font-weight:450; }
 .lukmods-badge.lukmods-working { animation:lukmods-breathe 1.4s ease-in-out infinite; }
 .lukmods-badge.lukmods-failed { color:#ff9c9c !important; }
 @keyframes lukmods-breathe { 0%,100% { opacity:1 } 50% { opacity:.45 } }
 `;
 
-  // Discord and GitHub marks, and a close cross (24x24, drawn in the current text colour).
+  // Discord and GitHub marks, a close cross and a chevron (24x24, drawn in the current text colour).
   const ICONS = {
     discord:
       '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M18.957 5.669a.06.06 0 0 0-.026-.023a16.5 16.5 0 0 0-4.069-1.262a.06.06 0 0 0-.065.031a11 11 0 0 0-.507 1.041a15.2 15.2 0 0 0-4.572 0a11 11 0 0 0-.515-1.041a.07.07 0 0 0-.066-.031a16.5 16.5 0 0 0-4.069 1.262a.1.1 0 0 0-.027.022a16.86 16.86 0 0 0-2.953 11.377a.07.07 0 0 0 .026.046a16.6 16.6 0 0 0 4.99 2.523a.06.06 0 0 0 .07-.023a12 12 0 0 0 1.029-1.661a.064.064 0 0 0-.028-.085h-.007a11 11 0 0 1-1.564-.747a.064.064 0 0 1-.023-.087l.016-.019q.159-.117.31-.242a.06.06 0 0 1 .065-.009a11.83 11.83 0 0 0 10.048 0a.06.06 0 0 1 .065.008q.152.126.311.243a.065.065 0 0 1 .013.09l-.018.016a10.3 10.3 0 0 1-1.561.742a.064.064 0 0 0-.037.083v.006a13 13 0 0 0 1.021 1.66a.06.06 0 0 0 .07.024a16.6 16.6 0 0 0 4.999-2.522a.07.07 0 0 0 .026-.046a16.76 16.76 0 0 0-2.952-11.376M8.686 14.774a1.92 1.92 0 0 1-1.799-2.014a1.91 1.91 0 0 1 1.799-2.015a1.9 1.9 0 0 1 1.8 2.015a1.91 1.91 0 0 1-1.8 2.014m6.644 0a1.92 1.92 0 0 1-1.799-2.014a1.91 1.91 0 0 1 1.799-2.015a1.9 1.9 0 0 1 1.8 2.015a1.906 1.906 0 0 1-1.8 2.014"/></svg>',
     github:
       '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" clip-rule="evenodd" d="M12.026 2c-5.509 0-9.974 4.465-9.974 9.974c0 4.406 2.857 8.145 6.821 9.465c.499.09.679-.217.679-.481c0-.237-.008-.865-.011-1.696c-2.775.602-3.361-1.338-3.361-1.338c-.452-1.152-1.107-1.459-1.107-1.459c-.905-.619.069-.605.069-.605c1.002.07 1.527 1.028 1.527 1.028c.89 1.524 2.336 1.084 2.902.829c.091-.645.351-1.085.635-1.334c-2.214-.251-4.542-1.107-4.542-4.93c0-1.087.389-1.979 1.024-2.675c-.101-.253-.446-1.268.099-2.64c0 0 .837-.269 2.742 1.021a9.6 9.6 0 0 1 2.496-.336a9.6 9.6 0 0 1 2.496.336c1.906-1.291 2.742-1.021 2.742-1.021c.545 1.372.203 2.387.099 2.64c.64.696 1.024 1.587 1.024 2.675c0 3.833-2.33 4.675-4.552 4.922c.355.308.675.916.675 1.846c0 1.334-.012 2.41-.012 2.737c0 .267.178.577.687.479C19.146 20.115 22 16.379 22 11.974C22 6.465 17.535 2 12.026 2"/></svg>',
     close: '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="2" d="m8 8l4 4m0 0l4 4m-4-4l4-4m-4 4l-4 4"/></svg>',
+    chevron: '<svg class="lukmods-chevron" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m7 10l5 5l5-5"/></svg>',
   };
 
   let status = null;
@@ -199,65 +237,43 @@
     popup.hidden = true;
     popup.addEventListener('click', (e) => e.stopPropagation());
 
-    // LUK.GG Mods — v0.2.0                                 (Discord) (GitHub) ×
+    // LUK.GG Mods — v0.4.0  (pill)                          (Discord) (GitHub) ×
     const head = el('header', 'lukmods-head');
     const title = el('h1');
     title.append(siteLink('website', '', 'LUK.GG'), ' Mods ', el('span', 'lukmods-version'));
+    const pill = el('button', 'lukmods-pill');
+    pill.addEventListener('click', () => pillAction && pillAction());
     const close = el('a', 'lukmods-icon');
     close.innerHTML = ICONS.close;
     close.title = 'Close';
     close.addEventListener('click', () => toggle(false));
-    head.append(title, siteLink('discord', 'lukmods-icon lukmods-first', ICONS.discord), siteLink('github', 'lukmods-icon', ICONS.github), close);
+    head.append(title, pill, siteLink('discord', 'lukmods-icon lukmods-first', ICONS.discord), siteLink('github', 'lukmods-icon', ICONS.github), close);
 
     const body = el('div', 'lukmods-body');
-    const actions = el('div', 'lukmods-actions');
-    const main = el('button', 'lukmods-btn lukmods-main-action', 'Check for updates');
-    main.addEventListener('click', () => mainAction());
-    const folder = el('button', 'lukmods-btn', 'Open mods folder');
-    folder.addEventListener('click', () => api.openFolder());
-    const remove = el('button', 'lukmods-btn lukmods-danger', 'Remove all mods');
-    remove.title = 'Put back the original game files and remove the Mods button from the launcher.';
-    remove.addEventListener('click', () => {
-      const ok = window.confirm(
-        'Remove all mods?\n\nThe launcher closes, the original game files are put back, the Mods button is removed from the launcher and the mod folder (with its settings and backups) is deleted. A window shows each step. To use the mods again, run windows-install-azuprojp-mods.bat.',
-      );
-      if (ok) api.revertAll();
+    const footer = el('div', 'lukmods-footer');
+    const discard = el('button', 'lukmods-btn lukmods-discard', 'Discard changes');
+    discard.addEventListener('click', () => {
+      pending.clear();
+      renderPopup(true);
     });
-    actions.append(main, folder, remove);
-
-    const auto = el('div', 'lukmods-row lukmods-auto');
-    const autoBox = el('input', 'lukmods-check');
-    autoBox.type = 'checkbox';
-    autoBox.addEventListener('change', () => run(() => api.setAutoUpdate(autoBox.checked)));
-    auto.append(el('span', '', 'Auto-update on launcher start'), autoBox);
-    auto.title = 'When the launcher starts, check for mod updates and install them.';
-
-    const closeLauncher = el('div', 'lukmods-row lukmods-close-launcher');
-    const closeBox = el('input', 'lukmods-check');
-    closeBox.type = 'checkbox';
-    closeBox.addEventListener('change', () => run(() => api.setCloseLauncherAfterStart(closeBox.checked)));
-    closeLauncher.append(el('span', '', 'Close launcher after starting the game'), closeBox);
-    closeLauncher.title = 'Close after the game starts successfully. The game keeps running independently. Changing this preference does not rebuild game files.';
-
-    body.append(actions, el('div', 'lukmods-status'), auto, closeLauncher, el('div', 'lukmods-hr'), el('div', 'lukmods-mods'));
+    const apply = el('button', 'lukmods-btn lukmods-primary lukmods-apply', 'Apply changes');
+    apply.addEventListener('click', () => applyChanges());
+    footer.append(discard, apply);
+    body.append(el('div', 'lukmods-sections'), el('div', 'lukmods-note'), footer);
     popup.append(head, body);
     document.querySelector('.app-container').appendChild(popup);
     document.addEventListener('click', () => toggle(false));
     document.addEventListener('keydown', (e) => e.key === 'Escape' && toggle(false));
   }
 
-  // The first button: Check for updates, Install updates, or Restart launcher.
-  function mainAction() {
-    if (status.busy || checking) return;
-    if (status.needsRestart) api.restart();
-    else if (status.updates.count) run(() => api.applyUpdates());
-    else checkNow();
-  }
+  // ------------------------------------------------------------ update pill
 
-  // Feedback for a check the user started: "Checking..." while it runs, then "Up to date!".
+  // Feedback for a check the user started: "Checking…" for at least a moment.
   let checking = false;
-  let checkNote = 0;
+  let pillAction = null;
+
   async function checkNow() {
+    if (checking) return;
     checking = true;
     renderPopup();
     const started = Date.now();
@@ -265,173 +281,436 @@
     try {
       s = await api.checkUpdates();
     } catch {}
-    // keep "Checking..." visible long enough to be seen
     await new Promise((r) => setTimeout(r, Math.max(0, 600 - (Date.now() - started))));
     checking = false;
-    checkNote = Date.now() + 2500;
-    setTimeout(renderPopup, 2600);
     setStatus(s || (await api.getStatus()));
   }
 
-  // Progress is shown where the work was started (status.activity):
-  //   'update'      under the buttons            "Installing updates…"
-  //   'setting'     on that mod's row            "Applying…"
-  //   'background'  above the game version      "Updating game files…" (launcher start, game start)
-  // With the popup closed, any work shows above the game version.
-  const LABELS = { update: 'Installing updates…', setting: 'Applying…', background: 'Updating game files…' };
+  const ago = (iso) => {
+    const min = Math.round((Date.now() - Date.parse(iso)) / 60000);
+    if (!iso || !Number.isFinite(min)) return '';
+    return min < 1 ? 'just now' : min < 60 ? `${min} min ago` : `${Math.round(min / 60)} h ago`;
+  };
+
+  /** { text, cls, action, title } of the header pill. */
+  function pillState(s) {
+    const u = s.updates;
+    if (s.needsRestart) return { text: 'Restart to finish', cls: 'lukmods-blue', action: () => api.restart(), title: 'Restart the launcher to load the updated mods.' };
+    if (s.busy && s.activity === 'update') return { text: `Installing… ${Math.round((s.frac || 0) * 100)}%`, cls: 'lukmods-blue', action: null, title: '' };
+    if (u.count) return { text: 'Update available', cls: 'lukmods-blue', action: s.busy ? null : () => run(() => api.applyUpdates()), title: 'Install the update.' };
+    if (checking || u.checking) return { text: 'Checking…', cls: '', action: null, title: '' };
+    if (u.error) return { text: "Couldn't check", cls: 'lukmods-warn', action: checkNow, title: `${u.error}\nClick to try again.` };
+    const when = u.checked ? `Checked ${ago(u.checked)}. ` : '';
+    return { text: 'Up to date', cls: '', action: checkNow, title: `${u.held ? `${u.held}\n` : ''}${when}Click to check again.` };
+  }
+
+  function renderPill(s) {
+    const pill = popup.querySelector('.lukmods-pill');
+    const p = pillState(s);
+    pill.textContent = p.text;
+    pill.className = `lukmods-pill ${p.cls}`;
+    pill.title = p.title;
+    pill.disabled = !p.action;
+    pillAction = p.action;
+  }
+
+  // ------------------------------------------------------------ sections
+
+  // Game-file settings the user changed but has not applied yet: "<mod>\0<key>" -> value.
+  const pending = new Map();
+  const pendingKey = (mod, setting) => `${mod.id}\0${setting.key}`;
+  const shownValue = (mod, setting) => (pending.has(pendingKey(mod, setting)) ? pending.get(pendingKey(mod, setting)) : setting.value);
+  let dragging = false; // a slider is held: redrawing now would drop it
+
+  // Which sections are open; kept in the launcher's page storage when it allows it.
+  const OPEN_KEY = 'lukmods-open-sections';
+  let open = {};
+  try {
+    open = JSON.parse(localStorage.getItem(OPEN_KEY) || '{}') || {};
+  } catch {}
+  const saveOpen = () => {
+    try {
+      localStorage.setItem(OPEN_KEY, JSON.stringify(open));
+    } catch {}
+  };
+
+  // Sections shown in their Advanced form (a mod's `simple` list folds the table behind it).
+  const MODE_KEY = 'lukmods-advanced-sections';
+  let advanced = new Set();
+  try {
+    advanced = new Set(JSON.parse(localStorage.getItem(MODE_KEY) || '[]') || []);
+  } catch {}
+  const saveAdvanced = () => {
+    try {
+      localStorage.setItem(MODE_KEY, JSON.stringify([...advanced]));
+    } catch {}
+  };
+
+  function stage(mod, setting, value) {
+    const k = pendingKey(mod, setting);
+    if (value === setting.value) pending.delete(k);
+    else pending.set(k, value);
+    renderPopup(true);
+  }
+
+  /** The control(s) of one setting. `labelled`: show its label (off when it is alone in its section,
+   *  unless the setting has "labelled": true). */
+  function fieldOf(mod, setting, labelled, busy) {
+    const shown = shownValue(mod, setting);
+    const label = setting.label || mod.name;
+    if (setting.type === 'toggle') {
+      const row = el('label', 'lukmods-field');
+      const input = el('input');
+      input.type = 'checkbox';
+      input.checked = Boolean(shown);
+      input.disabled = busy;
+      input.addEventListener('change', () => stage(mod, setting, input.checked));
+      row.append(input, label);
+      if (setting.hint) row.title = setting.hint;
+      return row;
+    }
+    const row = el('div', 'lukmods-field');
+    if (setting.hint) row.title = setting.hint; // a setting's "hint": the tooltip over its row
+    if (labelled) row.appendChild(el('span', 'lukmods-field-label', label));
+    if (setting.type === 'choice' && setting.options.length > 2) {
+      // three or more choices: a list
+      const select = el('select', 'lukmods-select');
+      for (const opt of setting.options) {
+        const option = el('option', '', opt.label);
+        option.value = opt.value;
+        select.appendChild(option);
+      }
+      select.value = shown;
+      select.disabled = busy;
+      select.addEventListener('change', () => stage(mod, setting, setting.options.find((o) => o.value === select.value).value));
+      row.appendChild(select);
+    } else if (setting.type === 'choice') {
+      const group = el('div', 'lukmods-options');
+      for (const opt of setting.options) {
+        const l = el('label');
+        const input = el('input');
+        input.type = 'radio';
+        input.name = `lukmods-${mod.id}-${setting.key}`;
+        input.checked = opt.value === shown;
+        input.disabled = busy;
+        input.addEventListener('change', () => stage(mod, setting, opt.value));
+        l.append(input, opt.label.replace(/\s*\(Original\)$/, ''));
+        l.title = opt.label;
+        group.appendChild(l);
+      }
+      row.appendChild(group);
+    } else if (setting.type === 'range') {
+      // a slider: { min, max, step, prefix, suffix, offLabel }
+      const box = el('div', 'lukmods-range');
+      const input = el('input');
+      input.type = 'range';
+      input.min = setting.min;
+      input.max = setting.max;
+      input.step = setting.step || 1;
+      input.value = Number(shown) || 0;
+      input.disabled = busy;
+      const out = el('output');
+      const show = () => {
+        const v = Number(input.value);
+        out.textContent = v === Number(setting.min) && setting.offLabel ? setting.offLabel : `${setting.prefix || ''}${v}${setting.suffix || ''}`;
+      };
+      show();
+      input.addEventListener('input', show);
+      input.addEventListener('pointerdown', () => (dragging = true));
+      input.addEventListener('pointerup', () => setTimeout(() => (dragging = false), 0));
+      input.addEventListener('change', () => {
+        dragging = false;
+        stage(mod, setting, Number(input.value));
+      });
+      box.append(input, out);
+      row.appendChild(box);
+    } else if (setting.type === 'matrix') {
+      return matrixField(mod, setting, shown, labelled, busy);
+    } else {
+      return null;
+    }
+    return row;
+  }
+
+  /**
+   * A matrix setting: rows x cols of checkboxes, staged like every other setting (the global
+   * Apply changes button builds them). A checked cell is `true`; an unchecked one is unset.
+   * A `simple` list gives the section its Simple form (a switch in the heading): one
+   * checkbox per group, each covering every row of the group's cols.
+   */
+  function matrixField(mod, setting, shown, labelled, busy) {
+    const cells = shown || {};
+    if (setting.simple && (setting.simpleOnly || !advanced.has(mod.section))) return simpleField(mod, setting, cells, busy);
+    const root = el('div', 'lukmods-matrix-block');
+    if (labelled) root.appendChild(el('span', 'lukmods-field-label', setting.label || mod.name));
+    const table = el('table', 'lukmods-matrix');
+    const headRow = el('tr');
+    headRow.appendChild(el('th'));
+    for (const col of setting.cols || []) {
+      const th = el('th', '', col.label || col.value);
+      th.title = col.hint || '';
+      headRow.appendChild(th);
+    }
+    const thead = el('thead');
+    thead.appendChild(headRow);
+    const tbody = el('tbody');
+    for (const row of setting.rows || []) {
+      const tr = el('tr');
+      const rowHead = el('th', '', row.label || row.value);
+      rowHead.title = row.hint || '';
+      tr.appendChild(rowHead);
+      for (const col of setting.cols || []) tr.appendChild(matrixCell(mod, setting, row, col, cells, busy));
+      tbody.appendChild(tr);
+    }
+    table.append(thead, tbody);
+    root.appendChild(table);
+    return root;
+  }
+
+  /** Deep-equal matrix values: { row: { col: true } }, key order ignored. */
+  function sameCells(a, b) {
+    a = a || {};
+    b = b || {};
+    const ra = Object.keys(a);
+    if (ra.length !== Object.keys(b).length) return false;
+    return ra.every((r) => {
+      const ca = a[r] || {};
+      const cb = b[r] || {};
+      const cols = Object.keys(ca);
+      if (cols.length !== Object.keys(cb).length) return false;
+      return cols.every((c) => ca[c] === cb[c]);
+    });
+  }
+
+  /** Stage a matrix's whole cells value (back at the saved value means nothing staged). */
+  function stageCells(mod, setting, cells) {
+    const k = pendingKey(mod, setting);
+    if (sameCells(cells, setting.value)) pending.delete(k);
+    else pending.set(k, cells);
+    renderPopup(true);
+  }
+
+  /** One checkbox cell of a matrix. */
+  function matrixCell(mod, setting, row, col, cells, busy) {
+    const td = el('td');
+    const input = el('input');
+    input.type = 'checkbox';
+    input.checked = (cells[row.value] || {})[col.value] === true;
+    input.disabled = busy;
+    input.addEventListener('change', () => {
+      const next = { ...cells };
+      const cols = { ...(next[row.value] || {}) };
+      if (input.checked) cols[col.value] = true;
+      else delete cols[col.value];
+      if (Object.keys(cols).length) next[row.value] = cols;
+      else delete next[row.value];
+      stageCells(mod, setting, next);
+    });
+    td.appendChild(input);
+    return td;
+  }
+
+  /**
+   * The Simple form of a matrix with a `simple` list: one checkbox per group, each covering
+   * every row of the group's cols — the same cells value, viewed as a whole.
+   */
+  function simpleField(mod, setting, cells, busy) {
+    const rows = setting.rows || [];
+    const root = el('div', 'lukmods-fields');
+    for (const group of setting.simple || []) {
+      const cols = group.cols || [];
+      const row = el('label', 'lukmods-field');
+      const input = el('input');
+      input.type = 'checkbox';
+      input.checked = rows.every((r) => cols.every((c) => (cells[r.value] || {})[c] === true));
+      input.disabled = busy;
+      input.addEventListener('change', () => {
+        const next = { ...cells };
+        for (const r of rows) {
+          const was = { ...(next[r.value] || {}) };
+          for (const c of cols) {
+            if (input.checked) was[c] = true;
+            else delete was[c];
+          }
+          if (Object.keys(was).length) next[r.value] = was;
+          else delete next[r.value];
+        }
+        stageCells(mod, setting, next);
+      });
+      row.append(input, group.label);
+      root.appendChild(row);
+    }
+    return root;
+  }
+
+  function section(name, brief, fill, modes) {
+    const d = el('details', 'lukmods-section');
+    d.dataset.section = name;
+    d.open = Boolean(open[name]);
+    const summary = el('summary');
+    summary.append(el('span', '', name));
+    summary.insertAdjacentHTML('beforeend', ICONS.chevron);
+    if (modes) {
+      // a section whose mod has a `simple` list: the heading's Simple / Advanced switch
+      const btn = el('button', 'lukmods-mode', advanced.has(name) ? 'Simple' : 'Advanced');
+      btn.title = advanced.has(name) ? 'Back to the all-cameras checkboxes' : 'The per-camera table';
+      btn.addEventListener('click', (e) => {
+        e.preventDefault(); // a click in the heading must not also collapse the section
+        e.stopPropagation();
+        if (advanced.has(name)) advanced.delete(name);
+        else advanced.add(name);
+        saveAdvanced();
+        renderPopup(true);
+      });
+      summary.appendChild(btn);
+    }
+    summary.appendChild(el('span', 'lukmods-brief', brief));
+    d.addEventListener('toggle', () => {
+      open[name] = d.open;
+      saveOpen();
+    });
+    const body = el('div', 'lukmods-fields');
+    fill(body);
+    d.append(summary, body);
+    return d;
+  }
+
+  /** General: the launcher preferences (applied at once) and the install's buttons. */
+  function generalSection(s) {
+    const brief = [s.autoUpdate && 'Auto-update', s.closeLauncherAfterStart && 'auto-close'].filter(Boolean).join(', ') || 'Manual updates';
+    return section('General', brief.charAt(0).toUpperCase() + brief.slice(1), (body) => {
+      const pref = (text, title, checked, set) => {
+        const row = el('label', 'lukmods-field');
+        const input = el('input');
+        input.type = 'checkbox';
+        input.checked = checked;
+        input.addEventListener('change', () => run(() => set(input.checked)));
+        row.append(input, text);
+        row.title = title;
+        return row;
+      };
+      body.append(
+        pref('Auto-update mods when the launcher starts', 'Install mod updates by themselves. Updates to the mods\' core then ask for a launcher restart.', Boolean(s.autoUpdate), api.setAutoUpdate),
+        pref('Close launcher after starting the game', 'Close after the game starts successfully. The game keeps running on its own.', Boolean(s.closeLauncherAfterStart), api.setCloseLauncherAfterStart),
+      );
+      const actions = el('div', 'lukmods-actions');
+      const folder = el('button', 'lukmods-btn', 'Open mods folder');
+      folder.addEventListener('click', () => api.openFolder());
+      const remove = el('button', 'lukmods-btn lukmods-danger', 'Remove all mods');
+      remove.title = 'Put back the original game files and remove the Mods button from the launcher.';
+      remove.disabled = s.busy;
+      remove.addEventListener('click', () => {
+        const ok = window.confirm(
+          'Remove all mods?\n\nThe launcher closes, the original game files are put back, the Mods button is removed from the launcher and the mod folder (with its settings and backups) is deleted. A window shows each step. To use the mods again, run windows-install-azuprojp-mods.bat.',
+        );
+        if (ok) api.revertAll();
+      });
+      actions.append(folder, remove);
+      body.appendChild(actions);
+    });
+  }
+
+  /** The mods' sections, in their mod.json order; a collapsed one shows its mods' brief state. */
+  function modSections(s) {
+    const groups = new Map();
+    for (const mod of s.mods) {
+      if (!mod.settings.some((x) => ['toggle', 'choice', 'range', 'matrix'].includes(x.type))) continue;
+      if (!groups.has(mod.section)) groups.set(mod.section, { order: mod.order, mods: [] });
+      const g = groups.get(mod.section);
+      g.order = Math.min(g.order, mod.order);
+      g.mods.push(mod);
+    }
+    return [...groups.entries()]
+      .sort((a, b) => a[1].order - b[1].order || a[0].localeCompare(b[0]))
+      .map(([name, g]) => {
+        const brief = g.mods.map((m) => m.brief).filter(Boolean).join(', ') || 'Off';
+        const count = g.mods.reduce((n, m) => n + m.settings.length, 0);
+        const modes = g.mods.some((m) => m.settings.some((x) => x.type === 'matrix' && x.simple && !x.simpleOnly));
+        return section(name, brief, (body) => {
+          for (const mod of g.mods) {
+            for (const setting of mod.settings) {
+              const f = fieldOf(mod, setting, count > 1 || setting.labelled === true, s.busy);
+              if (f) body.appendChild(f);
+            }
+          }
+          if (s.busy) body.classList.add('lukmods-busy');
+        }, modes);
+      });
+  }
+
+  // ------------------------------------------------------------ status line and footer
+
+  const LABELS = { apply: 'Applying changes…', update: 'Installing updates…', background: 'Updating game files…' };
   // A background check that finds everything current is not shown (it takes a moment and changes nothing).
   const working = (s) => s.busy && !(s.activity === 'background' && s.phase === 'start');
 
-  function progressEl(s, cls) {
-    const box = el('div', cls, LABELS[s.activity] || 'Working…');
-    const bar = el('div', 'lukmods-progress');
-    const fill = el('span');
-    fill.style.width = `${Math.round((s.frac || 0) * 100)}%`;
-    bar.appendChild(fill);
-    box.appendChild(bar);
-    return box;
-  }
-
-  /** Under the buttons: update / background progress and problems (a setting's are on its row). */
-  function renderStatus(box, s) {
+  function renderNote(box, s) {
     box.innerHTML = '';
     const line = (cls, text) => box.appendChild(el('div', cls, text));
     if (s.busy) {
-      if (working(s) && s.activity !== 'setting') box.appendChild(progressEl(s, ''));
+      if (working(s) && s.activity !== 'update') {
+        const row = el('div', '', LABELS[s.activity] || 'Working…');
+        const bar = el('div', 'lukmods-progress');
+        const fill = el('span');
+        fill.style.width = `${Math.round((s.frac || 0) * 100)}%`;
+        bar.appendChild(fill);
+        row.appendChild(bar);
+        box.appendChild(row);
+      }
       return;
     }
-    if (s.updates.error && Date.now() < checkNote) line('lukmods-error-text', `Could not check for updates: ${s.updates.error}`);
-    if (s.updates.held) line('', s.updates.held);
-    if (s.error && s.activity !== 'setting') line('lukmods-error-text', s.error);
+    if (s.error) line('lukmods-error-text', s.error);
     for (const w of s.warnings || []) line('lukmods-warn-text', w);
   }
 
-  /** Under a mod's rows: "Applying…" while its new setting is built, or why that failed. */
-  function modStatus(mod, s) {
-    if (s.activity !== 'setting' || s.activityMod !== mod.id) return null;
-    if (s.busy) return progressEl(s, 'lukmods-row-status');
-    if (s.error) return el('div', 'lukmods-row-status lukmods-error-text', s.error);
-    return null;
-  }
-
-  let pending = null; // { mod, key, value } being applied
-  let dragging = false; // a slider is held: redrawing now would drop it
-
-  /** One row per setting: the mod's name (or the setting's label) on the left, its control on the right. */
-  function settingRows(mod, s) {
-    const rows = [];
-    const many = mod.settings.length > 1;
-    for (const setting of mod.settings) {
-      const row = el('div', `lukmods-row ${s.busy ? 'lukmods-busy' : ''}`);
-      row.appendChild(el('div', '', many ? setting.label || setting.key : mod.name));
-      const controls = el('div', 'lukmods-controls');
-      const change = (value) => {
-        if (status.busy || value === setting.value) return;
-        pending = { mod: mod.id, key: setting.key, value };
-        run(() => api.setSetting(mod.id, setting.key, value)).finally(() => {
-          pending = null;
-          renderPopup();
-        });
-      };
-      // while a choice is being applied, show it as selected already
-      const shown = pending && pending.mod === mod.id && pending.key === setting.key ? pending.value : setting.value;
-      if (setting.type === 'choice' && setting.options.length > 2) {
-        // three or more choices: a list
-        const select = el('select', 'lukmods-select');
-        for (const opt of setting.options) {
-          const option = el('option', '', opt.label);
-          option.value = opt.value;
-          select.appendChild(option);
-        }
-        select.value = shown;
-        select.disabled = s.busy;
-        select.addEventListener('change', () => change(setting.options.find((o) => o.value === select.value).value));
-        controls.classList.add('lukmods-single');
-        controls.appendChild(select);
-      } else if (setting.type === 'choice') {
-        const group = `lukmods-${mod.id}-${setting.key}`;
-        for (const opt of setting.options) {
-          const label = el('label');
-          const input = el('input');
-          input.type = 'radio';
-          input.name = group;
-          input.checked = opt.value === shown;
-          input.disabled = s.busy;
-          input.addEventListener('change', () => change(opt.value));
-          label.append(input, opt.label.replace(/\s*\(Original\)$/, ''));
-          label.title = opt.label;
-          controls.appendChild(label);
-        }
-      } else if (setting.type === 'range') {
-        // a slider: { min, max, step, prefix, suffix, offLabel }; applied when it is let go
-        const box = el('div', 'lukmods-range');
-        const input = el('input');
-        input.type = 'range';
-        input.min = setting.min;
-        input.max = setting.max;
-        input.step = setting.step || 1;
-        input.value = Number(shown) || 0;
-        input.disabled = s.busy;
-        const out = el('output');
-        const show = () => {
-          const v = Number(input.value);
-          out.textContent = v === Number(setting.min) && setting.offLabel ? setting.offLabel : `${setting.prefix || ''}${v}${setting.suffix || ''}`;
-        };
-        show();
-        input.addEventListener('input', show);
-        input.addEventListener('pointerdown', () => (dragging = true));
-        input.addEventListener('change', () => {
-          dragging = false;
-          change(Number(input.value));
-        });
-        input.addEventListener('pointerup', () => setTimeout(() => (dragging = false), 0));
-        box.append(input, out);
-        controls.classList.add('lukmods-single');
-        controls.appendChild(box);
-      } else if (setting.type === 'toggle') {
-        const label = el('label');
-        const input = el('input');
-        input.type = 'checkbox';
-        input.checked = Boolean(shown);
-        input.disabled = s.busy;
-        input.addEventListener('change', () => change(input.checked));
-        label.appendChild(input);
-        controls.classList.add('lukmods-single');
-        controls.appendChild(label);
-      } else {
-        continue;
-      }
-      row.appendChild(controls);
-      rows.push(row);
+  async function applyChanges() {
+    if (!pending.size || status.busy) return;
+    const changes = [...pending].map(([k, value]) => {
+      const [modId, key] = k.split('\0');
+      return { modId, key, value };
+    });
+    try {
+      await api.applySettings(changes);
+      pending.clear();
+    } catch {
+      // the error is in the status; the changes stay staged so they can be applied again
     }
-    return rows;
+    setStatus(await api.getStatus());
   }
 
-  function renderPopup() {
+  // ------------------------------------------------------------ render
+
+  let lastSections = '';
+
+  /** Redraw the popup. The sections are only rebuilt when what they show changed (or `force`). */
+  function renderPopup(force) {
     if (!popup || popup.hidden || !status || dragging) return;
     const s = status;
+    // a staged value the settings now hold is no longer a change
+    for (const mod of s.mods) for (const setting of mod.settings) if (pending.get(pendingKey(mod, setting)) === setting.value) pending.delete(pendingKey(mod, setting));
+
     popup.querySelector('.lukmods-version').textContent = s.version ? `— v${s.version}` : '';
     for (const a of popup.querySelectorAll('.lukmods-site-link')) {
       const url = s.links && s.links[a.dataset.link];
       a.classList.toggle('lukmods-unset', !url);
       a.title = url || 'Address not set yet';
     }
-    const main = popup.querySelector('.lukmods-main-action');
-    const upToDate = !s.updates.error && !s.updates.held && Date.now() < checkNote;
-    main.textContent = s.needsRestart ? 'Restart launcher' : s.updates.count ? 'Install updates' : checking ? 'Checking...' : upToDate ? 'Up to date!' : 'Check for updates';
-    main.classList.toggle('lukmods-accent', Boolean(s.needsRestart || s.updates.count));
-    main.disabled = Boolean(s.busy || checking);
-    popup.querySelector('.lukmods-auto input').checked = Boolean(s.autoUpdate);
-    popup.querySelector('.lukmods-close-launcher input').checked = Boolean(s.closeLauncherAfterStart);
-    renderStatus(popup.querySelector('.lukmods-status'), s);
-    const list = popup.querySelector('.lukmods-mods');
-    list.innerHTML = '';
-    list.style.cssText = 'display:grid; gap:12px;';
-    for (const mod of s.mods) {
-      for (const row of settingRows(mod, s)) list.appendChild(row);
-      const note = modStatus(mod, s);
-      if (note) list.appendChild(note);
+    renderPill(s);
+
+    const key = JSON.stringify([s.mods, s.busy, s.autoUpdate, s.closeLauncherAfterStart, [...pending]]);
+    if (force || key !== lastSections) {
+      lastSections = key;
+      const box = popup.querySelector('.lukmods-sections');
+      box.innerHTML = '';
+      box.append(generalSection(s), ...modSections(s));
     }
+    renderNote(popup.querySelector('.lukmods-note'), s);
+
+    const apply = popup.querySelector('.lukmods-apply');
+    const applying = s.busy && s.activity === 'apply';
+    apply.textContent = applying ? 'Applying…' : 'Apply changes';
+    apply.disabled = !pending.size || s.busy;
+    popup.querySelector('.lukmods-discard').disabled = !pending.size || s.busy;
   }
 
   // ------------------------------------------------------------ line above the game version
@@ -453,7 +732,7 @@
     }
     const s = status;
     const popupOpen = popup && !popup.hidden;
-    let text = s.mods.map((m) => m.badge).filter(Boolean).join(' · ');
+    let text = s.mods.map((m) => m.badge).filter(Boolean).join(', ');
     let state = '';
     if (working(s) && (!popupOpen || s.activity === 'background')) [text, state] = [LABELS[s.activity] || 'Working…', 'lukmods-working'];
     else if (!s.busy && s.error && s.activity === 'background') [text, state] = ["Couldn't update game files (open Mods)", 'lukmods-failed'];

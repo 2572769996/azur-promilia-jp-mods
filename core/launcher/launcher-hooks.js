@@ -50,6 +50,8 @@ function loadMods() {
   const root = path.join(modDir, 'mods');
   const out = [];
   for (const id of fs.existsSync(root) ? fs.readdirSync(root).sort() : []) {
+    // Installed updates can leave the retired camera-fade mod on disk.
+    if (id === 'camera-fade' && out.some((mod) => mod.id === 'camera')) continue;
     const dir = path.join(root, id);
     const meta = folder.readJson(path.join(dir, 'mod.json'), null);
     if (!meta) continue;
@@ -61,6 +63,63 @@ function loadMods() {
     }
   }
   return out;
+}
+
+/**
+ * Load the mods again after their files were updated: their code (and anything it loaded from
+ * mods\) is dropped from the require cache first. Core modules stay loaded; mod updates are only
+ * applied this way when the update has no core changes (see applyUpdates()).
+ */
+function reloadMods() {
+  const root = path.join(modDir, 'mods') + path.sep;
+  for (const key of Object.keys(require.cache)) if (key.startsWith(root)) delete require.cache[key];
+  mods = loadMods();
+  syncModWindows();
+  log(`Reloaded the mods: ${mods.map((m) => `${m.id} ${m.meta.version || ''}`.trim()).join(', ') || 'none'}.`);
+}
+
+// Mods with "window": true in mod.json run their own window process (core\launcher\mod-window.js)
+// while they are on (isOn()). It is started from this launcher program and outlives the launcher
+// while the game runs.
+const windowsOn = new Map(); // mod id -> true while this launcher started it
+
+// While a mod window may run, tell it the launcher is alive (corelaunchermod-window.js).
+let heartbeat = null;
+function beat() {
+  try {
+    fs.writeFileSync(path.join(dataDir, 'launcher-heartbeat'), String(Date.now()));
+  } catch {}
+}
+
+function syncModWindows(changed = []) {
+  if (!heartbeat && mods.some((m) => m.meta.window)) {
+    beat();
+    heartbeat = setInterval(beat, 5000);
+    heartbeat.unref();
+  }
+  for (const mod of mods) {
+    if (!mod.meta.window) continue;
+    const on = isOn(mod);
+    // off: stop it when this launcher started it or its settings just changed (it may have been
+    // started by an earlier launcher)
+    if (!on && !windowsOn.get(mod.id) && !changed.includes(mod.id)) continue;
+    windowsOn.set(mod.id, on);
+    try {
+      const env = { ...process.env };
+      delete env.ELECTRON_RUN_AS_NODE;
+      const args = ['--luk-mod-window', mod.id, on ? '--reload' : '--quit', '--luk-launcher-pid', String(process.pid)];
+      childProcess.spawn(process.execPath, args, { detached: true, stdio: 'ignore', env, windowsHide: false }).unref();
+      log(`${on ? 'Started' : 'Stopped'} the ${mod.id} window.`);
+    } catch (e) {
+      log(`The ${mod.id} window could not be started: ${e.message}`);
+    }
+  }
+}
+
+/** A mod is on while its "enabled" setting is, or as its active({ settings }) says. */
+function isOn(mod, s = settings()) {
+  const values = settingsOf(mod, s);
+  return typeof mod.module.active === 'function' ? call(mod, 'active', { settings: values, dir: mod.dir }) === true : values.enabled === true;
 }
 
 function settingsOf(mod, s = settings()) {
@@ -109,13 +168,16 @@ function publicStatus() {
       settings: (mod.meta.settings || []).map((def) => ({ ...def, value: values[def.key], options: call(mod, 'options', def.key, ctx) || [] })),
       summary: call(mod, 'summary', ctx) || '',
       badge: call(mod, 'badge', ctx) || '',
+      brief: call(mod, 'brief', ctx) || '', // a few words for its collapsed section ("No fade")
+      section: mod.meta.section || mod.meta.name || mod.id,
+      order: Number.isFinite(mod.meta.order) ? mod.meta.order : 100,
     };
   });
   return {
     ...status,
     warnings: status.warnings.length ? status.warnings : (state.stats && state.stats.warnings) || [],
     mods: list,
-    updates: { count: available.files.length, checked: available.checked, error: available.error, held: available.held },
+    updates: { count: available.files.length, checked: available.checked, error: available.error, held: available.held, checking },
     autoUpdate: s.autoUpdate !== false, // on unless the user turned it off
     closeLauncherAfterStart: s.closeLauncherAfterStart === true, // opt-in; no game rebuild
     needsRestart,
@@ -162,14 +224,22 @@ async function manifest() {
   return lastManifest;
 }
 
-/** A file only takes effect after a launcher restart when it is code the launcher has loaded. */
-const needsRestartFor = (rel) => rel.startsWith('core/') || (rel.startsWith('mods/') && /\.(js|json)$/i.test(rel) && !/\/translations\//.test(rel));
+/**
+ * Core code only takes effect after a launcher restart. Mod files apply right away: the mods are
+ * reloaded, and builds run in a fresh worker that loads the files from disk.
+ */
+const needsRestartFor = (rel) => rel.startsWith('core/');
 
 /**
- * Compare this install with the newest signed release (nothing is downloaded): every file an
- * install always has, plus the mod files already downloaded here (e.g. the picked translation).
+ * Compare this install with the newest signed release (nothing is downloaded): the shell every
+ * install has, plus the files downloaded here (mods that were turned on, picked translations).
+ * Mods never turned on are not tracked; they download when they are.
  */
+let checking = false; // an update check is running (the popup's header shows "Checking…")
+
 async function checkForUpdates() {
+  checking = true;
+  broadcast();
   try {
     const m = await manifest();
     const held = updates.olderReleaseMessage(config.version, m.version);
@@ -177,7 +247,7 @@ async function checkForUpdates() {
     for (const rel of held ? [] : Object.keys(m.files)) {
       const dest = folder.localPath(modDir, rel);
       if (!dest) continue;
-      if (!folder.isInstalledByDefault(rel) && !fs.existsSync(dest)) continue;
+      if (!folder.isShellFile(rel, folder.localMeta(modDir)) && !fs.existsSync(dest)) continue;
       if (!updates.fileMatches(dest, m.files[rel])) files.push(rel);
     }
     available = { files, checked: new Date().toISOString(), error: null, version: m.version, held };
@@ -187,14 +257,29 @@ async function checkForUpdates() {
     available = { files: [], checked: new Date().toISOString(), error: e.message, version: null, held: null };
     log(`Update check failed: ${e.message}`);
   }
+  checking = false;
   broadcast();
   return available;
 }
 
 /** Download the available updates, then rebuild the game files with them. */
-function applyUpdates() {
+/**
+ * With Auto-update on, updates found after launcher start are installed right away when they only
+ * touch mods (no restart needed) and the game is closed. Core updates wait for the button (they
+ * need a restart) or for the next launcher start.
+ */
+async function autoApplyModUpdates() {
+  if (settings().autoUpdate === false || status.busy || needsRestart || available.held) return;
+  if (!available.files.length || available.files.some(needsRestartFor) || gameRunning()) return;
+  log(`Auto-update: installing mod updates (${available.files.join(', ')}).`);
+  try {
+    await applyUpdates({ activity: 'background' });
+  } catch {}
+}
+
+function applyUpdates({ activity = 'update' } = {}) {
   return exclusive(async () => {
-    setStatus({ busy: true, error: null, warnings: [], phase: 'download', text: 'Downloading updates', frac: 0, activity: 'update', activityMod: null });
+    setStatus({ busy: true, error: null, warnings: [], phase: 'download', text: 'Downloading updates', frac: 0, activity, activityMod: null });
     try {
       const m = lastManifest || (await manifest());
       // Recheck here too: a manual IPC call or a stale update list must not downgrade code.
@@ -208,6 +293,16 @@ function applyUpdates() {
         if (needsRestartFor(rel)) needsRestart = true;
         n++;
       }
+      // a new mod's entry and "always" files are known once its mod.json is here
+      const meta = folder.localMeta(modDir);
+      for (const rel of Object.keys(m.files)) {
+        const dest = folder.localPath(modDir, rel);
+        if (!dest || fs.existsSync(dest) || !folder.isShellFile(rel, meta)) continue;
+        if (await updates.sync(source(), m, rel, dest)) log(`Downloaded ${rel}`);
+      }
+      // Without core changes the updated mods take effect now; a mod update that comes with core
+      // changes may rely on them, so it waits for the restart with them.
+      if (!needsRestart && list.some((rel) => rel.startsWith('mods/'))) reloadMods();
       refreshEntryPoint();
       await buildNow({ online: false, reason: 'updates installed' });
       available = { ...available, files: [] };
@@ -261,6 +356,33 @@ async function fetchModFile(mod, rel, { online, label }) {
   return { file, sha: updates.sha256(fs.readFileSync(file)) };
 }
 
+/**
+ * Download a mod that is on: the files of it not here yet (its CSV files are fetched when picked).
+ * Mods start as a shell (mod.json, entry, "always" files) and download when turned on. With
+ * `required` (it was just turned on) a failed download is an error; otherwise the mod goes on with
+ * the files it has (offline at launcher start).
+ */
+const downloaded = new Set(); // mods checked against the release since this launcher started
+async function downloadMod(mod, { required }) {
+  if (downloaded.has(mod.id) && !required) return;
+  try {
+    // just turned on: the current release, so its files match what is published now
+    const m = (!required && lastManifest) || (await manifest());
+    const want = Object.keys(m.files).filter((rel) => folder.isModBody(rel, mod.id) && !fs.existsSync(folder.localPath(modDir, rel)));
+    let n = 0;
+    for (const rel of want) {
+      setStatus({ phase: 'download', text: `Downloading ${mod.meta.name || mod.id} (${n + 1}/${want.length})`, frac: n / want.length });
+      await updates.sync(source(), m, rel, folder.localPath(modDir, rel));
+      n++;
+    }
+    if (want.length) log(`Downloaded ${mod.id}: ${want.join(', ')}`);
+    downloaded.add(mod.id);
+  } catch (e) {
+    if (required) throw new Error(`${mod.meta.name || mod.id} could not be downloaded: ${e.message}`);
+    log(`Could not check ${mod.id} against the release (${e.message}); using the files it has.`);
+  }
+}
+
 // ---------------------------------------------------------------- building
 
 function runWorker(data) {
@@ -285,16 +407,19 @@ function exclusive(fn) {
 }
 
 /**
- * Make the game files match the enabled mods (call inside exclusive()). `change`
- * ({ modId, key, value }) is a setting the user just picked; it is saved once the build succeeded.
+ * Make the game files match the enabled mods (call inside exclusive()). `changes`
+ * ([{ modId, key, value }]) are settings the user just applied; they are saved once the build
+ * succeeded, so a failed build leaves the previous settings in place.
  */
-async function buildNow({ online = false, reason = '', change = null } = {}) {
+async function buildNow({ online = false, reason = '', changes = [] } = {}) {
   const s = settings();
-  if (change) s.mods[change.modId] = { ...(s.mods[change.modId] || {}), [change.key]: change.value };
+  for (const c of changes) s.mods[c.modId] = { ...(s.mods[c.modId] || {}), [c.key]: c.value };
+  for (const mod of mods) if (isOn(mod, s)) await downloadMod(mod, { required: changes.some((c) => c.modId === mod.id) });
   const list = [];
   for (const mod of mods) {
+    if (!(mod.meta.edits || []).length) continue; // edits no game files (e.g. a mod with only a window)
     const values = settingsOf(mod, s);
-    const prep = (await mod.module.prepare({ settings: values, dir: mod.dir, fetch: (rel, o = {}) => fetchModFile(mod, rel, { online, ...o }), log })) || {};
+    const prep =(await mod.module.prepare({ settings: values, dir: mod.dir, fetch: (rel, o = {}) => fetchModFile(mod, rel, { online, ...o }), log })) || {};
     list.push({ id: mod.id, version: mod.meta.version || null, settings: values, inputs: prep.inputs || null, fingerprint: prep.fingerprint || null, entry: mod.entry });
   }
   const nothingToDo = list.every((m) => !m.fingerprint) && !Object.keys(builder.loadState(dataDir).files).length;
@@ -311,17 +436,17 @@ async function buildNow({ online = false, reason = '', change = null } = {}) {
       setStatus({ warnings: result.warnings || [] });
     }
   }
-  if (change) folder.saveSettings(modDir, { ...settings(), mods: s.mods });
+  if (changes.length) folder.saveSettings(modDir, { ...settings(), mods: s.mods });
 }
 
 /**
  * `activity` tells the page what started the work, so it can show progress there:
- * 'setting' (on that mod's row; `activityMod`), 'update' (under the update buttons) or
- * 'background' (launcher start or game start: on the line above the game version).
+ * 'apply' (the popup's Apply changes), 'update' (installing updates) or 'background' (launcher
+ * start or game start: on the line above the game version).
  */
 function applyAll(opts = {}) {
-  const activity = opts.change ? 'setting' : 'background';
-  const activityMod = opts.change ? opts.change.modId : null;
+  const activity = opts.changes && opts.changes.length ? 'apply' : 'background';
+  const activityMod = null;
   return exclusive(async () => {
     setStatus({ busy: true, error: null, warnings: [], phase: 'start', text: 'Starting', frac: 0, activity, activityMod });
     try {
@@ -499,9 +624,16 @@ function hookGameStart() {
 function registerIpc() {
   const handle = (ch, fn) => electron.ipcMain.handle(ch, async (_e, ...args) => fn(...args));
   handle('lukmods:get-status', () => publicStatus());
-  handle('lukmods:set-setting', (modId, key, value) => applyAll({ change: { modId, key, value }, reason: 'setting changed' }));
+  handle('lukmods:apply-settings', (changes) => {
+    const list = (Array.isArray(changes) ? changes : []).filter((c) => c && mods.some((m) => m.id === c.modId) && typeof c.key === 'string');
+    return applyAll({ changes: list, reason: `settings changed: ${list.map((c) => `${c.modId}.${c.key}=${JSON.stringify(c.value)}`).join(', ')}` }).then((s) => {
+      syncModWindows(list.map((c) => c.modId));
+      return s;
+    });
+  });
   handle('lukmods:check-updates', async () => {
     await checkForUpdates();
+    autoApplyModUpdates(); // runs on after this returns; its progress shows above the game version
     return publicStatus();
   });
   handle('lukmods:apply-updates', async () => {
@@ -540,13 +672,15 @@ function injectWindow(win) {
 
 /**
  * On launcher start: make the game files current, then check for updates. With Auto-update on (the default),
- * found updates are installed right away (code updates then ask for a launcher restart);
- * otherwise the Mods button says "Updates available". Later checks (hourly) only notify.
+ * found updates are installed right away (core updates then ask for a launcher restart);
+ * otherwise the Mods button says "Updates available". Later checks (hourly, and when the popup
+ * opens) install mod-only updates with Auto-update on, and only notify about core updates.
  */
 async function startupCheck() {
   try {
     await applyAll({ reason: 'launcher start' });
   } catch {}
+  syncModWindows();
   await checkForUpdates();
   if (settings().autoUpdate !== false && available.files.length) {
     log('Auto-update: installing the available updates.');
@@ -554,7 +688,7 @@ async function startupCheck() {
       await applyUpdates();
     } catch {}
   }
-  setInterval(() => checkForUpdates(), CHECK_EVERY_MS).unref();
+  setInterval(() => checkForUpdates().then(autoApplyModUpdates), CHECK_EVERY_MS).unref();
 }
 
 function init(opts) {

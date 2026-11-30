@@ -24,6 +24,12 @@ function plan(settings) {
   return { increase, matchFlying: settings.matchFlying === true };
 }
 
+/** On while the distance is raised or on-foot distances match flying. */
+function active({ settings }) {
+  const { increase, matchFlying } = plan(settings);
+  return increase > 0 || matchFlying;
+}
+
 function prepare({ settings }) {
   const { increase, matchFlying } = plan(settings);
   return { fingerprint: increase || matchFlying ? `aoi2d-pc:+${increase}${matchFlying ? ':match-flying' : ''}` : null };
@@ -98,9 +104,14 @@ function summary({ settings }) {
   if (!increase && !matchFlying) return 'The game\'s original distances.';
   return [increase ? `Monsters, Kibo and their markers show up ${increase} m farther away.` : '', matchFlying ? 'On foot you see as far as when flying.' : ''].filter(Boolean).join(' ');
 }
+/** A few words for its collapsed section. */
+const brief = ({ settings }) => {
+  const { increase, matchFlying } = plan(settings);
+  return [increase ? `+${increase} m` : '', matchFlying ? 'flying range on foot' : ''].filter(Boolean).join(', ');
+};
 const badge = ({ settings }) => {
   const { increase, matchFlying } = plan(settings);
   return increase || matchFlying ? `Mob distance${increase ? ` +${increase}` : ''}` : '';
 };
 
-module.exports = { prepare, edits, summary, badge };
+module.exports = { active, prepare, edits, summary, brief, badge };

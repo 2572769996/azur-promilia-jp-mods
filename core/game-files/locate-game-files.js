@@ -12,7 +12,12 @@ const manifest = require('../formats/yooasset-manifest');
 const { crc32 } = require('../formats/crc32');
 
 const STATIC_LABELS_ASSET = 'Assets/ResourcesLang/jp/UI/StaticText/ast_staticTextKeyConfig.asset';
-const WORLD_CAMERA_ASSET = 'Assets/ResourcesAssets/Program/Camera/pre_worldVirtualCamera.prefab';
+// The camera prefabs the camera mod can edit; a prefab's file name is its mod-facing name.
+// Both confirmed in-game: normal gameplay (world) and photo mode (photo).
+const CAMERA_ASSETS = [
+  'Assets/ResourcesAssets/Program/Camera/pre_worldVirtualCamera.prefab',
+  'Assets/ResourcesAssets/Program/Camera/pre_photoCamera.prefab',
+];
 
 const resDir = (gameDir) => path.join(gameDir, 'AzurPromiliaJP_Data', '.res');
 const cachePath = (gameDir, pkg, name) => path.join(resDir(gameDir), pkg, 'BundleFiles', name + '.r');
@@ -90,12 +95,13 @@ function findLabels(gameDir, labelsPathId, m) {
   return { ...p, file, pkg: 'default_package', role: 'labels', build: m.build, bundleId: b.id, slot: { offset: b.offset, size: b.size, crc: b.crc } };
 }
 
-function findCamera(gameDir, pathId, m) {
+/** `name` is the prefab's file name, used in the error messages. */
+function findCamera(gameDir, pathId, m, name) {
   const b = manifest.bundleOfAsset(m, pathId);
-  if (!b) throw new Error('The world camera prefab is not in the game manifest.');
+  if (!b) throw new Error(`The camera prefab ${name} is not in the game manifest.`);
   const p = manifest.pack(m, b.pack);
   const file = cachePath(gameDir, 'default_package', p.name);
-  if (!fs.existsSync(file)) throw new Error('The world camera prefab is not in the download cache. Start the game once to download it.');
+  if (!fs.existsSync(file)) throw new Error(`The camera prefab ${name} is not in the download cache. Start the game once to download it.`);
   return { ...p, file, pkg: 'default_package', role: 'camera', build: m.build, bundleId: b.id, slot: { offset: b.offset, size: b.size, crc: b.crc } };
 }
 
@@ -137,7 +143,7 @@ function writeAtomic(file, data) {
 
 module.exports = {
   STATIC_LABELS_ASSET,
-  WORLD_CAMERA_ASSET,
+  CAMERA_ASSETS,
   resDir,
   cachePath,
   sha256,

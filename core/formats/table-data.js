@@ -9,8 +9,14 @@
 //           length, fingerprint, the three header rows, then the data.
 // Japanese text tables have two columns (id int64, value string). Their data is:
 //   u32 row width (12), u32 id-list bytes, int64[n] sorted ids, n x (int64 id, u32 string ID)
-// The string ID points into the string pool. All-string tables (stringTable) store one u32
-// string ID per column instead. This module only reads; the patch never changes this file.
+// The string ID points into the string pool. All-string tables (stringTable()) store one u32
+// string ID per column instead.
+// Other tables (table()): the header rows hold, per column, 0x16 + u8 length or 0x26 + u16BE
+// length (0x36 + u32BE), then UTF-8 text: comments, types (int, float, bool, string, long) and
+// names. The data is u32 row width, u32 key-list bytes, the keys, then the rows: 4 bytes per
+// column (8 for long); a string column holds a string ID. A text column of table <t> holds a key
+// into the language table jp:<t> (see texts()). This module only reads; the patch never changes
+// this file.
 const { BODY_START } = require('./mmap-cipher');
 
 function readName(buf, p) {
@@ -69,6 +75,68 @@ function langRows(buf, offset) {
   return out;
 }
 
+/** One header row of a table: an array of strings (one per column). */
+function headerRow(buf, at, end) {
+  const out = [];
+  while (at < end) {
+    const mark = buf[at++];
+    let n;
+    if (mark === 0x16) n = buf[at++];
+    else if (mark === 0x26) (n = buf.readUInt16BE(at)), (at += 2);
+    else if (mark === 0x36) (n = buf.readUInt32BE(at)), (at += 4);
+    else throw new Error('Unexpected table header.');
+    out.push(buf.toString('utf8', at, at + n));
+    at += n;
+  }
+  return out;
+}
+
+const SIZE = { int: 4, float: 4, bool: 4, string: 4, long: 8 };
+
+/**
+ * A table's columns and rows: { names, types, comments, rows: [[value per column]] }. int and
+ * bool are numbers, float a number, long a BigInt string, string a string ID (resolve it with the
+ * string pool; a text column's value is then a key for texts()).
+ */
+function table(buf, offset) {
+  if (buf.toString('latin1', offset + 4, offset + 12) !== 'LRGB1001') throw new Error('Unexpected table header.');
+  const columns = buf.readUInt32BE(offset + 12);
+  const rows = buf.readUInt32BE(offset + 16) - 3;
+  const fp = buf.readUInt32BE(offset + 20);
+  const lens = [buf.readUInt32BE(offset + 24), buf.readUInt32BE(offset + 28), buf.readUInt32BE(offset + 32)];
+  let at = offset + 40 + fp;
+  const [comments, types, names] = lens.map((n) => {
+    const r = headerRow(buf, at, at + n);
+    at += n;
+    return r;
+  });
+  if (types.length !== columns || names.length !== columns || types.some((x) => !SIZE[x])) throw new Error('Unexpected table columns.');
+  const offs = [];
+  let width = 0;
+  for (const x of types) (offs.push(width), (width += SIZE[x]));
+  if (rows <= 0) return { names, types, comments, rows: [] };
+  if (buf.readUInt32LE(at) !== width) throw new Error('Unexpected table row width.');
+  const base = at + 8 + buf.readUInt32LE(at + 4);
+  const out = new Array(rows);
+  for (let r = 0; r < rows; r++) {
+    const row = new Array(columns);
+    for (let c = 0; c < columns; c++) {
+      const x = base + width * r + offs[c];
+      const type = types[c];
+      row[c] = type === 'float' ? buf.readFloatLE(x) : type === 'long' ? String(buf.readBigInt64LE(x)) : type === 'string' ? buf.readUInt32LE(x) : buf.readInt32LE(x);
+    }
+    out[r] = row;
+  }
+  return { names, types, comments, rows: out };
+}
+
+/** The text keys of every table with Japanese text: { table: Map(key -> string ID) }. */
+function texts(buf) {
+  const out = {};
+  for (const [name, rows] of Object.entries(japaneseTables(buf))) out[name] = new Map(rows.map((r) => [String(r.id), r.vs]));
+  return out;
+}
+
 /** Every Japanese text table: { name: [{ id, vs }] }. */
 function japaneseTables(buf) {
   const index = parseIndex(buf);
@@ -90,23 +158,6 @@ function stringRefs(tables) {
     }
   }
   return refs;
-}
-
-/** One header row: 0x16, a 7-bit varint length, UTF-8 text, per column. */
-function headerRow(buf, at, end) {
-  const out = [];
-  while (at < end) {
-    if (buf[at++] !== 0x16) throw new Error('Unexpected table header row.');
-    let n = 0;
-    for (let shift = 0; ; shift += 7) {
-      const b = buf[at++];
-      n |= (b & 0x7f) << shift;
-      if (!(b & 0x80)) break;
-    }
-    out.push(buf.toString('utf8', at, at + n));
-    at += n;
-  }
-  return out;
 }
 
 /**
@@ -138,4 +189,4 @@ function stringTable(buf, offset) {
   return { names, rows: out };
 }
 
-module.exports = { parseIndex, langRows, japaneseTables, stringRefs, stringTable };
+module.exports = { parseIndex, langRows, japaneseTables, stringRefs, table, texts, stringTable };
