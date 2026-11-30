@@ -12373,7 +12373,7 @@ After using a Star Echo Skill, gains ""Hour of the Descending Star"", increasing
 予言の者,The Prophesied One
 予言はすでに成就した,The prophecy has already come true
 "天賦スキルによる全属性ダメージ増幅が20%に上昇する。
-「輝映」によるチーム全体の防御貫通が15%に上昇する。","The Talent Skill's All Elemental DMG Amp increases to 20%.
+「輝映」によるチーム全体の防御貫通が15%に上昇する。","The Talent's All Elemental DMG Amp increases to 20%.
 DEF Penetration granted to the party by ""Radiance"" increases to 15%."
 無垢の散羽,Drifting Feathers
 プロミリアのアイデア王,Promilia's King of Ideas
@@ -37396,7 +37396,7 @@ Each time ""Aura of Vitality"" heals, restores 1 additional Star Apex Charge to 
 飲んでみる？,Want a sip?
 "「勇気のアウラ」のHP上限が100%上昇し、攻撃がエネミーに命中した時、防御力を20%低下させる（効果時間：6秒）。
 ルルカの天賦スキルによる会心ダメージ増幅がさらに30%上昇する。","Increases ""Aura of Courage"" Max HP by 100%. Its hits reduce enemy DEF by 20% for 6s.
-Increases the CRIT DMG Amp from Luruka's Talent Skill by an additional 30%."
+Increases the CRIT DMG Amp from Luruka's Talent by an additional 30%."
 朝の挨拶,Morning Greeting
 あ……起こしてしまいましたか？今日は御霊さまをお祭りする日なので、遅刻は駄目ですよ？そうですね……しっかり起きられたら、ご褒美をあげましょうか――悪い子にはあげませんよ、ふふ。,"Oh... did I wake you? Today's the festival for the Elder Spirit, so you mustn't be late. Hmm... if you get up now, maybe I'll give you a treat. It's only for good children, though. Hehe."
 ペイペイの星響スキルがエネミーに命中した後、対象の防御力が20%低下し、自身の攻撃力が20%上昇する（効果時間：10秒）。,"When Peipei's Star Echo Skill hits an enemy, reduces enemy DEF by 20% and increases Peipei's ATK by 20% for 10s."
@@ -37478,7 +37478,7 @@ Ice DMG Amp +8%."
 あなたのおそばにいると、自分がただの生ける屍だとは思えなくなります。まるで、胸のなかでなにかがもう一度、鼓動をはじめたみたいで……これこそ、あなたがもたらしてくれた恩寵なのでしょうか？,"With you at my side, I no longer feel like a walking corpse. It's as though something in my chest has begun to beat again... Is this the grace you've given me?"
 停滞の者,Lost in Stasis
 "蘭香子の天賦スキルによるチーム全体の全属性ダメージ増幅がさらに10%上昇する。
-魂の影がエネミーに命中した時、防御力を4%低下させる（最大3スタック、効果時間：24秒）。","Increases the party's All Elemental DMG Amp from Lan Xiangzi's Talent Skill by an additional 10%.
+魂の影がエネミーに命中した時、防御力を4%低下させる（最大3スタック、効果時間：24秒）。","Increases the party's All Elemental DMG Amp from Lan Xiangzi's Talent by an additional 10%.
 When a soul's shadow hits an enemy, reduces its DEF by 4% (max 3 stacks, lasts 24s)."
 奥深き鼓動,A Heartbeat Deep Within
 じ、自分の気持ち、忘れたことはありません……あなたにも隠したりはしませんから。,I-I haven't forgotten how I feel... and I won't hide it from you.
@@ -37515,7 +37515,7 @@ While ""Fate Binding"" is active, increases own DMG Dealt by 20%."
 心に千の結び目あり,A Thousand Knots in the Heart
 "塗山小玉が星閃スキルを発動した後、パッシブ強化効果を直ちにスタック上限まで獲得し、風の刻印をさらに1つ獲得する。
 天賦スキルによる攻撃力増幅が12%になる。","After using a Starflash Switch, Tushan Xiaoyu's passive buff immediately reaches max stacks, and Xiaoyu gains 1 additional Wind Mark.
-The Talent Skill's ATK Amp becomes 12%."
+The Talent's ATK Amp becomes 12%."
 花薫る紅袖,"Crimson Sleeves, Floral Scent"
 "EX強度が50上昇する。
 与ダメージが3%増加する。
@@ -103693,7 +103693,7 @@ KIBODUEL_DEBUG,KIBODUEL_DEBUG
 必要な素材を所持しています。,Required materials owned.
 スタイル6,Style 6
 現在のエリアではキボを配置できません。,You can't place Kibo in this area.
-天賦スキル,Talent Skill
+天賦スキル,Talent
 報酬放棄,Forfeit Rewards
 データ更新中,Updating Data
 キボはロックされています。選択できません。ロックを解除しますか？,This Kibo is locked and can't be selected. Unlock it?
@@ -126999,7 +126999,7 @@ ignoreリセット,ignore Reset
 お別れを確認,Confirm Parting
 星座研究所,Constellation Lab
 ボイスパック管理,Manage Voice Packs
-天賦スキルをまだ獲得していません。,Talent Skill not yet obtained.
+天賦スキルをまだ獲得していません。,Talent not yet obtained.
 美しい旋律,Beautiful Melody
 お気に入り登録,Add to Favorites
 星脈の活性度を上げますか？今回はクールタイムが発生しません,Increase Star Vessel activity? There will be no cooldown this time.
