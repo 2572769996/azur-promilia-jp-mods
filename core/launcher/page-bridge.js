@@ -5,7 +5,7 @@ const { contextBridge, ipcRenderer } = require('electron');
 
 contextBridge.exposeInMainWorld('lukMods', {
   getStatus: () => ipcRenderer.invoke('lukmods:get-status'),
-  setSetting: (modId, key, value) => ipcRenderer.invoke('lukmods:set-setting', modId, key, value),
+  applySettings: (changes) => ipcRenderer.invoke('lukmods:apply-settings', changes),
   checkUpdates: () => ipcRenderer.invoke('lukmods:check-updates'),
   applyUpdates: () => ipcRenderer.invoke('lukmods:apply-updates'),
   setAutoUpdate: (on) => ipcRenderer.invoke('lukmods:set-auto-update', on),

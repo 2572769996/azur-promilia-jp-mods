@@ -22,7 +22,7 @@ core/formats/      the game's file formats (string pool, tables, bundles, manife
 core/install/      what the install / remove scripts run
 core/system/       finding the launcher and game, signed updates, the mod folder
 mods/<id>/         one folder per mod: mod.json + one .js
-maintainer-tools/  update-translations, sign-release, create-signing-key, set-repository
+maintainer-tools/  update-translations, sign-release, check-release, create-signing-key, set-repository
 ```
 
 | Change | File |
@@ -42,6 +42,8 @@ maintainer-tools/  update-translations, sign-release, create-signing-key, set-re
 {
  "id": "camera-fade",
  "name": "Disable camera fade",
+ "section": "Graphics",
+ "order": 20,
  "version": "0.1.0",
  "entry": "disable-camera-fade.js",
  "edits": ["camera-fade-config"],
@@ -49,15 +51,17 @@ maintainer-tools/  update-translations, sign-release, create-signing-key, set-re
 }
 ```
 
-Settings are `toggle` (checkbox) or `choice` (radios); the Mods popup draws them, so a mod has no
-UI code. The entry file exports:
+Settings are `toggle` (checkbox), `choice` (radios for two options, a list for more) or `range`
+(a slider: `min`, `max`, `step`, optional `prefix`, `suffix`, `offLabel`). The Mods popup draws
+them in the collapsible `section` (sections sorted by `order`), so a mod has no UI code. Changes
+are staged and built together when the player clicks Apply changes. The entry file exports:
 
 | Export | Does |
 |---|---|
 | `edits({ settings, inputs, game, log })` | returns `{ '<game file>': (editor) => stats }`; nothing to change: `{}` |
 | `prepare({ settings, dir, fetch, log })` | optional, runs before a build: download what it needs (`fetch('translations/en.csv')` gets `mods/<id>/translations/en.csv`, signature checked); returns `{ inputs, fingerprint }` |
 | `options(key, { dir })` | optional: the choices of a `choice` setting, `[{ value, label }]` |
-| `summary(...)`, `badge(...)` | optional: text for the popup and the line above the game version |
+| `brief(...)`, `badge(...)` | optional: a few words for its collapsed section ("No-fade"; empty when off) and for the line above the game version |
 
 Game files and their editors (add a new one in `core/game-files/build-game-files.js`):
 
@@ -118,6 +122,10 @@ Fill in the todo file, run it again. To add a language: `translations/<code>.csv
    and check the game is back to normal.
 3. Describe in the pull request, in a few lines: what it does, why, which files it touches, and
    how you tested it.
+
+The **Release signature** check on your pull request will warn that files are not signed. That is
+expected: code and mod changes are signed by the publisher (LUK.GG) after review, translations by a
+translator, once merged. On main the same check fails until they are signed.
 
 ## Publishing translations
 

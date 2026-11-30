@@ -121,13 +121,16 @@ function publicStatus() {
       settings: (mod.meta.settings || []).map((def) => ({ ...def, value: values[def.key], options: call(mod, 'options', def.key, ctx) || [] })),
       summary: call(mod, 'summary', ctx) || '',
       badge: call(mod, 'badge', ctx) || '',
+      brief: call(mod, 'brief', ctx) || '', // a few words for its collapsed section ("No fade")
+      section: mod.meta.section || mod.meta.name || mod.id,
+      order: Number.isFinite(mod.meta.order) ? mod.meta.order : 100,
     };
   });
   return {
     ...status,
     warnings: status.warnings.length ? status.warnings : (state.stats && state.stats.warnings) || [],
     mods: list,
-    updates: { count: available.files.length, checked: available.checked, error: available.error, held: available.held },
+    updates: { count: available.files.length, checked: available.checked, error: available.error, held: available.held, checking },
     autoUpdate: s.autoUpdate !== false, // on unless the user turned it off
     closeLauncherAfterStart: s.closeLauncherAfterStart === true, // opt-in; no game rebuild
     needsRestart,
@@ -184,7 +187,11 @@ const needsRestartFor = (rel) => rel.startsWith('core/');
  * Compare this install with the newest signed release (nothing is downloaded): every file an
  * install always has, plus the mod files already downloaded here (e.g. the picked translation).
  */
+let checking = false; // an update check is running (the popup's header shows "Checking…")
+
 async function checkForUpdates() {
+  checking = true;
+  broadcast();
   try {
     const m = await manifest();
     const held = updates.olderReleaseMessage(config.version, m.version);
@@ -202,6 +209,7 @@ async function checkForUpdates() {
     available = { files: [], checked: new Date().toISOString(), error: e.message, version: null, held: null };
     log(`Update check failed: ${e.message}`);
   }
+  checking = false;
   broadcast();
   return available;
 }
@@ -317,12 +325,13 @@ function exclusive(fn) {
 }
 
 /**
- * Make the game files match the enabled mods (call inside exclusive()). `change`
- * ({ modId, key, value }) is a setting the user just picked; it is saved once the build succeeded.
+ * Make the game files match the enabled mods (call inside exclusive()). `changes`
+ * ([{ modId, key, value }]) are settings the user just applied; they are saved once the build
+ * succeeded, so a failed build leaves the previous settings in place.
  */
-async function buildNow({ online = false, reason = '', change = null } = {}) {
+async function buildNow({ online = false, reason = '', changes = [] } = {}) {
   const s = settings();
-  if (change) s.mods[change.modId] = { ...(s.mods[change.modId] || {}), [change.key]: change.value };
+  for (const c of changes) s.mods[c.modId] = { ...(s.mods[c.modId] || {}), [c.key]: c.value };
   const list = [];
   for (const mod of mods) {
     const values = settingsOf(mod, s);
@@ -343,17 +352,17 @@ async function buildNow({ online = false, reason = '', change = null } = {}) {
       setStatus({ warnings: result.warnings || [] });
     }
   }
-  if (change) folder.saveSettings(modDir, { ...settings(), mods: s.mods });
+  if (changes.length) folder.saveSettings(modDir, { ...settings(), mods: s.mods });
 }
 
 /**
  * `activity` tells the page what started the work, so it can show progress there:
- * 'setting' (on that mod's row; `activityMod`), 'update' (under the update buttons) or
- * 'background' (launcher start or game start: on the line above the game version).
+ * 'apply' (the popup's Apply changes), 'update' (installing updates) or 'background' (launcher
+ * start or game start: on the line above the game version).
  */
 function applyAll(opts = {}) {
-  const activity = opts.change ? 'setting' : 'background';
-  const activityMod = opts.change ? opts.change.modId : null;
+  const activity = opts.changes && opts.changes.length ? 'apply' : 'background';
+  const activityMod = null;
   return exclusive(async () => {
     setStatus({ busy: true, error: null, warnings: [], phase: 'start', text: 'Starting', frac: 0, activity, activityMod });
     try {
@@ -531,7 +540,10 @@ function hookGameStart() {
 function registerIpc() {
   const handle = (ch, fn) => electron.ipcMain.handle(ch, async (_e, ...args) => fn(...args));
   handle('lukmods:get-status', () => publicStatus());
-  handle('lukmods:set-setting', (modId, key, value) => applyAll({ change: { modId, key, value }, reason: 'setting changed' }));
+  handle('lukmods:apply-settings', (changes) => {
+    const list = (Array.isArray(changes) ? changes : []).filter((c) => c && mods.some((m) => m.id === c.modId) && typeof c.key === 'string');
+    return applyAll({ changes: list, reason: `settings changed: ${list.map((c) => `${c.modId}.${c.key}=${JSON.stringify(c.value)}`).join(', ')}` });
+  });
   handle('lukmods:check-updates', async () => {
     await checkForUpdates();
     autoApplyModUpdates(); // runs on after this returns; its progress shows above the game version

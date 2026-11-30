@@ -1,12 +1,12 @@
 {
  "format": 1,
  "name": "Azur Promilia (JP) mods by LUK.GG",
- "version": "0.3.0",
- "serial": 1796008092210,
- "created": "2026-11-30T03:08:12.211Z",
+ "version": "0.4.0",
+ "serial": 1796014451575,
+ "created": "2026-11-30T04:54:11.575Z",
  "files": {
   "core/config.json": {
-   "sha256": "09ec33fe21e429d45ce298f5c577e1f6535406d787bf2529b9b198c3a08a9d45",
+   "sha256": "276defdd3ea594360e2fd131d1859a9127c68fc0a6bfb37cb46a2e0b30d4d3d3",
    "size": 687
   },
   "core/formats/camera-fade-config.js": {
@@ -82,16 +82,16 @@
    "size": 1399
   },
   "core/launcher/launcher-hooks.js": {
-   "sha256": "b72d264748595437d1d16857c4bab8482eedd69fe21604b4beba79cfa32250c7",
-   "size": 25493
+   "sha256": "47d1bbd6fb6be9ccf908a45e5a065d963b34ed142cb91d3d4870cd36a6978c5a",
+   "size": 26136
   },
   "core/launcher/mods-window.js": {
-   "sha256": "ed16a2ddd3410e721cdae7c0d5feeafaf55db4950011b56e54ab154b5eac0d72",
-   "size": 24812
+   "sha256": "02d12a20861ca143e2cee49781d5515f2f948f5fb32ed01751afe2c0b633e98b",
+   "size": 32420
   },
   "core/launcher/page-bridge.js": {
-   "sha256": "502306f18b1688ed1191e6a4c3c1edd6e7b0c72f4c86dacfc0c0412c5c5e9f2f",
-   "size": 1093
+   "sha256": "11d7a69c4e791e6a6839beaa49820c92e4c82c7c9c64e51f2043c3f20b9ba8c7",
+   "size": 1079
   },
   "core/system/find-launcher-and-game.js": {
    "sha256": "329243cee97058a3abcc59aab42b36064f1d9ed595bffb189685f8a0f684d287",
@@ -114,24 +114,24 @@
    "size": 368
   },
   "mods/camera-fade/disable-camera-fade.js": {
-   "sha256": "e318f86d4a0450e595503a86ed51967c56175eb94b9818c84eb03716d9d35358",
-   "size": 1031
+   "sha256": "a3384cfdecb8be0334dbe28433bc8684b99fe158b4c02b1c5d13a62fafd54bcf",
+   "size": 1116
   },
   "mods/camera-fade/mod.json": {
-   "sha256": "340bc307f015385c25951ff677a0360bc7ad8074adf78a2dcc479598b7a88617",
-   "size": 344
+   "sha256": "0af267c40aa30ba7cd6a7ef2ac4d9dc17c2aad3e87b4c9f8c2d93e1da9fffdee",
+   "size": 382
   },
   "mods/localization/mod.json": {
-   "sha256": "c5d6c997eae0a952e184e8c83862a5d40b5a3b1ee22599d44605046834d240a8",
-   "size": 352
+   "sha256": "6a2f446b0a132a083c7d565569cb140e3f670446d5770d37194b9e78fb062de4",
+   "size": 400
   },
   "mods/localization/translate-game-text.js": {
-   "sha256": "8c39d7f251efb0520a4d8e399e82f1a96b45ce1c99b6a4813cd6dae341288d8b",
-   "size": 6117
+   "sha256": "8a6fcd83e238f41eba7f3b625f5b73ed891cc11ade8d8c907ca11563790d9ddb",
+   "size": 6270
   },
   "mods/localization/translations/en.csv": {
-   "sha256": "c567aa5ce4c33fd3c54748db1ce1fa074a82dde3202e4284bf71f53141a6b84f",
-   "size": 13139321
+   "sha256": "c42a1b77927f64ec26a9635f9097c69e0da15951168e14d2f98b94eaf828855b",
+   "size": 13139329
   },
   "mods/localization/translations/languages.json": {
    "sha256": "600ee676688822eef00bfaf8e91abdb763ce93272d99e999854c866488822d0d",

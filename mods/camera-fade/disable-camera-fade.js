@@ -21,5 +21,6 @@ function edits({ settings }) {
 
 const summary = ({ settings }) => (settings.enabled === true ? 'The player stays visible when the camera looks up.' : 'The game\'s original camera fade.');
 const badge = ({ settings }) => (settings.enabled === true ? 'No camera fade' : '');
+const brief = ({ settings }) => (settings.enabled === true ? 'No-fade' : '');
 
-module.exports = { prepare, edits, summary, badge };
+module.exports = { prepare, edits, summary, badge, brief };

@@ -1,6 +1,8 @@
 {
  "id": "localization",
  "name": "Localization",
+ "section": "Game text language",
+ "order": 10,
  "description": "Community translations of the game's text. Untranslated text stays Japanese.",
  "version": "0.2.0",
  "entry": "translate-game-text.js",
