@@ -997,7 +997,7 @@ Also inflicts ""Water RES Down (S)"" on enemies."
 回復量,Healing Amount
 エネミーを攻撃して<color=#d2915d>風属性ダメージ</color>を与える。,Attacks enemies for <color=#d2915d>Wind DMG</color>.
 エネミーへ火弾を放ち、攻撃力の{0}分の<color=#d25556>火属性ダメージ</color>を与える。さらにエネミーの体勢ゲージに大きなダメージを与える。,"Fires a flame shot at enemies, dealing {0} of ATK as <color=#d25556>Fire DMG</color> and heavy damage to their Posture Gauges."
-ゲージ,Gage
+ゲージ,Gauge
 ルル,Lulu
 "【実装対象外／【P3】弗利斯_中支线_离家的人们.xlsx】
 ","【Not Implemented／【P3】Fulis_Mid Side Quest_People Who Left Home.xlsx】
@@ -2652,7 +2652,7 @@ TINY HERO,TINY HERO
 時間到達で解放,Unlocks at the scheduled time
 取引所,Exchange
 種まき,Sow Seeds
-まずは<color={highlight}>生存タグ</color>を持つ<color={highlight}>マグマロス</color>を最前線に配置して、ダメージを吸収させよう。,Start with the <color={highlight}>Survival-tagged</color> <color={highlight}>Magmaros</color> on the front line to soak up damage.
+まずは<color={highlight}>生存タグ</color>を持つ<color={highlight}>マグマロス</color>を最前線に配置して、ダメージを吸収させよう。,Start with the <color={highlight}>Survival-tagged</color> <color={highlight}>Magmalos</color> on the front line to soak up damage.
 キャラ説明の設定待ち,Character description pending
 果樹園,Orchard
 スイミツカ,Nectar Melon
@@ -2749,7 +2749,7 @@ HPシールド,HP Shield
 湧動の霊精,Surging Spirit Essence
 キボの潜在能力の実,Kibo Potential Fruit
 設定,Settings
-風導の森,Windguide Forest
+風導の森,Windlean Woodland
 60,60
 結晶抽出,Crystal Extraction
 千錘百錬,Hammer and Temper
@@ -2954,7 +2954,7 @@ Used to enhance gear."
 金麦,Golden Wheat
 まんぷくコーン,Hearty Corn
 紅あまダイコン,Sweet Red Radish
-シンゲツイモ,Shingetsu Potato
+シンゲツイモ,New Moon Potato
 レッチルフ,Retchilf
 潤いトマト,Juicy Tomato
 収穫,Harvest
@@ -6290,7 +6290,7 @@ Their skill earns respect, and they always bring back piles of loot from a job. 
 狂化ライカウモ,Berserk Raikaumo
 コボルターグは落ち着いた性格で、もはや若いころのようにあちこちぶつかり回ることはなく、特定の鉱脈に長く留まるようになる。まるで経験豊富な『現場監督』のように、群れのサピッツやサピーラスを指揮して作業を分担させる。合図は、低いゴロゴロという鳴き声や、トゲをこすり合わせて出す高く澄んだ音で伝える。さらにその回転削岩の技術は極まっており、ほぼ自身の力だけで小さな坑道を切り拓けるほどだ。,"The Cobaltag has a calm personality and no longer bumps into various places like in his youth, staying in specific veins for long. Like an experienced 'field supervisor,' he commands the group of sapits and sapirus to divide tasks. Signals are conveyed through low rumbling sounds and the high, clear sound of thorns rubbing together. Furthermore, his spinning rock skills are mastered, capable of forging small tunnels almost entirely with his own power."
 "カラバードの気性はカラベッコよりもずっと荒く、かなりの爆発力を秘めている。激しく身を震わせることで、体内の『辛味』を一気に放出し、敵を退散させる。
-どうしても勝てない相手に遭遇した場合は、みずから葉っぱのとさかを落として相手の注意をそらすことで、無事に逃げおおせることができる。","Pepperbird's temperament is much rougher than Karabeck's and holds considerable explosive power. By shaking violently, it releases the 'spiciness' from its body all at once and repels enemies.
+どうしても勝てない相手に遭遇した場合は、みずから葉っぱのとさかを落として相手の注意をそらすことで、無事に逃げおおせることができる。","Pepperbird's temperament is much rougher than Pepperling's and holds considerable explosive power. By shaking violently, it releases the 'spiciness' from its body all at once and repels enemies.
 If you encounter an opponent you absolutely can't win, you can drop the leaf's edge to distract them, allowing you to escape safely."
 "イエローダとイエローアルビは、ブルーダとブルーシィグナのように大きな違いがあるわけではなく、ただ大柄に成長しただけである。もちろん、より賢く、より力強くもなっている。
 ブルーシィグナの姿が優雅だからといって、イエローアルビにダイエットやシェイプアップをさせようとするのはまったくの無駄だ。イエローアルビの体は中身が詰まっており、彼らは自分にダイエットをさせようとするヤツを退屈な馬鹿だと思っている。","Unlike Bluda and Blue Signa, there isn't much difference between Yellowda and Yellow Albi beyond size. Of course, Yellow Albi is smarter and stronger, too.
@@ -6306,7 +6306,7 @@ Once the city-state had grown strong enough to weather its own storms, Amalteia 
 It's said to appear only in the ""Golden Land of Plenty"" and never set foot outside it. The truth is the other way around: wherever Seresha goes becomes a Golden Land of Plenty."
 "烈火のごとく激しく、烈火のごとく凶暴で、烈火のごとくまばゆい！
 全身は溶岩のように流れる黒紅のたてがみに覆われ、一対の牙は燃え盛る刃のごとく鋭く、その目には不滅の戦意が永遠に燃え続けている――これぞフレイムラーガ。すべてのフィアラーガを統べる至高の王である。","It's as intense as a raging fire, as violent as a raging fire, and as dazzling as a raging fire!
-His entire body was covered in a black-red mane flowing like lava, his fangs sharp like a blazing blade, and in his eyes, the eternal fighting spirit burned eternally—this is Flame Raga. He is the supreme king who governs all Fialaga."
+His entire body was covered in a black-red mane flowing like lava, his fangs sharp like a blazing blade, and in his eyes, the eternal fighting spirit burned eternally—this is Flame Raga. He is the supreme king who governs all Fireraga."
 キボは稼働しています。,This Kibo is working.
 キボ小屋がいっぱいです。,The Kibo Hut is full.
 すでにフレンドです。,You're already friends.
@@ -6897,7 +6897,7 @@ If you can't find a Kibo Egg while exploring, <color={highlight}>wait 3 days</co
 "輝くキボが近くにいると、<color={highlight}>特別なヒント</color>が表示されます。
 見逃さないよう、注意しておきましょう。","A <color={highlight}>special cue</color> appears when a Shiny Kibo is nearby.
 Stay alert so you don't miss it."
-アマルテイアやセレーシャなどの特別な存在は<color={highlight}>自然には輝く姿になりません</color>。星臨者さん、気をつけてくださいね。,"Keep in mind, Starborn: special Kibo such as Amaltheia and Seresha <color={highlight}>don't naturally appear in Shiny form</color>."
+アマルテイアやセレーシャなどの特別な存在は<color={highlight}>自然には輝く姿になりません</color>。星臨者さん、気をつけてくださいね。,"Keep in mind, Starborn: special Kibo such as Amalteia and Seresha <color={highlight}>don't naturally appear in Shiny form</color>."
 フィールドには時折<color={highlight}>星彩</color>を放つキボが現れます。それは間違いなくレアなキボです。,"Occasionally, a Kibo in the wild gives off a <color={highlight}>Starlit glow</color>. That's a sure sign you've found a rare Kibo."
 "星彩キボが近くにいると、<color={highlight}>特別なヒント</color>が表示されます。
 見逃さないよう、注意しておきましょう。","A <color={highlight}>special prompt</color> appears when a Starlit Kibo is nearby.
@@ -6979,10 +6979,10 @@ If you run out of time, Shadow Blaze releases Sunya and deals <color={highlight}
 "すべてのエネルギーボールを破壊することに成功すると、スキルを<color={highlight}>中断</color>させられます。
 一定時間内にすべてのエネルギーボールを破壊できなかった場合、シャドウブレイズはスーニヤを放出し、<color={highlight}>甚大なダメージ</color>を与えます。","Destroy all the energy orbs to <color={highlight}>interrupt</color> the skill.
 If you run out of time, Shadow Blaze releases Sunya and deals <color={highlight}>massive damage</color>."
-アマルテイアは一部の強力なスキルを発動する際、破壊可能な巨大水弾を召喚します。,"When Amaltheia uses certain powerful skills, it summons a giant water projectile you can destroy."
+アマルテイアは一部の強力なスキルを発動する際、破壊可能な巨大水弾を召喚します。,"When Amalteia uses certain powerful skills, it summons a giant water projectile you can destroy."
 "水弾の破壊に成功すると、スキルを<color={highlight}>中断</color>させることができます。
 一定時間内に水弾を破壊できなかった場合、アマルテイアが波を放ち、<color={highlight}>甚大なダメージ</color>を与えます。","Destroy the water projectile to <color={highlight}>interrupt</color> the skill.
-If you run out of time, Amaltheia releases a wave that deals <color={highlight}>massive damage</color>."
+If you run out of time, Amalteia releases a wave that deals <color={highlight}>massive damage</color>."
 モルフォーレは一部の強力なスキルを発動する際、自身にダメージを防ぐシールドを展開します。,"When Phantomfly uses certain powerful skills, it raises a shield that blocks damage."
 "モルフォーレが召喚する竜巻は、自身が展開するシールドを<color={highlight}>効率的に破壊</color>します。
 モルフォーレを誘導して、自分で召喚した竜巻に触れさせてみましょう！","The tornadoes Phantomfly summons can <color={highlight}>break its shield quickly</color>.
@@ -7128,11 +7128,11 @@ Try the different camera features to take great photos!"
 これで、防御、攻撃、回復の鉄板トリオの完成だ！,"There you go! Defense, offense, and healing. Can't go wrong with that trio!"
 回復タイプのキボはスキルを使用することで、ダメージを受けたキボのHPを回復できる。,Kibo with healing skills can restore HP to injured Kibo.
 相手の出撃してる2体のキボはどちらも<color={highlight}>風属性</color>だ。,Both of your opponent's Kibo are <color={highlight}>Wind</color>.
-風属性に有利な<color={highlight}>木属性</color>のキボ、クローネックとフォーリーを配置しよう！,"Send in Kronek and Folly! They're <color={highlight}>Wood</color> Kibo, so they've got the edge against Wind."
+風属性に有利な<color={highlight}>木属性</color>のキボ、クローネックとフォーリーを配置しよう！,"Send in Kronek and Foley! They're <color={highlight}>Wood</color> Kibo, so they've got the edge against Wind."
 <color={highlight}>属性で有利</color>な場合、キボの与えるダメージが大幅にアップするぞ！,"When a Kibo has an <color={highlight}>elemental advantage</color>, it deals a lot more damage!"
-相手がこっちのマグマロスにとって<color={highlight}>不利</color>なマスティーバを出撃させたな！,Your opponent sent out Mustiva! That puts our Magmaros at a <color={highlight}>disadvantage</color>.
-<color={highlight}>入れ替え</color>を使って、マグマロスをカメレウスに入れ替えよう！,Use <color={highlight}>Swap</color> to replace Magmaros with Chameleus!
-木属性のカメレウスは水属性のマスティーバに対して有利だから、受けるダメージが大きく減るんだ。,"Chameleus is Wood, so it has the advantage against Mustiva's Water and takes a lot less damage."
+相手がこっちのマグマロスにとって<color={highlight}>不利</color>なマスティーバを出撃させたな！,Your opponent sent out Mustiva! That puts our Magmalos at a <color={highlight}>disadvantage</color>.
+<color={highlight}>入れ替え</color>を使って、マグマロスをカメレウスに入れ替えよう！,Use <color={highlight}>Swap</color> to replace Magmalos with Camereus!
+木属性のカメレウスは水属性のマスティーバに対して有利だから、受けるダメージが大きく減るんだ。,"Camereus is Wood, so it has the advantage against Mustiva's Water and takes a lot less damage."
 敵のフィーロックは味方のクローネックに対して<color={highlight}>有利</color>,The opponent's Firock has the <color={highlight}>advantage</color> against your Kronek.
 <color={highlight}>入れ替え</color>を使って、クローネックをメテオールに入れ替えよう,Use <color={highlight}>Swap</color> to replace Kronek with Staray.
 水属性のメテオールは火属性のフィーロックに対して有利だから、より大きなダメージを与えることができる。,"Water has the advantage over Fire, so Staray deals more damage to Firock."
@@ -18953,12 +18953,12 @@ Head for the tavern and look for anyone suspicious."
 ガイド,Guide
 ネビュリオンは神出鬼没で、通常は週に2回、芽吹の谷のランダムな場所に現れます。,Nebulion is elusive. It usually appears twice a week in random locations around Sprout Valley.
 モフリーネは神出鬼没で、通常は週に2回だけ、フリスのランダムな場所に現れます。,Downybrinny is elusive. It usually appears only twice a week in random locations around Fleece.
-アマルテイアやセレーシャといった特殊な存在もスターリンクできますが、1つの周期につき1回までです。,You can Star-Link with special beings like Amaltheia and Seresha once per cycle.
+アマルテイアやセレーシャといった特殊な存在もスターリンクできますが、1つの周期につき1回までです。,You can Star-Link with special beings like Amalteia and Seresha once per cycle.
 『星旅の記録』クエストをクリアしたり、より多くのキボとスターリンクすることで星識レベルを上げられます。星臨者様、さっそく試してみましょう！,"Complete ""Star Journey Log"" quests or Star-Link with more Kibo to raise your Star Sense level. Give it a try, Starborn!"
 キボは戦闘で助けてくれるだけでなく、農園づくりも手伝ってくれます。,"Kibo help you in battle and can help build up your farm, too."
 フィールドの資源ポイントを活性化すると、農園の採集施設に様々なバフ効果をもたらすことができます。,Activate resource sites in the field to apply various buffs to your farm's gathering facilities.
 より多くの希少な果実を手に入れたいなら、農園で対応する果樹を植えてみるのがおすすめです。,Want more rare fruit? Try planting the corresponding fruit trees on your farm.
-アマルテイアやセレーシャなどの特別な存在は、自然に輝く姿になることはありません。,Special beings like Amaltheia and Seresha never appear in Shiny form naturally.
+アマルテイアやセレーシャなどの特別な存在は、自然に輝く姿になることはありません。,Special beings like Amalteia and Seresha never appear in Shiny form naturally.
 キャラクター訓練,Character Training
 追跡ターゲット,Track Target
 装備確認,Equipment Check
@@ -29785,7 +29785,7 @@ Sozanka's Ladders once stood throughout the valley, built to commune with a grea
 ホークルの共鳴,Hawkle Resonance
 ホークル、シュラーク、スカイホークの源脈の育成に使用できる。,"Used to develop the Wellspring of Hawkle, Shurak, or Skyhawk."
 ピョンルーの共鳴,Pyonru Resonance
-ピョンルー、フライリー、メテオールの源脈の育成に使用できる。,"Used to develop the Wellspring of Pyonru, Flyry, or Staray."
+ピョンルー、フライリー、メテオールの源脈の育成に使用できる。,"Used to develop the Wellspring of Pyonru, Flyly, or Staray."
 エレキリーの共鳴,Electrily Resonance
 エレキリー、エレキカッターの源脈の育成に使用できる。,Used to develop the Wellspring of Electrily or Electrocutter.
 スノボウの共鳴,Snowbow Resonance
@@ -29801,7 +29801,7 @@ Sozanka's Ladders once stood throughout the valley, built to commune with a grea
 シードロの共鳴,Seadro Resonance
 シードロ、シーロックの源脈の育成に使用できる。,Used to develop the Wellspring of Seadro or Searock.
 ラズリンの共鳴,Lazulin Resonance
-ラズリン、ラザドゥーナ、アズドラーンの源脈の育成に使用できる。,"Used to develop the Wellspring of Lazulin, Razaduna, or Azdraan."
+ラズリン、ラザドゥーナ、アズドラーンの源脈の育成に使用できる。,"Used to develop the Wellspring of Lazulin, Lazaduna, or Azudran."
 アイシィの共鳴,Icy Resonance
 アイシィ、アイシエル、フローゼストの源脈の育成に使用できる。,"Used to develop the Wellspring of Icy, Icel, or Frozest."
 キラミィの共鳴,Kirami Resonance
@@ -29813,7 +29813,7 @@ Sozanka's Ladders once stood throughout the valley, built to commune with a grea
 ウィンディの共鳴,Windy Resonance
 ウィンディ、ウィンデル、テンペストの源脈の育成に使用できる。,"Used to develop the Wellspring of Windy, Windel, or Tempest."
 ホーミィの共鳴,Homey Resonance
-ホーミィ、ワオッキー、グルマンクの源脈の育成に使用できる。,"Used to develop the Wellspring of Homie, Waokki, or Gurumonk."
+ホーミィ、ワオッキー、グルマンクの源脈の育成に使用できる。,"Used to develop the Wellspring of Homey, Waokey, or Gurumonk."
 ドゥルの共鳴,Dur Resonance
 ドゥルの源脈の育成に使用できる。,Used to develop the Wellspring of Dur.
 ガドリの共鳴,Gadori Resonance
@@ -29827,7 +29827,7 @@ Sozanka's Ladders once stood throughout the valley, built to commune with a grea
 ピーチィの共鳴,Peachy Resonance
 ピーチィ、メルッポ、スカーレックの源脈の育成に使用できる。,"Used to develop the Wellspring of Peachy, Melppo, or Scarleck."
 リーモの共鳴,Reemo Resonance
-リーモ、ルリィフ、ルルネフィの源脈の育成に使用できる。,"Used to develop the Wellspring of Reimo, Luliffe, or Rulnefi."
+リーモ、ルリィフ、ルルネフィの源脈の育成に使用できる。,"Used to develop the Wellspring of Reemo, Rulief, or Rulnefi."
 ラファウの共鳴,Rafau Resonance
 ラファウ、ラディーバの源脈の育成に使用できる。,Used to develop the Wellspring of Rafau or Radiva.
 サンディの共鳴,Thundy's Resonance
@@ -29878,9 +29878,9 @@ Sozanka's Ladders once stood throughout the valley, built to commune with a grea
 クロディーメの共鳴,Clodime Resonance
 クロディーメの源脈の育成に使用できる。,Used to develop the Wellspring of Clodime.
 グレイニーの共鳴,Grainy Resonance
-グレイニー、グレナード、グレイターグの源脈の育成に使用できる。,"Used to develop the Wellspring of Graynie, Grenard, or Graintarg."
+グレイニー、グレナード、グレイターグの源脈の育成に使用できる。,"Used to develop the Wellspring of Grainy, Grenard, or Graintarg."
 ポニーロの共鳴,Ponylo's Resonance
-ポニーロ、ヘヴィーロの源脈の育成に使用できる。,Used to develop the Wellspring of Ponillo or Heavylo.
+ポニーロ、ヘヴィーロの源脈の育成に使用できる。,Used to develop the Wellspring of Ponylo or Heavylo.
 スキャークの共鳴,Scareclaw Resonance
 スキャーク、オータミットの源脈の育成に使用できる。,Used to develop the Wellspring of Scareclaw or Autamit.
 ウッダの共鳴,Udda Resonance
@@ -29890,7 +29890,7 @@ Sozanka's Ladders once stood throughout the valley, built to commune with a grea
 小黒小白の共鳴,Inky & Chalky Resonance
 小黒小白、黒白無安の源脈の育成に使用できる。,Used to develop the Wellspring of Inky & Chalky or Inkchalk Haunt.
 バッティの共鳴,Batty Resonance
-バッティ、ニィバット、シェディーバ、ナイトフォールの源脈の育成に使用できる。,"Used to develop the Wellspring of Batty, Niibat, Shadiva, or Vespervamp."
+バッティ、ニィバット、シェディーバ、ナイトフォールの源脈の育成に使用できる。,"Used to develop the Wellspring of Batty, Niybat, Shadiva, or Vespervamp."
 ライドンの共鳴,Raithump's Resonance
 ライドン、ライカウモの源脈の育成に使用できる。,Used to develop the Wellspring of Raithump or Raikaumo.
 メーフィの共鳴,Mephi Resonance
@@ -29906,9 +29906,9 @@ Sozanka's Ladders once stood throughout the valley, built to commune with a grea
 ドラフィの共鳴,Draphy Resonance
 ドラフィ、ドラフォルグ、ドラグブレイズの源脈の育成に使用できる。,"Used to develop the Wellspring of Draphy, Draforg, or Drablaze."
 チョフコの共鳴,Chofuko Resonance
-チョフコ、フィアラーガ、フレイムラーガの源脈の育成に使用できる。,"Used to develop the Wellspring of Chofuko, Fialaga, or Flame Raga."
+チョフコ、フィアラーガ、フレイムラーガの源脈の育成に使用できる。,"Used to develop the Wellspring of Chofuko, Fireraga, or Flame Raga."
 フィアークの共鳴,Fearclaw Resonance
-フィアーク、ニートミットの源脈の育成に使用できる。,Used to develop the Wellspring of Fearclaw or NEETmit.
+フィアーク、ニートミットの源脈の育成に使用できる。,Used to develop the Wellspring of Fearclaw or Nightmit.
 カラベッコの共鳴,Pepperling Resonance
 カラベッコ、カラバードの源脈の育成に使用できる。,Used to develop the Wellspring of Pepperling or Pepperbird.
 ララティの共鳴,Larati Resonance
@@ -30693,7 +30693,7 @@ You just need to clear the way and take care of any dangerous Kibo."
 ……何匹か残してくれない？,Leave a Few for Me?
 ……あの蝶のキボの羽の粉がキノコに落ちると、とてもきれいな色になるんだ。キノコを採ろうと思ったけど、キボが多すぎて近づけない。すこし追い払ってくれたら、つぎに来たときこっそり割引してあげるよ。,"...You know, when the powder from those butterfly Kibo's wings lands on mushrooms, it gives them a beautiful color. I wanted to gather the mushrooms, but there are too many Kibo to get close. Chase a few away and I'll slip you a discount next time you come by."
 訓練の邪魔,Training Disrupted
-パルカ：巨鷹の浮島でフレイムラーガが暴れているの。驚いた鳥類のキボが、鷹の訓練を邪魔しているわ。命令を実行できる戦闘人員が必要よ。急いで、足を引っ張らないでね。,Parka: Flame Raga is rampaging on the floating island of a giant hawk. A surprised bird wart is interfering with the hawk's training. We need combat personnel who can execute orders. Hurry up and don't hold back.
+パルカ：巨鷹の浮島でフレイムラーガが暴れているの。驚いた鳥類のキボが、鷹の訓練を邪魔しているわ。命令を実行できる戦闘人員が必要よ。急いで、足を引っ張らないでね。,"Parca: Flame Raga is rampaging on the floating island of the giant hawks. Startled bird Kibo are getting in the way of the hawks' training. I need fighters who can follow orders. Hurry, and don't slow me down."
 勝手に走り回るな,Quit Running Wild
 "島のイノシシどもめ、岸辺を掘り返して泥だらけにしやがって！おまけに子どもたちまで騒ぎを見に行っている始末だ。みっともない！
 だれか行って、あいつらをさっさと片付けてこい！","Those blasted boars on the island dug up the shore and turned the whole thing to mud! Even the children have gone to watch the commotion. It's disgraceful!
@@ -30712,8 +30712,8 @@ We can't let them run wild any longer. We've got to drive them out! Get this job
 Can someone help me? I promise, I'll never go out on my own again!"
 静かに処理する,Keep It Quiet
 "パルカ：ハイエルフの森。シードロの暴動でハルシィが怯えてしまい、地上と空の感知が乱れているの。これ以上、鷹を放つのは危険よ。
-冷静かつ堅実で、命令に従える者に場を制圧してほしいわ。できないなら受注しないでね。","Parca: High Elf Forest. Halcy is terrified by the Sidro riots, causing the ground and sky detection to be disrupted. It's dangerous to let hawks go any further.
-I want calm, steady, and capable people to dominate the scene. If they can't, don't take orders."
+冷静かつ堅実で、命令に従える者に場を制圧してほしいわ。できないなら受注しないでね。","Parca: High Elf Forest. The Seadro rampage has frightened the Halcy, throwing off detection on the ground and in the sky. Releasing more hawks would be dangerous.
+I need someone calm, steady, and able to follow orders to bring the area under control. If you can't, don't take the job."
 遺跡周辺の掃討,Sweep Outside the Ruins
 "巡回記録。巨樹遺跡の外周に大量のキボが留まっている。さらに、スパイトホーンが低空を飛んでいるという記録もある。
 すでに採集クエストの妨げになっているため、討伐者による掃討が必要だ。至急対応を頼む。","Patrol report. Large numbers of Kibo are lingering around the Giant Tree Ruins. Spithorn have also been seen flying low over the area.
@@ -36421,7 +36421,7 @@ They say an artisan once passed a river at dusk and saw its banks bathed in the 
 シャーマンが記したタナの火祭りに関する記録。,A shaman's account of Tana's Fire Festival.
 モフンガ、イースガル、フィンヴォルフの育成に使用できる源脈。,"Used to develop the Wellspring of Mohunga, Ysgar, or Luporime."
 ビリバー、ウェイバー、マスティーバの育成に使用できる源脈。,"Used to develop the Wellspring of Billiver, Waver, or Mustiva."
-モーモ、フレイモ、タウリックの育成に使用できる源脈。,"A source vein that can be used to nurture Momo, Flaimo, and Tauric."
+モーモ、フレイモ、タウリックの育成に使用できる源脈。,"A source vein that can be used to nurture Momo, Flaimo, and Taurick."
 リーフォ、フラテール、クローネックの育成に使用できる源脈。,"Used to develop the Wellspring of Leafo, Flattail, or Kronek."
 "戦いに長けた者の服には見えない一着。
  すでに旅路に就いた者にとって重要なのは、過去の素性などではなく、目のまえの道を進むことなのだ。","An outfit that hardly looks like it belongs to a skilled fighter.
@@ -36525,12 +36525,12 @@ A totem filled with mysterious energy. Legend has it that a heartfelt prayer can
 This totem holds a mysterious energy. Legend says a heartfelt prayer can awaken the unknown power within..."
 辰王朝,Chen Dynasty
 ロージア帝国,Rosia Empire
-ロジニア連邦,Roginia Federation
+ロジニア連邦,Rogenia Union
 エルデンランド連合王国,Eldenland United Kingdom
 祈雲,Qiyun
 ロースランサ,Lors Lains
 獣人反乱軍,Furrian Rebels
-アヴァリアン,Avalian
+アヴァリアン,Averian
 風隠れ岩,Windbreak Weir
 鏡花州,Jinghua Cape
 霧華谷,Mistflower Valley
@@ -46485,32 +46485,32 @@ Out in the field, Nono raised a hammer over a ""pretty stone"" that had fallen b
 第二十条：シャルル村外の空域にて、上空から物を投げることを禁ずる。
 第二十条修正版：上空から物を投げることを禁ずる。
 第四十条：茨の蔓がある場所での飛行練習を禁ずる。
-第四十一条：茨の蔓に絡まった際は速やかに助けを呼ぶこと。","Wind Hidden Rock Flight Rules
-Chapter 1: Speed Edition.
+第四十一条：茨の蔓に絡まった際は速やかに助けを呼ぶこと。","Windbreak Weir Flight Rules
+Chapter 1: Speed.
 Article 1: Do not fly faster than Skyhawk.
 Article 2: Do not fly slower than Rubitz.
 ……
-Chapter 6: Transportation Edition.
-Article 1: Prohibited flying with people.
-Article 11: Prohibited flight with Cameleus on board.
-Article 16: Flying high with a cabard is prohibited.
-Article 48: When flying over Wind Hidden Rocks, the carrying of hazardous materials such as Chishiki, Flamur, and Stancia shall be prohibited.
-Article 49, First Amendment: When flying over Charles Village, hazardous materials such as Chishiki, Flamur, and Stancia may be carried.
-Article 49, Second Amendment: When flying over Charles Village, it is not recommended to carry hazardous materials such as Chishiki, Flamur, and Stancia.
-Article 49, Third Amendment: When flying over Charles Village, the carrying of hazardous materials such as Chishiki, Flamur, and Stancia shall be prohibited.
+Chapter 6: Transport.
+Article 1: Flying with passengers is prohibited.
+Article 11: Flying with a Camereus on board is prohibited.
+Article 16: Flying high with a Cabbird on board is prohibited.
+Article 48: When flying over Windbreak Weir, the carrying of hazardous materials such as Chishiki, Flamur, and Stancia shall be prohibited.
+Article 49, First Amendment: When flying over Charlulu Village, hazardous materials such as Chishiki, Flamur, and Stancia may be carried.
+Article 49, Second Amendment: When flying over Charlulu Village, it is not recommended to carry hazardous materials such as Chishiki, Flamur, and Stancia.
+Article 49, Third Amendment: When flying over Charlulu Village, the carrying of hazardous materials such as Chishiki, Flamur, and Stancia shall be prohibited.
 ……
-Chapter 10: Manners Edition.
-Article 17, Third Amendment: When flying over Charles Village, keep a smile.
-Article 21: Prohibits sudden descents to greet flying Kibo.
-Article 28: You must not pluck the wings of the Skyhawk, even if you can win.
+Chapter 10: Manners.
+Article 17, Third Amendment: When flying over Charlulu Village, keep a smile.
+Article 21: No swooping down to greet Kibo that can't fly.
+Article 28: You must not pluck a Skyhawk's feathers, even if you can win.
 ……
-Chapter 3: Safety Edition.
-Article 1: Prohibited sleep during flight.
+Chapter 3: Safety.
+Article 1: Sleeping during flight is prohibited.
 Article 5: High-flying on days of thunderstorms is prohibited.
 Article 6: Prohibited high-flying on days of strong winds.
 Article 10: Carry a visible light source during night flights.
 Article 11: The use of high beams during flight is prohibited.
-Article 20: Throwing objects from above in the airspace outside Charles Village is prohibited.
+Article 20: Throwing objects from above in the airspace outside Charlulu Village is prohibited.
 Article 20 Revised Version: Prohibition of throwing objects from above.
 Article 40: Flying practice in locations with thorny vines is prohibited.
 Article 41: When tangled with thorn vines, promptly call for help."
@@ -47596,7 +47596,7 @@ A shaman's record of Tana's Fire Festival."
 シャルル村の十の掟。村民は厳守すべし。,The ten laws of Charlulu Village. All villagers must observe them strictly.
 冒険家ダンハレイが独力で執筆した冒険記。百朔前に刊行され、その後なんども再版されている。内容には虚構や誇張が多く含まれると言われているが、いまもなお冒険者たちの行動の指針となっている。,"An account of adventure written by the explorer Danharei alone. First published a hundred cycles ago, it has been reissued many times. Much of it is supposedly invented or exaggerated, but adventurers still use it to guide their own travels."
 鷹匠の手記,A Falconer's Notes
-鷹匠がスカイホークやスカーレックとの交流の仕方を指南している手引き書。書いたのはパルカの祖父だが、祖父の仕事を受け継いだあと、パルカも心得を追記している。,"A falconer's guide to working with Skyhawks and Scarlecks. Parka's grandfather wrote it. After taking over the work, Parka added advice of her own."
+鷹匠がスカイホークやスカーレックとの交流の仕方を指南している手引き書。書いたのはパルカの祖父だが、祖父の仕事を受け継いだあと、パルカも心得を追記している。,"A falconer's guide to working with Skyhawks and Scarlecks. Parca's grandfather wrote it. After taking over the work, Parca added advice of her own."
 この粘土板には貝殻にまつわる神秘的な伝説が彫られている。しかし、その謎に深入りすれば不吉な呪いを招くと言われている……本当に最後まで読むつもりか？,A mysterious legend about a seashell is inscribed on this clay tablet. It is said that delving too far into the mystery invites a dreadful curse... Are you sure you want to read all the way to the end?
 淬沙の衍化石書,Stone Tablet of Sand Transmutation
 とある実験の過程が断続的に記録されている。知られざる天道の塔で、竜王時代のキボはいったいなにを経験したのだろうか……,Fragments recording the progress of an experiment. What did Kibo of the Dragon King's era experience in the little-known Tower of the Heavenly Path...?
@@ -50531,7 +50531,7 @@ Note: Cannot hatch a Shiny Kibo."
 孵化すると必ずエレキリーを獲得できる。,Guaranteed to hatch into Electrily.
 雷属性のキボが孵化するタマゴ。孵化すると必ずエレキリーを獲得できる。,An egg that hatches into a Lightning Kibo. Guaranteed to hatch into Electrily.
 曙光のタマゴ,Daybreak Egg
-青華の幼狐、ドラフィ、ラズリン、スノボウ、グリファ、エレキリーが孵化するタマゴ。,"Eggs hatching with the young blue fox, Draphy, Lazulin, snowboard, Griffa, and Elekily."
+青華の幼狐、ドラフィ、ラズリン、スノボウ、グリファ、エレキリーが孵化するタマゴ。,"Eggs hatching with the young blue fox, Draphy, Lazulin, Snowbow, Griffa, and Electrily."
 "謎めいたキボのタマゴ。強力な元素属性のキボが孵化する。
 星脈に誕生した清らかな命には未知の自然の力が秘められており、ふさわしい相棒とスターリンクするときを待っている。","A mysterious Kibo Egg that hatches into a powerful elemental Kibo.
 Born from the Star Vessel, this pure life holds an unknown power of nature and waits to Star-Link with a worthy partner."
@@ -55956,7 +55956,7 @@ I don't mean to boast, but I'm fairly good at cooking."
 うん、一緒に行こう。,"Yeah, let's go together."
 ボス！おはよう～！,Boss! Good morning~!
 "畑は大豊作だよ！野菜肉団子に使う<color=#fed196>潤いトマトにシンゲツイモ、
-それにレッチルフ</color>の準備もできてる！","We had a bumper harvest! The <color=#fed196>Juicy Tomatoes, Shingetsu Potatoes,
+それにレッチルフ</color>の準備もできてる！","We had a bumper harvest! The <color=#fed196>Juicy Tomatoes, New Moon Potatoes,
 and Retchilf</color> for the vegetable meatballs are all ready!"
 "ありがとう、リリカ。
 さっそく翼人たちへのお礼の品を準備しよう。","Thanks, Lilica.
@@ -56197,7 +56197,7 @@ How about becoming my apprentice?"
 なにか手伝えることあるかな？,Is there anything I can help with?
 "ちょうどいいところに！実は、ご先祖さまの像の供物を揃えなきゃいけないの。
 ネコヒゲ草、アルブタケ、スタンシア……","Perfect timing! I need to get the offerings together for the ancestors' statues.
-Catwhisker Grass, Albutake, Stancia..."
+Cat's Whisker Grass, Albutake, Stancia..."
 そんなに植物が必要なのか？,Do you really need that many plants?
 変わった味が好きなご先祖さまもいるからね～,Some of our ancestors like unusual flavors~
 『味』……？食べものにするのか？,"""Flavors""...? Are you going to make food out of these?"
@@ -57074,7 +57074,7 @@ I can handle the dangers outside the city."
 "いいんですか？本当にありがとうございます！
 見つけたら、誕生日会をメイメイハウスで開くから、
 今夜忘れずに来て、と伝えてください！","Really? Thank you so much!
-When you find him, tell him the birthday party is at Meimei House,
+When you find him, tell him the birthday party is at Mei Mei House,
 and remind him to come tonight!"
 （エンリコはこの近くを巡回しているはず……）,(Enrico should be patrolling somewhere around here...)
 使い走りをさせたいだけじゃ……,Just using me  for errands?
@@ -67732,7 +67732,7 @@ That must've been what made you hallucinate."
 I remember hearing something about this from the village elders."
 "この風導の森は、ご先祖さまが大移動してきたときに通った道らしい。
 当時は偉大なるシャーマン、シャルルさまが部族を率いてた。
-この谷に住み着くまで、すっごく大変だったらしいぞ。","They say our ancestors passed through Windguide Forest on their way here.
+この谷に住み着くまで、すっごく大変だったらしいぞ。","They say our ancestors passed through Windlean Woodland on their way here.
 The great shaman Charlulu-sama led the tribe back then.
 I hear they went through a lot before settling in this valley."
 "星臨者の見たのがただの幻覚じゃなかったとしたら……
@@ -69033,7 +69033,7 @@ they can scarcely hunt anymore."
 おそらく、そこらじゅうに出没する凶獣のせいで、狩りがままならないのでしょう。,"With fiendbeasts turning up everywhere, they can scarcely hunt anymore."
 ううっ……そんな話をされたら、焼き魚の味がぁ……,Ugh... How am I supposed to enjoy this fish after hearing that...?
 実はさ、最近アタシらが翼人連中と揉めてたのも、狩場の縄張りのせいなんだ。,"Truth is, our recent trouble with the Wingfolk has been over hunting grounds."
-まえは風導の森を境にして、狩場を分けてたんだけど……,We used to split the hunting grounds at Windguide Forest...
+まえは風導の森を境にして、狩場を分けてたんだけど……,We used to split the hunting grounds at Windlean Woodland...
 "最近は連中が約束を破って、理由も言わずにシャルル村の狩場に入ってくる。
 それでいつも小競り合いになってるんだ。","Lately they've been breaking our agreement and coming into Charlulu Village's hunting grounds without telling us why.
 We keep getting into scuffles over it."
@@ -70218,7 +70218,7 @@ I actually asked a mage I met at the inn to do it."
 "でも！嘘はついていませんよ！
 あの水差しには間違いなく貝殻2枚分の価値があります！","But! I wasn't lying about its value!
 That pitcher is definitely worth two shells!"
-そうかなあ？アヴァリアンの先端技術で作られた、工芸品みたいな精巧さはなかったけど……,You think so? It didn't have the fine workmanship you'd get with advanced Avalian technology...
+そうかなあ？アヴァリアンの先端技術で作られた、工芸品みたいな精巧さはなかったけど……,You think so? It didn't have the fine workmanship you'd get with advanced Averian technology...
 "まぁ、人間の職人が作ったもののなかではよくできてる……
 ってことなら、嘘にはならないか！","Well, it's pretty good work for a human artisan...
 So I guess you weren't lying about that!"
@@ -70346,7 +70346,7 @@ Don't count on Lumi-sama to help with this one."
 肉の食感を再現するなら……これだ！|肉の食感を再現するなら……これね！,If we want it to feel like meat when we bite into it... This'll do it!|If we want it to feel like meat when we bite into it... This'll do it!
 じゃじゃーん！完成！,Ta-da! It's ready!
 こ、これって！肉団子じゃないか！？,W-wait! Aren't those meatballs?!
-肉は使ってないよ。シンゲツイモと野菜を混ぜて、肉の食感を再現……,There's no meat in them. I mixed Shingetsu Potato with vegetables to get that meaty texture...
+肉は使ってないよ。シンゲツイモと野菜を混ぜて、肉の食感を再現……,There's no meat in them. I mixed New Moon Potato with vegetables to get that meaty texture...
 そこに豆板醤とうまみの出る調味料を入れて、肉の味を作ってみたんだ。|そこに豆板醤とうまみの出る調味料を入れて、肉の味を作ってみたの。,Then I added chili bean paste and some savory seasonings to give them a meaty flavor.|Then I added chili bean paste and some savory seasonings to give them a meaty flavor.
 翼人の好みや持ち運ぶことも考えると、この丸い形がベストだと思う。,Little balls seemed best. They'd suit the Wingfolk's tastes and be easy to carry.
 さあ、召し上がれ！,"Here, dig in!"
@@ -77197,7 +77197,7 @@ It's cold here. I'd have come out sooner if those strange Kibo hadn't been outsi
 え……地面？わああ、全部こぼれちゃってるぅ！,Huh... the ground? Aah! It's all spilled out!
 ううぅ……なんて優しいんだ！,Aww... You're so kind!
 "シンゲツイモの種、金麦、それに紅あまダイコンの種まで。
-キミ、いったいどれだけ種を持ってるのだ？","Shingetsu Potato seeds, Golden Wheat, even Sweet Red Radish seeds.
+キミ、いったいどれだけ種を持ってるのだ？","New Moon Potato seeds, Golden Wheat, even Sweet Red Radish seeds.
 Just how many seeds are you carrying?"
 "そ、そうだった！さっきの話だけど……
 この種があれば解決できるんじゃないかなって！","Oh, right! About what you were just saying...
@@ -91050,7 +91050,7 @@ there's no point waiting. I'll do just what I said—"
 "はやく桃花餅を出して！今日一日、一緒に遊んで、
 最後にメイメイハウスに連れて行ってくれなきゃ、
 許さないんだから！","Hand over the Peach Blossom Mochi! You're spending the whole day with me,
-and taking me to Meimei House afterward,
+and taking me to Mei Mei House afterward,
 or I won't forgive you!"
 遅刻しておいて……,And you're the late one...
 小玉に弱みを握られちゃった。,Xiaoyu's got   dirt on me.
@@ -91387,7 +91387,7 @@ Even the ones we've worked to build can break if someone exploits the tiniest op
 いつも気をかけて、大切に守っていかないとね！","So we have to keep caring for our bond too, Wanderer,
 and protect it together!"
 "たとえば……メイメイハウスに行って、
-おいしいものを食べさせてくれるとか、どう？","For instance... How about Meimei House,
+おいしいものを食べさせてくれるとか、どう？","For instance... How about Mei Mei House,
 and something delicious for me to eat?"
 "神仙狐を倒して、おいしいものまで！
 今日は間違いなくラッキーデーーあっ！いたたた――","I beat a Fairy Fox, and now delicious food!
@@ -91787,7 +91787,7 @@ What's going on today...?"
 You had such a hard day filling in for me at reception...
 Don't be shy! Today's treat is on Maple!"
 "あ、そうだ。メイメイハウスも『縁』を集めるにはいい場所だよね。
-おいしいものを一緒に食べれば、距離が近づくこと間違いなし！","Oh! Meimei House is a good place to gather ""bonds"" too.
+おいしいものを一緒に食べれば、距離が近づくこと間違いなし！","Oh! Mei Mei House is a good place to gather ""bonds"" too.
 Nothing brings people closer than sharing delicious food!"
 ベーグルを縦に切るなんてありえない！,You can't cut a bagel vertically!
 あれ？隣の席でなんか騒ぎが……,Huh? What's all that noise at the next table...?
@@ -92402,7 +92402,7 @@ If they're natural shells, there must be more out there!"
 もしかしたら、このエリアには落ちてないのかもね……,Maybe there aren't any around here...
 たしかに……通貨にするぐらいですから、珍しい貝殻なんでしょうし。,"True... If they use them as currency, they must be rare shells."
 "よし、カルマーナ湖に行くのだ！
-カルマが豊富なあそこなら、貝殻が見つかるかもしれないのだ！","Right, let's try Kalamana Lake!
+カルマが豊富なあそこなら、貝殻が見つかるかもしれないのだ！","Right, let's try Lake Kalamana!
 There's so much Karma there, we might find shells!"
 さすが妖精さま！まさかそんなに賢かったとは！,That's our great fairy! I never knew you were so clever!
 ……なんて言うか、すごくモヤモヤするのだ……,"...Somehow, that doesn't feel like a compliment..."
@@ -101320,7 +101320,7 @@ She ran deeper into the forest with Lumi, fending off the fiendbeasts close behi
 危機は去り、眠りを覆っていた闇はついに晴れた。,"The danger passed, and the darkness hanging over everyone's sleep finally lifted."
 安神の煎じ薬を作るためのユースベリーが足りなくなった。ルルカのためにあといくつか探してこよう。,Luruka is short on Youth Berries for the Calming Decoction. Find a few more for her.
 村長の依頼を受け、霧隠れの森の奥深くへミッシュルームの採集に向かう。しかし村長の話によると、最近の霧隠れの森では、なんだかおかしな動きがあるらしい……,The Village Chief asked the Starborn to gather Mistshrooms deep in the Mist-Veiled Forest. The chief also mentioned some strange activity in the forest lately...
-テララは、ミッシュルームが薄暗い場所に生えていることを思い出し、意気揚々とさらに奥へと駆けていった。,Terara remembered that Mishrooms grow in dim places and eagerly ran on ahead.
+テララは、ミッシュルームが薄暗い場所に生えていることを思い出し、意気揚々とさらに奥へと駆けていった。,Terara remembered that Mistshrooms grow in dim places and eagerly ran on ahead.
 数匹のハルシィが洞窟に入り込み、騒ぎはじめた。追い払おう！,Several Halcy slipped into the cave and started making a racket. Drive them away!
 テララがなぜか突然昏睡状態に陥ってしまった。急いで彼女の様子を見てみよう。,Terara suddenly fell unconscious for no apparent reason. Hurry and check on her.
 ニィバットとの意思疎通を試みる。,Try to communicate with Niybat.
@@ -101544,7 +101544,7 @@ Complete 1 order at the Exchange."
 翼人の防衛線に戻る,Return to the Wingfolk defenses
 翼人の居住地へ向かう,Go to the Wingfolk settlement
 ノオミと話す,Talk to Noomi
-ゲージと話す,Talk to Gage
+ゲージと話す,Talk to Gauge
 翼人のシャーマンと話す,Talk to the Wingfolk shaman
 見晴らしのいい場所を調べる,Inspect the lookout
 鷹主に謁見する,Meet the Hawkguard
@@ -106640,7 +106640,7 @@ Everyone has their own troubles and wishes. Find a lost shell, watch over a Kibo
 黒い煙,Black Smoke
 儀式用のかがり火,Ritual Bonfire
 儀式用の武器,Ritual Weapon
-園芸展,gardening exhibition
+園芸展,Horticultural Exhibition
 星輝の種,Starglow Seed
 トロッコ,Minecart
 住宅オークションの看板,Housing Auction Sign
@@ -108113,7 +108113,7 @@ I mean, think about it! When you need a hand, when you're being picked on, when 
 あたしのアートは！ガラスケースで展示するもよし、戦場で大活躍させるもよし。ぜ〜ったいにキミを失望させないよ♪
 
 あ〜そうそう！これも伝えておかなきゃね……
-あたしの武器はセットの『起動呪文』を詠唱しないと本来の力を発揮できないから――","A weapon artist whose name resounds throughout the Roginia Federation.
+あたしの武器はセットの『起動呪文』を詠唱しないと本来の力を発揮できないから――","A weapon artist whose name resounds throughout the Rogenia Union.
 ""Ruby of the Crimson Flame and Lightning"" makes her entrance!
 My art! Display it in a glass case or let it shine on the battlefield—either way, I'll ne~ver let you down♪
 
@@ -113949,7 +113949,7 @@ Legend has it that anyone who earns Drablaze's approval may ride on its back, cr
 ニートミットは、小型の闇属性の生きものたちが自身の体に棲みつくことを許している。そうした生きものに対して、常に大らかで静かだ――あるいは、孤独な幼体期から本当の意味で、まだ抜け出せていないのかもしれない。","Nightmit searches for a territory it deems worthy and stakes its claim by driving a giant, sharp scythe into the ground. As a youngster it could only ""guard in fear."" Now it ""stands watch, unshaken.""
 Nightmit lets small Dark creatures make their homes on its body. It is always gentle and quiet with them. Perhaps it has never truly left its lonely youth behind."
 "カラバードの気性はカラベッコよりもずっと荒く、かなりの爆発力を秘めている。激しく身を震わせることで、体内の『辛味』を一気に放出し、敵を退散させる。
-どうしても勝てない相手に遭遇した場合は、自ら葉っぱのとさかを落として相手の注意をそらすことで、無事に逃げおおせることができる。","Pepperbird's temperament is much rougher than Karabeck's and holds considerable explosive power. By shaking violently, it releases the ""spiciness"" from its body all at once and repels enemies.
+どうしても勝てない相手に遭遇した場合は、自ら葉っぱのとさかを落として相手の注意をそらすことで、無事に逃げおおせることができる。","Pepperbird's temperament is much rougher than Pepperling's and holds considerable explosive power. By shaking violently, it releases the ""spiciness"" from its body all at once and repels enemies.
 If you encounter an opponent you absolutely can't win, you can drop the leaf's edge to distract them, allowing you to escape safely."
 "ララティは通常、群れを作って夜間に活動し、体が放つ光で互いの位置を確認する。驚くと微弱な電撃を放ち、敵をすこしひるませる。
 またララティは、光るものを追いかける習性がある。たとえば水面や雨粒が反射する光、さらには旅人が使用する金属の道具などだ。好奇心から近づいて体で触れようとするが、たいていは『感電による反発』で自ら弾き飛び、うろたえながら、パチパチと立て続けに音を鳴らす。","Larati usually gather in groups at night and keep track of one another by the light their bodies give off. When startled, they release a weak electric shock that makes enemies flinch.
@@ -118800,7 +118800,7 @@ Everyone is very worried about them."
 ""Play for the patients, and we'll send them the music.""
 It thought ""itself"" would be sent there to perform..."
 "こちら、どうぞチラシをお持ちくださーい！新しい園芸展が開催中です。
-面白い作品がたくさん集まっています。こちらが展覧会のチラシで……","Here, please take a flyer! A new gardening exhibition is being held.
+面白い作品がたくさん集まっています。こちらが展覧会のチラシで……","Here, please take a flyer! A new Horticultural Exhibition is being held.
 There are many interesting works gathered. This is the exhibition flyer..."
 "神殿の人手が足りていないようでしたので、
 私から宣伝のお手伝いを申し出たんです……","It seemed the temple was short-staffed,
@@ -118865,7 +118865,7 @@ We were hoping it might cheer you up a little..."
 "フリスは本当に温かくて素晴らしい場所でした。
 それとあなたは、私が出会った中で一番優秀な保安官補佐でしたよ！","Fleece was truly a warm and wonderful place.
 And you were the most outstanding deputy sheriff I've ever met!"
-つぎの園芸展が開かれる時も、必ずまた見にいきますからね！,"When the next Gardening Exhibition is held, I'll be sure to come see it again!"
+つぎの園芸展が開かれる時も、必ずまた見にいきますからね！,"When the next Horticultural Exhibition is held, I'll be sure to come see it again!"
 "ゆっくり近づいてみるのはどうかな？
 大きな動きはせず、僕たちが脅威じゃないって分かってもらうんだ。|ゆっくり近づいてみるのはどうかな？
 大きな動きはせず、私たちが脅威じゃないって分かってもらうの。","How about we try approaching slowly?
@@ -123096,8 +123096,8 @@ A totem imbued with mysterious energy. Legend has it that a heartfelt prayer can
 At the Fleece market, the Golden Wheat Trading Company is paying top prices for all goods made with </color><color=#D6854B>""Leather""</color><color=#908A7F>!</color>"
 シャルル-梟のトーテム,Charlulu - Owl Totem
 月光麻の苗,Moonlight Hemp Seedling
-成長した月光麻,Growing Moonweave Hemp
-成熟した月光麻,Mature Moonweave Hemp
+成長した月光麻,Growing Moonlight Hemp
+成熟した月光麻,Mature Moonlight Hemp
 メーツァ-引かれたシャワーカーテン,Metsa - Shower Curtain Drawn
 小玉-引かれたシャワーカーテン,Xiaoyu - Shower Curtain Drawn
 火のトーテム4,Fire Totem 4
@@ -123540,8 +123540,8 @@ and may grant a long-term Chance Encounter.</size>"
 キボを育てる・五,Raising Kibo 5
 レベル100以上のキボを6体所持する,Own 6 Lv. 100 Kibo
 メイルジャーク、勝負だ！,"Maelshark, I challenge you!"
-フレイムラーガを倒す,Defeat Flame King Raga
-フリスのフレイムラーガを倒す,Defeat the Flame King Raga in Fleece
+フレイムラーガを倒す,Defeat Flame Raga
+フリスのフレイムラーガを倒す,Defeat the Flame Raga in Fleece
 輝印の祭壇を自分よりうまく扱える者はいない！,Nobody can work the Luminous Seal Altar better than me!
 勝敗を忘れて楽しむファイト,The Joy of a Good Match
 行動妨害,Hinder
@@ -126076,7 +126076,7 @@ Follow the clues about the dealer to keep Fleece safe."
 『恩恵石』は十分に集まった。これで畑仕事の奥義を学べそうだ。農園に戻り、リリカに渡そう！,"There are enough ""Blessing Stones"" to learn the farming secret. Head back to the Farm and give them to Lilica!"
 リビーと協力してハイエルフの商人のセリンディを訪ね、布地を購入しようとしたところ、セリンディが焦った様子で……,"When Libby and the Starborn went to buy fabric from Serindy, an upscale elf merchant, Serindy was clearly in a fluster..."
 本当の価格を聞き出したことで、店主との値切り交渉にも自信がついた。,Knowing the real price made it easier to haggle with the shopkeeper.
-リビーに協力してオータミットを足止めし、新しい友達としてスキャークを紹介する。,Help Libby hold off Ohtamit and introduce Scareclaw as a new friend.
+リビーに協力してオータミットを足止めし、新しい友達としてスキャークを紹介する。,Help Libby hold off Autamit and introduce Scareclaw as a new friend.
 繁花の冠へ向かい、錬金の儀式を開始する。,Go to the Crown of Thickets and begin the alchemy ritual.
 準備万端。ふたりはすぐにゴンドーロの町民たちに試演会がもうすぐ始まることを知らせに行った。,Everything was ready. The pair hurried to tell the people of Gondoro that the dance was about to begin.
 "商品の販売を1回完了する。
