@@ -53,7 +53,9 @@ maintainer-tools/  update-translations, sign-release, check-release, create-sign
 
 Settings are `toggle` (checkbox), `choice` (radios for two options, a list for more) or `range`
 (a slider: `min`, `max`, `step`, optional `prefix`, `suffix`, `offLabel`). The Mods popup draws
-them in the collapsible `section` (sections sorted by `order`), so a mod has no UI code. Changes
+them in the collapsible `section` (sections sorted by `order`), so a mod has no UI code. A
+setting alone in its section shows no label (the section title says it) unless it has
+`"labelled": true`. Changes
 are staged and built together when the player clicks Apply changes. The entry file exports:
 
 | Export | Does |
@@ -61,14 +63,27 @@ are staged and built together when the player clicks Apply changes. The entry fi
 | `edits({ settings, inputs, game, log })` | returns `{ '<game file>': (editor) => stats }`; nothing to change: `{}` |
 | `prepare({ settings, dir, fetch, log })` | optional, runs before a build: download what it needs (`fetch('translations/en.csv')` gets `mods/<id>/translations/en.csv`, signature checked); returns `{ inputs, fingerprint }` |
 | `options(key, { dir })` | optional: the choices of a `choice` setting, `[{ value, label }]` |
+| `active({ settings, dir })` | optional: whether the mod is on; without it, while its `enabled` setting is |
 | `brief(...)`, `badge(...)` | optional: a few words for its collapsed section ("No-fade"; empty when off) and for the line above the game version |
+| `window({ electron, modDir, dataDir, dir, settings, log })` | only with `"window": true` in mod.json: runs in a window process of its own (`core/launcher/mod-window.js`) while the mod is on; returns `{ reload() }`, called when settings change |
+
+A mod with `"edits": []` changes no game files, so its settings never start a build (e.g.
+`mods/wiki/`, a search window that reads the game's tables).
+
+**Downloads.** An install starts as a shell: core, and for each mod its `mod.json`, its entry file
+and the files listed in mod.json `"always"` (e.g. `"always": ["translations/languages.json"]`, what
+`options()` reads). The rest of a mod downloads when the player turns it on and clicks Apply
+changes; its CSV files when `prepare()` fetches them. So the entry file must not `require` the
+mod's other files when it loads, only inside the functions that run once the mod is on (as
+`mods/wiki/wiki.js` does). Update checks cover the shell and the files already downloaded.
 
 Game files and their editors (add a new one in `core/game-files/build-game-files.js`):
 
 - `string-pool`: all game text. `count`, `bytes(id)`, `text(id)`, `set(id, text)`.
 - `static-text-config`: the fixed menu labels. `entries`, `get(key)`, `set(key, text)`.
 - `camera-fade-config`: the world camera. `startAngle`, `setStartAngle(angle)`.
-- `game.tables()` gives the decoded table file (read only).
+- `game.tables()` gives the decoded table file (read only); `core/formats/table-data.js`
+  `table()` reads any table in it, `texts()` its Japanese text keys.
 
 `mods/camera-fade/` is a small complete example.
 

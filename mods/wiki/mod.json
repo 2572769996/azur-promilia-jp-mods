@@ -1,0 +1,14 @@
+{
+ "id": "wiki",
+ "name": "In-game wiki",
+ "description": "A search window over the game for characters, Kibo, items, equipment, Anima and enemies, built from the installed game's own data.",
+ "section": "Tools",
+ "order": 40,
+ "version": "0.1.0",
+ "entry": "wiki.js",
+ "edits": [],
+ "window": true,
+ "settings": [
+  { "key": "hotkey", "type": "choice", "label": "Wiki overlay shortcut", "labelled": true, "default": "none" }
+ ]
+}

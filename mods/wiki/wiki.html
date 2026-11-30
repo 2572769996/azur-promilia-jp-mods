@@ -1,0 +1,992 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src file:">
+<title>LUK.GG Wiki</title>
+<style>
+:root { --surface:#1c1d22; --section:#22242a; --border:#2f3138; --line:rgba(255,255,255,.07); --text:#e7e8ec; --dim:#8d909b;
+  --control:#2b2d34; --control-hover:#34363e; --accent:#7cc4ff; color-scheme:dark; }
+* { box-sizing:border-box; }
+html, body { margin:0; height:100%; background:var(--surface); color:var(--text); font:600 12px/1.4 Inter,"Segoe UI",sans-serif; overflow:hidden; }
+body { display:grid; grid-template-rows:auto auto 1fr; border:1px solid var(--border); border-radius:8px; }
+header { display:flex; align-items:center; gap:8px; padding:8px 8px 8px 12px; color:var(--dim); -webkit-app-region:drag; user-select:none; }
+header .state { margin-left:auto; font-size:11px; font-weight:450; }
+header button { -webkit-app-region:no-drag; display:flex; width:24px; height:24px; align-items:center; justify-content:center; border:0; border-radius:6px; background:none; color:var(--dim); cursor:pointer; }
+header button:hover { color:var(--text); background:var(--line); }
+.bar { display:grid; gap:8px; padding:0 8px 8px; }
+#q { width:100%; padding:8px 10px; border-radius:6px; border:1px solid var(--border); background:var(--section); color:var(--text); font:inherit; font-size:13px; outline:none; }
+#q:focus { border-color:#3d5a7a; }
+.chips { display:flex; flex-wrap:wrap; gap:4px; }
+.chips button { padding:3px 8px; border-radius:999px; border:1px solid var(--border); background:none; color:var(--dim); font:inherit; font-size:11px; cursor:pointer; }
+.chips button:hover { color:var(--text); }
+.chips button.on { background:rgba(59,130,246,.2); border-color:transparent; color:#93c5fd; }
+main { display:grid; grid-template-columns:260px 1fr; min-height:0; border-top:1px solid var(--border); }
+#list { overflow:auto; border-right:1px solid var(--border); padding:4px; }
+.item { display:flex; gap:8px; align-items:center; padding:6px 8px; border-radius:6px; cursor:pointer; }
+.item:hover { background:var(--line); }
+.item.on { background:var(--control); }
+.item .ico { display:block; width:32px; height:32px; flex:none; object-fit:contain; }
+span.ico { display:block; }
+.item .txt { min-width:0; flex:1; }
+.item .n { white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+.item .s { color:var(--dim); font-size:11px; font-weight:450; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+.item .s img { width:16px; height:16px; object-fit:contain; vertical-align:middle; }
+.item .s mark { background:rgba(124,196,255,.22); color:#dbeafe; border-radius:2px; padding:0 1px; }
+.item .t { float:right; margin-left:6px; color:var(--dim); font-size:10px; font-weight:450; }
+#detail { overflow:auto; padding:12px 16px 16px; }
+.back { display:inline-block; margin-bottom:8px; color:var(--accent); cursor:pointer; font-weight:600; }
+.head { display:flex; gap:12px; align-items:center; }
+.head .ico { width:64px; height:64px; object-fit:contain; flex:none; }
+#detail h1 { margin:0; font-size:16px; }
+#detail .jp { color:var(--dim); font-weight:450; }
+#detail .sub { margin-top:2px; color:var(--dim); font-size:11px; }
+#detail .desc { margin-top:10px; white-space:pre-line; font-weight:450; color:#c9cbd3; }
+dl { display:grid; grid-template-columns:max-content 1fr; gap:6px 12px; margin:12px 0 0; }
+dt { color:var(--dim); }
+dd { margin:0; font-weight:450; white-space:pre-line; }
+/* values: text, icons and links */
+.pi { display:inline-flex; align-items:center; gap:3px; vertical-align:middle; margin-right:6px; white-space:nowrap; }
+.pi img { width:18px; height:18px; object-fit:contain; }
+.link { display:inline-flex; align-items:center; gap:4px; padding:1px 6px 1px 2px; margin:1px 2px 1px 0; border-radius:5px; background:var(--control);
+  color:#bfdbfe; cursor:pointer; vertical-align:middle; font-weight:600; white-space:nowrap; }
+.link:hover { background:var(--control-hover); color:#fff; }
+.link img { width:20px; height:20px; object-fit:contain; }
+.link .c { color:var(--dim); font-weight:450; }
+/* sections */
+section { margin-top:14px; }
+section > .sh { display:flex; align-items:center; gap:6px; padding:4px 0; color:var(--text); font-size:17px; font-weight:600; cursor:pointer; user-select:none; }
+section > .sh:hover .chev { color:var(--text); }
+section > .sh img { width:22px; height:22px; object-fit:contain; }
+section > .sh .chev { display:inline-flex; color:var(--dim); }
+section.closed > .sh .chev { transform:rotate(-90deg); }
+section.closed > .sb { display:none; }
+section > .sb { padding-top:8px; }
+.entry { padding:8px 10px; margin-bottom:6px; border-radius:6px; background:var(--section); border:1px solid var(--border); }
+.entry b { display:block; margin-bottom:2px; }
+.entry p { margin:0; white-space:pre-line; font-weight:450; color:#c9cbd3; }
+.entry .refs { margin-top:6px; color:var(--dim); font-weight:450; }
+.empty { padding:16px; color:var(--dim); font-weight:450; }
+/* traits: the game's Aptitude bars */
+.traits { display:grid; grid-template-columns:repeat(auto-fill,minmax(190px,1fr)); gap:6px; }
+.trait { display:flex; align-items:center; gap:8px; height:30px; padding:0 12px; border-radius:6px; color:#fff; cursor:pointer; user-select:none;
+  background-size:100% 100%; background-color:#5d6475; text-shadow:0 1px 2px rgba(0,0,0,.5); }
+.trait .sp { color:rgba(255,255,255,.95); letter-spacing:-2px; min-width:22px; font-size:11px; }
+.trait .tn { margin-left:auto; font-size:13px; }
+.trait-desc { grid-column:1/-1; padding:6px 10px; border-radius:6px; background:var(--section); border:1px solid var(--border); font-weight:450; color:#c9cbd3; white-space:pre-line; }
+table { width:100%; border-collapse:collapse; font-weight:450; }
+th { text-align:left; color:var(--dim); font-weight:600; padding:4px 8px 4px 0; border-bottom:1px solid var(--border); vertical-align:bottom; }
+td { padding:4px 8px 4px 0; border-bottom:1px solid var(--line); vertical-align:top; white-space:pre-line; }
+.calc { padding:8px 10px; border-radius:6px; background:var(--section); border:1px solid var(--border); }
+.calc .row { display:flex; align-items:center; gap:10px; flex-wrap:wrap; }
+.calc input[type=range] { flex:1; min-width:140px; accent-color:var(--accent); }
+.calc input[type=number] { width:64px; padding:3px 6px; border-radius:5px; border:1px solid var(--border); background:var(--surface); color:var(--text); font:inherit; }
+.calc .vals { display:grid; grid-template-columns:repeat(auto-fill,minmax(150px,1fr)); gap:4px 12px; margin-top:8px; }
+.calc .vals > div { display:flex; justify-content:space-between; align-items:center; gap:8px; }
+.calc .vals .k { color:var(--dim); display:inline-flex; align-items:center; gap:4px; }
+.calc .vals img { width:18px; height:18px; object-fit:contain; }
+.calc .note { margin-top:6px; color:var(--dim); font-size:11px; font-weight:450; }
+.pi.hl { color:#fcd34d; }
+/* Kibo page */
+.khead { display:flex; gap:12px; align-items:center; }
+.khead .ico { width:64px; height:64px; object-fit:contain; flex:none; }
+.pills { display:flex; flex-wrap:wrap; gap:6px; margin-top:6px; }
+.pill { display:inline-flex; align-items:center; gap:5px; padding:2px 10px 2px 4px; border-radius:999px; background:var(--control); font-size:12px; }
+.pill img { width:18px; height:18px; object-fit:contain; }
+.pill.line { padding:2px 12px; color:#fff; cursor:pointer; background-size:100% 100%; text-shadow:0 1px 2px rgba(0,0,0,.35); }
+.pill.line.purple { background-color:#8c80bf; } .pill.line.gold { background-color:#c8a24c; }
+section > .sh .ctl { display:flex; align-items:center; gap:8px; margin-left:auto; color:var(--dim); font-size:11px; font-weight:450; letter-spacing:0; cursor:default; }
+section > .sh .ctl input[type=range] { width:110px; accent-color:var(--accent); }
+.subh { margin:10px 0 4px; color:var(--dim); font-size:12px; }
+.subh:first-child { margin-top:0; }
+.evo { display:flex; align-items:center; gap:8px; flex-wrap:wrap; }
+.evo .card { display:flex; align-items:center; gap:8px; width:176px; padding:6px 10px 6px 6px; border-radius:8px; background:var(--section); border:1px solid var(--border); cursor:pointer; }
+.evo .card:hover { background:var(--control); }
+.evo .card.cur { border-color:#3d5a7a; cursor:default; background:var(--section); }
+.evo .card img { width:44px; height:44px; object-fit:contain; }
+.evo .card > div { min-width:0; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+.evo .card img { flex:none; }
+.evo .card small { display:block; color:var(--dim); font-size:11px; font-weight:450; }
+.evo .arrow { color:var(--dim); }
+.tabs { display:flex; flex-wrap:wrap; gap:4px 16px; margin-bottom:8px; font-weight:450; }
+.tabs label { display:inline-flex; align-items:center; gap:5px; cursor:pointer; }
+.tabs input { accent-color:var(--accent); margin:0; }
+.kskill { display:grid; grid-template-columns:52px 1fr; gap:10px; padding:8px 10px; margin-bottom:6px; border-radius:8px; border:1px solid var(--border); background:var(--section); }
+.kskill .kl { display:flex; flex-direction:column; align-items:center; gap:3px; }
+.sic { width:44px; height:44px; border-radius:50%; display:flex; align-items:center; justify-content:center; background:#3a3d46; flex:none; }
+.sic img { width:38px; height:38px; object-fit:contain; }
+.kskill .lvl { color:var(--dim); font-size:11px; font-weight:450; }
+.kskill .ktop { display:flex; align-items:center; gap:6px; flex-wrap:wrap; margin-bottom:2px; }
+.kskill p { margin:0; white-space:pre-line; font-weight:450; color:#c9cbd3; }
+.kskill input[type=range] { width:110px; accent-color:var(--accent); }
+.tg { display:inline-flex; align-items:center; gap:3px; padding:0 7px; border:1px solid var(--border); border-radius:999px; color:#c9cbd3; font-size:11px; font-weight:450; }
+.tg img { width:12px; height:12px; object-fit:contain; }
+.power { margin-left:auto; display:inline-flex; align-items:center; gap:4px; padding:1px 8px; border-radius:4px; background:#c7802e; color:#fff; }
+.power img { width:14px; height:14px; object-fit:contain; }
+.box { padding:8px 10px; margin-bottom:8px; border-radius:8px; background:var(--section); border:1px solid var(--border); }
+.fight { display:grid; grid-template-columns:max-content 1fr; gap:8px 12px; align-items:center; font-weight:450; color:#c9cbd3; }
+.kv { display:flex; align-items:center; gap:10px; margin-bottom:6px; font-weight:450; }
+.kv > span:first-child { color:var(--dim); min-width:90px; }
+.speeds { max-width:380px; }
+.speeds td:not(:first-child), .speeds th:not(:first-child) { text-align:right; }
+.speeds td:last-child, .speeds th:last-child { padding-right:0; }
+.job { margin-bottom:10px; }
+.job .jh { display:flex; justify-content:center; align-items:center; gap:6px; padding:4px; border-radius:999px; background:#34363e; font-size:13px; }
+.job .jh img { width:20px; height:20px; object-fit:contain; }
+.job .jb { display:grid; grid-template-columns:78px 1fr; gap:12px; padding:8px 4px 0; }
+.job .rating { text-align:center; color:var(--dim); font-size:11px; font-weight:450; }
+.job .rating b { display:block; color:var(--text); font-size:18px; }
+.job p { margin:0 0 6px; white-space:pre-line; font-weight:450; color:#c9cbd3; }
+.size { padding:0 6px; border-radius:999px; background:#3c5a86; color:#dbeafe; }
+.bld { display:flex; flex-wrap:wrap; gap:6px; margin-top:6px; }
+.bld div { width:76px; padding:4px; border-radius:6px; background:var(--section); border:1px solid var(--border); text-align:center; font-size:10px; font-weight:450; }
+.bld img { display:block; width:58px; height:58px; margin:0 auto 2px; object-fit:contain; }
+.talent { display:grid; grid-template-columns:40px 1fr auto; gap:4px 10px; align-items:start; }
+.talent img { width:40px; height:40px; object-fit:contain; }
+.talent p { margin:0; white-space:pre-line; font-weight:450; color:#c9cbd3; }
+.talent small { color:var(--dim); font-weight:450; }
+.puzzle { display:flex; align-items:center; gap:8px; margin-top:4px; font-weight:450; }
+.puzzle .sic { width:28px; height:28px; } .puzzle .sic img { width:22px; height:22px; }
+.factors { display:grid; grid-template-columns:max-content 1fr; gap:12px 16px; align-items:center; }
+.factors .fw { position:relative; display:grid; justify-items:start; gap:2px; padding-top:6px; }
+.factors .fn { display:flex; align-items:center; gap:5px; width:210px; height:30px; padding:0 12px; border-radius:6px; color:#fff; font-size:13px; background-size:100% 100%; background-color:#5d6475; text-shadow:0 1px 2px rgba(0,0,0,.45); }
+.factors .fn .sp { letter-spacing:-2px; font-size:11px; color:rgba(255,255,255,.95); }
+.factors .fn img { width:15px; height:15px; object-fit:contain; margin-left:auto; filter:drop-shadow(0 1px 1px rgba(0,0,0,.4)); }
+.factors .fn .nm { white-space:nowrap; }
+.factors .fn > .sp + .nm { margin-left:auto; }
+.factors .fn.r6 { color:#5a6280; text-shadow:none; }
+.factors .fn.r6 img { filter:brightness(.45); }
+.factors .fn.r6 .sp { color:#8fd3ff; }
+.factors .tag { position:absolute; top:-8px; left:-6px; padding:1px 8px; border-radius:999px 999px 999px 2px; color:#fff; font-size:11px; background-size:100% 100%; background-color:#9cc3e6; text-shadow:0 1px 1px rgba(0,0,0,.25); }
+.factors .fw small { justify-self:end; color:var(--dim); font-size:11px; font-weight:450; }
+.factors p { margin:0; white-space:pre-line; font-weight:450; color:#c9cbd3; }
+.factors .dim { opacity:.4; }
+.passives { display:grid; grid-template-columns:max-content 1fr; gap:8px 12px; align-items:center; }
+.passives p { margin:0; white-space:pre-line; font-weight:450; color:#c9cbd3; }
+.passives .pill.line { justify-content:center; cursor:default; }
+.note.foot { margin-top:6px; }
+.letters { display:flex; gap:2px; }
+.letters button { display:flex; padding:1px; border:1px solid transparent; border-radius:4px; background:none; cursor:pointer; }
+.letters button.on { border-color:var(--accent); background:var(--control); }
+.letters img { width:20px; height:20px; object-fit:contain; }
+.statgrid { display:grid; grid-template-columns:repeat(auto-fill,minmax(170px,1fr)); gap:6px; }
+.statgrid div { display:flex; align-items:center; gap:6px; padding:6px 10px; border-radius:6px; background:var(--section); border:1px solid var(--border); font-weight:450; }
+.statgrid img { width:18px; height:18px; object-fit:contain; }
+.statgrid .v { margin-left:auto; font-weight:600; }
+.art { display:flex; gap:16px; flex-wrap:wrap; }
+.art figure { margin:0; display:grid; justify-items:center; gap:4px; color:var(--dim); font-weight:450; }
+.art .big { width:220px; height:220px; object-fit:contain; }
+.art .px { width:44px; height:44px; object-fit:contain; image-rendering:pixelated; }
+.swatches { display:grid; grid-template-columns:repeat(auto-fill,40px); gap:8px; }
+.swatches div { width:40px; height:40px; border-radius:50%; border:2px solid rgba(255,255,255,.15); }
+.note { color:var(--dim); font-size:11px; font-weight:450; }
+section:not(.closed) { margin-bottom:22px; }
+.wsrow { display:flex; align-items:center; gap:10px; margin:0 0 8px; color:var(--dim); font-weight:450; }
+.wsrow input { width:180px; accent-color:var(--accent); }
+.kskill .notes { color:var(--dim); font-size:11px; font-weight:450; }
+.formh { display:flex; align-items:center; gap:8px; margin:12px 0 6px; font-size:13px; }
+.formh:first-child { margin-top:0; }
+.formh img { width:24px; height:24px; object-fit:contain; }
+.hl-shiny { display:inline-flex; align-items:center; gap:5px; margin-left:auto; color:var(--dim); font-size:11px; font-weight:450; cursor:pointer; }
+.hl-shiny input { accent-color:var(--accent); margin:0; }
+.spchart { position:relative; max-width:560px; }
+.spchart svg { display:block; width:100%; height:auto; }
+.spchart text { fill:var(--dim); font-size:10px; font-weight:450; }
+.spchart .grid { stroke:var(--line); }
+.spchart .base { stroke:var(--border); }
+.spchart .bar { fill:var(--accent); opacity:.8; }
+.spchart .bar.on { opacity:1; }
+.spchart .hit { fill:transparent; cursor:default; }
+.spchart .tip { position:absolute; transform:translate(-50%,-100%); padding:4px 8px; border-radius:6px; background:var(--control); border:1px solid var(--border); white-space:nowrap; font-weight:450; pointer-events:none; }
+.speeds summary { margin-top:6px; color:var(--accent); cursor:pointer; font-weight:450; }
+.speeds table { margin-top:6px; }
+::-webkit-scrollbar { width:6px; } ::-webkit-scrollbar-thumb { background:var(--border); border-radius:3px; }
+</style>
+</head>
+<body>
+<header><span>LUK.GG Wiki</span><span class="state" id="state"></span><button id="close" title="Hide (Esc)">✕</button></header>
+<div class="bar">
+  <input id="q" placeholder="Search characters, Kibo, items, equipment, Anima, enemies…" autocomplete="off" spellcheck="false">
+  <div class="chips" id="chips"></div>
+</div>
+<main><div id="list"></div><div id="detail"><div class="empty">Type to search.</div></div></main>
+<script>
+const TYPES = ['', 'Character', 'Kibo', 'Item', 'Food', 'Equipment', 'Anima', 'Enemy', 'Currency'];
+const $ = (id) => document.getElementById(id);
+const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text !== undefined) e.textContent = text; return e; };
+let type = '';
+let results = [];
+let selected = 0;
+let seq = 0;
+let iconBase = '';
+let history = []; // entries opened through links, for Back
+let current = -1;
+const store = (() => { try { return window.localStorage; } catch { return null; } })();
+let closed = {};
+try { closed = JSON.parse((store && store.getItem('wiki-closed')) || '{}') || {}; } catch {}
+const saveClosed = () => { try { store && store.setItem('wiki-closed', JSON.stringify(closed)); } catch {} };
+
+/** An <img> for an icon file name ('' -> nothing). */
+const icon = (file, cls) => {
+  if (!file || !iconBase) return null;
+  const img = el('img', cls);
+  img.src = iconBase + file;
+  img.alt = '';
+  img.onerror = () => img.remove();
+  return img;
+};
+
+/** An entry's picture in its slot; an empty slot of the same size when there is none or it fails. */
+const slot = (file) => {
+  const img = icon(file, 'ico');
+  if (!img) return el('span', 'ico');
+  img.onerror = () => img.replaceWith(el('span', 'ico'));
+  return img;
+};
+
+/** A value: a string, or parts (strings, links { r, n, c, ic }, icons { ic, n }). */
+function parts(value) {
+  const f = document.createDocumentFragment();
+  if (!Array.isArray(value)) { f.append(value == null ? '' : String(value)); return f; }
+  for (const p of value) {
+    if (typeof p === 'string') f.append(p);
+    else if (p && p.r) {
+      const a = el('span', 'link');
+      const img = icon(p.ic);
+      if (img) a.appendChild(img);
+      a.append(p.n || '');
+      if (p.c !== undefined) a.appendChild(el('span', 'c', `×${Number(p.c).toLocaleString('en-US')}`));
+      a.title = p.n || '';
+      a.onclick = (e) => { e.stopPropagation(); openRef(p.r); };
+      f.appendChild(a);
+    } else if (p) {
+      const s = el('span', p.hl ? 'pi hl' : 'pi');
+      const img = icon(p.ic);
+      if (img) s.appendChild(img);
+      if (p.n) s.append(p.n);
+      f.appendChild(s);
+    }
+  }
+  return f;
+}
+
+for (const t of TYPES) {
+  const b = el('button', t === type ? 'on' : '', t || 'All');
+  b.onclick = () => { type = t; for (const c of $('chips').children) c.classList.toggle('on', c === b); run(); };
+  $('chips').appendChild(b);
+}
+
+async function run() {
+  const mine = ++seq;
+  const q = $('q').value.trim();
+  if (!q && !type) { results = []; render(); $('detail').replaceChildren(el('div', 'empty', 'Type to search.')); return; }
+  const r = await window.wiki.search(q, type);
+  if (mine !== seq) return;
+  results = r;
+  selected = 0;
+  history = [];
+  render();
+  if (results[0]) open(results[0].i);
+}
+
+/** Text with every occurrence of the query's words wrapped in <mark>. */
+function marked(text, q) {
+  const words = String(q || '').toLowerCase().split(/\s+/).filter(Boolean);
+  const f = document.createDocumentFragment();
+  const low = text.toLowerCase();
+  let at = 0;
+  while (at < text.length) {
+    let next = -1;
+    let len = 0;
+    for (const w of words) {
+      const i = low.indexOf(w, at);
+      if (i >= 0 && (next < 0 || i < next || (i === next && w.length > len))) { next = i; len = w.length; }
+    }
+    if (next < 0) { f.append(text.slice(at)); break; }
+    if (next > at) f.append(text.slice(at, next));
+    f.appendChild(el('mark', '', text.slice(next, next + len)));
+    at = next + len;
+  }
+  return f;
+}
+
+function render() {
+  const list = $('list');
+  list.replaceChildren();
+  if (!results.length && ($('q').value.trim() || type)) list.appendChild(el('div', 'empty', 'No results.'));
+  results.forEach((r, k) => {
+    const row = el('div', 'item' + (k === selected ? ' on' : ''));
+    const txt = el('div', 'txt');
+    txt.append(el('span', 't', r.t), el('div', 'n', r.n));
+    const sub = el('div', 's');
+    if (r.hit) {
+      // what on the page matched the search, the matching words highlighted
+      sub.append(`${r.hit[0]}: `);
+      sub.appendChild(marked(r.hit[1], $('q').value));
+    } else {
+      // role and element icons, or plain words
+      r.tg.forEach((x, n) => {
+        if (n) sub.append(' ');
+        if (typeof x === 'string') return sub.append(x);
+        const ti = x.ic && icon(x.ic);
+        if (ti) { ti.title = x.n || ''; sub.appendChild(ti); } else sub.append(x.n || '');
+      });
+    }
+    if (sub.childNodes.length) txt.appendChild(sub);
+    row.appendChild(slot(r.ic));
+    row.appendChild(txt);
+    row.onclick = () => { selected = k; history = []; render(); open(r.i); };
+    list.appendChild(row);
+  });
+  const on = list.querySelector('.on');
+  if (on) on.scrollIntoView({ block: 'nearest' });
+}
+
+async function openRef(key) {
+  const i = await window.wiki.ref(key);
+  if (i < 0) return;
+  if (current >= 0) history.push(current);
+  open(i);
+}
+
+async function open(i) {
+  const e = await window.wiki.entry(i);
+  if (!e) return;
+  current = i;
+  const d = $('detail');
+  d.replaceChildren();
+  if (history.length) {
+    const back = el('span', 'back', '← Back');
+    back.onclick = () => open(history.pop());
+    d.appendChild(back);
+  }
+  const head = el('div', 'head');
+  head.appendChild(slot(e.ic));
+  const h = el('h1', '', e.n);
+  if (e.j && e.j !== e.n) h.append(' ', el('span', 'jp', e.j));
+  const titles = el('div');
+  titles.append(h, el('div', 'sub', [e.t, e.s].filter(Boolean).join(' · ')));
+  head.appendChild(titles);
+  if (e.kibo) { kiboView(e, d); d.scrollTop = 0; return; }
+  d.appendChild(head);
+  if (e.d) d.appendChild(el('div', 'desc', e.d));
+  d.append(...fields(e));
+  for (const x of e.x || []) d.appendChild(section(x));
+  d.scrollTop = 0;
+}
+
+/** An entry's fields, every row ('–' when empty), and its footnote. */
+function fields(e) {
+  const out = [];
+  if (e.f && e.f.length) {
+    const dl = el('dl');
+    for (const [k, v] of e.f) {
+      const dd = el('dd');
+      const empty = v == null || v === '' || (Array.isArray(v) && !v.length);
+      dd.appendChild(parts(empty ? '–' : v));
+      dl.append(el('dt', '', k), dd);
+    }
+    out.push(dl);
+  }
+  if (e.fn) out.push(el('div', 'note foot', e.fn));
+  return out;
+}
+
+/** A collapsible section; which ones are closed is remembered by heading. `ctl`: controls shown
+ *  in the heading; `nodes`: a body built by the caller. */
+function section(x, ctl, nodes) {
+  const s = el('section', closed[x.h] ? 'closed' : '');
+  const sh = el('div', 'sh');
+  const hi = x.hic && icon(x.hic.ic);
+  if (hi) sh.appendChild(hi);
+  sh.append(x.h);
+  const chev = el('span', 'chev');
+  chev.innerHTML = '<svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6l4 4 4-4"/></svg>';
+  sh.appendChild(chev);
+  if (ctl) { ctl.classList.add('ctl'); ctl.onclick = (ev) => ev.stopPropagation(); sh.appendChild(ctl); }
+  sh.onclick = () => {
+    closed[x.h] = !closed[x.h];
+    if (!closed[x.h]) delete closed[x.h];
+    saveClosed();
+    s.classList.toggle('closed', !!closed[x.h]);
+  };
+  const sb = el('div', 'sb');
+  if (x.i) for (const [title, text, ic, refs] of x.i) {
+    const box = el('div', 'entry');
+    box.append(el('b', '', title), el('p', '', text));
+    if (refs && refs.length) { const r = el('div', 'refs'); r.appendChild(parts(refs)); box.appendChild(r); }
+    sb.appendChild(box);
+  }
+  if (x.skills) for (const k of x.skills) sb.appendChild(kskill(k, true));
+  if (x.chips) sb.appendChild(traits(x.chips));
+  if (x.table) sb.appendChild(table(x.table));
+  if (x.stats) sb.appendChild(statsBox(x.stats));
+  if (x.cost) sb.appendChild(costBox(x.cost));
+  if (nodes) sb.append(...nodes.filter(Boolean));
+  s.append(sh, sb);
+  return s;
+}
+
+/** Trait bars; a click shows what the trait does. */
+function traits(list) {
+  const box = el('div', 'traits');
+  let open = null;
+  for (const t of list) {
+    const tier = (t.n.match(/\s(I{1,3}|IV|V)$/) || [])[1];
+    const c = el('div', 'trait');
+    if (t.bg && t.bg.ic && iconBase) c.style.backgroundImage = `url("${iconBase}${t.bg.ic}")`;
+    c.append(el('span', 'sp', '✦'.repeat(tier ? { I: 1, II: 2, III: 3, IV: 4, V: 5 }[tier] : t.r >= 6 ? 3 : 1)), el('span', 'tn', t.n));
+    c.title = t.d || '';
+    c.onclick = () => {
+      if (open) open.remove();
+      if (open && open.dataset.for === t.n) { open = null; return; }
+      open = el('div', 'trait-desc', t.d || 'No description.');
+      open.dataset.for = t.n;
+      let after = c;
+      while (after.nextSibling && after.nextSibling.offsetTop === c.offsetTop) after = after.nextSibling;
+      after.after(open);
+    };
+    box.appendChild(c);
+  }
+  return box;
+}
+
+function table(t) {
+  const tb = el('table');
+  const head = el('tr');
+  for (const c of t.cols) { const th = el('th'); th.appendChild(parts(c)); head.appendChild(th); }
+  tb.appendChild(head);
+  for (const r of t.rows) {
+    const tr = el('tr');
+    for (const c of r) { const td = el('td'); td.appendChild(parts(c)); tr.appendChild(td); }
+    tb.appendChild(tr);
+  }
+  return tb;
+}
+
+const fmt = (v, pct) => (pct ? `${+(v / 100).toFixed(2)}%` : Math.round(v).toLocaleString('en-US'));
+
+/** Stats by level: a slider. */
+function statsBox(s) {
+  const box = el('div', 'calc');
+  const row = el('div', 'row');
+  const range = el('input');
+  range.type = 'range';
+  range.min = 0;
+  range.max = s.lv.length - 1;
+  range.value = s.lv.length - 1;
+  const lvOut = el('b');
+  row.append(el('span', '', 'Level'), range, lvOut);
+  const vals = el('div', 'vals');
+  const update = () => {
+    const k = Number(range.value);
+    lvOut.textContent = `Lv ${s.lv[k]}`;
+    vals.replaceChildren(...s.names.map((n, i) => {
+      const d = el('div');
+      const key = el('span', 'k');
+      const img = s.icons && s.icons[i] && icon(s.icons[i].ic);
+      if (img) key.appendChild(img);
+      key.append(n);
+      d.append(key, el('span', '', fmt(s.v[i][k], s.pct[i])));
+      return d;
+    }));
+  };
+  range.oninput = update;
+  update();
+  box.append(row, vals);
+  if (s.note) box.appendChild(el('div', 'note', s.note));
+  return box;
+}
+
+/** Materials from one level to another: steps[k] is what lv[k] -> the next level costs. */
+function costBox(c) {
+  const box = el('div', 'calc');
+  const row = el('div', 'row');
+  const num = (v) => { const i = el('input'); i.type = 'number'; i.min = c.lv[0]; i.max = c.lv[c.lv.length - 1]; i.value = v; return i; };
+  const from = num(c.lv[0]);
+  const to = num(c.lv[c.lv.length - 1]);
+  row.append(el('span', '', 'From Lv'), from, el('span', '', 'to Lv'), to);
+  const vals = el('div', 'vals');
+  const update = () => {
+    const a = Number(from.value);
+    const b = Number(to.value);
+    const sum = new Map();
+    c.lv.forEach((lv, k) => {
+      if (lv < a || lv >= b) return;
+      for (const [what, count] of c.steps[k]) {
+        const key = typeof what === 'string' ? what : what.r;
+        const cur = sum.get(key) || { what, count: 0 };
+        cur.count += count;
+        sum.set(key, cur);
+      }
+    });
+    vals.replaceChildren(...(sum.size ? [...sum.values()].map(({ what, count }) => {
+      const d = el('div');
+      const k = el('span', 'k');
+      k.appendChild(parts(typeof what === 'string' ? what : [what]));
+      d.append(k, el('span', '', count.toLocaleString('en-US')));
+      return d;
+    }) : [el('div', '', b > a ? 'Nothing needed.' : 'Pick a higher target level.')]));
+  };
+  from.oninput = to.oninput = update;
+  update();
+  box.append(row, vals);
+  return box;
+}
+
+// ---------------------------------------------------------------- Kibo page
+let kiboTab = 'combat'; // kept while browsing Kibo
+let kiboLetter = 5; // A (F E D C B A S SS SSS)
+
+const fill = (k, i) => {
+  const v = k.v[i] || [];
+  return k.t.replace(/\{(\d+)\}/g, (m, n) => (v[n] !== undefined && v[n] !== '' ? v[n] : m));
+};
+
+/** A Kibo skill as in the game: icon and level, name, cooldown, label, power, text. set(i) shows level i;
+ *  with `slider`, the card has its own level slider; `zeroCd` shows a 0s cooldown (Kibo duels show it). */
+function kskill(k, slider, zeroCd = false) {
+  const box = el('div', 'kskill');
+  const kl = el('div', 'kl');
+  const sic = el('div', 'sic');
+  if (k.color) sic.style.background = `radial-gradient(circle at 50% 40%, ${k.color}, ${k.color}99 60%, #2a2d35)`;
+  const img = icon(k.ic);
+  if (img) sic.appendChild(img);
+  const lvl = el('span', 'lvl');
+  kl.append(sic, lvl);
+  const body = el('div');
+  const top = el('div', 'ktop');
+  top.appendChild(el('b', '', k.n));
+  const cd = el('span', 'tg');
+  top.appendChild(cd);
+  if (k.type && k.type !== k.n) for (const label of k.type.split(' / ')) top.appendChild(el('span', 'tg', label));
+  const pw = el('span', 'power');
+  top.appendChild(pw);
+  let range = null;
+  if (slider && k.lv.length > 1) {
+    range = el('input');
+    range.type = 'range';
+    range.min = 0;
+    range.max = k.lv.length - 1;
+    range.value = 0;
+    range.oninput = () => set(Number(range.value));
+    top.appendChild(range);
+  }
+  const p = el('p');
+  const notes = el('div', 'notes');
+  body.append(top, p, notes);
+  box.append(kl, body);
+  const set = (i) => {
+    i = Math.max(0, Math.min(k.lv.length - 1, i));
+    lvl.textContent = `Lv.${k.lv[i] || 1}`;
+    const c = (k.cd && k.cd[i]) || 0;
+    cd.textContent = `◷ ${+c.toFixed(1)}s`;
+    cd.title = 'Cooldown';
+    cd.style.display = c || (zeroCd && k.type !== 'Trait') ? '' : 'none';
+    const w = (k.pw && k.pw[i]) || 0;
+    pw.replaceChildren();
+    const wi = k.pwi && icon(k.pwi.ic);
+    if (wi) pw.appendChild(wi);
+    pw.append(String(w));
+    pw.style.display = w ? '' : 'none';
+    p.textContent = fill(k, i);
+    notes.textContent = (k.notes && k.notes[i]) || '';
+    if (range) range.value = i;
+  };
+  set(0);
+  box.set = set;
+  box.levels = k.lv.length;
+  return box;
+}
+
+function kiboView(e, d) {
+  const k = e.kibo;
+  const head = el('div', 'khead');
+  head.appendChild(slot(e.ic));
+  const titles = el('div');
+  const h = el('h1', '', e.n);
+  if (e.j && e.j !== e.n) h.append(' ', el('span', 'jp', e.j));
+  const pills = el('div', 'pills');
+  for (const t of k.tags || []) {
+    const p = el('span', 'pill');
+    const ti = icon(t.ic);
+    if (ti) p.appendChild(ti); else p.style.paddingLeft = '10px';
+    p.append(t.n || '');
+    pills.appendChild(p);
+  }
+  titles.append(h, pills);
+  head.appendChild(titles);
+  d.appendChild(head);
+  if (e.d) d.appendChild(el('div', 'desc', e.d));
+
+  // Basic info: every row, '–' when there is nothing
+  const basic = [];
+  const s = el('div');
+  s.style.fontWeight = '450';
+  if (k.sources && k.sources.length) s.appendChild(parts(k.sources)); else s.textContent = '–';
+  basic.push(el('div', 'subh', 'Sources'), s);
+  basic.push(el('div', 'subh', 'Evolution'));
+  if (k.evolution && k.evolution.length) {
+    const evo = el('div', 'evo');
+    k.evolution.forEach((c, i) => {
+      if (i) evo.appendChild(el('span', 'arrow', '→'));
+      const card = el('div', c.cur ? 'card cur' : 'card');
+      const ci = icon(c.ic);
+      if (ci) card.appendChild(ci);
+      const t = el('div', '', c.n);
+      t.appendChild(el('small', '', c.note));
+      card.appendChild(t);
+      if (c.r) card.onclick = () => openRef(c.r);
+      evo.appendChild(card);
+    });
+    basic.push(evo);
+  } else basic.push(Object.assign(el('div', '', 'Does not evolve.'), { style: 'font-weight:450' }));
+  basic.push(...fields(e));
+  d.appendChild(section({ h: 'Basic info' }, null, basic));
+
+  // Skills: the game's tabs
+  const sk = k.skills || {};
+  const tabs = [
+    ['combat', 'Combat skills', sk.combat && sk.combat.length],
+    ['duel', 'Duel skills', sk.duel && (sk.duel.skills.length || sk.duel.tags.length)],
+    ['mount', 'Mount skills', !!sk.mount],
+    ['farm', 'Farm skills', !!sk.farm],
+  ].filter((t) => t[2]);
+  if (!tabs.some((t) => t[0] === kiboTab)) kiboTab = tabs.length ? tabs[0][0] : 'combat';
+  const combatCards = (sk.combat || []).map((c) => kskill(c, !k.wellspring));
+  // Combat tab: the Wellspring slider (its level is the combat skills' level), cards, passives, puzzle
+  const combat = [];
+  if (k.wellspring) {
+    const max = Math.max(1, ...combatCards.map((c) => c.levels));
+    const row = el('div', 'wsrow');
+    const label = el('span');
+    const r = el('input');
+    r.type = 'range';
+    r.min = 1;
+    r.max = max;
+    r.value = 1;
+    const upd = () => {
+      label.textContent = `Wellspring Lv ${r.value}`;
+      combatCards.forEach((c) => c.set(Number(r.value) - 1));
+    };
+    r.oninput = upd;
+    row.append(label, r);
+    upd();
+    combat.push(row);
+  }
+  combat.push(...combatCards);
+  if (k.passives && k.passives.length) {
+    const g = el('div', 'passives');
+    for (const l of k.passives) {
+      const p = el('span', `pill line ${l.gold ? 'gold' : 'purple'}`, l.n);
+      if (l.pill.ic && iconBase) p.style.backgroundImage = `url("${iconBase}${l.pill.ic}")`;
+      g.append(p, el('p', '', l.d || ''));
+    }
+    combat.push(el('div', 'subh', 'Passives'), g);
+  }
+  if (k.puzzle) {
+    const puzzle = el('div', 'puzzle');
+    const ps = el('span', 'sic');
+    const pi = icon(k.puzzle.ic);
+    if (pi) ps.appendChild(pi);
+    puzzle.append(ps, k.puzzle.n);
+    combat.push(puzzle);
+  }
+  const bar = el('div', 'tabs');
+  const pane = el('div');
+  const show = () => pane.replaceChildren(...(kiboTab === 'combat' ? combat : skillTab(kiboTab, k)));
+  for (const [id, name] of tabs) {
+    const lab = el('label');
+    const rb = el('input');
+    rb.type = 'radio';
+    rb.name = 'kibo-tab';
+    rb.checked = id === kiboTab;
+    rb.onchange = () => { kiboTab = id; show(); };
+    lab.append(rb, name);
+    bar.appendChild(lab);
+  }
+  show();
+  if (tabs.length) d.appendChild(section({ h: 'Skills' }, null, [bar, pane]));
+
+  // Factors
+  const shinyRows = [];
+  if (k.factors && k.factors.length) {
+    const g = el('div', 'factors');
+    for (const f of k.factors) {
+      // the game's factor bar: sparkles for the tier, the type icon and the name; the Innate tag over
+      // innate ones, "Shiny only" below
+      const w = el('div', 'fw');
+      const n = el('div', f.r >= 6 ? 'fn r6' : 'fn');
+      n.appendChild(el('span', 'sp', '✦'.repeat(f.tier || 1)));
+      const ti = f.ic && icon(f.ic);
+      if (ti) n.appendChild(ti);
+      n.appendChild(el('span', 'nm', f.n));
+      if (f.bg && f.bg.ic && iconBase) n.style.backgroundImage = `url("${iconBase}${f.bg.ic}")`;
+      w.appendChild(n);
+      if (f.tag) {
+        const t = el('span', 'tag', f.tag.n);
+        if (f.tag.ic && iconBase) t.style.backgroundImage = `url("${iconBase}${f.tag.ic}")`;
+        w.appendChild(t);
+      }
+      if (f.src === 'Shiny only') w.appendChild(el('small', '', 'Shiny only'));
+      const p = el('p', '', f.d || '');
+      if (f.src === 'Shiny only') shinyRows.push(w, p);
+      g.append(w, p);
+    }
+    d.appendChild(section({ h: 'Factors' }, null, [g]));
+  }
+
+  // Stats: what each rank letter does (stat values need the level formula, not known yet)
+  if (k.ratings) {
+    const r = k.ratings;
+    const letters = el('div', 'letters');
+    const grid = el('div', 'statgrid');
+    const draw = () => {
+      [...letters.children].forEach((b, i) => b.classList.toggle('on', i === kiboLetter));
+      grid.replaceChildren(...r.stats.map((s) => {
+        const c = el('div');
+        const si = icon(s.ic);
+        if (si) c.appendChild(si);
+        c.append(s.n, el('span', 'v', s.v[kiboLetter] || '–'));
+        return c;
+      }));
+    };
+    r.letters.forEach((l, i) => {
+      const b = el('button');
+      b.title = l.n;
+      const li = icon(l.ic);
+      if (li) b.appendChild(li); else b.textContent = l.n;
+      b.onclick = () => { kiboLetter = i; draw(); };
+      letters.appendChild(b);
+    });
+    const lv = el('input');
+    lv.type = 'range';
+    lv.disabled = true;
+    lv.title = 'Stat values are not available yet';
+    const sctl = el('div');
+    sctl.append(letters, el('span', '', 'Kibo Lv'), lv);
+    const modes = el('div', 'tabs');
+    for (const [name, on] of [['Stat values', false], ['Rank multipliers', true]]) {
+      const lab = el('label');
+      const rb = el('input');
+      rb.type = 'radio';
+      rb.name = 'kibo-stat';
+      rb.checked = on;
+      rb.disabled = !on;
+      if (!on) { lab.style.opacity = '.45'; lab.title = 'Not available yet'; }
+      lab.append(rb, name);
+      modes.appendChild(lab);
+    }
+    draw();
+    d.appendChild(section({ h: 'Stats' }, sctl, [modes, grid]));
+  }
+
+  // Appearances: Variant, Starlight and Shiny, all listed
+  const a = k.appearances;
+  if (a) {
+    const formHead = (id, name, extra) => {
+      const hd = el('div', 'formh');
+      const fi = a.icons && icon(a.icons[id].ic);
+      if (fi) hd.appendChild(fi);
+      hd.append(name);
+      if (extra) hd.appendChild(extra);
+      return hd;
+    };
+    const fig = (art, px, name) => {
+      const f = el('figure');
+      const big = art && icon(art.ic, 'big');
+      if (big) f.appendChild(big);
+      const p = px && icon(px.ic, 'px');
+      if (p) f.appendChild(p);
+      f.appendChild(el('span', '', name));
+      return f;
+    };
+    const out = [];
+    // Variant: the base form beside its variant
+    const row = el('div', 'art');
+    row.appendChild(fig(a.art, k.pixel, e.n));
+    if (a.variant) row.appendChild(fig(a.variant.art, a.variant.px, a.variant.n));
+    out.push(formHead('variant', 'Variant'), row);
+    // Starlight: its colours
+    out.push(formHead('starlight', a.starlight && a.starlight.n ? a.starlight.n : 'Starlight'));
+    if (a.starlight) {
+      const sw = el('div', 'swatches');
+      for (const [c1, c2] of a.starlight.colors) { const sd = el('div'); sd.style.background = `linear-gradient(135deg, ${c1} 0 50%, ${c2 || c1} 50% 100%)`; sw.appendChild(sd); }
+      out.push(sw);
+    } else out.push(el('div', 'note', 'This Kibo has no Starlight colours.'));
+    // Shiny: the factors only Shiny Kibo can have (the checkbox highlights them)
+    const cb = el('input');
+    cb.type = 'checkbox';
+    cb.title = 'Highlight the Shiny only factors';
+    const cl = el('label', 'hl-shiny');
+    cl.append(cb, 'Highlight its factors');
+    out.push(formHead('shiny', 'Shiny', a.shiny ? cl : null));
+    out.push(el('div', 'note', a.shiny ? 'Shiny Kibo can also have the factors marked "Shiny only".' : 'This Kibo has no Shiny only factors.'));
+    cb.onchange = () => d.querySelectorAll('.factors > *').forEach((n) => n.classList.toggle('dim', cb.checked && !shinyRows.includes(n)));
+    d.appendChild(section({ h: 'Appearances' }, null, out));
+  }
+
+  for (const x of e.x || []) d.appendChild(section(x));
+}
+
+/** Mount speed rolls as a histogram: rows are [speed 'lo~hi', multiplier, probability 'n%']; hover a bar. */
+function speedChart(rows) {
+  const NS = 'http://www.w3.org/2000/svg';
+  const mk = (tag, attrs) => { const n = document.createElementNS(NS, tag); for (const [a, v] of Object.entries(attrs)) n.setAttribute(a, v); return n; };
+  const bins = rows.map(([s, mult, p]) => { const [lo, hi] = s.split('~').map(Number); return { lo, hi, mult, p: parseFloat(p), s, ps: p }; });
+  const W = 560, H = 190, L = 34, R = 8, T = 8, B = 24;
+  const xMax = Math.max(...bins.map((b) => b.hi));
+  const top = Math.ceil(Math.max(...bins.map((b) => b.p)) / 2) * 2; // gridlines every 2%
+  const x = (v) => L + (v / xMax) * (W - L - R);
+  const y = (p) => T + (1 - p / top) * (H - T - B);
+  const svg = mk('svg', { viewBox: `0 0 ${W} ${H}`, role: 'img', 'aria-label': 'Probability of each mount speed roll' });
+  for (let g = 0; g <= top; g += 2) {
+    svg.appendChild(mk('line', { x1: L, x2: W - R, y1: y(g), y2: y(g), class: g ? 'grid' : 'base' }));
+    const t = mk('text', { x: L - 6, y: y(g) + 3, 'text-anchor': 'end' });
+    t.textContent = `${g}%`;
+    svg.appendChild(t);
+  }
+  for (let v = 0; v <= xMax; v += 500) {
+    const t = mk('text', { x: x(v), y: H - 6, 'text-anchor': v ? (v === xMax ? 'end' : 'middle') : 'start' });
+    t.textContent = String(v);
+    svg.appendChild(t);
+  }
+  const wrap = el('div', 'spchart');
+  const tip = el('div', 'tip');
+  tip.style.display = 'none';
+  bins.forEach((b) => {
+    const x0 = x(b.lo) + 1, x1 = x(b.hi) - 1, y0 = y(b.p), yb = y(0), r = Math.min(3, (x1 - x0) / 2, yb - y0);
+    // a thin bar, rounded at its top, anchored to the baseline
+    const bar = mk('path', { class: 'bar', d: `M${x0},${yb} V${y0 + r} Q${x0},${y0} ${x0 + r},${y0} H${x1 - r} Q${x1},${y0} ${x1},${y0 + r} V${yb} Z` });
+    const hit = mk('rect', { class: 'hit', x: x(b.lo), y: T, width: x(b.hi) - x(b.lo), height: H - T - B });
+    hit.addEventListener('mouseenter', () => {
+      bar.classList.add('on');
+      tip.replaceChildren(el('b', '', `Speed ${b.s}`), el('span', '', ` ${b.mult} · ${b.ps}`));
+      tip.style.display = '';
+      const px = ((x(b.lo) + x(b.hi)) / 2 / W) * wrap.clientWidth;
+      tip.style.left = `${Math.min(Math.max(px, 70), wrap.clientWidth - 70)}px`;
+      tip.style.top = `${(y0 / H) * wrap.clientHeight - 8}px`;
+    });
+    hit.addEventListener('mouseleave', () => { bar.classList.remove('on'); tip.style.display = 'none'; });
+    svg.append(bar, hit);
+  });
+  wrap.append(svg, tip);
+  return wrap;
+}
+
+/** The content of one Skills tab. */
+function skillTab(tab, k) {
+  const sk = k.skills;
+  if (tab === 'duel') {
+    const out = [];
+    if (sk.duel.tags.length) {
+      const box = el('div', 'box');
+      box.appendChild(el('div', 'subh', 'Fight tags'));
+      const g = el('div', 'fight');
+      for (const t of sk.duel.tags) {
+        const p = el('span', 'pill');
+        const ti = icon(t.ic);
+        if (ti) p.appendChild(ti);
+        p.append(t.n);
+        g.append(p, el('span', '', t.d || ''));
+      }
+      box.appendChild(g);
+      out.push(box);
+    }
+    for (const c of sk.duel.skills) out.push(kskill(c, true, true));
+    return out;
+  }
+  if (tab === 'mount') {
+    const m = sk.mount;
+    const out = [];
+    if (m.type) {
+      const row = el('div', 'kv');
+      row.append(el('span', '', 'Mount type'));
+      const v = el('span');
+      v.appendChild(parts(k.tags.filter((t) => /Mount$/.test(t.n))));
+      row.appendChild(v);
+      out.push(row);
+    }
+    for (const c of m.skills) out.push(kskill(c, true));
+    if (m.speeds && m.speeds.length) {
+      out.push(el('div', 'subh', 'Mount speed rolls'));
+      // the roll multiplies the mount's base speed (×0.92–×1.10); the game shows it as 0–2000
+      out.push(speedChart(m.speeds));
+      const det = el('details', 'speeds');
+      det.appendChild(el('summary', '', 'Show as a table'));
+      det.appendChild(table({ cols: ['Speed', 'Multiplier', 'Probability'], rows: m.speeds }));
+      out.push(det, el('div', 'note', "The game shows a mount's speed roll on a 0–2000 scale; the roll multiplies its base speed by ×0.92 to ×1.10."));
+    }
+    return out;
+  }
+  if (tab === 'farm') {
+    const f = sk.farm;
+    const out = [];
+    for (const j of f.jobs) {
+      const job = el('div', 'job');
+      const jh = el('div', 'jh');
+      const ji = icon(j.ic);
+      if (ji) jh.appendChild(ji);
+      jh.append(j.n);
+      const jb = el('div', 'jb');
+      const rating = el('div', 'rating', 'Job Rating');
+      rating.appendChild(el('b', '', j.rating || '–'));
+      const right = el('div');
+      right.appendChild(el('p', '', j.effect || ''));
+      if (j.buildings.length) {
+        const s = el('div', 'note');
+        s.append('Kibo size ');
+        if (f.size) s.appendChild(el('span', 'size', f.size));
+        s.append(', available buildings');
+        const b = el('div', 'bld');
+        for (const x of j.buildings) { const c = el('div'); const bi = icon(x.ic); if (bi) c.appendChild(bi); c.append(x.n); b.appendChild(c); }
+        right.append(s, b);
+      }
+      jb.append(rating, right);
+      job.append(jh, jb);
+      out.push(job);
+    }
+    if (f.talents.length) {
+      out.push(el('div', 'subh', 'Possible talents'));
+      for (const t of f.talents) {
+        const box = el('div', 'box talent');
+        const ti = icon(t.ic);
+        box.appendChild(ti || el('span'));
+        const body = el('div');
+        body.append(el('b', '', t.n), el('p', '', t.d || ''));
+        box.append(body, el('small', '', 'Talent'));
+        out.push(box);
+      }
+    }
+    return out;
+  }
+  return [];
+}
+
+let timer = 0;
+$('q').addEventListener('input', () => { clearTimeout(timer); timer = setTimeout(run, 80); });
+document.addEventListener('keydown', (e) => {
+  if (e.key === 'Escape') { e.preventDefault(); window.wiki.hide(); }
+  else if (e.key === 'ArrowDown' || e.key === 'ArrowUp') {
+    if (!results.length || (e.target.matches('input, select') && e.target.id !== 'q')) return; // sliders and fields keep their keys
+    e.preventDefault();
+    selected = Math.max(0, Math.min(results.length - 1, selected + (e.key === 'ArrowDown' ? 1 : -1)));
+    history = [];
+    render();
+    open(results[selected].i);
+  }
+});
+$('close').onclick = () => window.wiki.hide();
+
+function setState(s) {
+  if (s.iconBase) iconBase = s.iconBase;
+  $('state').textContent = s.phase === 'ready' ? `${s.message}${s.hotkey ? ` · ${s.hotkey} to hide` : ''}` : s.message;
+  $('state').style.color = s.phase === 'error' ? '#fca5a5' : '';
+  if (s.phase === 'ready' && ($('q').value.trim() || type)) run();
+}
+window.wiki.onState(setState);
+window.wiki.onFocus(() => { $('q').focus(); $('q').select(); });
+window.wiki.state().then(setState);
+</script>
+</body>
+</html>
