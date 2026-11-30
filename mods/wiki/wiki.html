@@ -11,6 +11,7 @@
 html, body { margin:0; height:100%; background:var(--surface); color:var(--text); font:600 12px/1.4 Inter,"Segoe UI",sans-serif; overflow:hidden; }
 body { display:grid; grid-template-rows:auto auto 1fr; border:1px solid var(--border); border-radius:8px; }
 header { display:flex; align-items:center; gap:8px; padding:8px 8px 8px 12px; color:var(--dim); -webkit-app-region:drag; user-select:none; }
+header .beta { padding:1px 8px; border-radius:999px; background:rgba(251,191,36,.14); color:#fcd34d; font-size:11px; font-weight:500; white-space:nowrap; }
 header .state { margin-left:auto; font-size:11px; font-weight:450; }
 header button { -webkit-app-region:no-drag; display:flex; width:24px; height:24px; align-items:center; justify-content:center; border:0; border-radius:6px; background:none; color:var(--dim); cursor:pointer; }
 header button:hover { color:var(--text); background:var(--line); }
@@ -204,7 +205,7 @@ section:not(.closed) { margin-bottom:22px; }
 </style>
 </head>
 <body>
-<header><span>LUK.GG Wiki</span><span class="state" id="state"></span><button id="close" title="Hide (Esc)">✕</button></header>
+<header><span>LUK.GG Wiki</span><span class="beta" title="Read from the game files; some values may be wrong or incomplete.">In beta · may contain inaccuracies</span><span class="state" id="state"></span><button id="close" title="Hide (Esc)">✕</button></header>
 <div class="bar">
   <input id="q" placeholder="Search characters, Kibo, items, equipment, Anima, enemies…" autocomplete="off" spellcheck="false">
   <div class="chips" id="chips"></div>
