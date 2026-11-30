@@ -2,12 +2,12 @@
  "format": 2,
  "part": "code",
  "name": "Azur Promilia (JP) mods by LUK.GG",
- "version": "0.4.1",
- "serial": 1796050843594,
- "created": "2026-11-30T15:00:43.594Z",
+ "version": "0.5.0",
+ "serial": 1796054781515,
+ "created": "2026-11-30T16:06:21.515Z",
  "files": {
   "core/config.json": {
-   "sha256": "343ae768a2b2ef6f88bd291e5858e8471c8e845aecffd107cda1fcffb859cca5",
+   "sha256": "a3208990ea7679573782f1a3652fa684fb65e95076f95ff2165d1df06a1a6442",
    "size": 687
   },
   "core/formats/camera-config.js": {
@@ -91,8 +91,8 @@
    "size": 4823
   },
   "core/launcher/mods-window.js": {
-   "sha256": "ffcec70c4ac3e335ff8c74a68e1ae68c4d308eb5b9e90c97f8a8bcae8202dfea",
-   "size": 39345
+   "sha256": "b3161c9c60f6cc2e0cf4e81cf3e0a76e82888adf1bcd1fda485d287dd3b89c11",
+   "size": 39377
   },
   "core/launcher/page-bridge.js": {
    "sha256": "11d7a69c4e791e6a6839beaa49820c92e4c82c7c9c64e51f2043c3f20b9ba8c7",
@@ -135,12 +135,12 @@
    "size": 6433
   },
   "mods/mob-distance/mob-rendering-distance.js": {
-   "sha256": "f0e874c8dac7dfc9082c42d67dcd06347a7795f09e8871e1b6350d23aa91e274",
-   "size": 5946
+   "sha256": "8ca3710c50ff30fa091780b4fb6dfc2ad857090da13a7317f1f543922a3a9920",
+   "size": 4791
   },
   "mods/mob-distance/mod.json": {
-   "sha256": "831def665b8153588ef9cb40a1cc7158d2f596f0715bb767ec7c1c638f4129a9",
-   "size": 880
+   "sha256": "f45bb85c530fc7d8140cb9cc7555e5e53c08becbfcc249ade0bf6e7de08c8099",
+   "size": 681
   },
   "mods/wiki/build-index.js": {
    "sha256": "4d6befe8bb849aee8711b350d7b0fdadef8484aea923dd1ed18a15264bc42f87",
