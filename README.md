@@ -1,6 +1,7 @@
 # Azur Promilia (JP) mods by LUK.GG
 
 ![Modded launcher preview](/modded-launcher-preview.png)
+![Wiki preview](/wiki-preview.png)
 
 Mods for the Japanese PC client of Azur Promilia, including English localization, disabled camera transparency, and character appearance mods.
 
@@ -26,7 +27,7 @@ Try checking for updates, otherwise try removing all mods with [`windows-remove-
 - Mods only edit files in the game's download cache (`AzurPromiliaJP_Data\.res`). Every build starts
   from the originals, saved in `data\backups` (or downloaded from the game's servers if a file was
   changed elsewhere), so the original game is always one click away.
-- Every published file is checked against `release/manifest.json`, signed with the publisher's key.
+- Every published file is checked against `release/manifest.json`, signed with the publisher's key. Translators use a translator key that can only update static text files, no code.
 
 ## Contributing
 See [CONTRIBUTING.md](CONTRIBUTING.md).
