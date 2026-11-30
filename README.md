@@ -1,6 +1,6 @@
 # Azur Promilia (JP) mods by LUK.GG
 
-![Mods screen preview](/mods-screen-v0.3.0.png)
+![Modded launcher preview](/modded-launcher-preview.png)
 
 Mods for the Japanese PC client of Azur Promilia, including English localization, disabled camera transparency, and character appearance mods.
 
