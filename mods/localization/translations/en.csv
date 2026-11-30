@@ -20985,7 +20985,7 @@ next？,"""Next?"""
 強烈な一撃を繰り出し、チャージ攻撃を主軸にエネミーへダメージを与える。,"Delivers powerful blows, dealing most damage with Charged Attacks."
 大きなEXダメージを与える。,Deals heavy EX DMG.
 エネミーの体勢ゲージを効率よく削ってブレイクし、素早く決着をつける。,Efficiently depletes the enemy's Posture Gauge to trigger Break and end the fight quickly.
-一撃,One Hit
+一撃,Burst
 破壊可能な木樽,Breakable Barrel
 破壊可能な木箱1,Breakable Crate 1
 破壊可能な壺,Breakable Pot
@@ -51220,7 +51220,7 @@ Unlocked by obtaining ""Lan Xiangzi"""
 ハチミツパンケーキ,Honey Pancakes
 金麦ミルクの朝食,Golden Wheat and Milk Breakfast
 <color=#DD8D4B>瞬間的な高火力</color>を発揮し、刻印を消費せずに大きなダメージを与えられる。,<color=#DD8D4B>Deals huge burst damage</color> in an instant without consuming Marks.
-破壊,Breaker
+破壊,Break
 <color=#DD8D4B>ブレイク</color>を得意とし、刻印を安定して消費することでエネミーの<color=#DD8D4B>体勢ゲージを大きく削る</color>。,Excels at <color=#DD8D4B>Break</color>: steadily consumes Marks to <color=#DD8D4B>deplete a large chunk of the enemy's Posture Gauge</color>.
 猛攻,Onslaught
 <color=#DD8D4B>安定した火力</color>を持ち、<color=#DD8D4B>高いダメージを与え</color>ながら刻印を素早く消費し、さらに大きなダメージを与える。,"Has <color=#DD8D4B>steady damage output</color>, <color=#DD8D4B>dealing high damage</color> while quickly consuming Marks for even bigger hits."
@@ -51541,7 +51541,7 @@ Unlocked by obtaining ""Lan Xiangzi"""
 プロフィールカード装飾,Profile Card Decor
 ドロップグループ,Drop Group
 図鑑アイテム,Codex Items
-評判,Reputation
+評判,Renown
 カスタムキボ（相棒キボはここから配布）,Custom Kibo (grants partner Kibo)
 特注装備,Custom Gear
 主人公の装飾,Starborn Accessory
@@ -78495,12 +78495,11 @@ so I'll be on my way, too."
 <ruby=ん、谷の外に住む獣人は、ソザンカさまを知らないのか？>Eeka……pak dyrjharta uttan i dalr neinn fhaetla Zurzsanka?</ruby>,<ruby=Huh? Don't Furrians outside the valley know Sozanka-sama?>Eeka...pak dyrjharta uttan i dalr neinn fhaetla Zurzsanka?</ruby>
 "<ruby=ふふ、そうじゃないわ。
 ただ……ひさしぶりにその名を聞いたものだから。>Hehe……einn hapa.
-Skipa margr daghr kalla neinn pik kamnae.</ruby>","<ruby=Hehe, I do know that name.
-I just... haven't heard it in a long time.>Hehe...einn hapa.
-Skipa margr daghr kalla neinn pik kamnae.</ruby>"
+Skipa margr daghr kalla neinn pik kamnae.</ruby>","<ruby=Hehe, I do know that name.>Hehe...einn hapa.</ruby>
+<ruby=I just... haven't heard it in a long time.>Skipa margr daghr kalla neinn pik kamnae.</ruby>"
 "<ruby=この出会いをくれたソザンカさまに感謝しなければね。
-また会える日を楽しみにしているわ。>Mrsikun Zurzanka i moeta.Kodr faravel.</ruby>","<ruby=I should thank Sozanka-sama for bringing us together.
-I look forward to seeing you again.>Mrsikun Zurzanka i moeta.Kodr faravel.</ruby>"
+また会える日を楽しみにしているわ。>Mrsikun Zurzanka i moeta.Kodr faravel.</ruby>","<ruby=I should thank Sozanka-sama for bringing us together.>Mrsikun Zurzanka i moeta.</ruby>
+<ruby=I look forward to seeing you again.>Kodr faravel.</ruby>"
 テララさん、完全に固まってるね。,Terara-san is frozen to the spot.
 これが……谷の外の獣人か……,So that's... a Furrian from outside the valley...
 すっごくいいヤツだったな！あっ！でも、名前聞き忘れたぞ！,She was so nice! Oh! I forgot to ask her name!
@@ -102750,7 +102749,7 @@ Check it soon!"
 電話番号の形式が正しくありません。,Invalid phone number format.
 このキボをなでることで本日獲得できる好感度は、上限に達しています。,You've reached today's Affinity limit for petting this Kibo.
 合成できない素材,Incompatible Materials
-親インデックス： ,Parent index: 
+"親インデックス： ","Parent index: "
 星識レベル{0},Star Sense Level {0}
 境界,Realm
 強化済みの装備が素材として選択されています。よろしいですか？,Enhanced gear is selected as material. Continue?
@@ -104985,7 +104984,7 @@ Lv.100 名前テキスト,Lv.100 Name Text
 通常攻撃の2段目または星響スキルを発動した後、攻撃ボタンを長押ししてチャージ攻撃の第二形態を発動する {0}/{1},"After Normal Attack hit 2 or a Star Echo Skill, hold Attack for Charged Attack Form II. {0}/{1}"
 現在この地区の共鳴の鈴を所持していません。,You don't have this area's Resonance Bell.
 バッグがいっぱいのため、一部の報酬を受け取れませんでした,Your bag is full. Some rewards couldn't be claimed.
-無料回数：,Free Attempts: 
+無料回数：,"Free Attempts: "
 キボを農園に招待すると、自動で空いている適職を見つけて働きはじめるよ！,Invite Kibo to the farm and they'll find available jobs that suit them!
 テララを待つ,Wait for Terara
 現在の状態ではこの操作はできません,You can't do this right now.
@@ -116397,7 +116396,7 @@ It holds back ""<ruby=fiendbeasts>Sunya erosion</ruby>"" and seals in the Great 
 "結界についてはシャルル村の伝承でも語られています…… 
 村ができるまえから谷にいた『森の女神』が作ったものだと。","Our stories in Charlulu Village speak of a barrier, too...
 They say it was made by a ""goddess of the forest"" who lived in the valley before the village was founded."
-星臨者さま、メーツァ姉さんのドームの修復を手伝うことはできないでしょうか？　,"Starborn, could we help Metsa-nee repair her Dome?"
+"星臨者さま、メーツァ姉さんのドームの修復を手伝うことはできないでしょうか？　","Starborn, could we help Metsa-nee repair her Dome?"
 "まったく、手のかかる〜！
 きっとこのさきにいる！追いかけるのだ！","Honestly, so much trouble~!
 They must be just ahead! After them!"
@@ -116532,7 +116531,7 @@ she made Charlulu's life...into a cocoon to seal Rudalis."
 "その者はシャルルの命を繋ぐことができると言った。
 わしらにはその申し出に同意して、希望に賭けることしかできなかった。","That person said they could sustain Charlulu's life.
 All we could do was accept the offer and gamble on that hope."
- ルミィの力であそこに入れる？,Can your power get us in?
+" ルミィの力であそこに入れる？",Can your power get us in?
 あの巨大なスーニヤの渦ができるわけだ……そんなものを建てていたなんて！,So that's why that giant Sunya Vortex formed... To think they were building something like that!
 "ファランタ、このことは僕たちがシャルル村のみんなに伝えるよ。
 きみは里に戻って、休んで。|
@@ -116540,7 +116539,7 @@ All we could do was accept the offer and gamble on that hope."
 ファランタは里に戻って、休んで。","Faridah, we'll tell everyone in Charlulu Village about this.
 Go back to your village and get some rest.|Faridah, we'll tell everyone in Charlulu Village about this.
 Go back to your village and get some rest."
- ルダリスは悪魔なのか？｜ルダリスは悪魔なの？, Is Rudalis a demon?|Is Rudalis a demon?
+" ルダリスは悪魔なのか？｜ルダリスは悪魔なの？"," Is Rudalis a demon?|Is Rudalis a demon?"
 "その上、今回はルダリスと略奪の獣だけでなく、
 進化教団まで相手にせねばならん。","On top of that, this time we must face not only Rudalis and the plundering beasts,
 but also the Evolutionary Order."
@@ -116657,7 +116656,7 @@ I just made it in time."
 "もーなんだよ〜大暴れしたい気分だったのに！
 できないことばっかで、むしゃくしゃしてきたぞ！","Aw, come on~ I was in the mood to go all out!
 Nothing but things I can't do—I'm getting all frustrated!"
- キボたちの力を信じるよ。,I trust our    Kibo.
+" キボたちの力を信じるよ。",I trust our    Kibo.
 キボたちの力を見せるときがきた！,The time has come to show Kibo and the others' power!
 "真紅のアウラーー
 汝のカルマをかのキボに授けよ。","Crimson Aura—
@@ -116677,7 +116676,7 @@ Bestow thy Karma upon this Kibo."
 The heartbeat of the ""<ruby=Beast of Sunya>Rudalis</ruby>"" is getting louder and louder.
 That's the sound of life surpassing its limits. Such power!"
 ルルカ、僕たちならきっとできる。|ルルカ、私たちならきっとできる。,"Luruka, we can surely do it.|Luruka, we can surely do it."
- なにがあっても、ルルカを守るから。,"I'll protect   Luruka, always"
+" なにがあっても、ルルカを守るから。","I'll protect   Luruka, always"
 『みんなで』でルダリスを倒そう！,"Let's defeat Rudalis ""all together""!"
 また、同じ結末を……,"The same ending, once again..."
 「私の歩みは、お前とともにあるーー」,"""I will walk beside you—"""
@@ -116735,7 +116734,7 @@ We've stayed in this valley way too long! Pack up and let's go!"
 星臨者さまが旅立つなら、わたしたちは笑顔で送り出さないと……","Besides, we've already taken up so much of your precious time...
 If the Starborn is setting out on a journey, we have to send you off with smiles..."
 「<ruby=お任せを>ウーナ</ruby>」！絶対に使命を果たしてみせる！,<ruby=Leave it to me>Una</ruby>! I swear I'll see it through!
- また会いに戻ってくるよ！,I'll come back to see you again!
+" また会いに戻ってくるよ！",I'll come back to see you again!
 "うわぁ！すごくいい匂いじゃないか〜！
 朝もちゃんと食べてるけど、この匂いだけで食欲が湧いてくるのだ！","Whoa! Doesn't it smell amazing~!
 I do eat breakfast properly, but just this smell alone makes my appetite surge!"
@@ -116831,8 +116830,8 @@ It's essential to life around here."
 「<ruby=『ウルの不思議な冒険』！>Heaulagr sekkardryg i Ur!</ruby>」,<ruby=Ur's Bizarre Adventure!>Heaulagr sekkardryg i Ur!</ruby>
 <ruby=ええ、覚えたわ。またね、テララ。>Mukniir.Faravel Terara.</ruby>,"<ruby=I'll remember. See you, Terara.>Mukniir. Faravel Terara.</ruby>"
 <ruby=ふふ、そうじゃないわ。ただ……ひさしぶりにその名を聞いたものだから。>Hehe……einn hapa.Skipa margr daghr kalla neinn pik kamnae.</ruby>,"<ruby=Hehe, I do know that name. I just... haven't heard it in a long time.>Hehe...einn hapa. Skipa margr daghr kalla neinn pik kamnae.</ruby>"
-<ruby=この出会いをくれたソザンカさまに感謝しなければね。また会える日を楽しみにしているわ。>Mrsikun Zurzanka i moeta.Kodr faravel.</ruby>,"<ruby=I should thank Sozanka-sama for bringing us together.
-I look forward to seeing you again.>Mrsikun Zurzanka i moeta.Kodr faravel.</ruby>"
+<ruby=この出会いをくれたソザンカさまに感謝しなければね。また会える日を楽しみにしているわ。>Mrsikun Zurzanka i moeta.Kodr faravel.</ruby>,"<ruby=I should thank Sozanka-sama for bringing us together.>Mrsikun Zurzanka i moeta.</ruby>
+<ruby=I look forward to seeing you again.>Kodr faravel.</ruby>"
 では、続けて言ってみてくださいね。「こんにちは」。,"All right, now repeat after me.
 ""Hello."""
 "「<ruby=ええ、お、にえは、めらかあ？>
@@ -126667,7 +126666,7 @@ fov,fov
 NO.1,NO.1
 祭器の説明,Ritual Item Info
 12月26日,Dec 26
-評判を確認,Check Reputation
+評判を確認,Check Renown
 条件を満たすフレンドがいません。,No eligible friends.
 水車（建設済み）,Waterwheel (Built)
 レシピがありません,No recipes
@@ -126763,7 +126762,7 @@ CHOOSE  JUESE,CHOOSE  JUESE
 チームへの加入を申請しました,Party request sent.
 選択をすべて解除,Deselect All
 スターリンクキボ,Star-Linked Kibo
-注文所を1つ建設する ,Build 1 Order Station
+"注文所を1つ建設する ",Build 1 Order Station
 Lv.10-Lv.30,Lv.10-Lv.30
 派遣条件,Dispatch Requirements
 テスト期間中限定,Test Only
@@ -126812,7 +126811,7 @@ Browse,Browse
 おすすめ：,Recommended:
 ウミィの流動性は、どんな隙間にも入り込めることを証明している。空の壺や瓶を長く放置しておくと、いつの間にかウミィが湧いていることもあるらしい。,"Fluid enough to slip through any gap, Umi sometimes appear inside jars or bottles left empty for too long."
 探索レベルアップ,Exploration Level Up
-定量モード,Fixed Amount Mode
+定量モード,Fixed Amount
 対戦プリセットを設定,Set Battle Preset
 スーパー大先輩,Super Veteran
 一時離脱,Leave Temporarily
@@ -126835,7 +126834,7 @@ FLAIR,FLAIR
 おすすめのセット案,Recommended Sets
 クエストの進行状況,Quest Progress
 野生のキボの資質上限,Max Wild Kibo Aptitude
-評判レベルが不足しています。,Reputation level too low.
+評判レベルが不足しています。,Renown level too low.
 おすすめ家具,Recommended Furniture
 Lv.35,Lv.35
 【和能力打】からの招待（5秒）,Invite from [He Neng Li Da] (5s)
@@ -126882,7 +126881,7 @@ AM 7:15,AM 7:15
 ADDRESS,ADDRESS
 星識,Star Sense
 宝箱の報酬,Chest Rewards
-最大モード,Max Mode
+最大モード,Max
 説明,Description
 所持数,Owned
 ゲームロゴを表示,Show Game Logo
@@ -127103,7 +127102,7 @@ Lv.31,Lv.31
 「人の好みは自由だけど……」,"""Everyone has their own tastes, but..."""
 元素タイプ,Element
 探索完了,Exploration Complete
-紫雲村評判クエスト交換,Ziyun Village Reputation Quest Exchange
+紫雲村評判クエスト交換,Ziyun Village Renown Quest Exchange
 使用できる料理がありません,No food available.
 推奨Lv.40,Recommended Lv.40
 12.31cm,12.31cm
@@ -127489,7 +127488,7 @@ sure guarded by generations of Pammies. From the woods, a treasure guarded by ge
 主な生産物,Main Products
 敵の情報,Enemy Info
 キツネの弟,Little Fox Brother
-ポイント獲得：,Points Earned: 
+ポイント獲得：,"Points Earned: "
 Lv.3%,Lv.3%
 I段：攻撃力が<color=#ffae3b>8%</color>上昇し、敵のブレイク状態の持続時間が<color=#ffae3b>100%</color>延長する。該当状態の敵に会心ダメージを与えた時、隕石を召喚し攻撃力の<color=#ffae3b>1400%</color>のダメージを与える。クールタイムは<color=#ffae3b>6</color>秒。,Tier I: ATK +<color=#ffae3b>8%</color>. Enemy Break duration +<color=#ffae3b>100%</color>. A CRIT against a Broken enemy calls a meteor for <color=#ffae3b>1400%</color> ATK as DMG. Cooldown: <color=#ffae3b>6</color>s.
 密林の小パンダ,Jungle Red Panda
@@ -128221,7 +128220,7 @@ SURVEY REWARDS,SURVEY REWARDS
 Lv.6で解放,Unlocks at Lv. 6
 FEED,FEED
 現在、小屋にキボがいません。,No Kibo in the hut.
-評判レベル解放,Reputation Level Unlocked
+評判レベル解放,Renown Level Unlocked
 一括回収！,Collect All!
 クリアタイム,Clear Time
 キズナストーリーは制作中です。お楽しみに……,Bond Stories are in development. Stay tuned...
@@ -128277,7 +128276,7 @@ MI_未建設,MI_Not Built
 チーム全員のHPを100回復する。,Restores 100 HP to all party members.
 永久購入制限：1/1,Lifetime Purchase Limit: 1/1
 自動スタック機能,Auto-Stack
-所持済み：,Owned: 
+所持済み：,"Owned: "
 EYE,EYE
 何もありません,Nothing here
 装備の追加効果,Bonus Gear Effects
@@ -128373,7 +128372,7 @@ MORE,MORE
 チームを離れました。,Left the party.
 すべて投入,Add All
 砕けた記憶の間,Chamber of Shattered Memories
-入手 - 紫雲村の評判クエストで交換,Source: Exchange via Ziyun Village reputation quests.
+入手 - 紫雲村の評判クエストで交換,Source: Exchange via Ziyun Village Renown quests.
 キボ操作,Kibo Control
 昨日の収入,Yesterday's Income
 安定レベル,Stability Level
@@ -128747,7 +128746,7 @@ jp感谢您的游玩,Thanks for playing.
 "
 jp活动可使用试用奇波,Trial Kibo can be used in this event.
 jp点亮科技“3号建筑区域”解锁,"Unlock the ""Building Area 3"" tech."
-jp 啥也没有 ,Nothing here
+"jp 啥也没有 ",Nothing here
 jp星沙刻痕,Star Sand Engraving
 jp张三和李四丙五,"Zhang San, Li Si, and Bing Wu"
 jp地图,Map
@@ -128802,7 +128801,7 @@ Adventurers still have much to discover and experience on this continent."
 jp需求：<color=#ff848a>0</color>/2,Required: <color=#ff848a>0</color>/2
 jp星赐\xB7菜鸡力,Star Gift\xB7Rookie Power
 jp锯木效率大师\xB7I,Lumber Efficiency Master\xB7I
-jp水宝宝 ,Water Baby 
+"jp水宝宝 ","Water Baby "
 jp副本名称\xB7其三,Dungeon Name\xB7Part 3
 jp孵化台,Hatching Station
 jp游戏图标,Game Icon
