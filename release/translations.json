@@ -2,13 +2,13 @@
  "format": 2,
  "part": "translations",
  "name": "Azur Promilia (JP) mods by LUK.GG",
- "version": "0.3.0",
- "serial": 1796010674802,
- "created": "2026-11-30T03:51:14.802Z",
+ "version": "0.4.0",
+ "serial": 1796034823630,
+ "created": "2026-11-30T10:33:43.630Z",
  "files": {
   "mods/localization/translations/en.csv": {
-   "sha256": "c42a1b77927f64ec26a9635f9097c69e0da15951168e14d2f98b94eaf828855b",
-   "size": 13139329
+   "sha256": "bc81ce125d82fe177f143b9e60154ad7d958bedf3bab51872d0bd85e78182a20",
+   "size": 13127425
   },
   "mods/localization/translations/languages.json": {
    "sha256": "600ee676688822eef00bfaf8e91abdb763ce93272d99e999854c866488822d0d",
