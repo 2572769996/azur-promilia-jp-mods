@@ -3,8 +3,8 @@
  "part": "code",
  "name": "Azur Promilia (JP) mods by LUK.GG",
  "version": "0.4.0",
- "serial": 1796014451575,
- "created": "2026-11-30T04:54:11.575Z",
+ "serial": 1796043247379,
+ "created": "2026-11-30T12:54:07.379Z",
  "files": {
   "core/config.json": {
    "sha256": "276defdd3ea594360e2fd131d1859a9127c68fc0a6bfb37cb46a2e0b30d4d3d3",
@@ -39,8 +39,8 @@
    "size": 3823
   },
   "core/formats/table-data.js": {
-   "sha256": "bdcbd70cbbdf5185463e13132914115a8e5388262af9756daf1a37c9cdb7b7dc",
-   "size": 3587
+   "sha256": "1e44d569ee5f9386eb45f20c4fcf1063ad0a304cc884a0f1f16e882681493d62",
+   "size": 6583
   },
   "core/formats/unitycn-bundle.js": {
    "sha256": "60f2a928a8ae8a43777e35c3dd102f2f0294efd4b0c01f75fcd39546c4623847",
@@ -71,24 +71,28 @@
    "size": 9649
   },
   "core/install/initialize.js": {
-   "sha256": "45643f354d07efa62743cdc7793fa45115c1b9d64cb8c3c1080f1f894c0dc872",
-   "size": 16815
+   "sha256": "324c47ad215a98acdd89e97df1c453791ac62c36c9bb16d12197fcf3025f55d7",
+   "size": 17487
   },
   "core/install/revert-all.js": {
    "sha256": "f1e837c6beb9028e19e6d6994b8e67db451062f3b6c85b3505ef4e001ad6e3c5",
    "size": 5878
   },
   "core/launcher/entry-point.js": {
-   "sha256": "c1f57a5ca4d85450f4a5add82770e7568d815f28feb67874a3e33e9ab8529e6e",
-   "size": 1399
+   "sha256": "23ab09c6d381c17d0b9dc7d2621274b35d76f5071675bbe5d1725b1b523f9f28",
+   "size": 1941
   },
   "core/launcher/launcher-hooks.js": {
-   "sha256": "47d1bbd6fb6be9ccf908a45e5a065d963b34ed142cb91d3d4870cd36a6978c5a",
-   "size": 26136
+   "sha256": "c099eabc2088c53718920247376af2ef39ee2f632845c4fa3d2f79c0600199c3",
+   "size": 30261
+  },
+  "core/launcher/mod-window.js": {
+   "sha256": "11753010fc5d5bd1ce60ed6f98c6574828e7f01559b3da7a70af076f647d1861",
+   "size": 4823
   },
   "core/launcher/mods-window.js": {
-   "sha256": "02d12a20861ca143e2cee49781d5515f2f948f5fb32ed01751afe2c0b633e98b",
-   "size": 32420
+   "sha256": "9b9aba83b0fc34dcc23ae5312405e6c4103c0e4fb8af69117a28b80e87ca3822",
+   "size": 32496
   },
   "core/launcher/page-bridge.js": {
    "sha256": "11d7a69c4e791e6a6839beaa49820c92e4c82c7c9c64e51f2043c3f20b9ba8c7",
@@ -99,8 +103,8 @@
    "size": 2856
   },
   "core/system/mod-folder.js": {
-   "sha256": "b071b1611bdb963273b6e70705fd20579fac192bb64e952cde73fadff04ceb4e",
-   "size": 3211
+   "sha256": "3476eedf44a8292c36c312984d2ca70f08da88122992dbb22c09b8e1dd27efa6",
+   "size": 4037
   },
   "core/system/signed-updates.js": {
    "sha256": "b7c56d128d22f92547790ab7bdd4075e7e459e2b0f9f252229df49ebfc5082bc",
@@ -123,12 +127,36 @@
    "size": 382
   },
   "mods/localization/mod.json": {
-   "sha256": "6a2f446b0a132a083c7d565569cb140e3f670446d5770d37194b9e78fb062de4",
-   "size": 400
+   "sha256": "6c3722a6d59f95367f9f41171b2bb29a0a568a85c25284cf16c97fc477444f43",
+   "size": 444
   },
   "mods/localization/translate-game-text.js": {
-   "sha256": "8a6fcd83e238f41eba7f3b625f5b73ed891cc11ade8d8c907ca11563790d9ddb",
-   "size": 6270
+   "sha256": "0c0767fe8b80a1565917c546c90ed100e50bb9209f60c3955a2c8e53c761562e",
+   "size": 6433
+  },
+  "mods/wiki/build-index.js": {
+   "sha256": "4d6befe8bb849aee8711b350d7b0fdadef8484aea923dd1ed18a15264bc42f87",
+   "size": 44822
+  },
+  "mods/wiki/icons.js": {
+   "sha256": "ee758ec914983abb0724609ba81a838588e4d1de02cc3c3bc5e8c2b0b1d64cc9",
+   "size": 20215
+  },
+  "mods/wiki/mod.json": {
+   "sha256": "adff5f927a48313af2f78f913b39023950211fb40c3ab9c138836f661cd18c3a",
+   "size": 431
+  },
+  "mods/wiki/wiki-preload.js": {
+   "sha256": "1b3ca6fb3e3f68af386d677c902cdb7bb4c1ea269e1ce1b5919a00ed8a55c525",
+   "size": 604
+  },
+  "mods/wiki/wiki.html": {
+   "sha256": "97be5a91fed5044e9231453aa4618116ae1c9a87516ee432653436ee2e258f12",
+   "size": 46349
+  },
+  "mods/wiki/wiki.js": {
+   "sha256": "1649221af9b43d9f2c27e75a41436ad0011db613f509f3dffae9efd20d61e462",
+   "size": 9206
   },
   "windows-install-azuprojp-mods.bat": {
    "sha256": "c1a1d194ee5f41c3893353caf29fabb328eb3afbbf0d57ee509b6c0252f1dd5b",

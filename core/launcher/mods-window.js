@@ -325,7 +325,8 @@
     renderPopup(true);
   }
 
-  /** The control(s) of one setting. `labelled`: show its label (off when it is alone in its section). */
+  /** The control(s) of one setting. `labelled`: show its label (off when it is alone in its section,
+   *  unless the setting has "labelled": true). */
   function fieldOf(mod, setting, labelled, busy) {
     const shown = shownValue(mod, setting);
     const label = setting.label || mod.name;
@@ -469,7 +470,7 @@
         return section(name, brief, (body) => {
           for (const mod of g.mods) {
             for (const setting of mod.settings) {
-              const f = fieldOf(mod, setting, count > 1, s.busy);
+              const f = fieldOf(mod, setting, count > 1 || setting.labelled === true, s.busy);
               if (f) body.appendChild(f);
             }
           }

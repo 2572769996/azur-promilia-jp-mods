@@ -4,7 +4,8 @@
 //
 // Steps (each one is printed as it happens):
 //   1. wait until the launcher is closed
-//   2. download the core and the mods into the mod folder (signature checked)
+//   2. download the core and each mod's shell into the mod folder (signature checked; a mod's
+//      other files download when it is turned on)
 //   3. find the game folder
 //   4. add the Mods button to the launcher: rename resources\app.asar to
 //      resources\launcher.asar (unchanged) and add resources\app\ (a small entry point)
@@ -113,7 +114,19 @@ const sha256 = (b) => crypto.createHash('sha256').update(b).digest('hex');
 
 // Same rules as core\system\mod-folder.js (this file cannot use it before it is downloaded).
 const isScript = (rel) => !rel.includes('/') && /\.(bat|sh)$/i.test(rel);
-const isInstalledByDefault = (rel) => rel.startsWith('core/') || isScript(rel) || (rel.startsWith('mods/') && !rel.toLowerCase().endsWith('.csv'));
+// The shell (as isShellFile there): core, the scripts, and each mod's mod.json, entry file and
+// "always" files. A mod's other files download when it is turned on.
+function isShellFile(rel, modDir) {
+  if (rel.startsWith('core/') || isScript(rel)) return true;
+  const m = /^mods\/([^/]+)\/(.+)$/.exec(rel);
+  if (!m) return false;
+  if (m[2] === 'mod.json') return true;
+  let meta = null;
+  try {
+    meta = JSON.parse(fs.readFileSync(path.join(modDir, 'mods', m[1], 'mod.json'), 'utf8'));
+  } catch {}
+  return !!meta && (m[2] === meta.entry || (meta.always || []).includes(m[2]));
+}
 
 // The signed release, checked like coresystemsigned-updates.js verifyRelease (this file cannot use
 // it before it is downloaded): code with the publisher's key; translations with the publisher's key
@@ -176,17 +189,20 @@ async function download(modDir, source) {
   const manifest = await verifiedRelease(source, key, bust);
   say(`Release ${manifest.version} (${manifest.created.slice(0, 10)}), signature OK.`);
   let fetched = 0;
-  for (const rel of Object.keys(manifest.files).filter(isInstalledByDefault)) {
-    const entry = manifest.files[rel];
-    const dest = path.join(modDir, ...rel.split('/'));
-    try {
-      if (fs.statSync(dest).size === entry.size && sha256(fs.readFileSync(dest)) === entry.sha256) continue;
-    } catch {}
-    let data = await fetchRel(source, rel, entry.sha256.slice(0, 12));
-    if (sha256(data) !== entry.sha256) data = await fetchRel(source, rel, entry.sha256.slice(0, 12) + bust);
-    if (sha256(data) !== entry.sha256) fail(`${rel} does not match the signed release. Nothing more was changed.`);
-    writeAtomic(dest, data);
-    fetched++;
+  // two passes: a mod's entry and "always" files are known once its mod.json is here
+  for (let pass = 0; pass < 2; pass++) {
+    for (const rel of Object.keys(manifest.files).filter((r) => isShellFile(r, modDir))) {
+      const entry = manifest.files[rel];
+      const dest = path.join(modDir, ...rel.split('/'));
+      try {
+        if (fs.statSync(dest).size === entry.size && sha256(fs.readFileSync(dest)) === entry.sha256) continue;
+      } catch {}
+      let data = await fetchRel(source, rel, entry.sha256.slice(0, 12));
+      if (sha256(data) !== entry.sha256) data = await fetchRel(source, rel, entry.sha256.slice(0, 12) + bust);
+      if (sha256(data) !== entry.sha256) fail(`${rel} does not match the signed release. Nothing more was changed.`);
+      writeAtomic(dest, data);
+      fetched++;
+    }
   }
   say(`${fetched ? `Downloaded ${fetched} file(s)` : 'Already up to date'} into ${modDir}`);
   return manifest;

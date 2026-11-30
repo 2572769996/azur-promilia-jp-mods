@@ -53,6 +53,8 @@ function badge({ settings, dir }) {
 }
 
 /** A few words for its collapsed section in the Mods popup. */
+/** On while a translation is picked (its files download then). */
+const active = ({ settings }) => !!settings.language && settings.language !== ORIGINAL;
 const brief = ({ settings, dir }) => nameOf(dir, settings.language || ORIGINAL);
 
 /** What the Mods popup says under the language choice. */
@@ -164,4 +166,4 @@ function extractJapaneseText({ game, pool, labels }) {
   return { rows: out, labelCount };
 }
 
-module.exports = { ORIGINAL, options, prepare, badge, brief, summary, edits, loadTranslation, extractJapaneseText };
+module.exports = { ORIGINAL, active, options, prepare, badge, brief, summary, edits, loadTranslation, extractJapaneseText };

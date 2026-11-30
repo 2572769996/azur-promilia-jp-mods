@@ -6,6 +6,7 @@
  "description": "Community translations of the game's text. Untranslated text stays Japanese.",
  "version": "0.2.0",
  "entry": "translate-game-text.js",
+ "always": ["translations/languages.json"],
  "edits": ["string-pool", "static-text-config"],
  "settings": [
   { "key": "language", "type": "choice", "label": "Language", "default": "ja" }
