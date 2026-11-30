@@ -2,12 +2,12 @@
  "format": 1,
  "name": "Azur Promilia (JP) mods by LUK.GG",
  "version": "0.3.0",
- "serial": 1796005639538,
- "created": "2026-11-30T02:27:19.538Z",
+ "serial": 1796006876759,
+ "created": "2026-11-30T02:47:56.759Z",
  "files": {
   "core/config.json": {
-   "sha256": "ec88f6b63571518dae59d46c9b3d5d0c0f2891cd3d21260bcf3f36a162162e29",
-   "size": 557
+   "sha256": "ccdfbfbfe8ddb38127a34e6c6e51a3be98caee127e73585d622e63dca8793a5a",
+   "size": 581
   },
   "core/formats/camera-fade-config.js": {
    "sha256": "1a6d33cc3d212096d4f62e69422f03a19a3a9ee760c59f3d32fbfccd8ef3fc92",
@@ -70,8 +70,8 @@
    "size": 9649
   },
   "core/install/initialize.js": {
-   "sha256": "bb416f5ee4e0dd86e00b0087c1d75ba04d2ff4c8c5c6e79fca5aaa1ae863bb37",
-   "size": 14464
+   "sha256": "45643f354d07efa62743cdc7793fa45115c1b9d64cb8c3c1080f1f894c0dc872",
+   "size": 16815
   },
   "core/install/revert-all.js": {
    "sha256": "f1e837c6beb9028e19e6d6994b8e67db451062f3b6c85b3505ef4e001ad6e3c5",
@@ -102,8 +102,8 @@
    "size": 3211
   },
   "core/system/signed-updates.js": {
-   "sha256": "ad12181743e9ef5d40d0f362012655f03e6ae4f19f977089396c47a359fe959f",
-   "size": 5588
+   "sha256": "b7c56d128d22f92547790ab7bdd4075e7e459e2b0f9f252229df49ebfc5082bc",
+   "size": 9302
   },
   "linux-install-azuprojp-mods.sh": {
    "sha256": "6dc38118ed770524090548d0b229d3425f2e5b3d20e2adedf2ed6e67f3226b43",

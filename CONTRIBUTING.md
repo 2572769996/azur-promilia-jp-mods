@@ -70,8 +70,8 @@ Game files and their editors (add a new one in `core/game-files/build-game-files
 
 ## Never commit
 
-- `release/manifest.json`, `release/manifest.sig`: the maintainer signs releases.
-- `core/config.json`'s `version` or `publicKey`: the maintainer bumps the version.
+- Anything in `release/`: maintainers sign releases (see *Publishing translations*).
+- `core/config.json`'s `version`, `publicKey` or `translationKeys`: the publisher changes these.
 - `mods/localization/translations/master.csv` (generated) and `translations/todo/`.
 - Game files, extracted assets, backups, `data/`, `log.txt`, keys, `.env`, editor settings.
 
@@ -103,7 +103,9 @@ node maintainer-tools/update-translations.js
 1. merges finished lines from `translations/todo/en.csv` into `en.csv` (and flags lines whose
    placeholders or tags differ from the Japanese),
 2. rebuilds `master.csv` from the installed game (`--no-game` skips this),
-3. writes a new `translations/todo/en.csv` with what is still untranslated and shows the progress.
+3. writes a new `translations/todo/en.csv` with what is still untranslated and shows the progress,
+4. signs the translations when they changed and this computer has a signing key the release
+   trusts (see *Publishing translations*). In a fork there is none: open a pull request instead.
 
 Fill in the todo file, run it again. To add a language: `translations/<code>.csv` and an entry in
 `languages.json`.
@@ -117,17 +119,41 @@ Fill in the todo file, run it again. To add a language: `translations/<code>.csv
 3. Describe in the pull request, in a few lines: what it does, why, which files it touches, and
    how you tested it.
 
+## Publishing translations
+
+Translators with a translation key can publish `mods/localization/translations/` themselves:
+
+```
+node maintainer-tools/update-translations.js    # merges, then signs with your key when needed
+git add mods/localization/translations release && git commit -m "Update translations" && git push
+```
+
+After merging someone's translation pull request, `node maintainer-tools/sign-release.js` signs
+without the other steps.
+
+Your key only signs `release/translations.json`. If the script lists other files as waiting,
+someone changed code: players get those only after the publisher signs, and fresh installs fail
+until then, so tell the publisher. First time: `node maintainer-tools/create-signing-key.js
+--translator` (the private key stays in `~/.luk-mods/`; keep it secret and backed up) and send the
+printed public key to the publisher.
+
 ## For maintainers
 
 ```
-node maintainer-tools/sign-release.js    # after every change: signs release/manifest.json
+node maintainer-tools/sign-release.js    # after every change: signs every part of release/
 git add -A && git commit && git push
 ```
 
-Players only get files that match a manifest signed with the publisher key. First time:
-`create-signing-key.js` (key in `~/.luk-mods/`, keep it secret and backed up) and
+Players only get files that match a signed list in `release/`: `code.json` (everything except
+the translations, publisher key only) and `translations.json` (publisher or a translator key).
+`manifest.json` is the same in one list, for installs from before the two-part release.
+First time: `create-signing-key.js` (key in `~/.luk-mods/`, keep it secret and backed up) and
 `set-repository.js <user>/<repo>`. Bump `version` in `core/config.json` for a new release; an
 installed copy never accepts an older version.
+
+Translator keys: `create-signing-key.js --add-translator <name> <public key>`, then sign. To revoke
+one, delete its entry in `core/config.json` `translationKeys` and sign; its signatures stop
+counting with that release.
 
 Development switches: `LUKMODS_SOURCE=<folder>` (install/update from a checkout),
 `LUKMODS_HOME=<folder>` (another mod folder), `LUKMODS_LAUNCHER=<exe>` (another launcher copy),

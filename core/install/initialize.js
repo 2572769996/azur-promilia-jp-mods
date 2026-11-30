@@ -115,6 +115,41 @@ const sha256 = (b) => crypto.createHash('sha256').update(b).digest('hex');
 const isScript = (rel) => !rel.includes('/') && /\.(bat|sh)$/i.test(rel);
 const isInstalledByDefault = (rel) => rel.startsWith('core/') || isScript(rel) || (rel.startsWith('mods/') && !rel.toLowerCase().endsWith('.csv'));
 
+// The signed release, checked like coresystemsigned-updates.js verifyRelease (this file cannot use
+// it before it is downloaded): code with the publisher's key; translations with the publisher's key
+// or a translator key from the release's verified core/config.json; else the older manifest.json.
+const isTranslation = (rel) => rel.startsWith('mods/localization/translations/');
+const signedBy = (body, sig, key) => crypto.verify(null, body, key, Buffer.from(sig.toString('utf8').trim(), 'base64'));
+
+async function verifiedRelease(source, key, bust) {
+  const read = (rel) => Promise.resolve().then(() => fetchRel(source, rel, bust));
+  const [codeBody, codeSig] = await Promise.all([read('release/code.json').catch(() => null), read('release/code.sig').catch(() => null)]);
+  if (!codeBody || !codeSig) {
+    const [body, sig] = await Promise.all([read('release/manifest.json'), read('release/manifest.sig')]);
+    if (!signedBy(body, sig, key)) fail('The release signature is not valid. Nothing was downloaded.');
+    return JSON.parse(body.toString('utf8'));
+  }
+  if (!signedBy(codeBody, codeSig, key)) fail('The release signature (code) is not valid. Nothing was downloaded.');
+  const code = JSON.parse(codeBody.toString('utf8'));
+  if (code.format !== 2 || code.part !== 'code' || !code.files || Object.keys(code.files).some(isTranslation)) fail('Unsupported release manifest. Nothing was downloaded.');
+  const cfgEntry = code.files['core/config.json'];
+  const cfgBody = cfgEntry && (await read('core/config.json'));
+  if (!cfgBody || sha256(cfgBody) !== cfgEntry.sha256) fail('core/config.json does not match the signed release. Nothing was downloaded.');
+  const translators = (JSON.parse(cfgBody.toString('utf8')).translationKeys || []).filter((k) => k && k.key);
+  const [trBody, trSig] = await Promise.all([read('release/translations.json'), read('release/translations.sig')]);
+  let ok = signedBy(trBody, trSig, key);
+  for (const k of translators) {
+    if (ok) break;
+    try {
+      ok = signedBy(trBody, trSig, crypto.createPublicKey({ key: Buffer.from(k.key, 'base64'), format: 'der', type: 'spki' }));
+    } catch {}
+  }
+  if (!ok) fail('The release signature (translations) is not valid. Nothing was downloaded.');
+  const tr = JSON.parse(trBody.toString('utf8'));
+  if (tr.format !== 2 || tr.part !== 'translations' || !tr.files || !Object.keys(tr.files).every(isTranslation)) fail('Unsupported release manifest. Nothing was downloaded.');
+  return { format: 2, name: code.name, version: code.version, created: code.created > tr.created ? code.created : tr.created, files: { ...code.files, ...tr.files } };
+}
+
 function writeAtomic(file, data) {
   fs.mkdirSync(path.dirname(file), { recursive: true });
   const tmp = `${file}.${process.pid}.tmp`;
@@ -138,11 +173,7 @@ async function download(modDir, source) {
   if (!publicKey || /PASTE/.test(publicKey)) fail('This repository has no publisher key yet (core/config.json). Nothing was downloaded.');
   const key = crypto.createPublicKey({ key: Buffer.from(publicKey, 'base64'), format: 'der', type: 'spki' });
   const bust = Date.now().toString(36);
-  const [body, sig] = await Promise.all([fetchRel(source, 'release/manifest.json', bust), fetchRel(source, 'release/manifest.sig', bust)]);
-  if (!crypto.verify(null, body, key, Buffer.from(sig.toString('utf8').trim(), 'base64'))) {
-    fail('The release signature is not valid. Nothing was downloaded.');
-  }
-  const manifest = JSON.parse(body.toString('utf8'));
+  const manifest = await verifiedRelease(source, key, bust);
   say(`Release ${manifest.version} (${manifest.created.slice(0, 10)}), signature OK.`);
   let fetched = 0;
   for (const rel of Object.keys(manifest.files).filter(isInstalledByDefault)) {
@@ -324,4 +355,4 @@ async function main({ modDir, source }) {
   }
 }
 
-module.exports = { main, processes, waitClosed, startLauncher, ask, doneAsking, say, sleep, MARKER };
+module.exports = { main, verifiedRelease, processes, waitClosed, startLauncher, ask, doneAsking, say, sleep, MARKER };

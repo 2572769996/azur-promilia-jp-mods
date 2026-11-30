@@ -1,0 +1,142 @@
+{
+ "format": 2,
+ "part": "code",
+ "name": "Azur Promilia (JP) mods by LUK.GG",
+ "version": "0.3.0",
+ "serial": 1796006876759,
+ "created": "2026-11-30T02:47:56.759Z",
+ "files": {
+  "core/config.json": {
+   "sha256": "ccdfbfbfe8ddb38127a34e6c6e51a3be98caee127e73585d622e63dca8793a5a",
+   "size": 581
+  },
+  "core/formats/camera-fade-config.js": {
+   "sha256": "1a6d33cc3d212096d4f62e69422f03a19a3a9ee760c59f3d32fbfccd8ef3fc92",
+   "size": 6394
+  },
+  "core/formats/crc32.js": {
+   "sha256": "1d2d01d3b0c38bf834ad08349f71b90c8f289a54c9513e26af6267b4cc7b5261",
+   "size": 455
+  },
+  "core/formats/csv.js": {
+   "sha256": "05b6d288be8a65c53f48e2e58601a3a66bd07409e96e1aea83d27543035a107d",
+   "size": 2409
+  },
+  "core/formats/lz4.js": {
+   "sha256": "6939f0ea98685fbfc08306d4ab286879c19743ec23716e38194ab08262d6885d",
+   "size": 6197
+  },
+  "core/formats/mmap-cipher.js": {
+   "sha256": "4c9f6d694ee5a4779bde18df48ee00dc1abc962ba52c91ea06906ff461e431ad",
+   "size": 2329
+  },
+  "core/formats/static-text-config.js": {
+   "sha256": "f08c573362f2c283fc44511da246c1f8b1f7f37828570fa000c0fe1f8423f5bc",
+   "size": 3855
+  },
+  "core/formats/string-pool.js": {
+   "sha256": "49ccfdfe0a00d9077c598987018bed12e8382ed0b7cb92b6a734851ecce28d2c",
+   "size": 3823
+  },
+  "core/formats/table-data.js": {
+   "sha256": "bdcbd70cbbdf5185463e13132914115a8e5388262af9756daf1a37c9cdb7b7dc",
+   "size": 3587
+  },
+  "core/formats/unitycn-bundle.js": {
+   "sha256": "60f2a928a8ae8a43777e35c3dd102f2f0294efd4b0c01f75fcd39546c4623847",
+   "size": 9561
+  },
+  "core/formats/yooasset-manifest.js": {
+   "sha256": "f2bc7f5c1d1cbbdced568e1632b159c0f6fbd15ad7988fe0d6aa99bda11c77aa",
+   "size": 4120
+  },
+  "core/game-files/build-game-files.js": {
+   "sha256": "ad1d40418a9daeb24e9324b9d4204bf44c92c4090bffd1eecce20b4c7caca99f",
+   "size": 15958
+  },
+  "core/game-files/build-worker.js": {
+   "sha256": "3673e6436140df269e78df370efac09c04f04b1a0f6a9eaaa1bf0b7afa2fa572",
+   "size": 1189
+  },
+  "core/game-files/game-server.js": {
+   "sha256": "56967541a08ae6d1c1931bc8f3051ab49ae8ea920c00adba2c2f0d414e0e6f30",
+   "size": 2612
+  },
+  "core/game-files/locate-game-files.js": {
+   "sha256": "22597751eb0f985b416b26e00477466a37619cf3923fa2294ebda90480b138d0",
+   "size": 6042
+  },
+  "core/game-files/originals-and-backups.js": {
+   "sha256": "18d28893ee1fe406e5aab21f7b45b035d90310921f900a991749d4a71ba215c1",
+   "size": 9649
+  },
+  "core/install/initialize.js": {
+   "sha256": "45643f354d07efa62743cdc7793fa45115c1b9d64cb8c3c1080f1f894c0dc872",
+   "size": 16815
+  },
+  "core/install/revert-all.js": {
+   "sha256": "f1e837c6beb9028e19e6d6994b8e67db451062f3b6c85b3505ef4e001ad6e3c5",
+   "size": 5878
+  },
+  "core/launcher/entry-point.js": {
+   "sha256": "c1f57a5ca4d85450f4a5add82770e7568d815f28feb67874a3e33e9ab8529e6e",
+   "size": 1399
+  },
+  "core/launcher/launcher-hooks.js": {
+   "sha256": "96859ba711cda5bdeaa96ad279704b73cf7389ecd08dd0b7dc4199c27933e26c",
+   "size": 23763
+  },
+  "core/launcher/mods-window.js": {
+   "sha256": "ed16a2ddd3410e721cdae7c0d5feeafaf55db4950011b56e54ab154b5eac0d72",
+   "size": 24812
+  },
+  "core/launcher/page-bridge.js": {
+   "sha256": "502306f18b1688ed1191e6a4c3c1edd6e7b0c72f4c86dacfc0c0412c5c5e9f2f",
+   "size": 1093
+  },
+  "core/system/find-launcher-and-game.js": {
+   "sha256": "329243cee97058a3abcc59aab42b36064f1d9ed595bffb189685f8a0f684d287",
+   "size": 2856
+  },
+  "core/system/mod-folder.js": {
+   "sha256": "b071b1611bdb963273b6e70705fd20579fac192bb64e952cde73fadff04ceb4e",
+   "size": 3211
+  },
+  "core/system/signed-updates.js": {
+   "sha256": "b7c56d128d22f92547790ab7bdd4075e7e459e2b0f9f252229df49ebfc5082bc",
+   "size": 9302
+  },
+  "linux-install-azuprojp-mods.sh": {
+   "sha256": "6dc38118ed770524090548d0b229d3425f2e5b3d20e2adedf2ed6e67f3226b43",
+   "size": 3505
+  },
+  "linux-remove-azuprojp-mods.sh": {
+   "sha256": "417f74c2f81a452e7e0e4c58a2c862b84b54313791c35b07172b8dd36c1de86c",
+   "size": 368
+  },
+  "mods/camera-fade/disable-camera-fade.js": {
+   "sha256": "e318f86d4a0450e595503a86ed51967c56175eb94b9818c84eb03716d9d35358",
+   "size": 1031
+  },
+  "mods/camera-fade/mod.json": {
+   "sha256": "340bc307f015385c25951ff677a0360bc7ad8074adf78a2dcc479598b7a88617",
+   "size": 344
+  },
+  "mods/localization/mod.json": {
+   "sha256": "c5d6c997eae0a952e184e8c83862a5d40b5a3b1ee22599d44605046834d240a8",
+   "size": 352
+  },
+  "mods/localization/translate-game-text.js": {
+   "sha256": "8c39d7f251efb0520a4d8e399e82f1a96b45ce1c99b6a4813cd6dae341288d8b",
+   "size": 6117
+  },
+  "windows-install-azuprojp-mods.bat": {
+   "sha256": "c1a1d194ee5f41c3893353caf29fabb328eb3afbbf0d57ee509b6c0252f1dd5b",
+   "size": 6545
+  },
+  "windows-remove-azuprojp-mods.bat": {
+   "sha256": "39931dcb2ebb8972ec2fb33345227c6a28f48e08f8ff90222e6d6623a57f709e",
+   "size": 4007
+  }
+ }
+}
