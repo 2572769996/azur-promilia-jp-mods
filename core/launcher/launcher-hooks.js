@@ -63,6 +63,18 @@ function loadMods() {
   return out;
 }
 
+/**
+ * Load the mods again after their files were updated: their code (and anything it loaded from
+ * mods\) is dropped from the require cache first. Core modules stay loaded; mod updates are only
+ * applied this way when the update has no core changes (see applyUpdates()).
+ */
+function reloadMods() {
+  const root = path.join(modDir, 'mods') + path.sep;
+  for (const key of Object.keys(require.cache)) if (key.startsWith(root)) delete require.cache[key];
+  mods = loadMods();
+  log(`Reloaded the mods: ${mods.map((m) => `${m.id} ${m.meta.version || ''}`.trim()).join(', ') || 'none'}.`);
+}
+
 function settingsOf(mod, s = settings()) {
   const values = {};
   for (const def of mod.meta.settings || []) values[def.key] = def.default;
@@ -162,8 +174,11 @@ async function manifest() {
   return lastManifest;
 }
 
-/** A file only takes effect after a launcher restart when it is code the launcher has loaded. */
-const needsRestartFor = (rel) => rel.startsWith('core/') || (rel.startsWith('mods/') && /\.(js|json)$/i.test(rel) && !/\/translations\//.test(rel));
+/**
+ * Core code only takes effect after a launcher restart. Mod files apply right away: the mods are
+ * reloaded, and builds run in a fresh worker that loads the files from disk.
+ */
+const needsRestartFor = (rel) => rel.startsWith('core/');
 
 /**
  * Compare this install with the newest signed release (nothing is downloaded): every file an
@@ -192,9 +207,23 @@ async function checkForUpdates() {
 }
 
 /** Download the available updates, then rebuild the game files with them. */
-function applyUpdates() {
+/**
+ * With Auto-update on, updates found after launcher start are installed right away when they only
+ * touch mods (no restart needed) and the game is closed. Core updates wait for the button (they
+ * need a restart) or for the next launcher start.
+ */
+async function autoApplyModUpdates() {
+  if (settings().autoUpdate === false || status.busy || needsRestart || available.held) return;
+  if (!available.files.length || available.files.some(needsRestartFor) || gameRunning()) return;
+  log(`Auto-update: installing mod updates (${available.files.join(', ')}).`);
+  try {
+    await applyUpdates({ activity: 'background' });
+  } catch {}
+}
+
+function applyUpdates({ activity = 'update' } = {}) {
   return exclusive(async () => {
-    setStatus({ busy: true, error: null, warnings: [], phase: 'download', text: 'Downloading updates', frac: 0, activity: 'update', activityMod: null });
+    setStatus({ busy: true, error: null, warnings: [], phase: 'download', text: 'Downloading updates', frac: 0, activity, activityMod: null });
     try {
       const m = lastManifest || (await manifest());
       // Recheck here too: a manual IPC call or a stale update list must not downgrade code.
@@ -208,6 +237,9 @@ function applyUpdates() {
         if (needsRestartFor(rel)) needsRestart = true;
         n++;
       }
+      // Without core changes the updated mods take effect now; a mod update that comes with core
+      // changes may rely on them, so it waits for the restart with them.
+      if (!needsRestart && list.some((rel) => rel.startsWith('mods/'))) reloadMods();
       refreshEntryPoint();
       await buildNow({ online: false, reason: 'updates installed' });
       available = { ...available, files: [] };
@@ -502,6 +534,7 @@ function registerIpc() {
   handle('lukmods:set-setting', (modId, key, value) => applyAll({ change: { modId, key, value }, reason: 'setting changed' }));
   handle('lukmods:check-updates', async () => {
     await checkForUpdates();
+    autoApplyModUpdates(); // runs on after this returns; its progress shows above the game version
     return publicStatus();
   });
   handle('lukmods:apply-updates', async () => {
@@ -540,8 +573,9 @@ function injectWindow(win) {
 
 /**
  * On launcher start: make the game files current, then check for updates. With Auto-update on (the default),
- * found updates are installed right away (code updates then ask for a launcher restart);
- * otherwise the Mods button says "Updates available". Later checks (hourly) only notify.
+ * found updates are installed right away (core updates then ask for a launcher restart);
+ * otherwise the Mods button says "Updates available". Later checks (hourly, and when the popup
+ * opens) install mod-only updates with Auto-update on, and only notify about core updates.
  */
 async function startupCheck() {
   try {
@@ -554,7 +588,7 @@ async function startupCheck() {
       await applyUpdates();
     } catch {}
   }
-  setInterval(() => checkForUpdates(), CHECK_EVERY_MS).unref();
+  setInterval(() => checkForUpdates().then(autoApplyModUpdates), CHECK_EVERY_MS).unref();
 }
 
 function init(opts) {
