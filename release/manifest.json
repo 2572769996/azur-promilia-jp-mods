@@ -1,17 +1,17 @@
 {
  "format": 1,
  "name": "Azur Promilia (JP) mods by LUK.GG",
- "version": "0.4.0",
- "serial": 1796043247379,
- "created": "2026-11-30T12:54:07.379Z",
+ "version": "0.4.1",
+ "serial": 1796047577736,
+ "created": "2026-11-30T14:06:17.736Z",
  "files": {
   "core/config.json": {
-   "sha256": "276defdd3ea594360e2fd131d1859a9127c68fc0a6bfb37cb46a2e0b30d4d3d3",
+   "sha256": "343ae768a2b2ef6f88bd291e5858e8471c8e845aecffd107cda1fcffb859cca5",
    "size": 687
   },
-  "core/formats/camera-fade-config.js": {
-   "sha256": "1a6d33cc3d212096d4f62e69422f03a19a3a9ee760c59f3d32fbfccd8ef3fc92",
-   "size": 6394
+  "core/formats/camera-config.js": {
+   "sha256": "f4575bbeab590846f53d5b62116238c5f57b71132521285b5c1867aae3b4f8c7",
+   "size": 9874
   },
   "core/formats/crc32.js": {
    "sha256": "1d2d01d3b0c38bf834ad08349f71b90c8f289a54c9513e26af6267b4cc7b5261",
@@ -50,8 +50,8 @@
    "size": 4120
   },
   "core/game-files/build-game-files.js": {
-   "sha256": "ad1d40418a9daeb24e9324b9d4204bf44c92c4090bffd1eecce20b4c7caca99f",
-   "size": 15958
+   "sha256": "380b34a4b55f3bb1d648482b55ea7ba4dd33d730a772679b48398f44525bc216",
+   "size": 18508
   },
   "core/game-files/build-worker.js": {
    "sha256": "3673e6436140df269e78df370efac09c04f04b1a0f6a9eaaa1bf0b7afa2fa572",
@@ -62,8 +62,8 @@
    "size": 2612
   },
   "core/game-files/locate-game-files.js": {
-   "sha256": "22597751eb0f985b416b26e00477466a37619cf3923fa2294ebda90480b138d0",
-   "size": 6042
+   "sha256": "520033c0368229c60b17870fb141296b0d4783f6f41b955db083d8be69b61b42",
+   "size": 6351
   },
   "core/game-files/originals-and-backups.js": {
    "sha256": "18d28893ee1fe406e5aab21f7b45b035d90310921f900a991749d4a71ba215c1",
@@ -82,16 +82,16 @@
    "size": 1941
   },
   "core/launcher/launcher-hooks.js": {
-   "sha256": "c099eabc2088c53718920247376af2ef39ee2f632845c4fa3d2f79c0600199c3",
-   "size": 30261
+   "sha256": "f13ceaa0f6ada5216582e16ce5ee8422afd5c2770f762710efcef62073efbfa7",
+   "size": 30415
   },
   "core/launcher/mod-window.js": {
    "sha256": "11753010fc5d5bd1ce60ed6f98c6574828e7f01559b3da7a70af076f647d1861",
    "size": 4823
   },
   "core/launcher/mods-window.js": {
-   "sha256": "9b9aba83b0fc34dcc23ae5312405e6c4103c0e4fb8af69117a28b80e87ca3822",
-   "size": 32496
+   "sha256": "b98f8443ffae9dc4cc184e81cae68b967eacf74c4c2ff86364c47da4d5245d5b",
+   "size": 39199
   },
   "core/launcher/page-bridge.js": {
    "sha256": "11d7a69c4e791e6a6839beaa49820c92e4c82c7c9c64e51f2043c3f20b9ba8c7",
@@ -117,13 +117,13 @@
    "sha256": "417f74c2f81a452e7e0e4c58a2c862b84b54313791c35b07172b8dd36c1de86c",
    "size": 368
   },
-  "mods/camera-fade/disable-camera-fade.js": {
-   "sha256": "a3384cfdecb8be0334dbe28433bc8684b99fe158b4c02b1c5d13a62fafd54bcf",
-   "size": 1116
+  "mods/camera/camera.js": {
+   "sha256": "19e823e4db1eac5cdab7762bd37e48ee2a9daea30ed2cdba3d13a5d685d39508",
+   "size": 2881
   },
-  "mods/camera-fade/mod.json": {
-   "sha256": "0af267c40aa30ba7cd6a7ef2ac4d9dc17c2aad3e87b4c9f8c2d93e1da9fffdee",
-   "size": 382
+  "mods/camera/mod.json": {
+   "sha256": "cb96f9cecaaef7b4d0579f1e190f032fb36f5cd5b66454e3ab3c4d07b33b6599",
+   "size": 1867
   },
   "mods/localization/mod.json": {
    "sha256": "6c3722a6d59f95367f9f41171b2bb29a0a568a85c25284cf16c97fc477444f43",
@@ -134,8 +134,8 @@
    "size": 6433
   },
   "mods/localization/translations/en.csv": {
-   "sha256": "c42a1b77927f64ec26a9635f9097c69e0da15951168e14d2f98b94eaf828855b",
-   "size": 13139329
+   "sha256": "b08dae75c3e68335f69786df794c259bdde5bbb162dc87410552d6883f9bf812",
+   "size": 13127603
   },
   "mods/localization/translations/languages.json": {
    "sha256": "600ee676688822eef00bfaf8e91abdb763ce93272d99e999854c866488822d0d",
