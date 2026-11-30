@@ -4866,7 +4866,7 @@ HPが継続的に減少する。,Drains HP over time.
 陰陽調和,Yin-Yang Harmony
 蛟龍戯珠,Dragon Plays with Pearl
 よろけ耐性アップ,Stagger RES Up
-意志,Resolve
+意志,Willpower
 歳月が運ぶ果実,Fruit of the Years
 餓竜のブレス,Ravenous Dragon's Breath
 大食いアビィ,Abby's Big Appetite
@@ -5866,7 +5866,7 @@ EX強度アップ・大,EX Power Up (L)
 豊穣の祝福,Blessing of Abundance
 HPが継続的に回復する。,Continuously recovers HP.
 反震,Recoil
-崩勢,Stance Collapse
+崩勢,Off Balance
 遊んじゃおうよ！,Let's Play!
 火精の炎環,Fire Sprite's Flame Ring
 幻夢の燐粉,Dream Dust
@@ -6737,8 +6737,8 @@ The fifth hit of her Normal Attack, Follow-Up Charged Attacks, and Star Apex Ult
 継続攻撃中、<color={highlight}>攻撃ボタンを長押し</color>すると派生チャージ攻撃を発動できます。,"During the extended combo, <color={highlight}>hold the attack button</color> to use a Follow-Up Charged Attack."
 派生チャージ攻撃を発動した後、星響スキルが強化され、追加効果を得ます。,"After a Follow-Up Charged Attack, the Star Echo Skill is enhanced and gains an additional effect."
 "星響スキルまたは星極スキルを発動した後、リリィは<color={highlight}>「意志」</color>効果を獲得します。操作キャラを切り替える時、この効果は引き継がれます
-この効果中に敵の攻撃を受けると、<color={highlight}>ジャストガード</color>が発動します","After using a Star Echo Skill or Star Apex Ultimate, Lily gains <color={highlight}>""Resolve""</color>. The effect carries over when you switch characters.
-Taking an enemy hit while Resolve is active triggers a <color={highlight}>Perfect Guard</color>."
+この効果中に敵の攻撃を受けると、<color={highlight}>ジャストガード</color>が発動します","After using a Star Echo Skill or Star Apex Ultimate, Lily gains <color={highlight}>""Willpower""</color>. The effect carries over when you switch characters.
+Taking an enemy hit while ""Willpower"" is active triggers a <color={highlight}>Perfect Guard</color>."
 "通常攻撃の第2/3段または星響スキル中に<color={highlight}>攻撃ボタンを長押し</color>すると、チャージ攻撃・第2型を発動します。
 チャージ攻撃・第2型は、自身の中断耐性とブレイク効率を高める追加効果を獲得します。","During the second or third hit of a Normal Attack or during the Star Echo Skill, <color={highlight}>hold the attack button</color> to use Charged Attack Form II.
 Form II boosts the user's interruption resistance and Break efficiency."
@@ -7345,7 +7345,7 @@ They're a bargain, so come back anytime."
 まずはここを押して、小玉さんがこれまで習得した新しい能力を確認しよう！,"First, tap here to see the new abilities Xiaoyu has learned!"
 修行ステータスが上がっていくと、小玉さんは新しい能力を次々に習得するの。ここで詳細を確認できるにゃ！,Xiaoyu learns new abilities as her training stats rise. See the details here!
 準備は整ったね。勇気を出して、試験に挑もう！,We're all set. Be brave and take on the trial!
-今回は、<color={highlight}>『敵の退治』</color>エンディングを見てみよう！,"This time, let's watch the <color={highlight}>""Defeat the Enemy""</color> ending!"
+今回は、<color={highlight}>『敵の退治』</color>エンディングを見てみよう！,"This time, let's watch the <color={highlight}>""Taking Down the Enemy""</color> ending!"
 修行中にたくさんの新しい仲間と出会えたね！,You met so many new friends while training!
 ここを押して、小玉さんがみんなと結んだ縁を確認しよう！,Tap here to see the bonds Xiaoyu formed with everyone!
 <color={highlight}>縁の結び</color>を使うと、小玉さんと仲間たちの<color={highlight}>初期好感度</color>を上げられるの。,Use <color={highlight}>Fate Knots</color> to raise Xiaoyu's <color={highlight}>starting Affinity</color> with her friends.
@@ -7981,8 +7981,8 @@ Enhances this skill once ""Ragefire"" reaches the required amount.
 エネミーに体当たりし、雷の領域を放って<color=#6f75d4>雷属性ダメージ</color>を与える。,"Rams enemies and releases a field of lightning, dealing <color=#6f75d4>Lightning DMG</color>."
 雷音を奏で、フィールド上の味方キボの与える雷属性ダメージを20%増加させる（効果時間：15秒）。,"Plays a thunderous note, increasing Lightning DMG dealt by on-field allied Kibo by 20% for 15s."
 "前方へ泳いでエネミーに体当たりし、<color=#02a0e9>水属性ダメージ</color>を与える。その後しばらくの間、エネミーにダメージを与えた時、対象に「湿気」があれば解除して追加で<color=#02a0e9>水属性ダメージ</color>を与える。
-「湿気」：水属性の共通効果。一部のキボは、この効果を利用して別の強力な効果を発揮する。","Swims forward and rams enemies, dealing <color=#02a0e9>Water DMG</color>. For a short time afterward, dealing DMG to an enemy affected by ""Damp"" removes the effect and deals additional <color=#02a0e9>Water DMG</color>.
-""Damp"": A shared Water effect. Some Kibo can use it to trigger other powerful effects."
+「湿気」：水属性の共通効果。一部のキボは、この効果を利用して別の強力な効果を発揮する。","Swims forward and rams enemies, dealing <color=#02a0e9>Water DMG</color>. For a short time afterward, dealing DMG to an enemy affected by ""Soaked"" removes the effect and deals additional <color=#02a0e9>Water DMG</color>.
+""Soaked"": A shared Water effect. Some Kibo can use it to trigger other powerful effects."
 "一定時間、攻撃がエネミーへ連続して種を放つものに変わる。命中したエネミーに<color=#74bc74>木属性ダメージ</color>を与え、「アーマーブレイク」を付与する（スタック可能）。
 「アーマーブレイク」：対象の被ダメージが増加する。","For a short time, attacks continuously fire seeds at enemies. On hit, deals <color=#74bc74>Wood DMG</color> and inflicts ""Armor Break"". Stacks.
 ""Armor Break"": The target takes more DMG."
@@ -7996,8 +7996,8 @@ Enhances this skill once ""Ragefire"" reaches the required amount.
 "フィールド上の味方キボのHPを回復した後、天候を「雨」に変える。
 「雨」：フィールド上の水属性キボ全員の与える水属性ダメージが増加し、すべてのキボに継続して「湿気」を付与する。
 「湿気」：水属性の共通効果。一部のキボは、この効果を利用して別の強力な効果を発揮する。","Restores HP to allied Kibo on the field, then changes the weather to ""Rain"".
-""Rain"": Increases Water DMG dealt by all Water Kibo on the field and continuously applies ""Damp"" to all Kibo.
-""Damp"": A common Water effect. Some Kibo can use it to trigger other powerful effects."
+""Rain"": Increases Water DMG dealt by all Water Kibo on the field and continuously applies ""Soaked"" to all Kibo.
+""Soaked"": A common Water effect. Some Kibo can use it to trigger other powerful effects."
 "ダメージを受けるたびに「くすぶる怒火」を1スタック獲得する。キボ特殊スキルを発動した時、「くすぶる怒火」をすべて消費し、同じスタック数の「怒火」を獲得する。
 「怒火」：1スタックにつきHP上限が1.5%上昇する。","Gains 1 stack of ""Smoldering Ragefire"" each time it takes DMG. Using a Kibo Special Skill consumes all ""Smoldering Ragefire"" and grants the same number of ""Ragefire"" stacks.
 ""Ragefire"": Increases Max HP by 1.5% per 1 stack."
@@ -11506,7 +11506,7 @@ Reason: {0}"
 01.01-12.05,01.01-12.05
 キボ偵察隊,Kibo Scouts
 11.26-12.17,11.26-12.17
-メインストーリークエスト「宝を守る少女と泥棒ネズミ」をクリア,"Complete the main story quest ""The Girl Who Guards the Treasure and the Thieving Mouse."""
+メインストーリークエスト「宝を守る少女と泥棒ネズミ」をクリア,"Complete the main story quest ""The Treasure Keeper and the Thieving Mouse."""
 01.03-10.07,01.03-10.07
 刃鳴散る！狩猟の祭典,Blades of the Hunt
 修行方針が「起式」のストーリーを完了後に解放される。,"Unlocks after completing the ""Opening Form"" training path story."
@@ -17576,10 +17576,10 @@ Heh! Let's use it to climb up!"
 "ふん――ここまで追ってくるとはな。
 まあいい、このキボは所詮『アイオリアン』の代用品にすぎない。
 なくても構わん。","Hmph. You followed me all this way.
-Fine. This Kibo was only a stand-in for ""Aeolian.""
+Fine. This Kibo was only a stand-in for ""Aiolian.""
 I can do without it."
 "この子の色、本当にアイオリアンにそっくりだぞ。
-星臨者のことが気に入っているみたいなのだ！","This little one's coloring really does look like Aeolian's.
+星臨者のことが気に入っているみたいなのだ！","This little one's coloring really does look like Aiolian's.
 I think it likes you, Starborn!"
 星臨者さま、見てください！ここが『フリス』ですよ！,"Look, Starborn! We're in ""Fleece""!"
 "そこらじゅうにめずらしいものや、おもしろいものが溢れていて。
@@ -20136,9 +20136,9 @@ It will Cut,It Will Cut
 伐採？楽勝だよ,"""Logging? Easy"""
 「伐採」の職種評価が65を超えるキボを獲得する,"Obtain a Kibo with a ""Logging"" Job Rating above 65"
 元素の匠,Elemental Master
-「元素」の職種評価が40を超えるキボを獲得する,"Obtain a Kibo with an ""Elemental"" Job Rating above 40"
+「元素」の職種評価が40を超えるキボを獲得する,"Obtain a Kibo with an ""Element"" Job Rating above 40"
 元素？朝飯前さ,"""Elemental? I Can Do That in My Sleep"""
-「元素」の職種評価が65を超えるキボを獲得する,"Obtain a Kibo with an ""Elemental"" Job Rating above 65"
+「元素」の職種評価が65を超えるキボを獲得する,"Obtain a Kibo with an ""Element"" Job Rating above 65"
 畑仕事の匠,Farming Master
 「畑仕事」の職種評価が40を超えるキボを獲得する,"Obtain a Kibo with a ""Farming"" Job Rating above 40"
 畑仕事？お手のもの,"""Farming? That's My Specialty"""
@@ -33561,13 +33561,13 @@ A higher Bond Level unlocks the Chance Encounter ""Maewolf's Help"", which incre
 修行を手伝ってくれる確率が上昇する。
 絆レベルが上がると、機縁「メイルジャークの協力」を獲得でき、修行時に追加で獲得するステータス量が増加する。","Training stat gain +6%.
 Increases the chance of help during training.
-A higher Bond Level unlocks the Chance Encounter ""Maelshark cooperation"", which increases the bonus stats gained during training."
+A higher Bond Level unlocks the Chance Encounter ""Maelshark's Help"", which increases the bonus stats gained during training."
 千代の懸命な修行に鼓舞され、『輝くボマーク』は『輝くレイジャーク』へと成長した！,"Inspired by Chiyo's dedication to training, ""Shiny Bomark"" grew into ""Shiny Rageshark""!"
 "修行時のステータス獲得量+9%。
 修行を手伝ってくれる確率が上昇する。
 絆レベルが上がると、機縁「メイルジャークの協力」を獲得でき、修行時に追加で獲得するステータス量が増加する。","Training stat gain +9%.
 Increases the chance of help during training.
-A higher Bond Level unlocks the Chance Encounter ""Maelshark cooperation"", which increases the bonus stats gained during training."
+A higher Bond Level unlocks the Chance Encounter ""Maelshark's Help"", which increases the bonus stats gained during training."
 千代の懸命な修行に鼓舞され、『輝くレイジャーク』は『輝くメイルジャーク Lv.Max』へと成長した！,"Inspired by Chiyo's dedication to training, ""Shiny Rageshark"" grew into ""Shiny Maelshark Lv. Max""!"
 キボの習性について真面目に勉強した千代は、『輝くモーニャ』と仲良しになった！,"After studying Kibo behavior, Chiyo befriended ""Shiny Monya""!"
 "修行時のステータス獲得量+6%。
@@ -33616,14 +33616,14 @@ A higher Bond Level unlocks the Chance Encounter ""Frogremi's Help"", which redu
 修行を手伝ってくれる確率が上昇する。
 絆レベルが上がると、機縁「フレイムラーガの協力」を獲得でき、遊歴時のステータス獲得量が増加する。","Training stat gain +6%.
 Increases the chance of help during training.
-A higher Bond Level unlocks the Chance Encounter ""Cooperation with Flame Raga"", which increases stat gain during travels."
+A higher Bond Level unlocks the Chance Encounter ""Flame Raga's Help"", which increases stat gain during travels."
 輝くフィアラーガ,Shiny Fireraga
 千代の懸命な修行に鼓舞され、『輝くチョフコ』は『輝くフィアラーガ』へと成長した！,"Inspired by Chiyo's dedication to training, ""Shiny Chofuko"" grew into ""Shiny Fireraga""!"
 "修行時のステータス獲得量+9%。
 修行を手伝ってくれる確率が上昇する。
 絆レベルが上がると、機縁「フレイムラーガの協力」を獲得でき、遊歴時のステータス獲得量が増加する。","Training stat gain +9%.
 Increases the chance of help during training.
-A higher Bond Level unlocks the Chance Encounter ""Cooperation with Flame Raga"", which increases stat gain during travels."
+A higher Bond Level unlocks the Chance Encounter ""Flame Raga's Help"", which increases stat gain during travels."
 輝くフレイムラーガ Lv.Max,Shiny Flame Raga Lv. Max
 千代の懸命な修行に鼓舞され、『輝くフィアラーガ』は『輝くフレイムラーガ Lv.Max』へと成長した！,"Inspired by Chiyo's dedication to training, ""Shiny Fireraga"" grew into ""Shiny Flame Raga Lv. Max""!"
 "修行時のステータス獲得量+12%。
@@ -42686,7 +42686,7 @@ Select the disc to switch which layer rotates."
 <size=24>小玉のキャラクエスト「千糸で繋ぐ桃縁」をクリアすると、クエスト報酬を獲得できます。</size>","<size=26><b>◆Quest Overview◆</b></size>
 <size=24>Help with Xiaoyu's request and learn about the bonds that tie her to the past.</size>
 <size=26><b>◆Requirements◆</b></size>
-<size=24>Complete the main story quest ""The Girl Who Guards the Treasure and the Thieving Mouse"".</size>
+<size=24>Complete the main story quest ""The Treasure Keeper and the Thieving Mouse"".</size>
 <size=26><b>◆Quest Rules◆</b></size>
 <size=24>Complete Xiaoyu's character quest ""Peach Blossom Bonds"" to claim its rewards.</size>"
 「朝露の贈りもの」イベント説明,Gifts of Morning Dew
@@ -76798,7 +76798,7 @@ When you are in danger, it will protect you."
 どこへ行けば見つかるの？,Where should I go to find them?
 "まずは、フリスへ行くがいい。芽吹の谷からそう遠くない。
 そこに『終刻の風』を司る我の古き友、アイオリアンがいる。","Go first to Fleece, not far from Sprout Valley.
-You'll find my old friend Aeolian there, keeper of the ""Wind of the Final Hour."""
+You'll find my old friend Aiolian there, keeper of the ""Wind of the Final Hour."""
 急ぐのだ。時が迫っている。,Hurry. Time is short.
 いまのは……,What was that...?
 "お星さま……
@@ -102816,7 +102816,7 @@ Check it soon!"
 {0}を消費して、伝書契約を1回結びますか？,Spend {0} to sign one Courier Contract?
 このキャラクターのチュートリアルは完了済みです。報酬を受け取れます。,This character's tutorial is complete. You can claim the reward.
 現在の段階に戻る,Return to Current Stage
-星響スキルを発動し、「意志」を獲得する {0}/{1},"Use a Star Echo Skill to gain ""Resolve"". {0}/{1}"
+星響スキルを発動し、「意志」を獲得する {0}/{1},"Use a Star Echo Skill to gain ""Willpower"". {0}/{1}"
 マップから選択,Select from Map
 設備に切り替え,Switch to Facilities
 %sを収穫できます。,%s is ready to harvest.
@@ -102843,7 +102843,7 @@ Check it soon!"
 作成,Create
 [{0}]によりチームから追放されました。,[{0}] removed you from the team.
 このキボはキャラクター編成中かつレンタル中です。解除して選択しますか？,This Kibo is rented and assigned to a character. Remove it from that slot and select it?
-アイオリアンの風チャージの弱体化に成功,Successfully weakened Aeolian's Wind Charge
+アイオリアンの風チャージの弱体化に成功,Successfully weakened Aiolian's Wind Charge
 [%s]日後の[%s]時～[%s]時の間に達成可能,"Available in [%s]d, from [%s]:00 to [%s]:00"
 {0}との好感度+,Affinity with {0} +
 カスタマーサポートと連絡済みです。ファイルをアップロードしてください。,You're connected to Support. Upload your files.
@@ -103197,7 +103197,7 @@ UIDをコピー,Copy UID
 <color=#F06F6E>{0}</color>/{1},<color=#F06F6E>{0}</color>/{1}
 精錬できる装備数が上限に達しました。,Refinable gear limit reached.
 設備が重なっています,Facilities are overlapping.
-アイオリアンの風チャージを阻止する,Stop Aeolian's Wind Charge
+アイオリアンの風チャージを阻止する,Stop Aiolian's Wind Charge
 攻撃ボタンを連打して連続攻撃を発動し、その間に攻撃ボタンを長押しして派生チャージ攻撃を発動する {0}/{1},"Tap Attack to start a combo, then hold it mid-combo for a Follow-Up Charged Attack. {0}/{1}"
 スターリンク中はこの操作を行えません。,You can't do this during a Star Link.
 Lv.{0}に到達すると昇臨が可能になります。,Reach Lv. {0} to Ascend.
@@ -105712,7 +105712,7 @@ Lv.1ノード,Lv. 1 Node
 リスト内のキボを長押しで詳細表示,Hold a Kibo in the list to view its details.
 {0}の縄張り,{0}'s Territory
 口,Mouth
-「意志」効果中、敵の攻撃を受けるとジャストガードが1回自動で発動する {0}/{1},"While ""Resolve"" is active, taking an enemy hit automatically triggers one Perfect Guard. {0}/{1}"
+「意志」効果中、敵の攻撃を受けるとジャストガードが1回自動で発動する {0}/{1},"While ""Willpower"" is active, taking an enemy hit automatically triggers one Perfect Guard. {0}/{1}"
 チュートリアル中は遷移できません。,You can't switch screens during the tutorial.
 星響スキルを発動し、チーム全体のHPを回復する {0}/{1},Use a Star Echo Skill to heal the whole party. {0}/{1}
 マッチング成功！まもなくゲームへ入ります...,Match found! Entering the game shortly...
@@ -109263,7 +109263,7 @@ Increases the chance of someone helping with your training."
 修行時の「心眼」ステータス獲得量が追加で+1。
 絆レベルが上がると、機縁「大先生の教え」と「大先生の慈しみ」を獲得でき、出征時のステータス・ユニ獲得量が増加する。","Stat gain during training +10%.
 Stat gain for ""Mind's Eye"" during training +1 additional.
-As Bond Level rises, you can obtain the Fated Bonds ""Grand Master's Teachings"" and ""Grand Master's Kindness,"" which increase stat and Uni gains on expeditions."
+As Bond Level rises, you can obtain the Chance Encounters ""Grand Master's Teachings"" and ""Grand Master's Kindness,"" which increase stat and Uni gains on expeditions."
 "修行時のステータス獲得量+15%。
 絆アシストの発動確率+20%。
 絆アシストの効果+20%。
@@ -109274,7 +109274,7 @@ Bond Assist activation chance +20%.
 Bond Assist effect +20%.
 Stat gain for ""Mind's Eye"" during training +1 additional.
 Uni gained on expeditions +20%.
-As Bond Level rises, you can obtain the Fated Bond ""Grand Master's Kindness,"" which increases stat gain on expeditions."
+As Bond Level rises, you can obtain the Chance Encounter ""Grand Master's Kindness,"" which increases stat gain on expeditions."
 "修行時のステータス獲得量+20%。
 絆アシストの発動確率+40%。
 絆アシストの効果+25%。
@@ -109285,7 +109285,7 @@ Bond Assist activation chance +40%.
 Bond Assist effect +25%.
 Stat gain for ""Mind's Eye"" during training +2 additional.
 Uni gained on expeditions +20%.
-As Bond Level rises, you can obtain the Fated Bond ""Grand Master's Kindness,"" which increases stat gain on expeditions."
+As Bond Level rises, you can obtain the Chance Encounter ""Grand Master's Kindness,"" which increases stat gain on expeditions."
 "修行時のステータス獲得量+30%。
 絆アシストの発動確率+60%。
 絆アシストの効果+30%。
@@ -109318,7 +109318,7 @@ Bond Assist activation chance +20%.
 Bond Assist effect +20%.
 Stat gain for ""Subdue Foes"" during training +1 additional.
 Slightly increases the chance of helping with training.
-As Bond Level rises, you can obtain the Fated Bond ""Ronin's Secret Art,"" which increases ""Subdue Foes"" stat gain during training."
+As Bond Level rises, you can obtain the Chance Encounter ""Ronin's Secret Art,"" which increases ""Subdue Foes"" stat gain during training."
 "修行時のステータス獲得量+20%。
 絆アシストの発動確率+40%。
 絆アシストの効果+25%。
@@ -109329,7 +109329,7 @@ Bond Assist activation chance +40%.
 Bond Assist effect +25%.
 Stat gain for ""Subdue Foes"" during training +2 additional.
 Slightly increases the chance of helping with training.
-As Bond Level rises, you can obtain the Fated Bond ""Ronin's Secret Art,"" which increases ""Subdue Foes"" stat gain during training."
+As Bond Level rises, you can obtain the Chance Encounter ""Ronin's Secret Art,"" which increases ""Subdue Foes"" stat gain during training."
 "修行時のステータス獲得量+28%。
 絆アシストの発動確率+60%。
 絆アシストの効果+30%。
@@ -109362,7 +109362,7 @@ Bond Assist activation chance +20%.
 Bond Assist effect +20%.
 Stat gain for ""Quick Draw"" during training +1 additional.
 Slightly increases the chance of helping with training.
-As Bond Level rises, you can obtain the Fated Bond ""Crimson Phantom,"" which increases ""Quick Draw"" stat gain during training."
+As Bond Level rises, you can obtain the Chance Encounter ""Crimson Phantom,"" which increases ""Quick Draw"" stat gain during training."
 "修行時のステータス獲得量+20%。
 絆アシストの発動確率+40%。
 絆アシストの効果+25%。
@@ -109373,7 +109373,7 @@ Bond Assist activation chance +40%.
 Bond Assist effect +25%.
 Stat gain for ""Quick Draw"" during training +2 additional.
 Slightly increases the chance of helping with training.
-As Bond Level rises, you can obtain the Fated Bond ""Crimson Phantom,"" which increases ""Quick Draw"" stat gain during training."
+As Bond Level rises, you can obtain the Chance Encounter ""Crimson Phantom,"" which increases ""Quick Draw"" stat gain during training."
 "修行時のステータス獲得量+28%。
 絆アシストの発動確率+60%。
 絆アシストの効果+30%。
@@ -109400,7 +109400,7 @@ Slightly increases the chance of helping with training."
 修行時の「返し技」ステータス獲得量が追加で+1。
 絆レベルが上がると、機縁「騎士の約束」を獲得でき、修行時の「返し技」ステータス獲得量が増加する。","Training stat gain +10%.
 Training ""Counter"" stat gain additionally +1.
-When Bond Level increases, you can obtain the Fatebond ""A Knight's Promise"", increasing Training ""Counter"" stat gain."
+When Bond Level increases, you can obtain the Chance Encounter ""A Knight's Promise"", increasing Training ""Counter"" stat gain."
 "修行時のステータス獲得量+15%。
 絆アシストの発動確率+20%。
 絆アシストの効果+20%。
@@ -109411,7 +109411,7 @@ Bond Assist activation chance +20%.
 Bond Assist effect +20%.
 Stat gain for ""Counter Technique"" during training +1 additional.
 Slightly increases the chance of helping with training.
-As Bond Level rises, you can obtain the Fated Bond ""A Knight's Promise,"" which increases ""Counter Technique"" stat gain during training."
+As Bond Level rises, you can obtain the Chance Encounter ""A Knight's Promise,"" which increases ""Counter Technique"" stat gain during training."
 "修行時のステータス獲得量+20%。
 絆アシストの発動確率+40%。
 絆アシストの効果+25%。
@@ -109422,7 +109422,7 @@ Bond Assist activation chance +40%.
 Bond Assist effect +25%.
 Stat gain for ""Counter Technique"" during training +2 additional.
 Slightly increases the chance of helping with training.
-As Bond Level rises, you can obtain the Fated Bond ""A Knight's Promise,"" which increases ""Counter Technique"" stat gain during training."
+As Bond Level rises, you can obtain the Chance Encounter ""A Knight's Promise,"" which increases ""Counter Technique"" stat gain during training."
 "修行時のステータス獲得量+28%。
 絆アシストの発動確率+60%。
 絆アシストの効果+30%。
@@ -109455,7 +109455,7 @@ Bond Assist activation chance +20%.
 Bond Assist effect +20%.
 Stat gain for ""Mind's Eye"" during training +1 additional.
 Slightly increases the chance of helping with training.
-As Bond Level rises, you can obtain the Fated Bond ""Officer's Acuity,"" which increases ""Mind's Eye"" stat gain during training."
+As Bond Level rises, you can obtain the Chance Encounter ""Officer's Acuity,"" which increases ""Mind's Eye"" stat gain during training."
 千代の実力はシロロに認められた。シロロはより多くの、容疑者を捕らえる実戦的な技を千代に教えてもよいと言った。,Shiroro recognized Chiyo's skill and offered to teach her practical techniques for catching more suspects.
 "修行時のステータス獲得量+20%。
 絆アシストの発動確率+40%。
@@ -109467,7 +109467,7 @@ Bond Assist activation chance +40%.
 Bond Assist effect +25%.
 Stat gain for ""Mind's Eye"" during training +2 additional.
 Slightly increases the chance of helping with training.
-As Bond Level rises, you can obtain the Fated Bond ""Officer's Acuity,"" which increases ""Mind's Eye"" stat gain during training."
+As Bond Level rises, you can obtain the Chance Encounter ""Officer's Acuity,"" which increases ""Mind's Eye"" stat gain during training."
 "修行時のステータス獲得量+28%。
 絆アシストの発動確率+60%。
 絆アシストの効果+30%。
@@ -109500,7 +109500,7 @@ Bond Assist activation chance +20%.
 Bond Assist effect +15%.
 Stat gain for ""Subdue Foes"" during training +1 additional.
 Slightly increases the chance of helping with training.
-When Bond Level rises, you can obtain the Fortuitous Bond ""Receptionist's Zeal,"" which increases Uni gained during travels."
+When Bond Level rises, you can obtain the Chance Encounter ""Receptionist's Zeal,"" which increases Uni gained during travels."
 "修行時のステータス獲得量+25%。
 絆アシストの発動確率+60%。
 絆アシストの効果+20%。
@@ -109522,7 +109522,7 @@ Bond Assist activation chance +20%.
 Bond Assist effect +15%.
 Stat gain for ""Quick Draw"" during training +1 additional.
 Slightly increases the chance of helping with training.
-When Bond Level rises, you can obtain the Fortuitous Bond ""Noble's Encouragement,"" which grants an additional stat boost during training."
+When Bond Level rises, you can obtain the Chance Encounter ""Noble's Encouragement,"" which grants an additional stat boost during training."
 "修行時のステータス獲得量+25%。
 絆アシストの発動確率+60%。
 絆アシストの効果+20%。
@@ -109538,7 +109538,7 @@ Slightly increases the chance of receiving help with training."
 修行時の「返し技」ステータス獲得量が追加で+1。
 絆レベルが上がると、機縁「仙狐の心得」を獲得でき、絆値の獲得効率が上昇する。","Training stat gain +8%.
 Additional +1 to ""Counter"" stat gain during training.
-When Bond Level increases, you can obtain the Fatebond ""Fairy Fox's Wisdom"", increasing Bond Point gain efficiency."
+When Bond Level increases, you can obtain the Chance Encounter ""Fairy Fox's Wisdom"", increasing Bond Point gain efficiency."
 "修行時のステータス獲得量+16%。
 絆アシストの発動確率+20%。
 絆アシストの効果+15%。
@@ -109549,7 +109549,7 @@ Bond Assist activation chance +20%.
 Bond Assist effect +15%.
 Additional +1 to ""Counter"" stat gain during training.
 Slightly increases the chance of receiving help with training.
-When Bond Level increases, you can obtain the Fatebond ""Fairy Fox's Wisdom"", increasing Bond Point gain efficiency."
+When Bond Level increases, you can obtain the Chance Encounter ""Fairy Fox's Wisdom"", increasing Bond Point gain efficiency."
 小玉は、千代と皆の『縁』がさらに強固になったのを感じた！,"Xiaoyu could feel Chiyo's ""Bond"" with everyone grow stronger!"
 "修行時のステータス獲得量+25%。
 絆アシストの発動確率+60%。
@@ -109572,7 +109572,7 @@ Bond Assist activation chance +20%.
 Bond Assist effect +15%.
 Additional +1 to ""Mind's Eye"" stat gain during training.
 Slightly increases the chance of receiving help with training.
-When Bond Level increases, you can obtain the Fatebond ""Han Youyou's Brilliant Idea"", lowering the prices of ""Colorful Parade Troupe"" goods."
+When Bond Level increases, you can obtain the Chance Encounter ""Han Youyou's Brilliant Idea"", lowering the prices of ""Colorful Parade Troupe"" goods."
 "修行時のステータス獲得量+25%。
 絆アシストの発動確率+60%。
 絆アシストの効果+20%。
@@ -109590,7 +109590,7 @@ Slightly increases the chance of receiving help with training."
 絆レベルが上がると、機縁「コムギのサポート」を獲得でき、修行時のユニ消費量が減少する。","Training stat gain +12%. Bond Assist activation chance +20%.
 Bond Assist effect +10%.
 Slightly increases the chance of receiving help with training.
-When Bond Level increases, you can obtain the Fatebond ""Komugi's Support"", reducing Uni consumption during training."
+When Bond Level increases, you can obtain the Chance Encounter ""Komugi's Support"", reducing Uni consumption during training."
 "修行時のステータス獲得量+16%。絆アシストの発動確率+60%。
 絆アシストの効果+15%。
 修行時のユニ消費量-15%。
@@ -109604,7 +109604,7 @@ Slightly increases the chance of receiving help with training."
 絆レベルが上がると、機縁「パリリの祝福」を獲得でき、出征時のステータス獲得量が増加する。","Training stat gain +12%. Bond Assist activation chance +20%.
 Bond Assist effect +10%.
 Slightly increases the chance of receiving help with training.
-When Bond Level increases, you can obtain the Fatebond ""Pariri's Blessing"", increasing stat gain during sorties."
+When Bond Level increases, you can obtain the Chance Encounter ""Pariri's Blessing"", increasing stat gain during sorties."
 "修行時のステータス獲得量+16%。絆アシストの発動確率+60%。
 絆アシストの効果+15%。
 出征時のステータス獲得量+30%。
@@ -109618,7 +109618,7 @@ Slightly increases the chance of receiving help with training."
 絆レベルが上がると、機縁「ロミミの励まし」を獲得でき、集中の回復効果が上昇する。","Stat gain during training +12%. Bond Assist activation chance +20%.
 Bond Assist effect +10%.
 Slightly increases the chance of helping with training.
-When Bond Level rises, you can obtain the Fortuitous Bond ""Romimi's Encouragement,"" which increases Focus recovery."
+When Bond Level rises, you can obtain the Chance Encounter ""Romimi's Encouragement,"" which increases Focus recovery."
 "修行時のステータス獲得量+16%。絆アシストの発動確率+60%。
 絆アシストの効果+15%。
 集中の回復効果+10%。
@@ -109632,7 +109632,7 @@ Slightly increases the chance of receiving help with training."
 絆レベルが上がると、機縁「カレンの協力」を獲得でき、遊歴時のステータス獲得量が増加する。","Stat gain during training +12%. Bond Assist activation chance +20%.
 Bond Assist effect +10%.
 Slightly increases the chance of helping with training.
-When Bond Level rises, you can obtain the Fortuitous Bond ""Karen's Cooperation,"" which increases stat gain during travels."
+When Bond Level rises, you can obtain the Chance Encounter ""Karen's Help,"" which increases stat gain during travels."
 "修行時のステータス獲得量+16%。絆アシストの発動確率+60%。
 絆アシストの効果+15%。
 遊歴時のステータス獲得量+15%。
@@ -109646,7 +109646,7 @@ Slightly increases the chance of receiving help with training."
 絆レベルが上がると、機縁「リカの協力」を獲得でき、「メイメイハウス」の商品価格が下がる。","Stat gain during training +12%. Bond Assist activation chance +20%.
 Bond Assist effect +10%.
 Slightly increases the chance of receiving help with training.
-When Bond Level increases, you can obtain the Bond Origin ""Rika's Cooperation"", lowering the prices of goods at ""Mei Mei House""."
+When Bond Level increases, you can obtain the Chance Encounter ""Rika's Help"", lowering the prices of goods at ""Mei Mei House""."
 "修行時のステータス獲得量+16%。絆アシストの発動確率+60%。
 絆アシストの効果+15%。
 「メイメイハウス」の商品価格-15%。
@@ -109660,7 +109660,7 @@ Slightly increases the chance of receiving help with training."
 絆レベルが上がると、機縁「ティナの協力」を獲得でき、修行時に追加で獲得するステータス量が増加する。","Stat gain during training +12%. Bond Assist activation chance +20%.
 Bond Assist effect +10%.
 Slightly increases the chance of helping with training.
-When Bond Level rises, you can obtain the Fortuitous Bond ""Tina's Cooperation,"" which increases the bonus stats gained during training."
+When Bond Level rises, you can obtain the Chance Encounter ""Tina's Help,"" which increases the bonus stats gained during training."
 "修行時のステータス獲得量+16%。絆アシストの発動確率+60%。
 絆アシストの効果+15%。
 さらに、修行時のステータス獲得量が追加で+6%。
@@ -109674,7 +109674,7 @@ Slightly increases the chance of receiving help with training."
 絆レベルが上がると、機縁「ジェニファーの協力」を獲得でき、遊歴時のユニ獲得量が増加する。","Stat gain during training +12%. Bond Assist activation chance +20%.
 Bond Assist effect +10%.
 Slightly increases the chance of receiving help with training.
-When Bond Level increases, you can obtain the Bond Origin ""Jennifer's Cooperation"", increasing Uni gain during Expeditions."
+When Bond Level increases, you can obtain the Chance Encounter ""Jennifer's Help"", increasing Uni gain during Expeditions."
 "修行時のステータス獲得量+16%。絆アシストの発動確率+60%。
 絆アシストの効果+15%。
 遊歴時のユニ獲得量+5%。
@@ -109688,7 +109688,7 @@ Slightly increases the chance of receiving help with training."
 絆レベルが上がると、機縁「リュダの協力」を獲得でき、出征時のステータス獲得量が増加する。","Stat gain during training +12%. Bond Assist activation chance +20%.
 Bond Assist effect +10%.
 Slightly increases the chance of receiving help with training.
-When Bond Level increases, you can obtain the Bond Origin ""Luda's Cooperation"", increasing stat gain during Sorties."
+When Bond Level increases, you can obtain the Chance Encounter ""Luda's Help"", increasing stat gain during Sorties."
 "修行時のステータス獲得量+16%。絆アシストの発動確率+60%。
 絆アシストの効果+15%。
 出征時のステータス獲得量+20%。
@@ -109702,7 +109702,7 @@ Slightly increases the chance of receiving help with training."
 絆レベルが上がると、機縁「ミラの協力」を獲得でき、遊歴時の判定結果が上昇する。","Stat gain during training +12%. Bond Assist activation chance +20%.
 Bond Assist effect +10%.
 Slightly increases the chance of receiving help with training.
-When Bond Level increases, you can obtain the Bond Origin ""Mira's Cooperation"", increasing check results during Expeditions."
+When Bond Level increases, you can obtain the Chance Encounter ""Mira's Help"", increasing check results during Expeditions."
 "修行時のステータス獲得量+16%。絆アシストの発動確率+60%。
 絆アシストの効果+15%。
 遊歴時の判定結果+1。
@@ -109716,7 +109716,7 @@ Slightly increases the chance of receiving help with training."
 絆レベルが上がると、機縁「グレイスの協力」を獲得でき、デザートの購入上限が増加する。","Stat gain during training +12%. Bond Assist activation chance +20%.
 Bond Assist effect +10%.
 Slightly increases the chance of helping with training.
-When Bond Level rises, you can obtain the Fortuitous Bond ""Grace's Cooperation,"" which raises the dessert purchase limit."
+When Bond Level rises, you can obtain the Chance Encounter ""Grace's Help,"" which raises the dessert purchase limit."
 "修行時のステータス獲得量+16%。絆アシストの発動確率+60%。
 絆アシストの効果+15%。
 デザートの購入上限+1。
@@ -109726,11 +109726,11 @@ Dessert purchase limit +1.
 Slightly increases the chance of receiving help with training."
 "修行時のステータス獲得量+6%。
 絆レベルが上がると、機縁「メーガルムの協力」を獲得でき、出征時のステータス獲得量が増加する。","Status gain during training +6%.
-When Bond Level increases, you can obtain the Fatebond ""Megalm's Cooperation"", increasing status gain when deploying."
+When Bond Level increases, you can obtain the Chance Encounter ""Megalm's Help"", increasing status gain when deploying."
 千代の懸命な修行に鼓舞され、『メーフォン』は『メーガルム』へと成長した！,"Inspired by Chiyo's earnest training, Maefon has grown into Megalm!"
 "修行時のステータス獲得量+9%。
 絆レベルが上がると、機縁「メーガルムの協力」を獲得でき、出征時のステータス獲得量が増加する。","Status gain during training +9%.
-When Bond Level increases, you can obtain the Fatebond ""Megalm's Cooperation"", increasing status gain when deploying."
+When Bond Level increases, you can obtain the Chance Encounter ""Megalm's Help"", increasing status gain when deploying."
 メーガルム Lv.Max,Megalm Lv.Max
 千代の懸命な修行に鼓舞され、『メーガルム』は『メーガルム Lv.Max』へと成長した！,"Inspired by Chiyo's diligent training, ""Megalm"" has grown into ""Megalm Lv.Max""!"
 「輝く薄金鬼」は千代がぶつかった困難を黙って見過ごしたりはしない。修行なら……薄金鬼だって手伝えるのだ！,"""Shiny Goldleaf Oni"" wasn't about to stand by while Chiyo struggled. Training was something even Goldleaf Oni could help with!"
@@ -109738,14 +109738,14 @@ When Bond Level increases, you can obtain the Fatebond ""Megalm's Cooperation"",
 修行を手伝ってくれる確率が上昇する。
 絆レベルが上がると、機縁「メーガルムの協力」を獲得でき、出征時のステータス獲得量が増加する。","Status gain during training +6%.
 Increases the chance of receiving help with training.
-When Bond Level increases, you can obtain the Fatebond ""Megalm's Cooperation"", increasing status gain when deploying."
+When Bond Level increases, you can obtain the Chance Encounter ""Megalm's Help"", increasing status gain when deploying."
 輝くメーガルム,Shiny Megalm
 千代の懸命な修行に鼓舞され、『輝くメーフォン』は『輝くメーガルム』へと成長した！,"Inspired by Chiyo's earnest training, Shiny Maefon has grown into Shiny Megalm!"
 "修行時のステータス獲得量+9%。
 修行を手伝ってくれる確率が上昇する。
 絆レベルが上がると、機縁「メーガルムの協力」を獲得でき、出征時のステータス獲得量が増加する。","Stat gain during training +9%.
 Increases the chance of helping with training.
-When Bond Level rises, you can obtain the Fortuitous Bond ""Maegalum's Cooperation,"" which increases stat gain during expeditions."
+When Bond Level rises, you can obtain the Chance Encounter ""Maegalum's Help,"" which increases stat gain during expeditions."
 輝くメーガルム Lv.Max,Shiny Maegalum Lv.Max
 千代の懸命な修行に鼓舞され、『輝くメーガルム』は『輝くメーガルム Lv.Max』へと成長した！,"Inspired by Chiyo's diligent training, ""Shiny Megalm"" has grown into ""Shiny Megalm Lv.Max""!"
 「縁結び」ステータスがSランクに達すると解放される。,"Unlocked when the ""Fate Binding"" stat reaches S rank."
@@ -110595,9 +110595,9 @@ Blessed by the ""Fairy Fox"" herself~"
 小さなパミーたちの物語から、千代は人との縁が良き報いをもたらすことを学んだ。遊歴時のユニ獲得量+25%。,"From the story of the little Pammies, Chiyo learned that bonds with others bring good rewards. Uni gain during exploration +25%."
 縁結びのお守り,Bonding Charm
 燃運のお守り,Blaze Charm
-エピスの協力。修行時のユニ消費量-15%。,Epy's cooperation. Uni consumption during training -15%.
-メーガルムの協力,Megalm's cooperation
-メーガルムの協力。出征時のステータス獲得量+10%。,Megalm's cooperation. Stats gained during expeditions +10%.
+エピスの協力。修行時のユニ消費量-15%。,Epy's Help. Uni consumption during training -15%.
+メーガルムの協力,Megalm's Help
+メーガルムの協力。出征時のステータス獲得量+10%。,Megalm's Help. Stats gained during expeditions +10%.
 法力の修習,Mana Training
 縁結びの修習,Matchmaking Training
 25回訓練する,Train 25 times
@@ -110844,7 +110844,7 @@ Take a look!"
 修行ステータスが上がるにつれて、小玉さんは新しい能力を次々と習得するの。ここで詳細を確認できるにゃ！,"As her training stats rise, Xiaoyu learns new abilities one after another. You can check the details here, meow!"
 準備は整いました。勇気を出して試練の日に挑みましょう！,Everything is ready. Take courage and face the day of the trial!
 <color={highlight}>異なるステータス条件</color>を満たすと、<color={highlight}>異なるエンディング</color>が解放されます。,Satisfying <color={highlight}>different stat conditions</color> unlocks <color={highlight}>different endings</color>.
-今回は、小玉さんの<color={highlight}>『敵の退治」</color>エンディングを確認しよう！,"This time, let's check Xiaoyu's <color={highlight}>""Subdue the Enemy""</color> ending!"
+今回は、小玉さんの<color={highlight}>『敵の退治」</color>エンディングを確認しよう！,"This time, let's check Xiaoyu's <color={highlight}>""Taking Down the Enemy""</color> ending!"
 <color={highlight}>エンディングを見る</color>を押してください。,Please press <color={highlight}>View Ending</color>.
 ここを押して、小玉様がみんなと結んだ縁を確認しましょう！,Press here to check the bonds that Lady Xiaoyu has formed with everyone!
 <color={highlight}>締縁結</color>を使用すると、小玉さんと他の仲間の<color={highlight}>初期好感度</color>を上げられます,Using <color={highlight}>Bonding Knots</color> raises the <color={highlight}>initial Affinity</color> of Xiaoyu and other companions.
@@ -111314,7 +111314,7 @@ If the Courier Contract's valid period exceeds 150 days, it cannot be renewed."
 当期のプロミリア漫遊記が終了した際、未受取の漫遊記レベル報酬がある場合は消失します。漫遊記の終了時間にご注意ください。","【Promilia Travel Log】
 This travelogue records the Footprints travelers have carved in Promilia. And now, your Footprints too shall be carved there...
 When each season's Promilia Travel Log begins, the Basic Travelogue is unlocked by Default.
-Starborn can obtain more rewards by purchasing the ""Premium Travel Log"" or ""Travelogue Recollection"".
+Starborn can obtain more rewards by purchasing the ""Premium Travel Log"" or ""Travel Log Memories"".
 
 【Travelogue Quest Description】
 Starborn can earn Mile Points by completing Travelogue Quests, raising the Travelogue level to obtain more rewards.
@@ -111323,7 +111323,7 @@ Daily Quests refresh every day at 04:00 server time, and Weekly Quests refresh e
 Each season's Promilia Travel Log cannot be raised further once its level reaches the cap.
 
 【Notes】
-If you purchase the ""Premium Travel Log"" or ""Travelogue Recollection"" more than once due to special circumstances, or upgrade from the ""Premium Travel Log"" to the ""Travelogue Recollection"", the instant rewards will not be duplicated, and Star Rainbow equivalent to the purchase price will be returned directly.
+If you purchase the ""Premium Travel Log"" or ""Travel Log Memories"" more than once due to special circumstances, or upgrade from the ""Premium Travel Log"" to the ""Travel Log Memories"", the instant rewards will not be duplicated, and Star Rainbow equivalent to the purchase price will be returned directly.
 When the current Promilia Travel Log ends, any unclaimed Travelogue level rewards will be lost. Please pay attention to the Travelogue's end time."
 "<size=26><b>◆参加条件◆</b></size>
 <size=24>クエスト「芽吹の谷との出会い」の「先へ進む」をクリア</size>
@@ -112046,13 +112046,13 @@ Cultural significance: For some residents of mountain forests, Flash Saltpeter i
 さあ、いまこそ神秘に満ちた錬金術をめぐる旅へともに歩み出そう。世界の奥義を探求し、物質を変換する力を会得し、真の錬金術士となろう！
 
 ……","<b>Introduction</b>
-Across the vast expanse of the Promilia continent, a mysterious power has existed since ancient times. It is called alchemy, a craft beyond human knowledge. It is not merely the refining of metals and ores, but the fusion of spirit and matter, a dialogue between soul and nature. In this book, ""Secret Alchemy,"" we will explore the origins of this mysterious power and unravel the profound mysteries hidden behind it.
+Across the vast expanse of the Promilia continent, a mysterious power has existed since ancient times. It is called alchemy, a craft beyond human knowledge. It is not merely the refining of metals and ores, but the fusion of spirit and matter, a dialogue between soul and nature. In this book, ""Secrets of Alchemy,"" we will explore the origins of this mysterious power and unravel the profound mysteries hidden behind it.
 
 Alchemy began with the sages of old discerning the true nature of the world. They believed that all things are composed of a mysterious substance, that this substance exists always and everywhere, and that it is the bridge connecting the material world and the spiritual world. Through alchemy, anyone can not only glimpse the mysteries of the world, but also gain the power to transmute matter and achieve unprecedented miracles.
 
-In this book, ""Secret Alchemy,"" the fundamental principles, techniques, and practices of alchemy are explained in detail. From the search for and refining of materials, to mastering the art of drawing alchemical circles, to understanding the spiritual essence of alchemy, every step is full of challenge and opportunity. Only alchemists who are unafraid of adventure and pursue with courage can continue down this path and master true alchemy.
+In this book, ""Secrets of Alchemy,"" the fundamental principles, techniques, and practices of alchemy are explained in detail. From the search for and refining of materials, to mastering the art of drawing alchemical circles, to understanding the spiritual essence of alchemy, every step is full of challenge and opportunity. Only alchemists who are unafraid of adventure and pursue with courage can continue down this path and master true alchemy.
 
-Alchemy is not merely a craft, but a kind of philosophy. It teaches us to revere nature, stand in awe of life, and find harmony between matter and spirit. ""Secret Alchemy"" examines the relationship between alchemy and philosophical themes such as the world, life, and fate, allowing readers to experience the allure of alchemy while deepening their contemplation of the truths of life and the world.
+Alchemy is not merely a craft, but a kind of philosophy. It teaches us to revere nature, stand in awe of life, and find harmony between matter and spirit. ""Secrets of Alchemy"" examines the relationship between alchemy and philosophical themes such as the world, life, and fate, allowing readers to experience the allure of alchemy while deepening their contemplation of the truths of life and the world.
 
 Now, let us set out together on a journey through the mysterious art of alchemy. Seek the deep secrets of the world, acquire the power to transmute matter, and become a true alchemist!
 
@@ -114352,12 +114352,12 @@ Burn: Deals {2} of ATK as <color=#d25556>Fire DMG</color> every 1 second (durati
 一定時間、エネミーの近くのランダムな位置に水柱を繰り返し噴き上げ、攻撃力の{0}分の<color=#02a0e9>水属性ダメージ</color>を与える。,"For a set time, repeatedly erupts water pillars at random positions near the enemy, dealing {0} of ATK as <color=#02a0e9>Water DMG</color>."
 エネミーに小型バブルを3個放つ。バブルはゆっくり漂いながらエネミーを追尾し、攻撃力の{0}分の<color=#02a0e9>水属性ダメージ</color>を与える。エネミーに「攻撃力低下・小」を付与し、攻撃力を{1}低下させる（効果時間：16秒）。,"Fires 3 small bubbles at the enemy. The bubbles drift slowly while homing in on the enemy, dealing {0} of ATK as <color=#02a0e9>Water DMG</color>. Inflicts the enemy with ""ATK Down - Small"", reducing ATK by {1} (Duration: 16 sec)."
 エネミーに小型バブルを6個放つ。バブルはゆっくり漂いながらエネミーを追尾し、攻撃力の{0}分の<color=#02a0e9>水属性ダメージ</color>を与える。エネミーに「攻撃力低下・小」を付与し、攻撃力を{1}低下させる（効果時間：16秒）。,"Fires 6 small bubbles at the enemy. The bubbles drift slowly while homing in on the enemy, dealing {0} of ATK as <color=#02a0e9>Water DMG</color>. Inflicts the enemy with ""ATK Down - Small"", reducing ATK by {1} (Duration: 16 sec)."
-エネミーの近くに、空中を漂うバブルを複数呼び出す。エネミーに命中した後に爆発し、攻撃力の{0}分の<color=#02a0e9>水属性ダメージ</color>を与える。エネミーに「攻撃力低下・大」を付与し、攻撃力を{1}低下させる（効果時間：16秒）。,"Summons multiple bubbles that drift through the air near the enemy. They explode after hitting the enemy, dealing {0} of ATK as <color=#02a0e9>Water DMG</color>. Inflicts the enemy with ""ATK Down - Large"", reducing ATK by {1} (Duration: 16 sec)."
-一定時間、エネミーの近くのランダムな位置に、空中を漂うバブルを次々と出す。エネミーに命中した後に爆発し、攻撃力の{0}分の<color=#02a0e9>水属性ダメージ</color>を与える。エネミーに「攻撃力低下・大」を付与し、攻撃力を{1}低下させる（効果時間：16秒）。,"For a set time, sends out bubbles that drift through the air one after another at random positions near the enemy. They explode after hitting the enemy, dealing {0} of ATK as <color=#02a0e9>Water DMG</color>. Inflicts the enemy with ""ATK Down - Large"", reducing ATK by {1} (Duration: 16 sec)."
+エネミーの近くに、空中を漂うバブルを複数呼び出す。エネミーに命中した後に爆発し、攻撃力の{0}分の<color=#02a0e9>水属性ダメージ</color>を与える。エネミーに「攻撃力低下・大」を付与し、攻撃力を{1}低下させる（効果時間：16秒）。,"Summons multiple bubbles that drift through the air near the enemy. They explode after hitting the enemy, dealing {0} of ATK as <color=#02a0e9>Water DMG</color>. Inflicts the enemy with ""ATK Down (L)"", reducing ATK by {1} (Duration: 16 sec)."
+一定時間、エネミーの近くのランダムな位置に、空中を漂うバブルを次々と出す。エネミーに命中した後に爆発し、攻撃力の{0}分の<color=#02a0e9>水属性ダメージ</color>を与える。エネミーに「攻撃力低下・大」を付与し、攻撃力を{1}低下させる（効果時間：16秒）。,"For a set time, sends out bubbles that drift through the air one after another at random positions near the enemy. They explode after hitting the enemy, dealing {0} of ATK as <color=#02a0e9>Water DMG</color>. Inflicts the enemy with ""ATK Down (L)"", reducing ATK by {1} (Duration: 16 sec)."
 周囲へ水の波動を3回放ち、エネミーを撃退して攻撃力の{0}分の<color=#02a0e9>水属性ダメージ</color>を与える。,"Releases 3 waves of water around you, repelling enemies and dealing {0} of ATK as <color=#02a0e9>Water DMG</color>."
 エネミーにウォーターボールを6発素早く連射し、攻撃力の{0}分の<color=#02a0e9>水属性ダメージ</color>を与える。,"Rapidly fires 6 Water Balls at the enemy, dealing {0} of ATK as <color=#02a0e9>Water DMG</color>."
 エネミーに大型ウォーターボールを3発放ち、攻撃力の{0}分の<color=#02a0e9>水属性ダメージ</color>を与える。,"Fires 3 large Water Balls at the enemy, dealing {0} of ATK as <color=#02a0e9>Water DMG</color>."
-エネミーに大きなバブルを3個放つ。バブルはゆっくり漂いながらエネミーを追尾し、攻撃力の{0}分の<color=#02a0e9>水属性ダメージ</color>を与える。エネミーに「攻撃力低下・大」を付与し、攻撃力を{1}低下させる（効果時間：16秒）。,"Releases 3 large bubbles at the enemy. The bubbles drift slowly while homing in on the enemy, dealing {0} of ATK as <color=#02a0e9>Water DMG</color>. Applies ""ATK Down - Large"" to the enemy, reducing ATK by {1} (duration: 16 seconds)."
+エネミーに大きなバブルを3個放つ。バブルはゆっくり漂いながらエネミーを追尾し、攻撃力の{0}分の<color=#02a0e9>水属性ダメージ</color>を与える。エネミーに「攻撃力低下・大」を付与し、攻撃力を{1}低下させる（効果時間：16秒）。,"Releases 3 large bubbles at the enemy. The bubbles drift slowly while homing in on the enemy, dealing {0} of ATK as <color=#02a0e9>Water DMG</color>. Applies ""ATK Down (L)"" to the enemy, reducing ATK by {1} (duration: 16 seconds)."
 前方へ突進する水柱を3本放つ。1本につき5回突進し、エネミーに攻撃力の{0}分の<color=#02a0e9>水属性ダメージ</color>を与える。,"Releases 3 water pillars that charge forward. Each pillar charges 5 times, dealing {0} of ATK as <color=#02a0e9>Water DMG</color> to the enemy."
 対象地点の上空に大量の氷の槍を呼び出して降らせる。着地後に爆発し、範囲内のエネミーに攻撃力の{0}分の<color=#69c0bd>氷属性ダメージ</color>を与える。,"Summons a large number of ice spears above the target location and rains them down. They explode upon landing, dealing {0} of ATK as <color=#69c0bd>Ice DMG</color> to enemies within the area."
 エネミーの周囲に小さなつららを3本浮かべる。つららはしばらく残り、命中した時、攻撃力の{0}分の<color=#69c0bd>氷属性ダメージ</color>を与える。,"Summons 3 small icicles around the enemy. The icicles remain for a while, and upon hitting, deal {0} of ATK as <color=#69c0bd>Ice DMG</color>."
@@ -116052,7 +116052,7 @@ that Kirahotaru drop. Sorry, but could you gather some for me?"
 "ふん――ここまで追ってくるとはな。
 まあいい、このキボは所詮「アイオリアン」の代用品にすぎない。
 なくても構わん。","Hmph. You followed me all this way.
-Fine. This Kibo was only a stand-in for ""Aeolian.""
+Fine. This Kibo was only a stand-in for ""Aiolian.""
 I can do without it."
 "大丈夫ですよ。片づいたらいっしょに行きましょう。
 みんなで行ったほうが盛り上がりますし！","No problem. We'll go together once you're done.
@@ -119954,7 +119954,7 @@ Bond Assist activation chance +20%.
 Bond Assist effect +20%.
 Additional +1 to ""Mind's Eye"" stat gain during training.
 Uni gain when deploying +20%.
-When Bond Level increases, you can obtain the Fatebond ""Master's Compassion"", increasing stat gain when deploying."
+When Bond Level increases, you can obtain the Chance Encounter ""Master's Compassion"", increasing stat gain when deploying."
 "修行時のステータス獲得量+20%。
 絆アシストの発動確率+40%。
 絆アシストの効果+25%。
@@ -119965,7 +119965,7 @@ Bond Assist activation chance +40%.
 Bond Assist effect +25%.
 Additional +2 to ""Mind's Eye"" stat gain during training.
 Uni gain when deploying +20%.
-When Bond Level increases, you can obtain the Fatebond ""Master's Compassion"", increasing stat gain when deploying."
+When Bond Level increases, you can obtain the Chance Encounter ""Master's Compassion"", increasing stat gain when deploying."
 "修行時のステータス獲得量+15%。
 絆アシストの発動確率+20%。
 絆アシストの効果+20%。
@@ -119976,7 +119976,7 @@ Bond Assist trigger chance +20%.
 Bond Assist effect +20%.
 ""Counterstrike"" stat gain during training +1 additional.
 Slightly raises the chance of helping with training.
-Raising Bond Level grants the Fated Bond ""A Knight's Promise,"" which increases ""Counterstrike"" stat gain during training."
+Raising Bond Level grants the Chance Encounter ""A Knight's Promise,"" which increases ""Counterstrike"" stat gain during training."
 "修行時のステータス獲得量+20%。
 絆アシストの発動確率+40%。
 絆アシストの効果+25%。
@@ -119987,7 +119987,7 @@ Bond Assist trigger chance +40%.
 Bond Assist effect +25%.
 ""Counterstrike"" stat gain during training +2 additional.
 Slightly raises the chance of helping with training.
-Raising Bond Level grants the Fated Bond ""A Knight's Promise,"" which increases ""Counterstrike"" stat gain during training."
+Raising Bond Level grants the Chance Encounter ""A Knight's Promise,"" which increases ""Counterstrike"" stat gain during training."
 "修行時のステータス獲得量+28%。
 絆アシストの発動確率+60%。
 絆アシストの効果+30%。
@@ -120020,7 +120020,7 @@ Bond Assist trigger chance +20%.
 Bond Assist effect +15%.
 ""Counterstrike"" stat gain during training +1 additional.
 Slightly raises the chance of helping with training.
-Raising Bond Level grants the Fated Bond ""Fairy Fox's Wisdom,"" which improves bond value gain efficiency."
+Raising Bond Level grants the Chance Encounter ""Fairy Fox's Wisdom,"" which improves bond value gain efficiency."
 "修行時のステータス獲得量+25%。
 絆アシストの発動確率+60%。
 絆アシストの効果+20%。
@@ -120596,7 +120596,7 @@ Trango's gone too... what am I supposed to do now..."
 "普通のキボのタマゴ。親と同じ種類のキボを孵化させることができる。
 星脈に誕生した清らかな命は親のキボの力を受け継ぎ、ふさわしい相棒とスターリンクするときを待っている。","A common Kibo Egg. It hatches into the same kind of Kibo as its parent.
 Born from the Star Vessel, this pure life inherits its parent's power and waits to Star-Link with a partner who accepts it as readily as it accepts them."
-火属性ダメージ増加,Fire DMG increases.
+火属性ダメージ増加,Fire DMG Up
 被ブレイク効率上昇,Break Efficiency Taken Up
 "【星響スキル】空中に跳び上がって花火弾を投げ、発動中は移動できる。攻撃力の{0}分の<color=#d25556>火属性ダメージ</color>を与え、寒悠悠が次にチャージ攻撃の2段目を発動した時、<img name=""tex_icon_skilldesc_fire"" /><link=explain#3><color=#d25556>火の刻印</color></link>を1つ獲得する。花火弾が敵に命中すると「焔火」を付与する（10秒間）。さらに<img name=""tex_icon_skilldesc_fire"" /><link=explain#3><color=#d25556>火の刻印</color></link>を1つ獲得する。
 操作キャラを切り替えても、このスキルは中断されない。
@@ -120643,14 +120643,14 @@ The party gains 1 additional Mark of the most recently acquired element. If that
 [Perfect Parry] Blocks an enemy attack and counters for {2} of ATK as <color=#83959d>Non-elemental DMG</color>. Grants the party ""Radiance"", increasing DEF Penetration by 10% for 24s."
 被ダメージ増加,DMG Taken Up
 結縁判定,Fate Binding Check
-雷属性ダメージ増加,Lightning DMG increases.
+雷属性ダメージ増加,Lightning DMG Up
 本日の追加価格上昇分。詳しい上昇率は取引所の「商品売却」で確認できます。,"Today's extra price increase. Check ""Sell Goods"" at the Exchange for the exact rate."
 霜が花のような結晶をつくり、理性は意志とともに静かに深まっていく……,Frost flowers bloom as reason and resolve quietly deepen...
 まばゆい光が柱を照らし、信念は輝きのなかで進む道を示す。,"Dazzling light illuminates the pillar, and conviction points the way through the glow."
 剛貫ダメージ,Piercing DMG
-光属性ダメージ増加,Light DMG increases.
+光属性ダメージ増加,Light DMG Up
 風属性耐性低下,Wind RES Down
-木属性ダメージ増加,Wood DMG increases.
+木属性ダメージ増加,Wood DMG Up
 攻撃低下,ATK decreases.
 火属性耐性低下,Fire RES Down
 "謎めいたキボのタマゴ。そのエリアに出現する属性のなかから、いずれかの属性のキボがランダムで孵化する。
