@@ -18089,7 +18089,7 @@ Your ""bargaining chip"" didn't work! Think of something else, quick!"
 "なによ……じたばたしないで！
 手を離されたくないならね！","Oh, quit squirming!
 Unless you want me to let go!"
-「<ruby=敵……殲滅……>Warsthorr……Areimjoir……</ruby>」,"""<ruby=Enemy... Eliminate...>Warsthorr...Areimjoir...</ruby>"""
+「<ruby=敵……殲滅……>Warsthorr……Areimjoir……</ruby>」,"<ruby=Enemy... Eliminate...>""Warsthorr...Areimjoir...""</ruby>"
 "「この刃に誓う。我らは鍛えた骨で甲冑を鋳だし、
 折れた翼を鋒に研ぎ澄まし、沸き立つ血で憎悪を燃やす……
 すべては、天命を打ち砕くために」","""By this blade we swear: we shall cast armor from our tempered bones,
@@ -64263,7 +64263,7 @@ Now I can finally see what's on the next floor!"
 ここから出られるのだ！","Turn the arm toward the door
 and we can get out of here!"
 待て！なんかヘンだぞ！？,Wait! Something's wrong!
-「<ruby=権限識別エラー！>Sarruleyk Recofaal Funtorr.</ruby>」,"""<ruby=Authorization error!>Sarruleyk Recofaal Funtorr.</ruby>"""
+「<ruby=権限識別エラー！>Sarruleyk Recofaal Funtorr.</ruby>」,"<ruby=Authorization error!>""Sarruleyk Recofaal Funtorr.""</ruby>"
 わああ、石が落ちてくる！！,Aah! The rocks are falling!!
 "扉が閉まりそうです！
 星臨者さま、お急ぎを！","The door is closing!
@@ -64502,11 +64502,11 @@ Watch your step!"
 テララ！せいこう！！したみたいよ！！！,Terara! It looks like!! It worked!!!
 こっちこっち。さっさと外に出るわよ！,"This way! Let's get out of here, quick!"
 <color=#fed196>ボタン</color>があるわ……同時に押すわよ！,There's a <color=#fed196>button</color>... Let's press ours at the same time!
-「<ruby=システム再接続中……>Sarklov Awaka</ruby>」,"""<ruby=Reconnecting to system...>Sarklov Awaka</ruby>"""
-「<ruby=星脈炉起動……>Kopaakh Awaka</ruby>」,"""<ruby=Starting Star Vessel Furnace...>Kopaakh Awaka</ruby>"""
+「<ruby=システム再接続中……>Sarklov Awaka</ruby>」,"<ruby=Reconnecting to system...>""Sarklov Awaka""</ruby>"
+「<ruby=星脈炉起動……>Kopaakh Awaka</ruby>」,"<ruby=Starting Star Vessel Furnace...>""Kopaakh Awaka""</ruby>"
 あの大きな装置が回り出したわ！,That big contraption's started spinning!
-「<ruby=警告！星脈炉故障！>Kor！Kopaakh inae fols.</ruby>」,"""<ruby=Warning! Star Vessel reactor malfunction!>Kor! Kopaakh inae fols.</ruby>"""
-「<ruby=フェイルセーフ起動、冷却プログラム開始>Naho Veky，Kraleyk Awaka……</ruby>」,"""<ruby=Failsafe activated. Starting cooling program.>Naho Veky, Kraleyk Awaka...</ruby>"""
+「<ruby=警告！星脈炉故障！>Kor！Kopaakh inae fols.</ruby>」,"<ruby=Warning! Star Vessel reactor malfunction!>""Kor! Kopaakh inae fols.""</ruby>"
+「<ruby=フェイルセーフ起動、冷却プログラム開始>Naho Veky，Kraleyk Awaka……</ruby>」,"<ruby=Failsafe activated. Starting cooling program.>""Naho Veky, Kraleyk Awaka...""</ruby>"
 "うわああ――水浴びは嫌だ！
 ミィティ、はやく上に走れって！","Aaagh, I don't wanna get wet!
 Mitty, run up, quick!"
@@ -66339,7 +66339,7 @@ a place where we live alongside Kibo, bound together by Karma."
 新しい旅が待ってるのだ！,A new journey awaits!
 しゅっぱーつ！ロースランサへ！,Off we go! To Lors Lains!
 ビー！！,Bee!!
-"「<ruby=果実酒の香り～おぉ♪もうすぐ懐かしの我が家～>Miruvolar Aromar~mador,mador~</ruby>」","""<ruby=The scent of fruit wine... Oh♪ I'm almost home again~>Miruvolar Aromar~mador,mador~</ruby>"""
+"「<ruby=果実酒の香り～おぉ♪もうすぐ懐かしの我が家～>Miruvolar Aromar~mador,mador~</ruby>」","<ruby=The scent of fruit wine... Oh♪ I'm almost home again~>""Miruvolar Aromar~mador,mador~""</ruby>"
 こ、これは！？,Wh-What is this?!
 うわぁぁん！,Waaah!
 いけません！,Oh no!
@@ -72487,7 +72487,7 @@ That forbidden area and the sudden appearance of fiendbeasts aren't normal, eith
 We might learn something if we follow it."
 ええ……そうですね。,Yeah...you're right.
 はっ！シンフォーリア！危ない！,"Ah! Symphoria, look out!"
-「<ruby=進化……復讐……>Kuratak……nar……</ruby>」,"""<ruby=Evolution... Revenge...>Kuratak...nar...</ruby>"""
+「<ruby=進化……復讐……>Kuratak……nar……</ruby>」,"<ruby=Evolution... Revenge...>""Kuratak...nar...""</ruby>"
 "や……やったぞ！
 やたら強かったな……これが竜人の力なのか……？","W-we got it!
 That thing was strong... Is that how powerful Dragonkin are...?"
@@ -72700,7 +72700,7 @@ The Evolutionary Order must be plotting something if they've stayed this quiet."
 この機会に、谷で起こっていることを皆に知らせよう。","Terara, gather everyone here.
 Tana's Fire Festival is coming up.
 Let's take the opportunity to tell the village what's been happening in the valley."
-「<ruby=任せといて>ウーナ！</ruby>」,"""<ruby=I've got this!>Una!</ruby>"""
+「<ruby=任せといて>ウーナ！</ruby>」,"<ruby=I've got this!>""Una!""</ruby>"
 ふむ……最悪の事態にならなければよいがのう……,Hmm... Let us hope it doesn't come to the worst...
 最悪の事態って？,The worst? What do you mean?
 "若者よ、おぬしも集会に参加してくれるか。
@@ -73677,7 +73677,7 @@ To wake her, you'll have to call out to her deep within her own mind."
 "{playerName}、ルルカを助けられるのはあなたしかいない……
 さあ、彼女の手を握って。","{playerName}, you're the only one who can save Luruka...
 Now take her hand."
-「<ruby=昔日の風はすべてを記憶する>Ion venht lal fronoare iluya tvenwa.</ruby>」,"""<ruby=The winds of old remember everything.>Ion venht lal fronoare iluya tvenwa.</ruby>"""
+「<ruby=昔日の風はすべてを記憶する>Ion venht lal fronoare iluya tvenwa.</ruby>」,"<ruby=The winds of old remember everything.>""Ion venht lal fronoare iluya tvenwa.""</ruby>"
 ダンハレイ！タナ！あれを見て！雲海の国からの使者です！,Danharei! Tana! Look! A messenger from the Land of the Cloud Sea!
 "ハハハ！外の世界ではあれを『流れ星』と呼ぶんだ。
 祈れば、願いを叶えてくれるらしいぞ。","Ha ha ha! In the world outside, they call that a ""shooting star.""
@@ -74344,8 +74344,8 @@ Please stay here and rest."
 アタシがいないあいだ、ルルカのことは頼んだぞ！,"Look after Luruka while I'm gone, okay?"
 （ルルカは僕の命を救ってくれた。今度は僕が返す番だ）|（ルルカは私の命を救ってくれた。今度は私が返す番……）,(Luruka saved my life. Now it's my turn to repay her.)|(Luruka saved my life. Now it's my turn to repay her...)
 （負けるな、ルルカ……僕たちを信じて！）|（負けないで、ルルカ……私たちを信じて！）,"(Hang in there, Luruka... Trust us!)|(Hang in there, Luruka... Trust us!)"
-「<ruby=大地を育み、潤す聖樹よ>Siy iluya nenlo / unl lehdos.</ruby>」,"""<ruby=O Sacred Tree, you nurture the land and give it water.>Siy iluya nenlo / unl lehdos.</ruby>"""
-「<ruby=豊穣たる枝葉よ、生命に永遠の加護を……>Ika lehtia / olvanth aela.</ruby>」,"""<ruby=O bountiful boughs, grant all life your everlasting protection...>Ika lehtia / olvanth aela.</ruby>"""
+「<ruby=大地を育み、潤す聖樹よ>Siy iluya nenlo / unl lehdos.</ruby>」,"<ruby=O Sacred Tree, you nurture the land and give it water.>""Siy iluya nenlo / unl lehdos.""</ruby>"
+「<ruby=豊穣たる枝葉よ、生命に永遠の加護を……>Ika lehtia / olvanth aela.</ruby>」,"<ruby=O bountiful boughs, grant all life your everlasting protection...>""Ika lehtia / olvanth aela.""</ruby>"
 "これでイグドラシルのカルマが楔に注がれるわ。
 すこし待ちましょう。","Yggdrasil's Karma should start flowing into the wedge now.
 Let's give it a moment."
@@ -77640,8 +77640,8 @@ Maybe it's a story about one fighter taking on the enemy over and over."
 "空の『<ruby=太陽>ウル</ruby>』にも
 フィンヴォルフみたいに子孫がいるのかもしれないぞ！","Maybe ""<ruby=sun>Ur</ruby>"" up in the sky
 has descendants just like the Luporimes!"
-「<ruby=戦を望むなら臆するな。余の剣は臆病者を恥辱と見なす。>Nad Nivahran，Zueu Zakhria Nikhran Duekan.</ruby>」,"""<ruby=If you seek battle, do not falter. My blade scorns cowards.>Nad Nivahran, Zueu Zakhria Nikhran Duekan.</ruby>"""
-「<ruby=カルマを注ぎ、影を呼び覚ませ、戦士よ。>Tiklo Awaka Vith Karma，Kendoro.</ruby>」,"""<ruby=Channel Karma and awaken the shadow, warrior.>Tiklo Awaka Vith Karma, Kendoro.</ruby>"""
+「<ruby=戦を望むなら臆するな。余の剣は臆病者を恥辱と見なす。>Nad Nivahran，Zueu Zakhria Nikhran Duekan.</ruby>」,"<ruby=If you seek battle, do not falter. My blade scorns cowards.>""Nad Nivahran, Zueu Zakhria Nikhran Duekan.""</ruby>"
+「<ruby=カルマを注ぎ、影を呼び覚ませ、戦士よ。>Tiklo Awaka Vith Karma，Kendoro.</ruby>」,"<ruby=Channel Karma and awaken the shadow, warrior.>""Tiklo Awaka Vith Karma, Kendoro.""</ruby>"
 あそこ！,Over there!
 "石の書物の記述を読み、一行は『封生のルーン』が
 周囲の砂時計の仕掛けを作動させる鍵であることを知った。","I read the inscription in the stone book and learned that the ""Life-Sealing Rune""
@@ -77772,8 +77772,8 @@ Is this Dragonkin writing, too?"
 なにか由来のある武器なのでしょうか。","The statue might have been modeled on this spear.
 I wonder what story goes with it."
 反応しないな……？,It's not doing anything...?
-「<ruby=鋒を以て惑いを破り、刃を以て惘然を断つ>Zakhria Funloth Viky，Zakhria Saudow Veky.</ruby>」,"""<ruby=Pierce confusion with the point. Cut away doubt with the blade.>Zakhria Funloth Viky, Zakhria Saudow Veky.</ruby>"""
-「<ruby=天を覆す力を、不朽の城ヴェカ・シュラーガに捧ぐ>Keizaal narheax sa Sumlyk ，Faor Uroslad Vaka-Shlaga.</ruby>」,"""<ruby=To the undying castle of Veka Shuraga, I offer the power to overturn the heavens.>Keizaal narheax sa Sumlyk, Faor Uroslad Vaka-Shlaga.</ruby>"""
+「<ruby=鋒を以て惑いを破り、刃を以て惘然を断つ>Zakhria Funloth Viky，Zakhria Saudow Veky.</ruby>」,"<ruby=Pierce confusion with the point. Cut away doubt with the blade.>""Zakhria Funloth Viky, Zakhria Saudow Veky.""</ruby>"
+「<ruby=天を覆す力を、不朽の城ヴェカ・シュラーガに捧ぐ>Keizaal narheax sa Sumlyk ，Faor Uroslad Vaka-Shlaga.</ruby>」,"<ruby=To the undying castle of Veka Shuraga, I offer the power to overturn the heavens.>""Keizaal narheax sa Sumlyk, Faor Uroslad Vaka-Shlaga.""</ruby>"
 "このへんには……操作できるものはなさそうだけど。
 もしかしたら、別の場所にあるのかも？","There doesn't seem to be anything to operate around here...
 Maybe the controls are somewhere else?"
@@ -102788,7 +102788,7 @@ Check it soon!"
 商品購入,Buy Item
 {0}を使用して、原初の潮を{1}回復する。,Use {0} to restore {1} Primordial Tide.
 展示枠切り替え,Switch Display Slot
-調査レベル,Research Level
+調査レベル,"Research Lv. "
 凶獣種,Fiendbeast Class
 依頼を開始,Start Request
 キボがいないため、この料理は作れません,No Kibo available to cook this dish.
@@ -115512,9 +115512,9 @@ I sensed no life inside it."
 ふぅ〜危なかった！,Phew~ That was close!
 "「<ruby=災厄にあらず、選別なり。破滅にあらず、昇華なり。>Nat Dehoken，faor selefaal
 
- nat aiivon，faor.</ruby>」","""<ruby=Not calamity, but selection. Not destruction, but ascension.>Nat Dehoken, faor selefaal
+ nat aiivon，faor.</ruby>」","<ruby=Not calamity, but selection. Not destruction, but ascension.>""Nat Dehoken, faor selefaal
 
-nat aiivon, faor.</ruby>"""
+nat aiivon, faor.""</ruby>"
 "完全に浄化されてる。
 さすがは星臨者なのだ！よーしーー","It's completely purified.
 As expected of the Starborn! Alright—"
@@ -115524,8 +115524,8 @@ As expected of the Starborn! Alright—"
 It looks like it used to hold something."
 おぉーー回りだしたぞ！,Whoa—it's spinning!
 おぉーーこの制御台、上にある石の輪を回せるみたいだな！,Ooh—looks like this control console can turn the stone ring up above!
-「<ruby=システム再接続中……>「Sarklov Awaka」</ruby>」,"""<ruby=Reconnecting to system...>Sarklov Awaka</ruby>"""
-「<ruby=フェイルセーフ起動、冷却プログラム開始>「Naho Veky，Kraleyk Awaka……」</ruby>」,"""<ruby=Failsafe activated. Starting cooling program.>Naho Veky, Kraleyk Awaka...</ruby>"""
+「<ruby=システム再接続中……>「Sarklov Awaka」</ruby>」,"<ruby=Reconnecting to system...>""Sarklov Awaka""</ruby>"
+「<ruby=フェイルセーフ起動、冷却プログラム開始>「Naho Veky，Kraleyk Awaka……」</ruby>」,"<ruby=Failsafe activated. Starting cooling program.>""Naho Veky, Kraleyk Awaka...""</ruby>"
 "うわああーー水浴びは嫌だ！
 ミィティ、はやく上に走れって！","Aaagh, I don't wanna get wet!
 Mitty, run up, quick!"
@@ -116126,7 +116126,7 @@ The Stella Card resonates when you and your Kibo understand each other."
 "フゥ〜やっと出られた……
 あやうくジャムにされるところだったのだ……！","Phew~ I finally got out...
 I nearly got turned into jam...!"
-"「<ruby=果実酒の香り〜おぉ♪もうすぐ懐かしの我が家～>Miruvolar Aromar~mador,mador~</ruby>」","""<ruby=Fruit Wine Fragrance~Oh♪ Soon, my dear old home~>Miruvolar Aromar~mador,mador~</ruby>"""
+"「<ruby=果実酒の香り〜おぉ♪もうすぐ懐かしの我が家～>Miruvolar Aromar~mador,mador~</ruby>」","<ruby=Fruit Wine Fragrance~Oh♪ Soon, my dear old home~>""Miruvolar Aromar~mador,mador~""</ruby>"
 現在位置、「<ruby=ヴェカ・シュラーガ>Vaka-Shlaga</ruby>」……,"Current location is ""Veka Shuraga""..."
 "コホン……とにかく！
 これほど回復がはやいのは、きっと「<ruby=万物の神>ソザンカさま</ruby>」のご加護ですね。","Ahem...anyway!
@@ -116769,9 +116769,9 @@ The strongest hunter in Sprout Valley is none other than—whoa!"
 えっ、でもどうやって登ればいいの？まさかーー,"Eh, but how do I climb up? Don't tell me—"
 ごほっ、ごほっーーて、テララ？,"Cough, cough—T-Terara?"
 "「<ruby=戦を望むなら臆するな。余の剣は臆病者を恥辱と見なす。>
-Nad Nivahran，Zueu Zakhria Nikhran Duekan.</ruby>」","""<ruby=If you seek battle, do not falter. My blade scorns cowards.>Nad Nivahran, Zueu Zakhria Nikhran Duekan.</ruby>"""
+Nad Nivahran，Zueu Zakhria Nikhran Duekan.</ruby>」","<ruby=If you seek battle, do not falter. My blade scorns cowards.>""Nad Nivahran, Zueu Zakhria Nikhran Duekan.""</ruby>"
 "「<ruby=カルマを注ぎ、影を呼び覚ませ、戦士よ。>
-Tiklo Awaka Vith Karma，Kendoro.</ruby>」","""<ruby=Channel Karma and awaken the shadow, warrior.>Tiklo Awaka Vith Karma, Kendoro.</ruby>"""
+Tiklo Awaka Vith Karma，Kendoro.</ruby>」","<ruby=Channel Karma and awaken the shadow, warrior.>""Tiklo Awaka Vith Karma, Kendoro.""</ruby>"
 見るのだ！,Look!
 "石の書物の記述を読み、一行は「封生のルーン」が
 周囲の砂時計の仕掛けを作動させる鍵であることを知った。","I read the inscription in the stone book and learned that the ""Life-Sealing Rune""
@@ -116780,10 +116780,10 @@ was the key to activating the hourglasses around us."
 自分自身にスーニアを使うこと？","The true purpose of the experiments conducted here was
 to use Sunia on oneself?"
 "「<ruby=鋒を以て惑いを破り、刃を以て惘然を断つ>
-Zakhria Funloth Viky，Zakhria Saudow Veky.</ruby>」","""<ruby=Pierce confusion with the point. Cut away doubt with the blade.>Zakhria Funloth Viky, Zakhria Saudow Veky.</ruby>"""
+Zakhria Funloth Viky，Zakhria Saudow Veky.</ruby>」","<ruby=Pierce confusion with the point. Cut away doubt with the blade.>""Zakhria Funloth Viky, Zakhria Saudow Veky.""</ruby>"
 "「<ruby=天を覆す力を、不朽の城ヴェカ・シュラーガに捧ぐ>
-keizaal narheax sa Sumlyk ，Faor Uroslad Vaka-Shlaga.</ruby>」","""<ruby=To the immortal fortress Veka-Schraga, I offer the power to overturn the heavens>
-keizaal narheax sa Sumlyk , Faor Uroslad Vaka-Shlaga.</ruby>"""
+keizaal narheax sa Sumlyk ，Faor Uroslad Vaka-Shlaga.</ruby>」","<ruby=To the immortal fortress Veka-Schraga, I offer the power to overturn the heavens>""
+keizaal narheax sa Sumlyk , Faor Uroslad Vaka-Shlaga.""</ruby>"
 絆を結べたね！元気のいいハーチャ〜！,You've formed a bond! Look how eager that Harcha is!
 "さっそくやってみたいって顔だね、ボス。
 スカーレックの鞍を用意して、スターリンクしたスカーレックが一体いれば、飛ぶ楽しさを体験できるよ！","Looks like you want to try it right away, Boss.
@@ -116843,14 +116843,14 @@ i mu i</ruby>」
 i mu i</ruby>""
 Reading: Imui"
 "「<ruby=え……の……>
-eek na</ruby>」","""<ruby=e...no...>
-eek na</ruby>"""
+eek na</ruby>」","<ruby=e...no...>""
+eek na""</ruby>"
 "「<ruby=にる……ほ>
-illur ho</ruby>」","""<ruby=niru...ho>
-illur ho</ruby>"""
+illur ho</ruby>」","<ruby=niru...ho>""
+illur ho""</ruby>"
 "「<ruby=あ……こん……にちは……>
-ne ho</ruby>」","""<ruby=Ah... hel... lo...>
-ne ho</ruby>"""
+ne ho</ruby>」","<ruby=Ah... hel... lo...>""
+ne ho""</ruby>"
 "秘蔵の品を売りに出したり、
 大陸のめずらしい宝物を競り合ったり……
 商会の朔に一度のカーニバルなんだよ！　","They put their prized goods up for sale
@@ -125506,7 +125506,7 @@ and only comes home late at night."
 "災厄にあらず、選別なり。破滅にあらず、昇華なり。
 Nat Dehoken, faor selefaal.\Nnat aiivon, faor.","Not misfortune, but selection. Not ruin, but sublimation.
 Nat Dehoken, faor selefaal. Nnat aiivon, faor."
-「<ruby=警告！星脈炉故障！>Kor! Kopaakh inae fols.</ruby>」,"""<ruby=Warning! Star Vessel Furnace malfunction!>Kor! Kopaakh inae fols.</ruby>"""
+「<ruby=警告！星脈炉故障！>Kor! Kopaakh inae fols.</ruby>」,"<ruby=Warning! Star Vessel Furnace malfunction!>""Kor! Kopaakh inae fols.""</ruby>"
 "中庭にも噂している人がいるはずなのだ。
 見に行ってみよう！","Someone in the courtyard must be talking about the rumors too!
 Let's go take a look!"
