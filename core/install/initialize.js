@@ -257,29 +257,82 @@ function asarPackageJson(asar) {
   }
 }
 
-function installEntryPoint(launcherDir, modDir) {
+/** True when resources\app\ is these mods' entry point (its marker and our main.js), not a copy or another mod's. */
+function isOurApp(app) {
+  try {
+    return ofs.existsSync(path.join(app, MARKER)) && fs.readFileSync(path.join(app, 'main.js'), 'utf8').includes('LUK.GG mods: launcher entry point');
+  } catch {
+    return false;
+  }
+}
+
+/** A few words about another mod's resources\app\: its package.json name, and updater folders next to the launcher. */
+function describeOtherApp(app, launcherDir) {
+  const out = [];
+  try {
+    const pkg = JSON.parse(fs.readFileSync(path.join(app, 'package.json'), 'utf8'));
+    if (pkg.name || pkg.productName) out.push(`its package.json says "${pkg.productName || pkg.name}"`);
+  } catch {}
+  try {
+    const folders = fs.readdirSync(launcherDir).filter((n) => /updater|english|patch|mod/i.test(n) && fs.statSync(path.join(launcherDir, n)).isDirectory());
+    if (folders.length) out.push(`next to the launcher: ${folders.join(', ')}`);
+  } catch {}
+  return out.length ? ` (${out.join('; ')})` : '';
+}
+
+/**
+ * The launcher's own program archive, wherever a launcher mod left it: app.asar (a fresh or
+ * updated launcher), launcher.asar (renamed by these mods or by another launcher mod), or another
+ * .asar in resources\ that holds a package.json. Returns its path, or null.
+ */
+function findLauncherArchive(res) {
+  for (const name of ['app.asar', 'launcher.asar']) if (ofs.existsSync(path.join(res, name))) return path.join(res, name);
+  for (const name of ofs.readdirSync(res).filter((n) => /\.asar$/i.test(n))) {
+    try {
+      if (asarPackageJson(path.join(res, name)).main) return path.join(res, name);
+    } catch {}
+  }
+  return null;
+}
+
+async function installEntryPoint(launcherDir, modDir) {
   const res = path.join(launcherDir, 'resources');
   const asar = path.join(res, 'app.asar');
   const moved = path.join(res, 'launcher.asar');
   const app = path.join(res, 'app');
   const marker = path.join(app, MARKER);
-  if (ofs.existsSync(app) && !ofs.existsSync(marker)) {
-    const older = ofs.existsSync(path.join(app, 'localization-mod.json'));
-    fail(
-      older
-        ? `${app} is from the older "localization_mod" version of this mod. Run uninstall-localization.bat in that folder first, then run this again.`
-        : `${app} already exists and is not from these mods (another launcher mod, such as an English updater panel, is installed). Remove that mod first, then run this again.`,
-    );
+  if (ofs.existsSync(app) && !isOurApp(app) && ofs.existsSync(path.join(app, 'localization-mod.json'))) {
+    fail(`${app} is from the older "localization_mod" version of this mod. Run uninstall-localization.bat in that folder first, then run this again.`);
   }
   if (ofs.existsSync(asar) && ofs.existsSync(moved)) {
     say('The launcher was updated since the mods were last set up; replacing the old launcher.asar with the new app.asar.');
     ofs.unlinkSync(moved);
   }
-  if (ofs.existsSync(asar)) {
-    say('Renaming resources\\app.asar to resources\\launcher.asar (the file itself is not changed)');
-    ofs.renameSync(asar, moved);
-  } else if (!ofs.existsSync(moved)) {
-    fail(`The launcher's resources\\app.asar was not found in ${res}.`);
+  // The launcher's own file first: without it, nothing else is changed.
+  const archive = findLauncherArchive(res);
+  if (!archive) {
+    fail(
+      `The launcher's own program file was not found in ${res} (resources\\app.asar, or launcher.asar when a launcher mod renamed it). ` +
+        'Another launcher mod may have moved or removed it. Uninstall that mod with its own uninstaller, or reinstall the launcher, then run this again. Nothing was changed.',
+    );
+  }
+  if (ofs.existsSync(app) && !isOurApp(app)) {
+    // Another launcher mod (such as an English updater panel) uses resources\app\; only one can.
+    // The question is asked by the .bat (this process, the launcher's GUI program, gets no console
+    // input): exit code 6 makes it ask, and it runs this again with LUKMODS_REPLACE_OTHER_MOD=1.
+    if (process.env.LUKMODS_REPLACE_OTHER_MOD !== '1') {
+      say(`Another launcher mod is installed in ${app}${describeOtherApp(app, launcherDir)}.`);
+      say('Only one launcher mod can be active. LUK.GG Mods can move it aside (nothing is deleted) and take its place.');
+      fail('The other launcher mod is still in place; nothing was changed.', 6);
+    }
+    let aside = `${app}.other-mod-${new Date().toISOString().slice(0, 10)}`;
+    if (ofs.existsSync(aside)) aside += `-${Date.now()}`;
+    ofs.renameSync(app, aside);
+    say(`Moved it to resources\\${path.basename(aside)}. To use it again, remove LUK.GG Mods and rename that folder back to "app".`);
+  }
+  if (archive !== moved) {
+    say(`Renaming resources\\${path.basename(archive)} to resources\\launcher.asar (the file itself is not changed)`);
+    ofs.renameSync(archive, moved);
   }
   const pkg = asarPackageJson(moved);
   fs.mkdirSync(app, { recursive: true });
@@ -350,7 +403,7 @@ async function main({ modDir, source }) {
     folder.saveSettings(modDir, settings);
 
     step(4, `Adding the Mods button to the launcher (${launcherDir})`);
-    const version = installEntryPoint(launcherDir, modDir);
+    const version = await installEntryPoint(launcherDir, modDir);
     folder.logLine(modDir, 'initialize', `Launcher ${version} set up.`);
 
     step(5, 'Starting the launcher');

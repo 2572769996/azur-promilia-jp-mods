@@ -3,8 +3,8 @@
  "part": "code",
  "name": "Azur Promilia (JP) mods by LUK.GG",
  "version": "0.5.0",
- "serial": 1796054781515,
- "created": "2026-11-30T16:06:21.515Z",
+ "serial": 1796095581890,
+ "created": "2026-12-01T03:26:21.890Z",
  "files": {
   "core/config.json": {
    "sha256": "a3208990ea7679573782f1a3652fa684fb65e95076f95ff2165d1df06a1a6442",
@@ -71,8 +71,8 @@
    "size": 9649
   },
   "core/install/initialize.js": {
-   "sha256": "324c47ad215a98acdd89e97df1c453791ac62c36c9bb16d12197fcf3025f55d7",
-   "size": 17487
+   "sha256": "0949a57f8b930fc8bb05fceac8cf2c138fba6bac7235bbb024fd1362566a1426",
+   "size": 20346
   },
   "core/install/revert-all.js": {
    "sha256": "f1e837c6beb9028e19e6d6994b8e67db451062f3b6c85b3505ef4e001ad6e3c5",
@@ -167,8 +167,8 @@
    "size": 9206
   },
   "windows-install-azuprojp-mods.bat": {
-   "sha256": "c1a1d194ee5f41c3893353caf29fabb328eb3afbbf0d57ee509b6c0252f1dd5b",
-   "size": 6545
+   "sha256": "92fa67cd0d87f4f514a09bbdb2932824e468557008dbec11f21116d679f726ee",
+   "size": 7195
   },
   "windows-remove-azuprojp-mods.bat": {
    "sha256": "39931dcb2ebb8972ec2fb33345227c6a28f48e08f8ff90222e6d6623a57f709e",

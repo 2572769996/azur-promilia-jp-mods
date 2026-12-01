@@ -68,18 +68,32 @@ echo.
 echo  Launcher: %LAUNCHER%
 set "ELECTRON_RUN_AS_NODE=1"
 set "__COMPAT_LAYER=RunAsInvoker"
-"%LAUNCHER%" -e "const [d,s]=process.argv.slice(-2),f=require('fs'),p=require('path'),o=p.join(d,'core','install'),t=p.join(o,'initialize.js');f.mkdirSync(o,{recursive:true});const go=()=>require(t).main({modDir:d,source:s}).catch(e=>{console.error('');console.error('  Error: '+e.message);process.exitCode=e.exitCode||1});if(!/^https?:/i.test(s)){f.copyFileSync(p.join(s,'core','install','initialize.js'),t);go()}else{const g=u=>require('https').get(u,{headers:{'User-Agent':'luk-mods'}},r=>{if(r.statusCode>299&&r.statusCode<400&&r.headers.location)return g(new URL(r.headers.location,u).href);if(r.statusCode!==200){console.error('  Download failed (HTTP '+r.statusCode+'): '+u);process.exitCode=2;return}const c=[];r.on('data',x=>c.push(x));r.on('end',()=>{f.writeFileSync(t,Buffer.concat(c));go()})}).on('error',e=>{console.error('  Download failed: '+e.message);process.exitCode=2});g(s+'/core/install/initialize.js?v='+Date.now())}" "%MODDIR%" "%SOURCE%"
+"%LAUNCHER%" -e "const [d,s]=process.argv.slice(-2),f=require('fs'),p=require('path'),o=p.join(d,'core','install'),t=p.join(o,'initialize.js');f.mkdirSync(o,{recursive:true});const go=()=>require(t).main({modDir:d,source:s}).catch(e=>{if(e.exitCode!==6){console.error('');console.error('  Error: '+e.message)}process.exitCode=e.exitCode||1});if(!/^https?:/i.test(s)){f.copyFileSync(p.join(s,'core','install','initialize.js'),t);go()}else{const g=u=>require('https').get(u,{headers:{'User-Agent':'luk-mods'}},r=>{if(r.statusCode>299&&r.statusCode<400&&r.headers.location)return g(new URL(r.headers.location,u).href);if(r.statusCode!==200){console.error('  Download failed (HTTP '+r.statusCode+'): '+u);process.exitCode=2;return}const c=[];r.on('data',x=>c.push(x));r.on('end',()=>{f.writeFileSync(t,Buffer.concat(c));go()})}).on('error',e=>{console.error('  Download failed: '+e.message);process.exitCode=2});g(s+'/core/install/initialize.js?v='+Date.now())}" "%MODDIR%" "%SOURCE%"
 set "RC=%ERRORLEVEL%"
 set "ELECTRON_RUN_AS_NODE="
 set "__COMPAT_LAYER="
 
 if "%RC%"=="0" goto :finish
+if "%RC%"=="6" goto :other_mod
 if not "%RC%"=="5" goto :failed
 if /i "%~1"=="/elevated" goto :failed
 echo.
 echo  Windows needs administrator permission to change the launcher folder.
 echo  Starting this script again as administrator...
 powershell -NoProfile -Command "Start-Process -FilePath '%~f0' -ArgumentList '/copy','\"%ORIGIN%\"','/elevated' -Verb RunAs" 2>nul || echo  Could not ask for permission. Right-click this file and choose Run as administrator.
+goto :finish
+
+:other_mod
+rem Another launcher mod uses resources\app\. The question is asked here: the launcher's program,
+rem which runs the set-up, gets no keyboard input from this window.
+echo.
+set "LUKMODS_ANSWER="
+set /p "LUKMODS_ANSWER=  Move the other launcher mod aside and continue? [y/N] "
+if /i "%LUKMODS_ANSWER%"=="y" set "LUKMODS_REPLACE_OTHER_MOD=1"
+if /i "%LUKMODS_ANSWER%"=="yes" set "LUKMODS_REPLACE_OTHER_MOD=1"
+if "%LUKMODS_REPLACE_OTHER_MOD%"=="1" goto :run
+echo.
+echo  Nothing was changed. To use LUK.GG Mods, uninstall the other launcher mod, then run this again.
 goto :finish
 
 :failed
