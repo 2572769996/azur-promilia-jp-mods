@@ -410,7 +410,7 @@ UI操作,UI Controls
 地属性ダメージ増幅,Earth DMG Amp
 雷属性ダメージ増幅,Lightning DMG Amp
 花火工房の大量仕入れ,Bulk Fireworks Workshop Purchase
-ロック,Kibo
+ロック,Rock
 中,Medium
 高,High
 「このマスターに文句があるだと！？ならば、かかってくるがいいっ！」,"""You ​have ​a ​problem ​with ​this ​master?! ​Then ​come ​at ​me!"""
@@ -2626,7 +2626,7 @@ TINY HERO,TINY HERO
 ニィトール,Owlnighter
 フログレーミ,Frogremi
 ヘヴィーロ,Heavylo
-農園-果樹園,Farm-Orchard
+農園-果樹園,Farm - Orchard
 無垢な痕跡,Untouched Trace
 燐光の霊精,Phosphorescent Spirit Essence
 農園本部,Farm HQ
@@ -2634,7 +2634,7 @@ TINY HERO,TINY HERO
 天道の余塵,Heavenly Dust
 農園-元素祭壇,Farm - Elemental Altar
 フィールド探索で入手,Explore the World
-農園-元素石炉,Farm-Elemental Stone Furnace
+農園-元素石炉,Farm - Elemental Stone Furnace
 クオウ,Kuoh
 20,20
 ミステルフ,Mistelf
@@ -4765,7 +4765,7 @@ Every ​6 ​uses ​of ​this ​skill, ​also ​fires ​1 ​charged ​d
 はあ……あむ！,Ahh... munch!
 テララ＆ルミィ,Terara & Lumi
 ピシャアッ！,Screee!
-あ……,Ah...
+あ……,Oh...
 どうかした？,What's wrong?
 はい……,Yes...
 星臨者さま……,Starborn...
@@ -4917,7 +4917,7 @@ HPが継続的に減少する。,Drains ​HP ​over ​time.
 手加減はいらないよ！,No need to hold back!
 やっ。,Yah.
 んっ。,Hngh.
-ありがとうございます。,Thank you very much.
+ありがとうございます。,Thank you.
 えいっ！,Hiyah!
 焦らないで……ゆっくりね。,Don't rush... Take your time.
 レイニィ,Rainy
@@ -11394,7 +11394,7 @@ Reason: {0}"
 チャット内容の文字数が上限を超えています。,Your chat message is too long.
 該当のチャットセッションは存在しません。,This chat session does not exist.
 周回クエストの設定に誤りがあります。,Invalid repeat quest configuration.
-オブジェクトが存在しません。,The object does not exist.
+オブジェクトが存在しません。,Object not found.
 オブジェクト設定が存在しません。,The object configuration does not exist.
 このインタラクト対象は現在利用できません。,This target is unavailable for interaction right now.
 このアイテムは現在のマップでは使用できません。,You can't use this item on the current map.
@@ -14940,7 +14940,7 @@ I shouldn't let my doubts get the better of me."
 "私は師の意志を受け継いだわ。
 凶神に屈したりしない！","I've taken up my teacher's cause.
 I won't yield to a fiend god!"
-イェクウ……私は決して諦めないわ！,Yekuu...I will never give up!
+イェクウ……私は決して諦めないわ！,Yekuu... I'll never give up!
 おぬしらが、スパイトホーンを倒したと聞いた。,I heard you defeated Spithorn.
 "まったく、余計な真似をしよって……
 あの凶神を倒すのは、翼人の力でなければならん！","You had no business interfering...
@@ -15256,7 +15256,7 @@ and the very next day he's smiling at us like he's already figured it out."
 村長のために情報を集めてるんじゃないかって言ってます。","You know that Almaro who wanders all over the village?
 People think it might be gathering information for the Village Chief."
 うーん……本当、でしょうか……,Hmm... I wonder if that's true...
-ごめん。驚かせちゃったかな？,Sorry. Did I   surprise you?
+ごめん。驚かせちゃったかな？,Sorry. Did I startle you?
 あ、いえ……その、ドゥラがわたしの心の声を聞いていたのかと……,"Oh, no... I just thought Dura had heard what I was thinking..."
 どうしてドゥラが出てくるの？,What made you think of Dura?
 "ティナナに教わったんです。
@@ -15278,7 +15278,7 @@ and wrapped my grilled meat in those vegetables you grew, and since then..."
 星臨者、か……,"So you're the Starborn, huh..."
 すまない、巡回中だ。,"Sorry, I'm on patrol."
 いつも、急に現れる。慣れないな。,You always turn up out of nowhere. I still haven't got used to it.
-邪魔してごめんね。,Sorry for      interrupting.
+邪魔してごめんね。,Sorry to bother you.
 いい。またな。,You're fine. See you around.
 "おなかが空いてるのかい？
 なにか食べものをあげようかねぇ？","Are you hungry, dear?
@@ -15554,7 +15554,7 @@ somewhere nobody could find it...?"
 Then the bad guys couldn't break it! What do you think?"
 タナの火祭り……,Tana's Fire    Festival...
 商売はどう？,How's          business?
-ところで、キミはどこから来たんだ？,"By the way, where did you come from?"
+ところで、キミはどこから来たんだ？,"By the way, where are you from?"
 "みんな「すごく遠いところ」としか言わないんだよな。
 そこって、村長が昔、行ったところより遠いのか？","Everyone just says ""somewhere far away.""
 Is it farther than the place the Village Chief went to years ago?"
@@ -17749,7 +17749,7 @@ None of you can win this fight!"
 Whoa! Did someone set off fireworks?!"
 違う、タナが砕けたんじゃない。これは、結界が……！,"No, Tana didn't shatter. It's the barrier...!"
 （シャルル村の緊急招集の角笛が鳴り響く）,(I heard Charlulu Village's emergency horn calling everyone to assemble.)
-この角笛は……！村が襲撃を受けています！,This horn...! The village is under attack!
+この角笛は……！村が襲撃を受けています！,That horn...! The village is under attack!
 戻ろう！,Let's go back!
 "うぅ～なんかヘンな匂いがするぞ！？
 まえのほうで、おかしなことが起こってるな！","Ugh! What's that stink?!
@@ -17860,7 +17860,7 @@ yet I had the nerve to claim I could help..."
 "まあ、社交性が上がったのかは疑問が残るが……
 とにかく、こうなったらあたしたちがやるしか――","I'm not so sure her social skills improved...
 Anyway, we'll just have to do it ourselves—"
-あの、皆さま。,"Um, everyone."
+あの、皆さま。,"Pardon me, everyone."
 追いかけよう！,Let's go after it!
 赤蠍団と友達になれるってある意味すごいね。,Red Scorpion   pals? Wow.
 みんなの助けになろうとする小玉は、すごく素敵だと思うよ。,"Xiaoyu, you're so kind."
@@ -18037,7 +18037,7 @@ It does kick up a huge gust when you play around with it!"
 ブルル！！,Snort!!
 そ、それは――,Th-that's—
 メェー！,Baa!
-しっぽ！,Tail!
+しっぽ！,Tails!
 はーね！,Fea-thers!
 星臨者！どっちがいいと思う？,Starborn! Which do you think is better?
 おいおい……,Come on...
@@ -18380,7 +18380,7 @@ banner,banner
 採集物追跡,Resource Tracking
 バッグ-アニマ,Bag - Anima
 バッグ-装備,Bag - Equipment
-バッグ-素材,Bag - Material
+バッグ-素材,Bag - Materials
 バッグ-料理,Bag - Cooking
 バッグ-クエストアイテム,Bag - Quest Items
 バッグ-キボのタマゴ,Bag - Kibo Egg
@@ -31013,7 +31013,7 @@ Garlicbird is quite short-tempered and bounces around in anger at the smallest s
 指定されたニックネームのプレイヤーは存在しません。,No player has that nickname.
 プレイヤーIDが存在しません。,The player ID does not exist.
 不正なロジックです。,Invalid logic.
-指定されたチャンネルが存在しません。,The specified channel does not exist.
+指定されたチャンネルが存在しません。,Specified channel not found.
 不正な時間です。,Invalid time.
 不正なリクエストです。,Invalid request.
 リクエストの有効期限が切れています。,The request has expired.
@@ -31618,7 +31618,7 @@ HPの回復量が0です。,HP recovery amount is 0.
 チーム編成が設定されていません。,No Party is set up.
 ポイント報酬は受け取り済みです。,Point rewards have already been claimed.
 ポイントが不足しています。,Not enough points.
-指定されたポイント報酬が存在しません。,The specified point reward does not exist.
+指定されたポイント報酬が存在しません。,Specified point reward not found.
 釣り餌のIDに誤りがあります。,Invalid bait ID.
 選択されたアイテムは釣り餌ではありません。,The selected item is not bait.
 チーム編成データが存在しません。,Party setup data does not exist.
@@ -32005,7 +32005,7 @@ IDによる注文キー取得に失敗しました。,Couldn't retrieve the orde
 変身キボが存在しません。,The transformation Kibo does not exist.
 農園の内容が審査を通過しませんでした。,The Farm did not pass content review.
 速度範囲の検出に異常があります。,An error occurred while checking the speed range.
-チュートリアルステージが存在しません。,The tutorial stage does not exist.
+チュートリアルステージが存在しません。,Tutorial stage not found.
 チュートリアルステージは未解放です。,The tutorial stage is locked.
 進行中のチュートリアルステージがあります。,A tutorial stage is already in progress.
 チュートリアルステージタイプが存在しません。,Tutorial stage type not found.
@@ -32045,7 +32045,7 @@ IDによる注文キー取得に失敗しました。,Couldn't retrieve the orde
 チャットの送信頻度が高すぎます。,Messages are being sent too often.
 チャットの文字数に誤りがあります。,Invalid chat message length.
 チャットタイプに誤りがあります。,Invalid chat type.
-チャンネルが存在しません。,The channel does not exist.
+チャンネルが存在しません。,Channel not found.
 チャンネルが満員になりました。,The channel is full.
 チャンネル内にいません。,You are not in the channel.
 マルチダンジョン内にいません。,You are not in a co-op dungeon.
@@ -32087,7 +32087,7 @@ IDによる注文キー取得に失敗しました。,Couldn't retrieve the orde
 キボは戦闘中です。,The Kibo is in battle.
 召喚のクールタイム中です。,Summoning is still on cooldown.
 先発キボは確定済みです。,The starting Kibo has already been confirmed.
-現在の状態が一致しません。,The current state does not match.
+現在の状態が一致しません。,Current state mismatch.
 キボファイト中ではありません。,You are not in a Kibo Duel.
 行動値が不足しています。,Not enough Action Points.
 召喚できません。,Unable to summon.
@@ -32123,7 +32123,7 @@ IDによる注文キー取得に失敗しました。,Couldn't retrieve the orde
 月額パスの購入可能期間を超えています。,The Monthly Pass is no longer available for purchase.
 月パスを購入していません。,You haven't purchased the Monthly Pass.
 ショップが存在しません。,The shop does not exist.
-商品が存在しません。,The product does not exist.
+商品が存在しません。,Product not found.
 購入回数が上限に達しました。,You've reached the purchase limit.
 購入できる期間に制限があります。,This item can only be purchased during a limited period.
 ショップの静的条件を満たしていません（ショップには動的条件タイプの制限がありません）。,Static shop requirements were not met (shops have no dynamic requirement type restrictions).
@@ -43580,25 +43580,25 @@ Pauseキー,Pause Key
 Spaceキー,Space Key
 Enter,Enter
 Insertキー,Insert Key
-Homeキー,Home key
-Endキー,End key
+Homeキー,Home Key
+Endキー,End Key
 PageUpキー,Page Up
 PageDownキー,Page Down
-F1キー,F1 key
-F2キー,F2 key
-F3キー,F3 key
-F4キー,F4 key
-F5キー,F5 key
-F6キー,F6 key
-F7キー,F7 key
-F8キー,F8 key
-F9キー,F9 key
-F10キー,F10 key
-F11キー,F11 key
-F12キー,F12 key
-F13キー,F13 key
-F14キー,F14 key
-F15キー,F15 key
+F1キー,F1 Key
+F2キー,F2 Key
+F3キー,F3 Key
+F4キー,F4 Key
+F5キー,F5 Key
+F6キー,F6 Key
+F7キー,F7 Key
+F8キー,F8 Key
+F9キー,F9 Key
+F10キー,F10 Key
+F11キー,F11 Key
+F12キー,F12 Key
+F13キー,F13 Key
+F14キー,F14 Key
+F15キー,F15 Key
 Num0,Num 0
 Num1,Num 1
 Num2,Num 2
@@ -49623,7 +49623,7 @@ I saw that your guild was looking for a knight with pale blond hair and a Griffa
 I'm good with a spear and shield, among other close-combat skills, and I'm confident in my Light magic. I hope you'll consider me.
 I've enclosed the Uni required to apply."
 "見習い騎士
-リリィ","Apprentice Knight
+リリィ","Knight in Training
 Lily"
 "星臨者、注意してくれてありがとう！
 近くに隠れてしばらく観察してたら、一団を発見したんだ。その連中、通りすがりのひとたちに目をつけて、その特徴に合わせて貼り紙の内容を書き換えてたんだよ。
@@ -56595,7 +56595,7 @@ I'd never heard a voice like it. It sounded different from everyone else..."
 というわけで、もうひとつ手伝いをしてくれないかのう。,Then could you do me one more favor?
 では早速じゃが……翼人の里の子どもたちにも連絡を取ってくれぬか？,"Then, to begin with... Could you contact the children in Wingfolk Village?"
 シャルル村の『おどし祭り』に招待したいと伝えてほしい。,"Tell them I would like to invite them to Charlulu Village's ""Fright Festival""."
-僕が招待するの？|私が招待するの？,Am I inviting  them?|Am I inviting them?
+僕が招待するの？|私が招待するの？,You want me to invite them?|You want me to invite them?
 ほっほ、もっと自分の人望を信じなさい。おぬしは自分が思っている以上に人気者なんじゃからの。,"Ho ho, have more faith in yourself. You are more popular than you realize."
 では頼んだ、おぬしからの良い知らせを待っておるぞ。,"I leave it to you, then. I look forward to good news."
 ほっほっほ、おぬしらの戦利品が一番多いようじゃのう。まさか、キングラーガのたてがみまで持って帰ってくるとは……！,"Ho ho ho, your group has brought back the most trophies! To think you even returned with King Raga's mane...!"
@@ -57576,7 +57576,7 @@ Come on, Starborn. Let's hurry!"
 それで、どんなものを用意したの？,"So, what did you bring?"
 これよ――ニャアホが落とした羽根。,Here—a feather Nyahoo shed.
 ニャアホの羽根……？,A Nyahoo       feather...?
-ほかには……？,What else...?
+ほかには……？,Anything else...?
 "そう、これはすごく貴重な羽根でね、ニャアホの尾羽のなかで最も完璧な一本だったのよ。
 抜け落ちたとき、大切にしまっておいたんだから。","Yes. It's precious—the finest of all Nyahoo's tail feathers.
 I kept it safe when it fell out."
@@ -58007,7 +58007,7 @@ Here, I'll leave the money right here."
 （うっ、時間がない……）,"(Ugh, I'm running out of time...)"
 それじゃ……その値段でいいよ。,Then... all right. I'll pay that.
 いやぁ、言っても信じてもらえないだろうが、これでも原価ギリギリなんだぜ。,"You probably won't believe me, but even at this price I'm barely covering my costs."
-（信じないよ！）,(I don't believe it!)
+（信じないよ！）,"(No, I don't!)"
 "さあ、あとはお友達を探すだけなの！
 実は私、1体知っているスキャークがいるんだけど、ずっと『ダダ』に紹介したかったの。","Now all we need is a friend!
 I know a Scareclaw I've wanted to introduce to Dada for ages."
@@ -58833,7 +58833,7 @@ around here yesterday, though?"
 One good fight doesn't mean I can let my guard down!"
 わかった。どこが危険なの？,All right. Where's the trouble?
 炎涙の山麓の南西側あたり……たぶん。,Southwest of the Embertear Foothills... I think.
-たぶん？,Probably?
+たぶん？,You think?
 "何日かまえにそのあたりで凶獣が出たって聞いたから。
 そこまで行けば、辿れるんじゃないかと思うの。","I heard a fiendbeast showed up there a few days ago.
 We should be able to pick up a trail once we get there."
@@ -59753,7 +59753,7 @@ I found a ""Seven of Wands"" card."
 スーニヤの気配があるものを、ここに残しておけない。","Anyway, let's take it with us.
 We can't leave anything touched by Sunya here."
 ここがフリスのキボファイト協会なのだ！,Here it is! The Fleece Kibo Duel Association!
-にぎやかな場所だね。,It's a lively place.
+にぎやかな場所だね。,What a lively place.
 キボファイト協会には、その地域で最高の腕前を持つ者たちが集まるのだ。,The best fighters in the region come to the Kibo Duel Association.
 "どの協会にも、それぞれの特色があるぞ。
 グランドマスターになりたいなら、ちょくちょく顔を出すのだ！","Each association has its own way of doing things.
@@ -63132,7 +63132,7 @@ just because you told them to?!"
 うん！ありがとう！,Yeah! Thanks!
 あいつ、町のなかに逃げ込んだぞ！,They ran into town!
 重そうな服を着てるくせに、ずいぶん走るのがはやいな！,Pretty quick for someone wearing all those heavy clothes!
-こっちだこっち！,"This way, this way!"
+こっちだこっち！,Over here!
 麦畑を踏まないように気をつけるのだ！,Watch where you step! Don't trample the wheat!
 わかってるって！,I know already!
 "さあ、行こう！
@@ -63409,7 +63409,7 @@ We're not here to hurt you!"
 {playerName}、ちゃっちゃと進むのだ！","It's open!
 Double time, {playerName}!"
 おかしいな、動かないみたい。,That's odd. It won't move.
-まさか壊れてるのか？,Could it be broken?
+まさか壊れてるのか？,Don't tell me it's broken?!
 "あちらを見てください。
 おそらく地震で落ちた閃硝鉱が、装置に引っかかっているのでしょう。","Look over there.
 The quake must have knocked some Glint Nitre Ore into the mechanism."
@@ -63600,7 +63600,7 @@ You're going to blind me!"
 "ううぅ……
 やはりわたくしだけでは……","Oh...
 I really cannot do this on my own..."
-みんな……助けて！,Everyone...help me!
+みんな……助けて！,Everyone... help me!
 "幽霊がみんな集まってきてる！
 すごい怨念だよ！","The ghosts are all coming this way!
 I've never felt that much spite!"
@@ -66856,7 +66856,7 @@ My sister's right. Finding your friends comes first."
 すこしはわかっていただけたでしょうか？","I've only told you a little of the story...
 Did that help clear things up?"
 なんだか難しかった。,Hard to        follow.
-すこし理解できた。,I understood a little.
+すこし理解できた。,"A little, yeah."
 "ルルカはソザンカさまの話になると止まらなくなる。
 そういうとこ、じっちゃんとそっくりだぞ。","Once Luruka starts talking about Sozanka-sama, she won't stop.
 She's just like Grandpa that way."
@@ -67053,7 +67053,7 @@ Go in unprepared and you're asking for trouble."
 "ちっちゃいは余計なのだ！
 まったく、この大妖精に向かって……","You could have left out the ""tiny"" part!
 Honestly, is that any way to talk to a great fairy...?"
-これは……？,This is...?
+これは……？,What's this...?
 あぁ、これはな、村を守ってくれてるトーテムだよ。,"Oh, that's a totem. It protects the village."
 これの由来については、アタシも詳しくないんだよな。,I don't really know where it came from either.
 "チルルなら知ってるはずだ。
@@ -68005,7 +68005,7 @@ Much as I'd rather not."
 "もちろんです！
 みなさんは、はぐれたお友達を探してるんですか？","Of course!
 Did you get separated from your friends? Are you looking for them?"
-うん、そうなんだ。|うん、そうなの。,"Yeah, that's right.|Yeah, that's right."
+うん、そうなんだ。|うん、そうなの。,"Yeah, I am.|Yeah, I am."
 "それなら、トレジャーハンターの合言葉を贈らせてください。
 「この大地に見つけられない宝などない」！","Then let me pass on the treasure hunters' motto.
 ""There's no treasure in this land you can't find!"""
@@ -68111,7 +68111,7 @@ It's high up and far away. What's the appeal? We've got twice this far left to g
 "いたいけなルミィちゃんを見てくれ……
 もうくたくたで、羽ばたくこともできないのだ。かわいそうだと思わないか？","Just look at poor little Lumi-chan...
 I'm too worn out to even flap my wings. Don't you feel sorry for me?"
-うーん、あまり……|うーん、あまり……,"Hmm, not       much...|Hmm, not      much..."
+うーん、あまり……|うーん、あまり……,"Hmm, not really...|Hmm, not really..."
 僕も疲れた。|私も疲れた。,I'm tired too.|I'm tired     too.
 肩に乗っていいよ。|肩に乗っていいよ。,You can sit on my shoulder.|You can sit on my shoulder.
 うえぇーん、冷たいヤツぅ！,Waaah! You're so mean!
@@ -68255,11 +68255,11 @@ Of course nobody else could make a noise like that!"
 ふぅん、それじゃあ、アタシの弓が飾りに見えたってわけ？,"Hmm. Does my bow look like it's just for show, then?"
 争いを止める。,Break up the   fight.
 話題をそらす。,Change the     subject.
-いっそここで決闘したら？,Why not duel   here instead?
+いっそここで決闘したら？,Why not just duel it out here?
 ふたりとも落ち着いて。いまはもっと大事なことがある。,"Both of you, calm down. We've got more important things to do."
 ふん、星臨者が言うならしかたないな。あとで覚えてろよ。,Hmph. If the Starborn says so. I'll get you for this later.
 その言葉、そっくりそのまま返すわ。,Right back at you.
-ところで、お昼にはなにを食べるのが好きかな？,"By the way, what do you like to eat for lunch?"
+ところで、お昼にはなにを食べるのが好きかな？,"By the way, what do you like for lunch?"
 そんなわざとらしい話題のそらし方じゃ……,That's such an obvious change of subject...
 そうね、アタシはエイプル添えの炙り肉が好きよ。,Let's see. I like seared meat with Aple.
 "ん～今日はルルカのお手製料理だったけどさ。
@@ -68572,7 +68572,7 @@ and Lumi will blow away!"""
 We've got injured people, and the Starborn still needs a way up...
 Wait, could you carry the Starborn up with you?"
 うーっ……,Ugh...
-そんな無茶だって……,That's         ridiculous...
+そんな無茶だって……,That's way too reckless...
 よっ、力持ち！頼れる～,Strong! We can count on you.
 "フン！大妖精にできないことはない！
 いまこそそれを証明するときなのだ！","Hmph! A great fairy can do anything!
@@ -69368,7 +69368,7 @@ In just a few days, you've already found yourself surrounded by friends."
 Perhaps that's the special power of a ""Starborn""."
 星臨者ってなんなのかまだわからない。|星臨者ってなんなのかまだわからない。,What's a       Starborn?|What's a       Starborn?
 どうすればいいか迷ってる……|どうすればいいか迷ってる……,I'm torn about what to do...|I'm torn about what to do...
-もしかして、それが僕の使命？|もしかして、それが私の使命？,Could it be my mission?|Could it be   my mission?
+もしかして、それが僕の使命？|もしかして、それが私の使命？,Could that be my mission?|Could that be my mission?
 "星臨者さまの迷いや不安はわかります。
 ですが、私は信じているんです。あなたならきっとみずからの道を見つけられると……","I understand why you feel uncertain, Starborn.
 But I believe in you. I'm sure you'll find your own path..."
@@ -71745,7 +71745,7 @@ Would you mind if we took a little detour?"
 固まると、取り除くのが難しくなる。","Let's rinse off the slime before it dries.
 Once it hardens, it's tough to get off."
 ああ、それなら……,"Ah, in that case..."
-手伝おうか？|手伝おうか？,Should I help?|Should I      help?
+手伝おうか？|手伝おうか？,Want a hand?|Want a hand?
 翼は僕に任せて！|翼は私に任せて！,Leave your     wings to me!|Leave your     wings to me!
 それは、どういう意味だ？,What do you mean by that?
 "乾くまえになんとかしないとなんだよね。
@@ -72030,7 +72030,7 @@ What if the Hawkguard saw you like this? She'd laugh at you!"
 じゃあこのまま、最強のハンターについて来い！","See? Knew you could do it!
 Now follow the strongest hunter!"
 道はわかってるの？,Do you know the way?
-ぜーんぜん！,Not at all!
+ぜーんぜん！,Not a clue!
 それなのに、なんでそんな自信満々なのよ！？,Then how can you be so sure of yourself?!
 まあ、妹が「御霊さまが導いてくれる」って言ってたしな！きっと道はある！,"Well, my sister said, ""The Elder Spirit will guide us!"" There's gotta be a way out!"
 "アンタはシャーマンじゃないでしょ。
@@ -72074,7 +72074,7 @@ If there's anything I can do, please tell me."
 ありがとう……うぅ……","Symphoria-sensei...
 Thank you... *sniff*..."
 ちょっ、いきなり泣くなって～！,"Hey, don't start crying on me~!"
-アンタには関係ないわ！,This has nothing to do with you!
+アンタには関係ないわ！,That's none of your business!
 シンフォーリアはミィティを慰めながら、過去の話を聞いた。,I later learned that Symphoria had comforted Mitty while listening to what had happened to her.
 "そんなことがあったんですね……
 ミィティ、いままで気づけなくてごめんなさい。","So that's what happened...
@@ -72170,7 +72170,7 @@ Getting back safely is enough."
 羽ばたけ、ミィティ。,"Spread your wings, Mitty."
 空は、勇ましき者への贈りものだ――,The sky is a gift to the brave—
 凶神……今度こそ、怯んだりしない！,Fiend god... This time I won't back down!
-だって……アタシは――,Because... I am—
+だって……アタシは――,Because... I'm—
 <ruby=ホークガル>鷹主</ruby>の娘なんだから！！,I'm the Hawkguard's daughter!!
 倒したか！？,Did we get it?!
 待て、あれは……！,"Wait, it's...!"
@@ -72794,7 +72794,7 @@ They passed into legend, and their story has been told for a hundred cycles."""
 "これがシャルル村の伝説――
 偉大なるシャーマンとタナが大狼さまを呼び寄せた救世の詩じゃ。","That is the legend of Charlulu Village—
 the song of how the great shaman and Tana called the Great Wolf to save us."
-シャーマン……タナ……,Shaman...Tana...
+シャーマン……タナ……,Shaman... Tana...
 待って、だめ！タナ！行かないで！,"Wait, no! Tana! Don't go!"
 "偉大なる大狼よ……
 この火祭りに顕現せし、カルマーナの光とソザンカの血脈にかけて、ここに誓う。","Great Wolf...
@@ -72821,7 +72821,7 @@ Let's go take them down right now!"
 "ラルの言う通りだ！
 俺も行くぞ！このハンマーの威力を見せてやる！","Ral's right!
 I'm coming, too! I'll show them what this hammer can do!"
-おれもだ！,Me too!
+おれもだ！,Same here!
 "これ。落ち着かんか。気持ちはわかるが、そのまえに……
 解決せねばならぬ問題がふたつある――","Now, settle down. I know how you feel, but before we set out...
 there are two things we must see to—"
@@ -73020,7 +73020,7 @@ Luporimes usually live farther north, where it's colder..."
 きっともうこの谷での暮らしに慣れたんだろう！","Oh, well. Snowpup's full of energy,
 so she must've gotten used to life in this valley!"
 うん、連れて帰ってあげよう。,"Yeah, let's take her home."
-ジュリリ？どうしてここに？,Juriri? Why are you here?
+ジュリリ？どうしてここに？,Juriri? What are you doing here?
 星臨者さまに妖精さま！それにモフンガも……ふぅ、よかった！,"Starborn! And the fairy! Oh, Snowpup's with you... What a relief!"
 "皆さまが行ったあと、この子も姿を消してしまって……
 最初は村のなかで遊んでいるかと思っていたのですが。","Snowpup disappeared right after you left...
@@ -73330,7 +73330,7 @@ I'll go get Grandpa!"
 おお……ソザンカさまに感謝を。やっと目が覚めたのう。,Oh... Thank Sozanka-sama. You're finally awake.
 うぅ～ルミィさまも、もうすこしで水の大妖精のとこに、行くとこだったのだぁ……,Ugh... Lumi-sama nearly went to join the Great Water Fairy...
 村長、シンフォーリア……ルミィ……,"Chief, Symphoria... Lumi..."
-心配かけてごめん。もう大丈夫。,Sorry for worrying you. I'm fine now.
+心配かけてごめん。もう大丈夫。,Sorry I worried you. I'm fine now.
 ルルカ……ルルカはどうなった？それに、村のみんなは？|ルルカ……ルルカはどうなったの？それに、村のみんなは？,Luruka... What happened to Luruka? What about everyone in the village?|Luruka... What happened to Luruka? What about everyone in the village?
 皆さんは……,As for the villagers...
 "わしから話そう。昨晩、村は凶獣の大群に襲われた。
@@ -73373,7 +73373,7 @@ gave the village time to prepare. Even so..."
 ルミィとシンフォーリアに聞いてみたほうがいいかも）","(What should I do...?
 Maybe I should ask Lumi and Symphoria.)"
 星臨者……ルルカはどうだ？,Starborn... how's Luruka?
-まだ、わからない。,I still don't know.
+まだ、わからない。,I don't know yet.
 僕のカルマを送ってみたけど、目を覚ます気配がないんだ。|私のカルマを送ってみたけど、目を覚ます気配がないの。,"I tried giving her some of my Karma, but she still shows no sign of waking up.|I tried giving her some of my Karma, but she still shows no sign of waking up."
 "でも、カルマを送ったとき、
 なんだかルルカが見てる悪夢を覗き込んだような感覚があって……","But when I shared my Karma,
@@ -74152,7 +74152,7 @@ Charlulu Village is my home, too. I want to protect it."
 "ええ。シャルル村だけでなく、この谷に生きるすべての命のためにも……
 ここで退くことはできません。","Yes. For the sake of Charlulu Village and every living thing in the valley...
 we can't retreat now."
-テララ……すまんのう。,Terara...I'm sorry.
+テララ……すまんのう。,Terara... I'm sorry.
 わしがルルカを預けたばかりに、おぬしに苦しみを背負わせてしまった。,"By leaving Luruka in your care, I burdened you with this pain."
 "この責はわしが負うべきものじゃ。
 命を賭して、ルルカの命を救う方法を探そう。","It's my responsibility to bear.
@@ -74200,7 +74200,7 @@ We've forgotten how harsh the past was."
 無慈悲な殺戮と向き合う覚悟はあるのか？","Can you bear to watch the people beside you fall one by one... to be parted from your family...?
 Are you ready to face a merciless slaughter?"
 わ……私は……平気よ！,I... I can handle it!
-それは……わかりません……,That... I don't know...
+それは……わかりません……,I... I don't know...
 "おぬしらにそんな苦しみを味わわせたくはない……
 だから、わしが決断せねばならん。","I don't want any of you to know that suffering...
 That's why the decision must be mine."
@@ -74373,7 +74373,7 @@ Yggdrasil's Karma draws plenty of Kibo
 to keep me company in the Garden of Evergreen."
 毎日いろいろなキボとお話しして、谷で起こることに耳を傾けていると……,I talk with all sorts of Kibo every day and hear what's happening in the valley...
 ガーデンから出なくても、谷のなかを歩き回った気分になれるのよ。,It feels as if I've walked all over the valley without ever leaving the garden.
-素敵な暮らしですね！,What a wonderful life!
+素敵な暮らしですね！,What a wonderful way to live!
 "だけど、同じ場所を数百朔も守護し続けるのはやはりすごいことだぞ。
 このルミィさまにもできないのだ。","Still, watching over one place for hundreds of cycles really is an achievement.
 Even Lumi-sama couldn't do that."
@@ -75961,7 +75961,7 @@ With their help, we can put an end to what the Karma Drainers are doing."
 だから、あなたのカルマで呼び掛ければ、きっと応えてくれるはずよ。","Starborn, the bond between you and the Kibo
 is stronger than most would think possible.
 I'm sure they'll answer if you call to them with your Karma."
-わかった。やってみるよ！,Got it. I'll   try it!
+わかった。やってみるよ！,Got it. I'll try!
 キボたちの力を信じるよ。,I trust our    Kibo.
 キボたちの力を、見せるときがきたね！,Show them what Kibo can do!
 "さあ、やってごらんなさい。
@@ -76112,7 +76112,7 @@ Rudalis will rise at any moment. We'll face it even if it costs us our lives!"
 "シフォンの言うとーり！
 ここまで来たら、もうやるしかないのだ！","Chiffon's right!
 We've come this far. Now we've got to see it through!"
-ええ、そうね。,"Yes, that's right."
+ええ、そうね。,"Yes, you're right."
 "すごく怖いけど……
 わたしも！最後まで戦う！","I'm scared, but...
 I'll fight too! All the way to the end!"
@@ -76156,7 +76156,7 @@ My own weakness has brought all of you to this..."
 「歳月が流れ、豊錦が幾度巡ろうとも」,"""However much time passes, however many times the Harvest and Bloom Cycles turn..."""
 「私の歩みは、お前とともにある――」,"""I will walk beside you—"""
 タナ……この子たちは……みんな、あなたの子孫なのですか？,Tana... Are all these little ones... your descendants?
-安心したぞ。,I'm relieved.
+安心したぞ。,That puts my mind at ease.
 いつのまにかお前にも、命を預けられる家族がこんなにも増えた。,"And somewhere along the way, your family grew. Look how many of them you'd trust with your life now."
 そう、だったのですね……あなたたちは、ずっとわたしのそばに……,Now I understand... You've been beside me all this time...
 流れゆくときのなかで、わたしたちの命はあまりに儚い。,Our lives are so brief against the passing of time.
@@ -76317,7 +76317,7 @@ It seems that black Stella Card took that power away..."
 I never knew such a thing existed."
 シャルル、体は平気なの？,"Charlulu, are you feeling all right?"
 わたし？安心して、わたしは大丈夫です！,"Me? Don't worry, I'm fine!"
-けれど……封印が破れれば、あなたの体にも影響があるはずだわ。,"But... if the seal is broken, it should affect your body too."
+けれど……封印が破れれば、あなたの体にも影響があるはずだわ。,"But... if the seal is broken, it must be affecting your body, too."
 まさか……ルルカはまだ危険な状況なのか？,Wait... Is Luruka still in danger?
 "メーツァ、お姉ちゃん……
 心配してくれてありがとう。","Metsa, sis...
@@ -76441,7 +76441,7 @@ and a rite to comfort the souls of the departed."
 It's time for our—"
 タナの火祭りのために！,Tana's Fire Festival!
 ルルカ、本当にもう大丈夫？まだ休んでいたほうが……,"Luruka, are you really all right? Maybe you should rest a little longer..."
-いいえ、もうすっかり元気です。,"No, I'm completely fine now."
+いいえ、もうすっかり元気です。,"No, I'm all better now."
 "眠っているあいだ、ずっと……
 長い夢を見ていたみたいでした。","The whole time I was asleep...
 it felt like I was having one long dream."
@@ -77526,7 +77526,7 @@ I'm saying this place could have something to do with a people we thought were j
 きっと大きな秘密が隠されてるに違いないわ。","Anyway, these ruins and their mechanisms...
 There must be some big secret hidden here."
 地底に隠された秘密か……それってなんなんだろうな？,"A secret hidden underground, huh... I wonder what it is?"
-そこまではわからないけど……,"I don't know that much, but..."
+そこまではわからないけど……,"That, I don't know..."
 "それもそうか……まあ、深く考えてもしかたないって！
 まずは出る方法を考えないとな！","Right... Well, no point thinking too hard about it!
 First we have to figure out how to get out!"
@@ -78289,7 +78289,7 @@ Red Scorpion could come back."
 念のため、私とルミィはここで待機します。,"Lumi and I will stay here, just in case."
 うんうん！ここはシフォンとあたしに任せるのだ！,"Yup, yup! Leave this to Chiffon and me!"
 よーし、すぐに戻って来るからな！,Right! We'll be back in no time!
-ええ、気をつけてくださいね。,"Yes, please be careful."
+ええ、気をつけてくださいね。,All right. Please be careful.
 "{playerName}……
 本当にあの人が伝説の星臨者なの？","{playerName}...
 Could they really be the legendary Starborn?"
@@ -78678,7 +78678,7 @@ That way, when the journey ends, I won't have any regrets."
 どっちがさきに目標を達成できるか競争だね！,Let's see which of us reaches our goal first!
 よろこんで。,You're on.
 きっとこちらが勝つよ。,I'll beat you  to it.
-うん！約束だよ！,Yeah! It's a promise!
+うん！約束だよ！,Yeah! That's a promise!
 えへへっ、それはどうかな？,"Hehe, we'll see about that!"
 "よし！いまは余計なことは考えないで、
 しっかり休まなきゃね！","Right! That's enough worrying for tonight.
@@ -78882,7 +78882,7 @@ All this belongs to the lady?"
 We aren't trespassers! Stop—"
 こちらに、どのようなご用件でしょうか？,What brings you here?
 あ、えっと……実は……,"Oh, um... actually..."
-お答えください。,Please answer.
+お答えください。,Please answer the question.
 "斧を持って走り回るなんて。
 メイドは、いつも優雅に！","Running around with an axe...
 A maid must always be graceful!"
@@ -79817,7 +79817,7 @@ They came with me when they heard about the accident."
 もしかして救助された鉱員さん、かな？","And this young woman...
 Are you one of the miners they rescued?"
 ああ、あたしはゾーエ。来てくれて感謝するよ。,"Yeah, I'm Zoe. Thanks for coming."
-なかの状況はどうなってるの？,What's the situation inside?
+なかの状況はどうなってるの？,What's it like in there?
 "地震はもう収まっていて、ほとんどの鉱員は脱出できているんだ。
 だけど、落盤のせいで5名ほどなかに閉じ込められてしまっていて。","The shaking's stopped, and most of the miners got out.
 But the cave-in left about five people trapped inside."
@@ -79912,7 +79912,7 @@ Let's see what this little one has to say."
 Could you help us move this rock?"
 ワァワァ、ワワワァ～,"Wuff, wuff! Wuff-wuff-wuff..."
 ふむふむ、ふむふむふむ。,"Mm-hmm. I see, I see..."
-なるほど！それはいいな！,I see! That's great!
+なるほど！それはいいな！,"Oh, I see! Great idea!"
 その子はなんて言ってるの？,What did the little one say?
 "スターリンクした仲間がなかに閉じ込められてるけど、
 怖くて入れないから、あたしたちに助けて欲しいらしい。","The miner this Almaro has a Star Link with is trapped inside,
@@ -81395,7 +81395,7 @@ If you ever need anything, please don't hesitate to ask."
 "なにを仰っているのかは、わかりませんが……！
 ごめんなさい……やはり、持ち込むべきではありませんでしたよね！","I cannot understand what you are saying, but...!
 Oh, forgive me. I should not have brought it inside!"
-いや、構わないよ。,"No, it's fine."
+いや、構わないよ。,Not at all. I don't mind.
 "到着して早々、大活躍じゃないか。
 フリスにもすっかり馴染んでいるようだ。","You've hardly arrived and already made quite a name for yourselves.
 I see you're settling right in here in Fleece."
@@ -83488,7 +83488,7 @@ My crimson bullet can pierce anything!"
 一千万！！,Ten million!!
 いやぁっ！,Nooo!
 確保しました。,I've apprehended her.
-どうしてここに？,Why are you here?
+どうしてここに？,What are you doing here?
 "ギルドの依頼を受け、指名手配犯の捕縛に参りました。
 調べによると、彼女こそ件のロジニア連邦爆弾魔……
 懸賞金は一千万ユニにも上ると。","I took a commission from the guild to apprehend a fugitive.
@@ -84388,7 +84388,7 @@ Lumi-sama wants a look, too!"
 見せてもらえるかな？,Can we see it?
 大切なものだから……,It's precious  to you...
 大切なものだから、軽々しく見せることはできないよね？,"It's precious to you. You can't just show anyone, can you?"
-いいえ……構いません。,No...it's fine.
+いいえ……構いません。,No... I don't mind.
 お見せするだけなら……,As long as you only look...
 実は、もう目のまえにあるのです――,It is right here before you already—
 辰皇帝から託された玉璧が……,the jade disc entrusted to us by the Chen Emperor...
@@ -85450,7 +85450,7 @@ If you want a life of adventure, you must train more with Ral and the others!"
 新しい靴を試すいい機会じゃ、散歩がてらに取りに行くかのう。","Now that you mention it, I do seem to recall burying it at the foot of a totem pole.
 A fine chance to try my new shoes. Shall we take a stroll and fetch it?"
 さあ、{playerName}、ともに行くとしよう。,"Come, {playerName}. Let us go together."
-おう！村長、{playerName}、どこに行くんだ？,"Oh! Village Chief, {playerName}, where are you going?"
+おう！村長、{playerName}、どこに行くんだ？,"Oh! Chief, {playerName}! Where are you off to?"
 "{playerName}と遠吠え平原まで行くところじゃ。
 この間の宝探しを終わらせるためにな。","We are on our way to Wolfhowl Plains, {playerName} and I.
 To finish that treasure hunt from the other day."
@@ -85883,7 +85883,7 @@ How did Beaver's creation turn out?"
 設計までしてしまうとはのう。","To take inspiration from one little carving and devise a fish-passage waterwheel,
 then even draw up plans for it..."
 見事じゃ……先祖の『作品』を直しただけでなく、その先祖さえできなかったことを、やり遂げるとは。,"Splendid... Not only repairing the ancestors' ""creation"", but accomplishing what even they could not."
-わしもこんな創造的なものを見たのははじめてじゃ。,This is the first time I've seen something so creative.
+わしもこんな創造的なものを見たのははじめてじゃ。,Even I have never seen anything so inventive.
 当然だよ。この子は未来のマスティーバなんだから。,Of course. This little one is a future Master Beaver.
 "ともかくビリバーも、これで成功への第一歩を
 踏み出したわけじゃな。","In any case, Beaver has taken
@@ -86663,7 +86663,7 @@ and let me watch that beautiful struggle and despair. Ahahahaha!"
 ほかのみんなは？,What about the others?
 ホルンたちのことですか？すでにフリスからの退去を命じられ、終身再入国を禁じられました。,Horn and the others? They've been ordered out of Fleece and banned from ever returning.
 なぜか、領主さまは僕だけ大目に見てくださって……,"For some reason, the lord chose to be lenient with me alone..."
-あなたは共犯ではないからだ。,Because you're not an accomplice.
+あなたは共犯ではないからだ。,Because you weren't an accomplice.
 え？それは……どういう意味ですか？,Huh? What... do you mean by that?
 密かに灯火でキボに警告し、森番の注意を引いたのは、あなたなのだろう。,"You were the one using a light to warn the Kibo and draw the Forest Warden's attention, weren't you?"
 気づかれていたんですね……,So you noticed...
@@ -87366,7 +87366,7 @@ You lie down for a little nap and before you know it, you've overslept."
 "本当にごめんなさい……
 最近、昼は戦闘の訓練をして、夜は畑仕事の練習をしてたから、そのせいかも……","I'm so sorry...
 I've been training for combat by day and practicing farming at night. Maybe that's why..."
-畑仕事の練習？,Practicing farm work?
+畑仕事の練習？,You've been practicing farming?
 "うん、夜に練習していたの……
 わたしもリリカさんみたいに、みんなの生活に役立つ食べものを育てたくて……","Yes, I've been practicing at night...
 I wanted to grow food for everyone, like Lilica-san does..."
@@ -88232,7 +88232,7 @@ So that's what that knot meant..."
 "――メーツァさまに会うのは遠慮しておくわ。
 というわけで、星臨者さん、妖精さま。わたしたちはここまでよ。","—We won't be visiting Metsa-sama.
 This is as far as we go, Starborn, Great Fairy."
-は？どうしてなのだ？,Huh? Why is that?
+は？どうしてなのだ？,Huh? Why not?
 "ボクたちはみんな、メーツァさまを心からうやまってるし、感謝してるんだ。
 ずっとこの谷を見守ってくれて、ルダリスとの戦いで助けてくれて……","We all respect Metsa-sama deeply, and we're grateful.
 For watching over the valley all this time, and helping us fight Rudalis..."
@@ -90459,7 +90459,7 @@ Let's go and look for food together later!"
 "ねえ、この服はどうかしら。
 気に入ったなら、そのままあなたたちにあげるわ。","How about this outfit?
 If you like it, it's yours."
-えっ？いいの？,Huh? Is that okay?
+えっ？いいの？,Huh? Can I really?
 "もちろんよ。
 だってあなたたちは、私の大切な友達を見つけてくれたんだもの。","Of course.
 You found my dear friend for me, after all."
@@ -92245,7 +92245,7 @@ A village this peaceful is paradise!"
 ただ、実はひとつだけ気になることがありまして……,"Actually, there is one thing that's been puzzling me..."
 気になること？,Something on your mind?
 ……かいがら。,...Shells.
-貝殻？,Seashells?
+貝殻？,Shells?
 "知っての通り、貝殻はシャルル村の通貨です。
 ここでは命のように大切なんですよ。","As you know, shells are Charlulu Village's currency.
 They're as precious as life itself here."
@@ -92627,12 +92627,12 @@ Let's get you some water first."
 手遅れでもう取り返しがつかない……","Sniff... I got here too late...
 It's too late to put things right..."
 だれか危険な目に遭ったの？,Was someone in danger?
-いったいなにがあったの？,What on earth  happened?
+いったいなにがあったの？,What happened?
 "うぅ……うわぁぁん……！あのね、全部わたしのせいなの……
 わたしが来るのが遅かったせいで果物がどれも熟しすぎちゃって……","Sniff... Waaah...! It's all my fault...
 I got here too late, and all the fruit was overripe..."
 収穫できないまま、地面に落ちて腐っちゃったの……うぅぅぅぅ……,It fell off and rotted before I could pick it... Sniff...
-たしかに脆いね。,It's certainly fragile.
+たしかに脆いね。,They sure are fragile.
 あまり落ち込まないで。,Don't let it   get you down.
 "ゴホン……あ、そういうことなんだね。
 よかったら、木に残っている果物の収穫を手伝う？","Ahem... Oh, that's what happened.
@@ -93074,7 +93074,7 @@ Maybe we can bring some to Teaga one day."
 {playerName}さん、見て！ティーガが助けに来てくれたよ！,"{playerName}-san, look! Teaga came to help us!"
 あれは……ティーガの仲間？,Is that... one of Teaga's companions?
 すごい迫力！,Look how fierce it is!
-僕たちを守ってくれてる！,They're protecting us!
+僕たちを守ってくれてる！,It's protecting us!
 見事な連携だね！,What amazing teamwork!
 これが家族の力ってやつなのかな！,Maybe this is the power of family!
 "ガルティガーとティーガの息はぴったりだった。
@@ -93965,7 +93965,7 @@ on the way here..."
 ほら、こっちこっち！,"Come on, this way!"
 ちょ……引っ張らないで。どうしたの？,Wait... quit pulling me. What's going on?
 ほら、見て……,"Here, look..."
-もう一回！もう一回！,One more time! One more time!
+もう一回！もう一回！,Encore! Encore!
 エリーナ！飲みものが足りないよ！,Elina! We're running out of drinks!
 "ふふっ、うちね。
 こういう光景を眺めるのがだーい好きなの。","Hehe, you know what?
@@ -94358,7 +94358,7 @@ You don't look like you're here to talk business."
 俺を止めに来たのか？,Here to stop me?
 まあ、そうだね。,Something like that.
 ふん、来ると思っていたんだ。,Hmph. I knew you'd come.
-出てこい！,Come out!
+出てこい！,Get out here!
 "おい、どうする？
 だれをぶっ飛ばせばいいんだ？","Hey, what's the job?
 Who d'you want us to clobber?"
@@ -94859,7 +94859,7 @@ Please have some while it's warm."
 "秘伝の隠し味も入れてみたんですよ。
 きっと、甘い口当たりになっているはずです。","I even put in a secret ingredient.
 It should give the dish a pleasant sweetness."
-えと？,Huh?
+えと？,Um...?
 うぅ……せーりんしゃ……これも、くんれん？,Ugh... Starborn... Is this practice too?
 ルルカの注意を引きつける。,Get Luruka's   attention.
 アビィの代わりに薬を飲む。,Take Abby's    medicine.
@@ -95226,7 +95226,7 @@ Is that why you won't take your medicine?"
 ……ん？ピカピカ？,...Huh? Something shiny?
 アビィ……アビィ、起きて！,"Abby... Abby, wake up!"
 せーりんしゃ……さがしに来てくれたの？,Starborn... You came to find Abby?
-ほんとうにそうかな？,Is that really true?
+ほんとうにそうかな？,Are you sure about that?
 "パパとママの帰り、ずっと待ってたね。
 シンフォーリア……それに、メーツァのことも……","You waited an awfully long time for Mama and Papa to come back.
 And you waited for Symphoria... and Metsa, too..."
@@ -95819,7 +95819,7 @@ It's an impenetrable fortress! How dare you call it a ruin!"
 即刻出て行け！留まるなら容赦はしない！","You're up to something.
 Out. Now. Stay, and I won't go easy on you!"
 なにごとだ。騒々しい。,What's all this commotion?
-お前は……,You are...
+お前は……,You're...
 いい体つきをしているな。,Hm. Fine build you've got.
 わかったぞ！お前は今日入隊した新兵だろう！,I've got it! You're the new recruit who enlisted today!
 新兵？,A recruit?
@@ -96323,7 +96323,7 @@ Looks like they're getting along better and better."
 （小玉……）,(Xiaoyu...)
 小玉、大丈夫？,"Xiaoyu, are you all right?"
 侠客さん、ひと口どう？桃花餅、まだ食べたことないよね？,"Want a bite, Wanderer? You've never had a peach blossom cake, right?"
-……いいの？,...Is that okay?
+……いいの？,...Can I?
 こんなにたくさんあるんだもん……ひとつくらい気づかれないよ。,We've got so many... nobody's going to miss just one.
 ほら、半分こ。,"Here, we'll split it."
 "甘くてサクサク！
@@ -96515,7 +96515,7 @@ This may be a Lost Realm, and all of this just a memory...
 But I won't let anyone destroy that memory!"
 うん、心を決めたなら手伝うよ。だって――,"Yeah. If that's what you want to do, I'll help. After all—"
 縁を断ち切るよりも……,Don't sever    the bond...
-ハッピーエンドのほうがいい。,A happy ending is better.
+ハッピーエンドのほうがいい。,Happy endings are better.
 凶獣を退治するほうが得意だよ。,I'm better at fighting fiendbeasts.
 縁を断ち切るより、ふたりが結ばれる結末のほうが好きだよ。,I'd rather see those two end up together than break their bond.
 うん！侠客さん、行こう！,"Yeah! Let's go, Wanderer!"
@@ -96935,7 +96935,7 @@ I picked up a little while playing with the village children."
 わたしと正々堂々キボファイトしましょう！","{playerName}-sama, think of it as a bit of fun.
 Shall we have a fair Kibo Duel?"
 さすが星臨者さま、わたしの負けですね。,"Well played, Starborn. The match is yours."
-ですが、とても楽しかったです。ありがとうございました。,But it was a lot of fun. Thank you very much.
+ですが、とても楽しかったです。ありがとうございました。,But it was so much fun. Thank you.
 "キボファイトのことですが……
 最初は、キボたちを傷つけ合わせる悪しき風習だと思っていました……","About Kibo Duel...
 I used to think it was a cruel custom that made Kibo hurt each other..."
@@ -97235,7 +97235,7 @@ That's our ""Fleece Kibo Duel Ambassador""!"
 かわいくて魅力いっぱいの受付係、フリスの元気な猫娘！,"Your cute, charming receptionist and Fleece's favorite cat girl!"
 フリスのグランドマスター、メイプル！登場にゃ！,"Make way for Maple, Grandmaster of Fleece, meow!"
 メイプル！？,Maple?!
-ふっふっふ、びっくりした？,"Hehehe, were you surprised?"
+ふっふっふ、びっくりした？,"Hehehe, surprised?"
 "かわいい猫娘はなんでもできるんだから。
 キボマスターの試練を乗り越えられるか、このメイプルがたしかめてあげる！","A cute cat girl can do anything!
 Maple's here to see if you can pass the Kibo Master trial!"
@@ -97568,7 +97568,7 @@ Where's the fun in fighting if I don't?"
 村に向かって突進してる！,Charging at    the village!
 ふふん、ここからが本番だ！,"Hah, now the real hunt begins!"
 ボアラーガども、覚悟はいいか！？,"Ready for me, Boaraga?!"
-（ボアラーガは返事できないんじゃ……）,(Boaraga can't reply...)
+（ボアラーガは返事できないんじゃ……）,(I don't think Boaraga can answer you...)
 （でも、なんだかワクワクしてきた！）,(I'm getting   excited!)
 星臨者、一気に行こう！,"Starborn, let's charge!"
 アタシとアンタでやっつけるぞ！,We'll take them down together!
@@ -97584,7 +97584,7 @@ Only as dusk fell did we finally drive the Boaraga back to their territory."
 この草原がお気に入りなのも、星がよく見えるからです。,That's why this meadow is Royle's favorite: it has such a clear view of the stars.
 パートナーになったばかりのころ、この子は荒い気性が抑えられなくて……,"When we first became partners, Royle had such a wild temper..."
 当時は暴れ馬として有名でした。,"Back then, Royle was notorious for being a wild horse."
-（いまでもそうだけど……）,(Even now...)
+（いまでもそうだけど……）,(That hasn't changed...)
 （シャルがいると落ち着くんだな……）|（シャルがいると落ち着くんだね……）,(Calmer around Shalle...)|(Calmer around Shalle...)
 でも、星空を見上げていると、不思議と穏やかになるのです。,"But gazing at the stars always calms Royle down, somehow."
 "パートナーはお互いに影響し合うもの。
@@ -97655,7 +97655,7 @@ and lead everyone into the light..."
 もしかしたら碧い空の下、大きく翼を広げて飛ぶ美しい夢を見ているのかもしれない。,Perhaps Faridah was dreaming of spreading her wings beneath a blue sky.
 どう？目を離せなかったでしょう？,"Well? You couldn't look away, could you?"
 謙遜しないんだね……,Not very       modest...
-自信があるんだね……,You must be    confident...
+自信があるんだね……,You sure are confident...
 ふん、当然よ。剣技には絶対の自信があるわ。,"Hmph, of course. I know what I can do with a sword."
 "これは『召雷の儀（タン・デクレール）』。
 剣が宙を舞う間に、雷元素を纏うの。","This is the ""Thunder-Summoning Rite.""
@@ -97707,7 +97707,7 @@ Stay and witness every last bit of my hard work today!"
 Obeying the command, I decided to ""witness"" that beautiful sword dance to its very end."
 うっ、な、なにが……！くうっ……これは！,"Ugh, w-what...?! Nngh... This is...!"
 ううっ！こ、この法陣のことを、忘れていたなんて……,Ugh! H-how could I have forgotten this spell array...?
-ですが、これでもう、悩んだり、苦しむことは……,"But now, I won't have to worry or suffer anymore..."
+ですが、これでもう、悩んだり、苦しむことは……,But now... I'll never have to worry or suffer again...
 いっそ、このまま、長い眠りについてしまえば……,Perhaps I should simply... sink into a long slumber...
 香子！大丈夫！？,Xiangzi! You   okay?
 長い眠りって……どういうこと？,A long         sleep...?
@@ -98229,7 +98229,7 @@ How did Jiang Li know what I came to buy?)"
 江離はそんな『古風』な話し方はしないよ。,"Jiang Li does not talk in such an ""old-fashioned"" way."
 小玉かな。,Maybe it's     Xiaoyu.
 江離の双子の兄弟かな。,Jiang Li's     twin?
-ロミミかな！,Maybe it's     Romimi!
+ロミミかな！,"Romimi, I bet!"
 うぅっ！,Ugh!
 当たったみたいだね。,Looks like I guessed right.
 江離に双子の兄弟なんていないってば！,Jiang Li doesn't have a twin!
@@ -104723,7 +104723,7 @@ WEAK,WEAK
 アニマの所持枠がいっぱいです。整理してから再度お試しください。,Anima inventory full. Make space and try again.
 一時採集動作中,Gathering Animation in Progress
 現在の設置可能設備数：%s/%s,Facilities You Can Place: %s/%s
-読み込み中……{0}%,Loading...{0}%
+読み込み中……{0}%,Loading... {0}%
 左右の矢印を押すとページを切り替えられます。読み終わると閉じられます。,Use the left and right arrows to turn pages. You can close this when you're done.
 生成したこれに問題がある　責任者を呼べ,There's a problem with what you made. Get whoever's in charge.
 現在のハンターレベルは<color=#e7782d>{0}</color>、今回の出征の推奨レベルは<color=#e7782d>{1}</color>です。狩猟難度は<color=#71a83f>低め</color>です。,Hunter Lv. <color=#e7782d>{0}</color>. Recommended for this expedition: Lv. <color=#e7782d>{1}</color>. Hunt difficulty: <color=#71a83f>Low</color>.
@@ -105075,7 +105075,7 @@ The test will determine whether your setup has high or low latency."
 現在のマップでは騎乗できません。,You can't mount on this map.
 サーバーリストを取得できませんでした。,Couldn't retrieve the server list.
 対象の装備が存在しません。,This gear doesn't exist.
-{0}をブロックリストから解除しました。,Removed {0} from the block list.
+{0}をブロックリストから解除しました。,Removed {0} from your blocklist.
 挑戦済み,Attempted
 キボを育てる,Raise a Kibo
 {0}以下の品質,Quality {0} or Lower
