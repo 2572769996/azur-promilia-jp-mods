@@ -5708,7 +5708,7 @@ MAX,MAX
 本当に？,Really?
 危機討伐を3回クリアする,Clear Crisis Hunts x3
 谷で最も開けた場所。中央にある水晶を上から下まで見ることができる。周辺には穏やかな動物が多いが、見るなり襲いかかってくるものもいるので注意しよう。,"The most open spot in the valley, with a clear view of the crystal at its center from top to bottom. Most animals nearby are docile, but some attack on sight."
-谷の南部にある村。オオカミ族に率いられた獣人たちが住んでいる。暮らしやすく、住民はみんな気さくだ。土産に狩った獲物を持っていけば、きっと喜んでくれるだろう。,"A village in the south of the valley, home to Furrians led by the wolf clan. It's a pleasant place to live, and the residents are friendly. Bring them some game from your hunt and they'll be delighted."
+谷の南部にある村。オオカミ族に率いられた獣人たちが住んでいる。暮らしやすく、住民はみんな気さくだ。土産に狩った獲物を持っていけば、きっと喜んでくれるだろう。,"A village in the south of the valley, home to Furrians led by the lupines. It's a pleasant place to live, and the residents are friendly. Bring them some game from your hunt and they'll be delighted."
 アサシン,Assassin
 バブル,Bubble
 波浪,Waves
@@ -7439,7 +7439,7 @@ for rewards in the shop!"
 初期ステータスのアップ、よき友の初期好感度の増加、新たなサポートのよき友の解放,"Raise starting stats and starting Bond with close friends, and unlock new friends who can help."
 なんどもプレイして、もっとたくさんの『狩猟ポイント』を獲得しよう！,"Play again to earn more ""Hunting Points""!"
 『試練』では、達成済みエンディングのステータスを使って、より強い獲物を狩れるんだにゃ！,"In ""Trials,"" you can use the stats from an ending you've reached to hunt tougher prey!"
-最終的な出征ポイントは冒険者ギルドのランキングに記録されるよ。試練の最終順位も忘れずに確認してね！,Your final expedition score goes on the Adventurers' Guild leaderboard. Remember to check your final trial rank!
+最終的な出征ポイントは冒険者ギルドのランキングに記録されるよ。試練の最終順位も忘れずに確認してね！,Your final expedition score goes on the Adventurer Guild leaderboard. Remember to check your final trial rank!
 今回は、<color={highlight}>『居合』</color>を選択してみよう！,"Let's try <color={highlight}>""Quick Draw""</color> this time!"
 千代さんが巡り会ったよき友が増えたよ。,Chiyo's made more close friends!
 出発前に、忘れずによき友を冒険へ誘うにゃ！,"Before setting out, remember to invite your close friends along!"
@@ -9939,7 +9939,7 @@ Sure! Where should I start?"
 
 ……あの、わたしの力が必要なときは、すぐに駆けつけますから！
 よろしくお願いします！","I'm Luruka.
-I'm of the wolf clan of Charlulu Village, and I serve as its shaman.
+I'm one of the lupines of Charlulu Village, and I serve as its shaman.
 I still have much to learn, but I'll do my best!
 
 Um, if you ever need me, I'll come running!
@@ -12336,7 +12336,7 @@ Take a look!"
 まずはここを押して、千代さんがこれまでに習得した新しい剣技を確認しよう！,"First, press here to check the new sword techniques Chiyo has learned!"
 準備は整った。勇気を出して、この出征に臨もう！,You're ready. Take a deep breath and head out on the expedition!
 <color={highlight}>よき友</color>ボタンを押してください。,Press <color={highlight}>Good Friends</color>.
-冒険者ギルドから新しい狩猟クエストが発行されたよ。確認しに行こう！,The Adventurers' Guild has posted a new hunting quest. Let's take a look!
+冒険者ギルドから新しい狩猟クエストが発行されたよ。確認しに行こう！,The Adventurer Guild has posted a new hunting quest. Let's take a look!
 <color={highlight}>クエスト確認</color>を押してください,Press <color={highlight}>View Quest</color>.
 <color={highlight}>購入</color>を押してください,Tap <color={highlight}>Buy</color>.
 宝の地図はこの場所を示してるね。ボタンを押して、『行動力』を消費して狩りに向かおう！,"The treasure map points right here. Tap the button to spend ""Energy"" and head out on the hunt!"
@@ -21828,7 +21828,7 @@ it seems to remain as tranquil and beautiful as ever, untouched by the passing y
 Yet behind that expressionless face, she always has just one concern: what to eat when she gets hungry."
 8月2日,08/02
 "村の人気者、元気なオオカミ族の少女。
-毎日山谷を飛び回り、どんな困難にあっても屈することはない。思考は単純でなにごともストレートに考え、裏表がまったくない。その真っ直ぐな気性から、シャルル村のみんなに愛されている。","A lively young wolf Furrian and the village favorite.
+毎日山谷を飛び回り、どんな困難にあっても屈することはない。思考は単純でなにごともストレートに考え、裏表がまったくない。その真っ直ぐな気性から、シャルル村のみんなに愛されている。","A lively young lupine and the village favorite.
 She races through the hills and valleys every day and never backs down from a challenge. She thinks simply, speaks plainly, and wears her heart on her sleeve. Everyone in Charlulu Village loves her for it."
 9月15日,09/15
 "つぼみのように繊細な若きシャーマン。
@@ -26346,7 +26346,7 @@ You didn't wake me 'cause I was sleeping so soundly?
 Ugh... You caught me off guard. Some hunter I am!
 N-next time you need me, just wake me right up, okay?"
 "アンタ、なんかオオカミ族の一員っぽくなってきたな。
-匂いも違うし、アタシたちみたいな耳やしっぽもないけど……『群れ』を導くヤツってカンジがする。……おい、なに笑ってるんだ！こっちは本気で言ってるのに！","You're starting to feel like part of the wolf clan.
+匂いも違うし、アタシたちみたいな耳やしっぽもないけど……『群れ』を導くヤツってカンジがする。……おい、なに笑ってるんだ！こっちは本気で言ってるのに！","You're starting to feel like one of the lupines.
 You smell different and you don't have our ears or tail... But you seem like someone who can lead a ""pack."" ...Hey, quit laughing! I mean it!"
 "うわあっ、これずっと欲しかったんだ！
 へへっ、いますぐ飾ってくる！","Whoa! I've been wanting this forever!
@@ -27194,7 +27194,7 @@ The scent of a free spirit that will never be bound."
 "オオカミ族と同じように、翼人にも鷹神の伝説が存在している。
 初代の『鷹主』は鷹神に育てられ、
 自然、天文、そして傷の治療まで、すべてを教わったという。
-やがて彼女は我が一族の英雄となり、鷹神も皆が憧れる伝説になった。","Like the wolf clan, we Wingfolk have our own legend of the Hawk God.
+やがて彼女は我が一族の英雄となり、鷹神も皆が憧れる伝説になった。","Like the lupines, we Wingfolk have our own legend of the Hawk God.
 They say the Hawk God raised the first Hawkguard
 and taught her everything from the ways of nature to the stars, and even how to tend wounds.
 She became a hero to our people, and the Hawk God a legend we all aspire to."
@@ -37032,7 +37032,7 @@ If you're too close, you'll be hit by Magatsumaru's <color={highlight}>counterat
 <actionkey>UI/Submit</actionkey> で<color={highlight}>よき友</color>ボタンを選択,Use <actionkey>UI/Submit</actionkey> to select <color={highlight}>Good Friends</color>.
 <actionkey>UI/Submit</actionkey> で<color={highlight}>試練</color>を選択,Use <actionkey>UI/Submit</actionkey> to select <color={highlight}>Trials</color>.
 <actionkey>UI/Submit</actionkey> で<color={highlight}>エンディングを適用</color>を選択,Use <actionkey>UI/Submit</actionkey> to select <color={highlight}>Apply Ending</color>.
-冒険者ギルドが新しい狩猟クエストを発行しました。<actionkey>UI/Submit</actionkey> で確認しに行きましょう！,The Adventurers' Guild has posted a new hunting quest. Press <actionkey>UI/Submit</actionkey> to take a look!
+冒険者ギルドが新しい狩猟クエストを発行しました。<actionkey>UI/Submit</actionkey> で確認しに行きましょう！,The Adventurer Guild has posted a new hunting quest. Press <actionkey>UI/Submit</actionkey> to take a look!
 <actionkey>UI/Submit</actionkey> で<color={highlight}>クエストを確認</color>,Use <actionkey>UI/Submit</actionkey> to <color={highlight}>view the quest</color>.
 <actionkey>UI/Submit</actionkey> で<color={highlight}>購入</color>,Press <actionkey>UI/Submit</actionkey> to <color={highlight}>buy</color>.
 宝の地図がこの地点を示しています。「行動力」を消費して狩猟に向かいましょう！,"The treasure map points to this spot. Spend ""Energy"" to go hunting!"
@@ -37610,7 +37610,7 @@ The ​Starflash ​Switch's ​ATK ​Amp ​is ​now ​equal ​to ​40% �
 「ニャンニャンラッシュ」による固定ダメージが50%増加する。","""Meow ​Rush"" ​now ​lasts ​24s ​and ​carries ​over ​when ​you ​switch ​the ​active ​character.
 Increases ​the ​Fixed ​DMG ​dealt ​by ​""Meow ​Rush"" ​by ​50%."
 元気な案内娘,Cheery ​Guide
-『冒険者協会の受付』と『キボファイト組合の案内人』を兼任している。,"Works as both the ""Adventurers' Guild Receptionist"" and a ""Kibo Duel Guild Guide""."
+『冒険者協会の受付』と『キボファイト組合の案内人』を兼任している。,"Works as both the ""Adventurer Guild Receptionist"" and a ""Kibo Duel Guild Guide""."
 お役に立ててうれしいなぁ～,I'm so glad I could help!
 躍動！夢幻の舞台,Dance! ​A ​Stage ​of ​Dreams
 "「ニャンニャンラッシュ」を獲得したキャラクターの攻撃力の増幅量はメイプルの攻撃力の8%分となる。
@@ -47463,7 +47463,7 @@ Especially if Anais-san is looking at you with a smile."
 依頼結果：解決済み
 彼に流れを説明して励まし、彼の影響を受けていっしょに緊張していたキボをなだめたの。
 試合後、彼は見事に勝利して、帰るまえにわざわざお礼を言いに戻ってきてくれたの。
-やっぱり励ましって本当に役に立つものなんだにゃ。","""Maple's Adventurers' Guild Work Log""
+やっぱり励ましって本当に役に立つものなんだにゃ。","""Maple's Adventurer Guild Work Log""
 Job Record No. 1327
 Client: Wells
 Request: Find a missing Kibo
@@ -55183,7 +55183,7 @@ Perhaps she and Ur felt more at home in Sprout Valley than in the grand manor...
 "コムギは一行をカルノン療養院の見学に連れて行った。テララは獣人の看護師アニスと再会し、芽吹の谷での生活について語り合った。
 共通語を学び、フリスに馴染むため、テララはしばらく療養院に残って手伝うことにした。","Komugi took the group to Carnon Sanatorium, where Terara met the Furrian nurse Anais again. They talked about life in Sprout Valley.
 Terara decided to stay and help at the sanatorium for a while so she could learn the Common tongue and get used to life in Fleece."
-コムギは一行を冒険ギルドへと案内し、依頼システムやキボファイトについて説明した。メイプルやリリィと出会った一行は、ギルドの情報ルートを把握すると、引き続き街の散策に出た。,"Komugi guided the party to the Adventurers' Guild and explained the quest system and Kibo Duel. After meeting Maple and Lily and learning how information flows through the Guild, the party headed back out to explore the city."
+コムギは一行を冒険ギルドへと案内し、依頼システムやキボファイトについて説明した。メイプルやリリィと出会った一行は、ギルドの情報ルートを把握すると、引き続き街の散策に出た。,"Komugi guided the party to the Adventurer Guild and explained the quest system and Kibo Duel. After meeting Maple and Lily and learning how information flows through the Guild, the party headed back out to explore the city."
 "コムギは一行を市庁舎の見学に連れて行き、フリスの象徴である『豊穣の女神』セレーシャと金麦穂カーニバルの大オークションを紹介した。
 星臨者は何者かに尾行されていることに気づき、その異変を調べることにした。","Komugi showed the group around City Hall and told them about Krisha, the ""Goddess of Abundance"" and symbol of Fleece, as well as the Golden Wheat Carnival's grand auction.
 The Starborn sensed someone following them and decided to find out who it was."
@@ -55326,7 +55326,7 @@ The Starborn cut Rex off in Harvest Valley. Realizing they'd uncovered his schem
 アビィは星臨者をカルマーナ湖畔へ連れて行き、末長く寄り添ってくれるようにと願いを込めて、キラキラ光るプレゼントを贈った。,"Abby took the Starborn to the shore of Lake Kalamana and gave them a shiny present, hoping they'd stay by her side for a long time."
 遊び疲れたアビィは星臨者のそばでだんだんと眠りに落ち、寝言を言いはじめた。星臨者は、かくれんぼのときには必ずアビィを見つけ出し、もう二度とひとりぼっちにはしないと約束したのだった。,"Tired from playing, Abby fell asleep beside the Starborn and began to talk in her sleep. The Starborn promised to always find her in hide-and-seek and never leave her alone again."
 "星臨者は冒険ギルドで、見覚えのあるしっぽを生やした女性を見かけた。
-その女性はどう見ても小玉が化けた姿だった。ただ依頼を出すだけなのに、なぜわざわざほかのだれかの姿に変装する必要があるのだろうか？好奇心から、星臨者は思わず、立ち去る小玉のあとを追うのだった。","At the Adventurers' Guild, the Starborn spotted a woman with a familiar tail.
+その女性はどう見ても小玉が化けた姿だった。ただ依頼を出すだけなのに、なぜわざわざほかのだれかの姿に変装する必要があるのだろうか？好奇心から、星臨者は思わず、立ち去る小玉のあとを追うのだった。","At the Adventurer Guild, the Starborn spotted a woman with a familiar tail.
 By any measure she was Xiaoyu in disguise. Why go to the trouble of taking someone else's form just to post a request? Out of curiosity, the Starborn couldn't help following Xiaoyu as she left."
 星臨者は街の外で小玉を見つけた。問い詰めると、小玉は依頼を出した目的を打ち明けた――それは、彼女の旧友と、ある関所にまつわる過去の出来事に関わるものだった。,The Starborn found Xiaoyu outside the city and asked her what she was doing. She explained that her request concerned an old friend and something that had happened at a mountain pass long ago.
 "小玉がまだ幼い狐だったころ、『灶娘』という旧友がいた。
@@ -59792,7 +59792,7 @@ I could see why Fleece had become such an important trading hub."
 この地図には……ロージア帝国行きの航路しか残ってないぞ？","Airships from Fleece used to go all over the place.
 But the only routes still on this map go to the Rosia Empire. See?"
 詳しく見てみようか？,Should I take a closer look?
-いいえ。,No
+いいえ。,No.
 "北にはロージア帝国、南には辰王朝、西にはシャルル村とアヴァリアンがある。
 大きな勢力に囲まれたフリスは、まさに商業の要衝と言える。","The Rosia Empire lay to the north, the Chen Dynasty to the south and Charlulu Village and Averian to the west.
 Surrounded by powers like these, Fleece certainly lived up to its name as a trading hub."
@@ -91687,7 +91687,7 @@ I'm sure I'll pass the trial now!"
 and pass your trial?"
 "うん。冒険者ギルドならぴったりじゃないかと思って。
 受付をして依頼を手伝いながら、いい縁も結べる。
-悪くなさそうじゃない？","Yes. The Adventurers' Guild seems perfect.
+悪くなさそうじゃない？","Yes. The Adventurer Guild seems perfect.
 Work at reception, help with requests, and form good bonds along the way.
 Sounds promising, doesn't it?"
 "なるほどね！そういうことなら、メイプルに任せて！
@@ -91695,7 +91695,7 @@ Sounds promising, doesn't it?"
 Ready, Xiaoyu-san?"
 "うーっ……でも、冒険ギルドの受付を代行することで、
 本当にいい『縁』を結べるのかな？","Ugh... But can I really form good ""bonds""
-by filling in at the Adventurers' Guild reception desk?"
+by filling in at the Adventurer Guild reception desk?"
 "大丈夫！メイプルを信じてよ！
 まあ、特別なコツがあるわけじゃないけど！","Don't worry! You can count on Maple!
 There isn't any special trick to it!"
@@ -107650,7 +107650,7 @@ it seems to remain as tranquil and beautiful as ever, untouched by the passing y
 ""The more precious something is, the more it's worth preserving beyond the reach of time."""
 天真爛漫で、幼く愛らしい見た目とは裏腹に、動物たちが近づくのをためらい、恐怖のあまり動けなくなるような竜族のオーラを放つ少女。しかし、無表情な彼女が心配していることはいつだってひとつだけ――おなかがすいたときに、なにを食べるかだ。,"Behind her innocent, adorable appearance, this young girl gives off a dragonkin aura so fearsome that animals hesitate to approach and sometimes freeze in terror.
 Yet behind that expressionless face, she always has just one concern: what to eat when she gets hungry."
-村の人気者、元気なオオカミ族の少女。毎日山谷を飛び回り、どんな困難にあっても屈することはない。思考は単純でなにごともストレートに考え、裏表がまったくない。その真っ直ぐな気性から、シャルル村のみんなに愛されている。,"A lively young wolf Furrian and the village favorite.
+村の人気者、元気なオオカミ族の少女。毎日山谷を飛び回り、どんな困難にあっても屈することはない。思考は単純でなにごともストレートに考え、裏表がまったくない。その真っ直ぐな気性から、シャルル村のみんなに愛されている。,"A lively young lupine and the village favorite.
 She races through the hills and valleys every day and never backs down from a challenge. She thinks simply, speaks plainly, and wears her heart on her sleeve. Everyone in Charlulu Village loves her for it."
 素直でおとなしく、純朴なシャルル村の村民。周囲の愛情に育まれながら鍛錬を続け、強靭な体を手に入れたが、心はまだ未熟で成長途中。だけど、心配はいらない。『角曲がりの一族』の意志を受け継いだ『原木』は、やがて最強の『盾』になるのだ。,"A gentle, unassuming villager from Charlulu Village.
 Raised with love, Katalua has trained hard and grown strong, though there's still some growing up to do.
@@ -107681,7 +107681,7 @@ In truth, she's usually the one who jumps in fright when a stranger approaches."
 "都市国家フリスでだれもが目にする冒険者ギルドの看板娘――メイプル。
 溢れる元気とキュートな「ネコパンチ」、そして抜群の記憶力で、訪れるすべての者に最高にエネルギッシュでプロフェッショナルなサービスをお届けする。
 まさに、なくてはならない黄金色の陽ざしのように。
-「そうそう！キボファイトのことなら、な〜んでもメイプルに聞いてね♪」","Maple—the poster girl of the Adventurer's Guild whom everyone sees in Fleece City.
+「そうそう！キボファイトのことなら、な〜んでもメイプルに聞いてね♪」","Maple—the poster girl of the Adventurer Guild whom everyone sees in Fleece City.
 With boundless energy, a cute ""Cat Punch,"" and an outstanding memory, she delivers the most energetic and professional service to every visitor.
 Truly like indispensable golden sunshine.
 ""That's right! If it's about Kibo Duel, ask Maple a~nything♪"""
@@ -108081,7 +108081,7 @@ Thank you for doing this for me."
 "オオカミ族と同じように、翼人にも鷹神の伝説が存在している。
 初代の「鷹主」は鷹神に育てられ、
 自然、天文、そして傷の治療まで、すべてを教わったという。
-やがて彼女は我が一族の英雄となり、鷹神も皆が憧れる伝説になった。","Like the wolf clan, we Wingfolk have our own legend of the Hawk God.
+やがて彼女は我が一族の英雄となり、鷹神も皆が憧れる伝説になった。","Like the lupines, we Wingfolk have our own legend of the Hawk God.
 They say the Hawk God raised the first Hawkguard
 and taught her everything from the ways of nature to the stars, and even how to tend wounds.
 She became a hero to our people, and the Hawk God a legend we all aspire to."
@@ -109799,7 +109799,7 @@ Drawn by the calls, Xiaoyu went to take a look, but it seems the owner of the ca
 <color=#bd5576>(Increases 【Insight】, 【Courage】, and 【Matchmaking】 attributes)</color>"
 "恐怖に顔を引きつらせたイザベラが、真っ白な顔で冒険者ギルドへと駆け込んできた。
 どうやらここ数日、彼女の家の前には気味の悪いものが置かれているらしい。「奇妙な形の不審物」、「不思議な匂いのする不審物」、そして「いまだにうごめく不審物」……。
-<color=#bd5576>（【洞察】、【勇気】検定を含みます。適切に対処すれば、イザベラとの絆が上昇するかもしれません。）</color>","Isabella, her face twitching with terror and pale as a sheet, came running into the Adventurer's Guild.
+<color=#bd5576>（【洞察】、【勇気】検定を含みます。適切に対処すれば、イザベラとの絆が上昇するかもしれません。）</color>","Isabella, her face twitching with terror and pale as a sheet, came running into the Adventurer Guild.
 It seems that for the past few days, creepy things have been left in front of her house. ""A suspicious object of strange shape,"" ""a suspicious object with a strange smell,"" and ""a suspicious object that is still squirming""...
 <color=#bd5576>(Includes 【Insight】 and 【Courage】 checks. If you handle it properly, your bond with Isabella may increase.)</color>"
 "花束を手に、ジョイスは農舎のまえに立った。ゆっくりと扉を叩き、心を込めて愛を告白したジョイスだが、扉の向こうからは悲鳴が上がった――『あっちへ行って！』
@@ -109849,7 +109849,7 @@ To everyone's surprise, a skinny Pepperling has slipped into the line! Oh no... 
 <color=#bd5576>（「寒悠悠」との絆が上昇します。予期せぬ収穫があるかもしれません。）</color>","When Han Youyou came to visit, Xiaoyu was clutching her head over a letter from Granny...
 <color=#bd5576>(Bond with ""Han Youyou"" increases. There may be an unexpected harvest.)</color>"
 "冒険者ギルドに、似たような苦情が絶えず寄せられている。どうやら1匹のオータミットが、強烈な異臭を放つ草を好んで拾い集め、体にまとわりつかせているらしい。やつが足を踏み入れる農地がどこであれ、そこの持ち主たちは決まってこう依頼してくる――一刻も早く追い払ってくれ、と。
-<color=#bd5576>（【縁結び】判定が含まれています。うまく対処すれば「オータミット」との絆値が上がるかもしれません。）</color>","The Adventurer's Guild keeps receiving similar complaints. It seems a single Autamit has taken a liking to picking up foul-smelling grass and plastering it all over its body. Whichever farmland it wanders into, the owners invariably make the same request—drive it off as soon as possible.
+<color=#bd5576>（【縁結び】判定が含まれています。うまく対処すれば「オータミット」との絆値が上がるかもしれません。）</color>","The Adventurer Guild keeps receiving similar complaints. It seems a single Autamit has taken a liking to picking up foul-smelling grass and plastering it all over its body. Whichever farmland it wanders into, the owners invariably make the same request—drive it off as soon as possible.
 <color=#bd5576>(Includes a 【Bond of Fate】 check. If you handle it well, your bond value with ""Autamit"" may increase.)</color>"
 "森の中から、心を引き裂くような泣き声が聞こえてくる。声のする方を見た小玉は、鏡花州の装束を纏った女性が顔を覆って泣き崩れているのを目にした。その口から「どうしよう……つらい……もう戻れないなんて……」といった言葉が漏れている。
 どうやら、女性は恋の悩みを抱えているようだ。小玉はこういった問題の解決には自信がある。急いで近づいて声をかけてみよう！
@@ -109893,20 +109893,20 @@ If it really is the Lake Goddess, then throwing something in should surely get h
 "888ユニを払って人を雇って先祖の墓参りを頼んだら、なんと墓を間違えられてしまった！
 遠く辰王朝の地に暮らす依頼人は激怒した。彼はみずからフリスを訪れ、冒険者ギルドへ、自身の先祖の墓を探し出してほしいという依頼を出したのだ。
 <color=#bd5576>（【縁結び】、【洞察】判定を含みます）</color>","I paid 888 Uni to hire someone to visit my ancestor's grave, and they got the wrong grave!
-The client, who lives far away in the land of the Chen Dynasty, was furious. He came to Fleece himself and put in a Request at the Adventurer's Guild to find his ancestor's grave.
+The client, who lives far away in the land of the Chen Dynasty, was furious. He came to Fleece himself and put in a Request at the Adventurer Guild to find his ancestor's grave.
 <color=#bd5576>(Includes 【Matchmaking】 and 【Insight】 checks)</color>"
 "冒険者ギルドに依頼が舞い込んだ。10000ユニを、ランプブラックの採鉱場まで運んでほしいという依頼だった。依頼主はひとりで向かうのが不安なのだという。
 この依頼にはどうも裏がありそうだ。メイプルは小玉に、この件を詳しく調査してほしいと頼んだのだが……
-<color=#bd5576>（【洞察】、【縁結び】判定が含まれます）</color>","A Request came into the Adventurer's Guild: transport 10000 Uni to the Lampblack Mine. The client says they're too uneasy to go alone.
+<color=#bd5576>（【洞察】、【縁結び】判定が含まれます）</color>","A Request came into the Adventurer Guild: transport 10000 Uni to the Lampblack Mine. The client says they're too uneasy to go alone.
 There seems to be something fishy about this Request. Maple asked Xiaoyu to investigate the matter in detail, but...
 <color=#bd5576>(Includes 【Insight】 and 【Affinity】 checks)</color>"
 "今日、冒険ギルドの入り口には長い行列ができていた。どうやら多くの者が依頼を出すために並んでいるようだ。
 小玉がどんな依頼を受けられるか確認しようとすると、怒ったエミリーが彼女の腕を掴んだ。
-<color=#bd5576>（「メイプル」との絆値を上げることができる。）</color>","Today, a long line had formed at the entrance of the Adventurers' Guild. It seemed many people were lining up to submit Requests.
+<color=#bd5576>（「メイプル」との絆値を上げることができる。）</color>","Today, a long line had formed at the entrance of the Adventurer Guild. It seemed many people were lining up to submit Requests.
 When Xiaoyu tried to Confirm what kind of Requests she could take, an angry Emily grabbed her arm.
 <color=#bd5576>(Increases Bond with ""Maple"".)</color>"
 "冒険ギルドの落とし物ボックスが爆発寸前だ。メイプルは小玉に手伝いを頼んだ。もし持ち主を見つけられれば、それもまた一つの良き『縁』となるだろう――
-<color=#bd5576>（「メイプル」との絆値を上げることができる。）</color>","The Adventurers' Guild's lost-and-found box is about to burst. Maple asked Xiaoyu for help. If they can find the owners, that too will be a good ""connection""—
+<color=#bd5576>（「メイプル」との絆値を上げることができる。）</color>","The Adventurer Guild's lost-and-found box is about to burst. Maple asked Xiaoyu for help. If they can find the owners, that too will be a good ""connection""—
 <color=#bd5576>(Increases Bond with ""Maple"".)</color>"
 "小玉は最近、テララから多くの有用なスキルを学んだ。本に書かれていたのだが、愛しい相手には「分かち合いたい」という気持ちを持つべきなのだそうだ。小玉は、こうした面白くて意義深いことを、星臨者と一緒にやりたくてたまらない！
 <color=#bd5576>（星臨者との絆が上昇します。）</color>","Xiaoyu has recently learned many useful Skills from Terara. It was written in a book that one should hold the feeling of wanting to ""share"" with a beloved partner. Xiaoyu can't wait to do these fun and meaningful things together with the Starborn!
@@ -109932,7 +109932,7 @@ Pushed forward by those words, Xiaoyu decided to join Kibo Duel. The moment she 
 <color=#bd5576>（【縁結び】、【洞察】の判定を含みます）</color>","Symphoria has recently noticed several odd couples in the dining hall. She vaguely sensed the complicated, baffling emotional entanglements between them, but didn't know how to advise them. Just then, to solve this difficult problem, Komugi introduced Xiaoyu to her!
 <color=#bd5576>(Includes 【Matchmaking】 and 【Insight】 checks)</color>"
 "冒険ギルドへの依頼が急増中だ！コムギは依頼の達成を手伝ってもらおうと、小玉をメイプルに紹介した。これでまた、新たな縁が生まれるに違いない……
-<color=#bd5576>（「コムギ」との絆値を上げることができる。）</color>","Requests to the Adventurers' Guild are surging! Komugi introduced Xiaoyu to Maple so she could help complete the Requests. This will surely give rise to yet another new connection...
+<color=#bd5576>（「コムギ」との絆値を上げることができる。）</color>","Requests to the Adventurer Guild are surging! Komugi introduced Xiaoyu to Maple so she could help complete the Requests. This will surely give rise to yet another new connection...
 <color=#bd5576>(Increases Bond with ""Komugi"".)</color>"
 "早朝、領主邸の厨房には、どこか焦げ臭い匂いが漂っていた。
 キャスベルはこんがりと黄金色に焼き上がったメイプルシロップパンケーキを、ナナチャは香ばしい匂いが鼻をくすぐる塩漬け肉のサンドイッチを手に持ち、互いに睨み合って火花を散らしている。
@@ -110051,7 +110051,7 @@ In the morning forest, he had seen a beautiful figure. That person's dance in th
 なんと。1匹の痩せたカラベッコが列のなかに紛れ込んでしまった！大変だ……グレナードがカラベッコに対して攻撃の構えを見せている！,What! A scrawny Pepperling has wandered into the line! Oh no... Grenard is showing an Attack stance toward the Pepperling!
 小玉は実演を交えながら、痩せ細ったペパーバードに諭すように語った。もし君がグレイニーたちと同じように麦粒を拾い集める役目を果たし、グレナードやグレイターグを敬うことができれば、この群れのなかでやっていけるかもしれない、と。その甲斐あってか、ペパーバードは無事にこの群れの一員として認められたのだった。,"Xiaoyu, with demonstrations, spoke to the skinny Peppa Bird as if reasoning with it. If you fulfill your role of gathering wheat grains like Grainy and the others, and can respect Grenard and Graintarg, you might make it in this flock, she said. Perhaps it paid off, for the Peppa Bird was safely accepted as a member of the flock."
 親友の方から声をかけてくれたことだし、なにかお願いことでもしてみようかな……,"Since my best friend brought it up, maybe I should try making a request..."
-冒険者ギルドに、似たような苦情が絶えず寄せられている。どうやら1匹のオータミットが、強烈な異臭を放つ草を好んで拾い集め、体にまとわりつかせているらしい。やつが足を踏み入れる農地がどこであれ、そこの持ち主たちは決まってこう依頼してくる――一刻もはやく追い払ってくれ、と。,"The Adventurer's Guild keeps receiving similar complaints. Apparently an Autamit loves to collect and cover itself in foul-smelling grass. Whichever farmland it sets foot on, the owners always make the same request: drive it off as soon as possible."
+冒険者ギルドに、似たような苦情が絶えず寄せられている。どうやら1匹のオータミットが、強烈な異臭を放つ草を好んで拾い集め、体にまとわりつかせているらしい。やつが足を踏み入れる農地がどこであれ、そこの持ち主たちは決まってこう依頼してくる――一刻もはやく追い払ってくれ、と。,"The Adventurer Guild keeps receiving similar complaints. Apparently an Autamit loves to collect and cover itself in foul-smelling grass. Whichever farmland it sets foot on, the owners always make the same request: drive it off as soon as possible."
 こんな状況が続くのも困ったものだニャ……小玉さん、根本的な解決策はないだろうかニャ？,"It's such a pain if this keeps up, nya... Xiaoyu, isn't there a fundamental solution, nya?"
 小玉がそのオータミットのもとを訪れ、身振り手振りを交えて説明をすると、オータミットはとても悲しそうな表情を浮かべた。それでも、小玉があの大切な臭い草を片付けることを、しぶしぶながら承諾してくれたようだ……,"Xiaoyu visited that Autamit and explained the situation with animated gestures, and the Autamit wore a very sorrowful expression. Even so, it seemed to reluctantly agree to let Xiaoyu clear away that precious stinkgrass..."
 極まる悪臭と極まる芳香が混ざり合い、筆舌にしがたい、さらに恐ろしい臭いへと変貌を遂げた。その場にいた者たちもキボたちも皆、その臭気に当てられ気絶してしまったのだった……,"An overpowering stench met an overpowering fragrance. The result was a smell more horrible than words could describe. Everyone there, people and Kibo alike, passed out..."
@@ -110073,13 +110073,13 @@ In the morning forest, he had seen a beautiful figure. That person's dance in th
 小玉は、縁のあるふたりのことを思い出した。『お互いに愛し合って、なんのわだかまりもなく、甘い桃花餅を一緒に食べるだけの毎日が、なにより幸せ～』……ん？なんだか聞き覚えのある話だな。,"Xiaoyu remembered a couple whose lives were bound together. ""There's nothing better than loving each other, living in perfect harmony, and sharing sweet peach blossom cakes every day!"" Huh? That sounds familiar."
 エイミーはなんども頷いた。星臨者はきっと、実力を隠した凄腕の恋愛マスターに違いない。今度、執筆のことで分からないことがあったら、また小玉と星臨者に教えを請いに来るそうだ！,"Amy nodded again and again. The Starborn must surely be a hidden expert—a master of romance in disguise. She says that next time she has questions about her writing, she'll come ask Xiaoyu and the Starborn for guidance again!"
 小玉は星臨者やほかの仲間を引っ張り、皆で賑やかに劇を上演した。会場にいた患者たちは皆、楽しそうに見入っていた。,Xiaoyu roped in the Starborn and the others to put on a lively play. The patients watched with delight.
-小玉は皆の要望に従い、患者たちをグループ分けしてそれぞれ異なるイベントを手配した。その翌日、冒険者ギルドには小玉を称える計72枚もの旗や横断幕が届けられたのだった。,"Following everyone's requests, Xiaoyu divided the patients into groups and arranged a different event for each. The very next day, the Adventurer's Guild received a total of 72 flags and banners praising Xiaoyu."
+小玉は皆の要望に従い、患者たちをグループ分けしてそれぞれ異なるイベントを手配した。その翌日、冒険者ギルドには小玉を称える計72枚もの旗や横断幕が届けられたのだった。,"Following everyone's requests, Xiaoyu divided the patients into groups and arranged a different event for each. The very next day, the Adventurer Guild received a total of 72 flags and banners praising Xiaoyu."
 雑技や手品、歌や踊りが次々と披露され、会場の患者たちは皆、楽しそうに観覧していた。,"Acrobatics, magic tricks, singing, and dancing followed one after another. The patients watched with delight."
 お墓を探すのって……縁結びとそんなに変わらないんじゃないかニャ♪,"Searching for a grave... isn't it pretty much the same as matchmaking, meow♪"
 小玉は依頼人に、先祖が生前、故郷へ書き送った手紙を取り出させると、それらを詳しく確認した。そしてついに、先祖がメルトレイクのどこかにある美しい風景について記しているヶ所を見つけ出した。死後、もしできることならこの地に葬られたい――そうすれば何ひとつ思い残すことはない、と。,"Xiaoyu asked to see the letters the client's ancestor once sent home. After poring over them, she found a passage about a beautiful spot at Melt Lake. The ancestor had written that being buried there would leave nothing to regret."
-冒険者ギルドに依頼が舞い込んだ。一万ユニを、ランプブラックの採鉱場まで運んでほしいという依頼だった。依頼主はひとりで向かうのが不安なのだという。,"A request came into the Adventurer's Guild: someone wanted 10,000 Uni transported to the Lampblack Mine. The client said they were too uneasy to head there alone."
+冒険者ギルドに依頼が舞い込んだ。一万ユニを、ランプブラックの採鉱場まで運んでほしいという依頼だった。依頼主はひとりで向かうのが不安なのだという。,"A request came into the Adventurer Guild: someone wanted 10,000 Uni transported to the Lampblack Mine. The client said they were too uneasy to head there alone."
 メイプル、小玉、そしてシロロによる説得と論理的な分析の末、依頼主はついに白状した。災難を払うためにある祈祷師に祈願したところ、その者から「神のお告げである。一万ユニ相当の特注限定バッグを供えものとして捧げなければ、その願いは叶わない」と告げられたのだという。依頼主はそもそも限定バッグを自力で入手することができず、それならばその金銭を祈祷師に渡せば同じような効果が得られるのではないかと考えたのだった……,"After Maple, Xiaoyu, and Shiroro's persuasion and logical analysis, the client finally confessed. To ward off misfortune, they had prayed to a certain diviner, who told them, ""This is a divine oracle: unless you offer a custom limited-edition bag worth 10,000 Uni as a tribute, your wish will not come true."" The client had no way of obtaining the limited-edition bag on their own in the first place, so they thought that if they simply gave that money to the diviner, the same effect might be achieved..."
-冒険者ギルドは依頼を出すための重要な場所であり、食事をする場所ではない。露天商はなんども頷いて非を認め、つぎはこのようなことはしないと誓った。,"The Adventurer's Guild is an important place for posting requests, not a place to eat meals. The street vendor nodded again and again, admitted his fault, and swore never to do it again."
+冒険者ギルドは依頼を出すための重要な場所であり、食事をする場所ではない。露天商はなんども頷いて非を認め、つぎはこのようなことはしないと誓った。,"The Adventurer Guild is an important place for posting requests, not a place to eat meals. The street vendor nodded again and again, admitted his fault, and swore never to do it again."
 薄汚れていて臭いし、人目を引くような物でもないけれど……持ち主にとっては特別な意味があるのかもしれない。小玉は『縁』の力を振り絞り、ようやく失くし物の持ち主を見つけ出したのだった！,"It was grimy, smelly, and nothing that would catch anyone's eye...but it might hold special meaning for its owner. Xiaoyu drew on the power of ""bonds"" and finally found the owner of the lost item!"
 屈強な傭兵は、そのぬいぐるみを目にするとひどく感激した。それは彼が幼い頃、何よりも愛したぬいぐるみだった。何しろ、彼はこの可愛らしく、か弱いぬいぐるみを守り抜くために傭兵という職業を選んだのだ。ぬいぐるみを取り戻してくれた小玉に、彼は心からの感謝を述べた！つまらないガラクタに見えるものでも、人にとってはかけがえのない宝物になり得るということだ。,"The burly mercenary was deeply moved at the sight of the stuffed toy. It was the toy he had loved more than anything as a child. In fact, he had chosen the life of a mercenary precisely to protect this adorable, fragile little toy. He thanked Xiaoyu from the bottom of his heart for getting it back! Even something that looks like worthless junk can be an irreplaceable treasure to someone."
 小玉の軽やかな身のこなしは星臨者に強い印象を残したが、どうやら物語のように、何かを分かち合うことでお互いの心の距離が縮まる……といった展開にはならなかったようだ。,"Xiaoyu's nimble moves impressed the Starborn. Sharing the experience didn't seem to bring them any closer the way it did in books, though."
@@ -110139,24 +110139,24 @@ Gain 4 points of initial Bond value for ""Terara""."
 『シンフォーリア』の初期絆値を4ポイント獲得。","An Elf young lady who taught Xiaoyu to observe things carefully. She searches for the answer to the final mystery together with Xiaoyu.
 Gain 4 initial Bond points for ""Symphoria""."
 "小玉と一緒にみんなの悩みを解決する冒険者ギルドの受付係。神仙狐の名声が急速に広まっている！
-メイプルは未解放。解放後のレベル1効果：『メイプル』の初期絆値を4ポイント獲得。","The Adventurer's Guild receptionist who solves everyone's troubles together with Xiaoyu. The fame of the divine Fairy Fox is spreading rapidly!
+メイプルは未解放。解放後のレベル1効果：『メイプル』の初期絆値を4ポイント獲得。","The Adventurer Guild receptionist who solves everyone's troubles together with Xiaoyu. The fame of the divine Fairy Fox is spreading rapidly!
 Maple is Not Unlocked. Level 1 effect after unlocking: Gain 4 initial Bond points for ""Maple""."
 "小玉と一緒にみんなの悩みを解決する冒険者ギルドの受付係。神仙狐の名声が急速に広まっている！
-『メイプル』の初期絆値を4ポイント獲得。","The Adventurer's Guild receptionist who solves everyone's troubles together with Xiaoyu. The fame of the divine Fairy Fox is spreading rapidly!
+『メイプル』の初期絆値を4ポイント獲得。","The Adventurer Guild receptionist who solves everyone's troubles together with Xiaoyu. The fame of the divine Fairy Fox is spreading rapidly!
 Gain 4 initial Bond points for ""Maple""."
 "小玉と一緒にみんなの難題を解決してくれる冒険者ギルドの受付嬢。おかげで神仙狐の威名が急速に広まっている！
 初期縁結びステータスを5ポイント獲得する。
-『メイプル』の初期絆値を8ポイント獲得する。","The Adventurer's Guild receptionist who solves everyone's difficult problems together with Xiaoyu. Thanks to her, the divine Fairy Fox's renown is spreading rapidly!
+『メイプル』の初期絆値を8ポイント獲得する。","The Adventurer Guild receptionist who solves everyone's difficult problems together with Xiaoyu. Thanks to her, the divine Fairy Fox's renown is spreading rapidly!
 Gain 5 initial Bond stat points.
 Gain 8 initial Bond points for ""Maple""."
 "小玉と一緒にみんなの難題を解決してくれる冒険者ギルドの受付嬢。おかげで神仙狐の威名が急速に広まっている！
 初期縁結びステータスを10ポイント獲得する。
-『メイプル』の初期絆値を12ポイント獲得する。","The Adventurer's Guild receptionist who solves everyone's difficult problems together with Xiaoyu. Thanks to her, the divine Fairy Fox's renown is spreading rapidly!
+『メイプル』の初期絆値を12ポイント獲得する。","The Adventurer Guild receptionist who solves everyone's difficult problems together with Xiaoyu. Thanks to her, the divine Fairy Fox's renown is spreading rapidly!
 Gain 10 initial Bond stat points.
 Gain 12 initial Bond points for ""Maple""."
 "小玉と一緒にみんなの難題を解決してくれる冒険者ギルドの受付嬢。おかげで神仙狐の威名が急速に広まっている！
 初期縁結びステータスを15ポイント獲得する。
-『メイプル』の初期絆値を16ポイント獲得する。","The Adventurer's Guild receptionist who solves everyone's difficult problems together with Xiaoyu. Thanks to her, the divine Fairy Fox's renown is spreading rapidly!
+『メイプル』の初期絆値を16ポイント獲得する。","The Adventurer Guild receptionist who solves everyone's difficult problems together with Xiaoyu. Thanks to her, the divine Fairy Fox's renown is spreading rapidly!
 Gain 15 initial Bond stat points.
 Gain 16 initial Bond points for ""Maple""."
 "親切で思いやり深いコムギさま。小玉と一緒に、フリスを悩ませる悪縁を断ち切ろう！
@@ -110896,7 +110896,7 @@ to claim <color={highlight}>level rewards</color>."
 初期ステータスのアップ、良き友の初期好感度の増加、新たなサポートの良き友の解放,"Increases initial stats, raises Good Friends' starting affection, and unlocks new Support Good Friends"
 <actionkey>UI/Submit</actionkey> で<color={highlight}>エンディングを使用</color>を選択,Select <color={highlight}>Use Ending</color> with <actionkey>UI/Submit</actionkey>
 良き友の<color={highlight}>好感度レベルが1以上</color>の時、確率で該当キャラクターの<color={highlight}>好感度サポート</color>が発生します,"When a good friend's <color={highlight}>Bond Level is 1 or higher</color>, there is a chance that character's <color={highlight}>Bond Support</color> will trigger."
-冒険ギルドから新しい狩猟クエストが発行されたよ。確認しに行こう！,The Adventurers' Guild has issued a new hunting Quest. Let's go check it out!
+冒険ギルドから新しい狩猟クエストが発行されたよ。確認しに行こう！,The Adventurer Guild has issued a new hunting Quest. Let's go check it out!
 "願いを羽に折り、朝露を飾れば、きっとこんな姿になるのだろう。
 「これ、お祭りの服なの……？　じゃあ、お菓子がいっぱいいっぱいあるんだね」","If you could fold a wish into feathers and adorn it with morning dew, it would surely look like this.
 ""Is this for the festival...? Then there must be lots and lots of sweets."""
@@ -111373,7 +111373,7 @@ Find the Kibo on the list and Star-Link with them, organize your reports, and re
 <size=26><b>◆イベント報酬◆</b></size>
 <size=24>※イベントで異なるエンディングを解放すると、バージョン特典アニマ「今日も風は凪いでいる」と秘虹晶を獲得できます。
 ※イベントで「大会クエスト」を完了すると、アイテム報酬と「流光の欠片」を獲得できます。「流光の欠片」は「星灯り交換所」で豪華な報酬と交換できます。</size>","<size=26><b>◆Event Info◆</b></size>
-<size=24>The Adventurer's Guild is holding a ""Fiendbeast Hunter Tournament"" to commemorate the first lord. The champion will receive a lavish prize of 1,000,000 Uni!
+<size=24>The Adventurer Guild is holding a ""Fiendbeast Hunter Tournament"" to commemorate the first lord. The champion will receive a lavish prize of 1,000,000 Uni!
 Minamoto Chiyo, burdened with a massive debt, desperately needs this prize money. However, having only recently succeeded in drawing ""Oborokage"", she still cannot wield its power well...
 Great Master, please help Chiyo train and guide her to victory so she can draw out the full power of ""Oborokage"" and win the tournament!</size>
 
@@ -113848,7 +113848,7 @@ The wounds of the past still ache, but the time I spent with you, even if it exi
 It's as if I've come back to life—surely, this is what that feeling is like, isn't it?"
 あ！きみ、見覚えがあるにゃ。冒険者協会でもキボファイト組合でも見かけたはず。とっても積極的な新人さんにゃ！きたばかりで、きっとわからないこともあるはずにゃ。遠慮しないで、なんでも聞いてほしいにゃ！メイプルは冒険者協会の受付係で、キボファイト組合の案内人だから、新人さんを正しい道へ導くのが一番大事な仕事にゃ！,"Oh! You look familiar, nya. I'm sure I've seen you at both the Adventurers' Association and the Kibo Duel Guild. What an eager newcomer, nya! You've just arrived, so there must be things you don't know yet, nya. Don't hold back, ask me anything, nya! Maple is the receptionist at the Adventurers' Association and a guide at the Kibo Duel Guild, so guiding newcomers down the right path is my most important job, nya!"
 最近、冒険者協会やキボファイト組合でよく見かけるにゃ。情熱があるのはいいことだけど、体には気をつけて、しっかり休んでにゃ。体を壊しちゃったら、好きなこともできなくなっちゃうにゃ！なにか手伝ってほしいことがあったら、遠慮なくメイプルに言ってにゃ。みんなの困りごとを解決するのが、わたしの仕事だにゃ。,"I've been seeing you a lot at the Adventurers' Association and the Kibo Duel Guild lately, nya. Passion is a good thing, but take care of yourself and get plenty of rest, nya. If you get sick, you won't be able to do the things you love, nya! If there's anything you want help with, don't hesitate to ask Maple, nya. Solving everyone's troubles is my job, nya."
-きのうはメイプルを助けてくれて、あのしつこい悪いファイターたちを止めてくれてありがとうにゃ。実はあいつら、フリスじゃすっかり悪名高いんだにゃ。たくさんの参加者のキボもあいつらにいじめられてたんだにゃ。冒険者さんに懲らしめられたから、きっとしばらくは悪さしにこないと思うにゃ。本当に頼りになるにゃ。冒険者さんも、いまじゃ冒険者協会やキボファイト組合にも、ファンがたくさんいるんだにゃ。これからもよく遊びにきてにゃ！,"Thanks for helping Maple yesterday and stopping those persistent bad fighters, meow. Actually, those guys are already notorious all over Fleece, meow. Lots of participants' Kibo were being bullied by them too, meow. Now that an adventurer has taught them a lesson, I'm sure they won't cause trouble for a while, meow. You're really reliable, meow. Adventurer, you've got lots of fans at the Adventurers' Guild and the Kibo Duel Association now too, meow. Keep coming by to play, meow!"
+きのうはメイプルを助けてくれて、あのしつこい悪いファイターたちを止めてくれてありがとうにゃ。実はあいつら、フリスじゃすっかり悪名高いんだにゃ。たくさんの参加者のキボもあいつらにいじめられてたんだにゃ。冒険者さんに懲らしめられたから、きっとしばらくは悪さしにこないと思うにゃ。本当に頼りになるにゃ。冒険者さんも、いまじゃ冒険者協会やキボファイト組合にも、ファンがたくさんいるんだにゃ。これからもよく遊びにきてにゃ！,"Thanks for helping Maple yesterday and stopping those persistent bad fighters, meow. Actually, those guys are already notorious all over Fleece, meow. Lots of participants' Kibo were being bullied by them too, meow. Now that an adventurer has taught them a lesson, I'm sure they won't cause trouble for a while, meow. You're really reliable, meow. Adventurer, you've got lots of fans at the Adventurer Guild and the Kibo Duel Association now too, meow. Keep coming by to play, meow!"
 "{playerName}さん、近頃はいかがお過ごしでしょうか？
 最近、私は書物に記された数多くの修行の法に目を通しているのですが、そのなかには気になる内容がすくなからずありました。そこからなにかひらめきを得ることができれば、伝説の大妖への挑戦にまた一歩近づけるかもしれません。
 もし今後貴方にお時間がありましたら、引き続きご指導いただければ幸いです。","{playerName}, how have you been lately?
@@ -115139,7 +115139,7 @@ The Starborn blocked Rex's path in Harvest Valley. Realizing his scheme had been
 アビィは夢の果てで『夢の中のアビィ』に出会った。アビィが惑わされ、意識が夢の奥深くへと沈みかけたそのとき、星臨者の呼びかけがまばゆい光となって夢を照らし、彼女を目覚めさせた。かくれんぼをしたときのことを思い出したアビィは、星臨者ならきっと自分を見つけてくれると信じていた。,"At the end of the dream, Abby met the ""Abby in the dream."" Just as Abby was being led astray and her consciousness began to sink deep into the dream, the Starborn's call shone as a dazzling light upon the dream and awakened her. Recalling their game of hide-and-seek, Abby believed that the Starborn would surely find her."
 遊び疲れたアビィは星臨者のそばでだんだんと眠りに落ち、寝言を言い始めた。星臨者は、かくれんぼのときには必ずアビィを見つけ出し、もう二度とひとりぼっちにはしないと約束したのだった。,"Worn out from playing, Abby gradually fell asleep beside the Starborn and began talking in her sleep. The Starborn promised to always find Abby in hide-and-seek and never leave her all alone again."
 "星臨者は冒険ギルドで、見覚えのあるしっぽを生やした女性を見かけた。
-その女性はどう見ても小玉が化けた姿だった。ただ依頼を出すだけなのに、なぜわざわざほかのだれかの姿に変装する必要があるのだろうか？好奇心から、星臨者は思わず、立ち去る小玉の後を追うのだった。","At the Adventurers' Guild, the Starborn spotted a woman with a familiar tail.
+その女性はどう見ても小玉が化けた姿だった。ただ依頼を出すだけなのに、なぜわざわざほかのだれかの姿に変装する必要があるのだろうか？好奇心から、星臨者は思わず、立ち去る小玉の後を追うのだった。","At the Adventurer Guild, the Starborn spotted a woman with a familiar tail.
 She was clearly Xiaoyu in disguise. Why would she go to the trouble of disguising herself as someone else just to post a request? Out of curiosity, the Starborn couldn't help following Xiaoyu as she walked away."
 "壬陽関の守備兵の話では、居峡関はとうの昔に凶獣の攻撃で完全に破壊され、地下に沈んでしまったという。
 それでも、そこへ入る道を知る年寄りがいるらしい。居峡関が危機に陥ったときの生存者であるその老いた庭師は、今はフリスに住んでいるそうだ。","According to the guards at Renyang Pass, Juxia Pass was long ago completely destroyed by Fiendbeast attacks and sank underground.
@@ -115755,7 +115755,7 @@ we might be able to expand the Goyard Trading Company's market in Fleece in one 
 the young lady bears far too great a burden.
 Now more than ever, she needs the support of someone like you."
 "フリス冒険ギルドへようこそ！
-住民の依頼を受ける？それとも、キボファイトに挑戦するかにゃ？","Welcome to the Fleece Adventurers' Guild!
+住民の依頼を受ける？それとも、キボファイトに挑戦するかにゃ？","Welcome to the Fleece Adventurer Guild!
 Will you take a resident's request? Or challenge a Kibo Duel, nya?"
 今度は準備万端で、全力のキボファイトを挑むにゃ！必ず来てね！,"Next time I'll be fully prepared and take you on in an all-out Kibo Duel, nya! Be sure to come!"
 アイオリアンは千朔が過ぎても、自らの責務を果たした……,"Even after a thousand cycles had passed, Aiolian fulfilled its duty..."
@@ -117345,7 +117345,7 @@ I heard A-Qiang suddenly changed his mind and confessed to A-Zhen..."
 追跡を用意にし、弱点を露呈しやすいものです。","However, this kind of behind-the-scenes behavior
 makes it easy to be tracked and exposes your weaknesses."
 "うーっ……でも、冒険者ギルドの受付を代行することで、
-本当にいい『縁』を結べるのかな？","Ugh... But by acting as the Adventurer's Guild receptionist,
+本当にいい『縁』を結べるのかな？","Ugh... But by acting as the Adventurer Guild receptionist,
 can I really form good ""connections""?"
 頑固な子供,Stubborn child
 意地っ張りな子供,Willful child
@@ -117790,9 +117790,9 @@ Use <color=#3266b4>Dispatch</color> to send them to your facilities and have the
 "キボにはそれぞれの才能があるんだ。
 得意じゃないことを無理にやらせるのはよくないぞ！",Every Kibo has its own talents. Don't make them do work they're no good at!
 "畑仕事に必要な種は、もう仕入れてあるよ！
-ボス、こっちこっち。","Boss, over here!
-I've already stocked the seeds you'll need for farming!"
-育てたい作物を選んで、<color=#3266b4>種</color>を買ってみて。,Buy some <color=#3266b4>seeds</color> for whichever crop you'd like to grow.
+ボス、こっちこっち。","I've already stocked the seeds you'll need for farming!
+Boss, over here!"
+育てたい作物を選んで、<color=#3266b4>種</color>を買ってみて。,Pick a crop you'd like to grow and buy its <color=#3266b4>seeds</color>.
 オイラは定期的に仕入れてるからね。,I get new seeds in regularly.
 "いまボスの欲しいものがなくても、
 すこし待ったら入荷してるかもしれないよ！","If I don't have what you want right now, Boss,
@@ -118937,7 +118937,7 @@ Faridah's homemade red chili sauce. She toned down its once-unmatched heat and a
 突然、トランゴの大群が一行に向かって突進してきた。直後、誰かが助けを求める声が聞こえた。トランゴにかまっている暇はない。一行はすぐに、声のする方へ助けに向かった。,A whole herd of Trango suddenly charged toward the party. A cry for help followed. There was no time to deal with the Trango. The party rushed toward the voice.
 行商のトランゴがすべて逃げ出してしまった。テララが名乗り出たため、彼らを探し出す手伝いをすることになった。少し前にトランゴの大群が走り去っていくのを見た覚えがある。まずはその場所に戻って様子を見てみよう。,"The merchant's Trango have all run away. Terara stepped forward, so the party will help search for them. You remember seeing a big herd of Trango running off a little while ago. Let's go back to that spot and take a look first."
 初めて訪れたフリス。まずは街の様子を把握してから、次の予定に進もう。,"Your first visit to Fleece. Let's get a sense of the town first, then move on to the next plan."
-冒険者ギルドを後にして、一行は引き続き次の目的地へ向かう。,"Leaving the Adventurer's Guild behind, the party continues on to their next destination."
+冒険者ギルドを後にして、一行は引き続き次の目的地へ向かう。,"Leaving the Adventurer Guild behind, the party continues on to their next destination."
 ミネイヴァの『輪廻』の力を使って、少しずつ村の様子を調べよう。,"Let's use Mineiva's power of ""Reincarnation"" to investigate the village little by little."
 "戦闘の後、蘭香子は敗れた。星臨者が半分になった玉のブレスレットを蘭香子に返すと、過去の記憶が星臨者の脳裏にも流れ込んできた。
 記憶の中で星臨者が見たのは、蘭香子が父親に従ってこの地に隠遁し、家臣たちとともに辰王から託された秘宝を守護してきた過去だった。","After the battle, Lan Xiangzi was defeated. When the Starborn returned the half jade bracelet to Lan Xiangzi, memories of the past flowed into the Starborn's mind as well.
@@ -119087,7 +119087,7 @@ Complete one order on the Order Board."
 エテルナと話す,Talk to Eterna
 領主との謁見を待つ,Wait for an audience with the lord
 ホールに戻り、仲間たちと話し合う,Return to the hall and talk with your companions
-冒険者ギルドへ向かう,Head to the Adventurer's Guild
+冒険者ギルドへ向かう,Head to the Adventurer Guild
 ランプブラック採鉱場へ向かう,Head to the Lampblack Mine
 精金鉱を調べる,Investigate the refined gold ore
 アルマロの力を借りて、石を突き飛ばす,Borrow Almaro's power to shove the boulder away
@@ -119511,7 +119511,7 @@ Mumu...? So you can form bonds without fighting, huh."
 To everyone's shock, a scrawny Pepperling has slipped into the line! Oh no... Grenard is taking an attack stance against the Pepperling!
 <color=#bd5576>(Includes the 【Bonding】 trial. Please prepare before challenging.)</color>"
 "冒険者ギルドに、似たような苦情が絶えず寄せられている。どうやらオータミットが、強烈な異臭を放つ草を好んで拾い集め、体にまとわりつかせているらしい。やつが足を踏み入れる農地がどこであれ、そこの持ち主たちは決まってこう依頼してくる――一刻も早く追い払ってくれ、と。
-<color=#bd5576>（【縁結び】判定が含まれています。うまく対処すれば「オータミット」との絆値が上がるかもしれません。）</color>","The Adventurer's Guild keeps receiving similar complaints. Apparently, Autamit likes to pick up and cover itself with grass that emits a strong stench. Wherever it steps into farmland, the owners invariably request—get rid of it as soon as possible.
+<color=#bd5576>（【縁結び】判定が含まれています。うまく対処すれば「オータミット」との絆値が上がるかもしれません。）</color>","The Adventurer Guild keeps receiving similar complaints. Apparently, Autamit likes to pick up and cover itself with grass that emits a strong stench. Wherever it steps into farmland, the owners invariably request—get rid of it as soon as possible.
 <color=#bd5576>(Includes a 【Matchmaking】 check. If handled well, your bond with ""Autamit"" may increase.)</color>"
 小玉が縁結びを得意とする仙狐だと聞き、作家のエイミーはわざわざ教えを請いに訪れた。エイミーは今、偶然の出会いから一目惚れする男女の物語を練っている最中だ。ふたりの間の『縁』という絆を表現するには、どのような演出をすればよいのだろうか……？,"Amy had heard Xiaoyu was a Fairy Fox with a knack for binding fates and came to ask for advice. She was writing about two people who meet by chance and fall in love at first sight. What kind of scene would capture their ""Bond""?"
 屈強な傭兵は、そのぬいぐるみを目にするとひどく感激した。それは彼が幼い頃、なによりも愛したぬいぐるみだった。なにしろ、彼はこのかわいらしく、か弱いぬいぐるみを守り抜くために傭兵という職業を選んだのだ。ぬいぐるみを取り戻してくれた小玉に、彼は心からの感謝を述べた！つまらないガラクタに見えるものでも、だれかにとってはかけがえのない宝物になり得るということだ。,"The sturdy mercenary was deeply moved when he saw the stuffed toy. It was the toy he loved more than anything as a child. After all, he chose the profession of mercenary to protect this cute, fragile toy. He expressed heartfelt gratitude to Xiaoyu for retrieving it! Even something that looks like worthless junk can be an irreplaceable treasure to someone."
@@ -119581,7 +119581,7 @@ When your Star Journey Log Points reach 300, you can obtain ""Timeweaver's Vow""
 <size=26><b>◆イベント報酬◆</b></size>
 <size=24>※イベントで異なるエンディングを解放すると、バージョン特典アニマ「凪いだ一日」と秘虹晶を獲得できます。
 ※イベントで「大会クエスト」を完了すると、アイテム報酬と「流光の欠片」を獲得できます。「流光の欠片」は「星灯り交換所」で豪華な報酬と交換できます。</size>","<size=26><b>◆Event Info◆</b></size>
-<size=24>The Adventurer's Guild is holding the ""Fiendbeast Hunter Tournament"" to commemorate the first lord. The champion will receive a lavish prize of 1,000,000 Uni!
+<size=24>The Adventurer Guild is holding the ""Fiendbeast Hunter Tournament"" to commemorate the first lord. The champion will receive a lavish prize of 1,000,000 Uni!
 Minamoto Chiyo, burdened with a massive debt, desperately needs this prize money. However, having only recently succeeded in drawing ""Oborokage"", she still can't wield its power well...
 So that Chiyo can draw out the full power of ""Oborokage"" and win the tournament, Great Master, please help Chiyo with her training and lead her to victory!</size>
 
@@ -119614,7 +119614,7 @@ Maple's the receptionist at the Adventurer Guild and a guide at the Kibo Duel As
 最近、冒険者ギルドやキボファイト協会でよく見かけるにゃ。情熱があるのはいいことだけど、体には気をつけて、しっかり休んでにゃ。体を壊しちゃったら、好きなこともできなくなっちゃう！なにか手伝ってほしいことがあったら、遠慮なくメイプルに言ってね。みんなの困りごとを解決するのが、メイプルの仕事なんだにゃ。,"Maple's been seeing you a lot at the Adventurer Guild and the Kibo Duel Association lately, meow.
 It's great to be enthusiastic, but take care of yourself and get some rest. If you wear yourself out, you won't be able to do what you love!
 If you need a hand, don't be shy. Just ask Maple. Helping people with their troubles is what Maple does, meow."
-昨日はメイプルを助けて、あのしつこい悪いファイターたちのことも止めてくれてありがとう。実はあいつら、フリスじゃすっかり悪名高いんだにゃ。たくさんの参加者のキボもあいつらにいじめられてて……でも、冒険者さんに懲らしめられたから、きっとしばらくは悪さしにこないと思うにゃ。ほんとに頼りになる冒険者さん！いまじゃ冒険者ギルドやキボファイト協会に、ファンがたくさんいるんだにゃ。だから、これからも遊びにきてね！,"Thank you for helping Maple yesterday and for stopping those persistent bad fighters. Actually, those guys are thoroughly notorious in Fleece, nya. They've been bullying lots of participants' Kibo too... but since an adventurer gave them a good thrashing, I'm sure they won't cause trouble for a while, nya. You really are a reliable adventurer! By now you have lots of fans at the Adventurer's Guild and the Kibo Duel Association, nya. So please keep coming to visit!"
+昨日はメイプルを助けて、あのしつこい悪いファイターたちのことも止めてくれてありがとう。実はあいつら、フリスじゃすっかり悪名高いんだにゃ。たくさんの参加者のキボもあいつらにいじめられてて……でも、冒険者さんに懲らしめられたから、きっとしばらくは悪さしにこないと思うにゃ。ほんとに頼りになる冒険者さん！いまじゃ冒険者ギルドやキボファイト協会に、ファンがたくさんいるんだにゃ。だから、これからも遊びにきてね！,"Thank you for helping Maple yesterday and for stopping those persistent bad fighters. Actually, those guys are thoroughly notorious in Fleece, nya. They've been bullying lots of participants' Kibo too... but since an adventurer gave them a good thrashing, I'm sure they won't cause trouble for a while, nya. You really are a reliable adventurer! By now you have lots of fans at the Adventurer Guild and the Kibo Duel Association, nya. So please keep coming to visit!"
 空中へ種を1個放つ。空中で分裂して降り注ぎ、エネミーまたは地面に命中した後に爆発し、エネミーに攻撃力の0}分の<color=#74bc74>木属性ダメージ</color>を与え、さらに複数の種に分裂する。分裂後の種が命中すると攻撃力の{1}分の<color=#74bc74>木属性ダメージ</color>を与える。,"Release 1 seed into the air. It splits in midair and rains down, exploding after hitting an enemy or the ground, dealing <color=#74bc74>Wood Attribute DMG</color> equal to 0} of ATK to enemies, and further splitting into multiple seeds. When the split seeds hit, they deal <color=#74bc74>Wood Attribute DMG</color> equal to {1} of ATK."
 目標地点に雷槍を1本召喚し、最大で攻撃力{0}分の<color=#6f75d4>雷属性ダメージ</color>を与える。雷槍が地面に突き刺さると、0.5秒ごとに命中した敵に攻撃力{1}分の<color=#6f75d4>雷属性ダメージ</color>を与える。同時に小型のオーラエリアを生成し、エリア内の味方の会心率を{2}上昇させる。オーラは4秒間継続する。,"Summon 1 lightning spear at the target location, dealing up to <color=#6f75d4>Lightning DMG</color> equal to {0} of ATK. When the lightning spear pierces the ground, it deals <color=#6f75d4>Lightning DMG</color> equal to {1} of ATK to hit enemies every 0.5 seconds. At the same time, create a small aura area that increases the Crit Rate of allies within the area by {2}. The aura lasts 4 seconds."
 体を丸めてエネミーへ転がり込み、攻撃力の{0}分の<color=#d25556>火属性ダメージ</color>を3回与える。さらに味方全員の防御力を{1}上昇させる。このキボの基礎防御力が100あるごとに上昇量が{2}上乗せされ、最大{3}まで上昇する（効果時間：16秒）。続けて範囲を燃やし、エネミーに1秒ごとに攻撃力の{2}分の<color=#d25556>火属性ダメージ</color>を与える（効果時間：10秒）。,"Curl up and roll into enemies, dealing <color=#d25556>Fire DMG</color> equal to {0} of ATK 3 times. Additionally, increase the DEF of all allies by {1}. For every 100 of this Kibo's base DEF, the increase is raised by an additional {2}, up to a maximum of {3} (duration: 16 seconds). Then burn the area, dealing <color=#d25556>Fire DMG</color> equal to {2} of ATK to enemies every 1 second (duration: 10 seconds)."
@@ -119698,7 +119698,7 @@ even though she's the one who needs the nutrition."
 things around me were always noisy."
 ですが、後になって、残しておくのも悪くないと気づいたのです。,"But later, I realized that keeping it around wasn't so bad either."
 いい子ね、お薬の時間よ〜,"Good girl, it's time for your medicine~"
-ときどき思うんだ。冒険者ギルドの看板娘って、不思議な仕事だな〜って。,Sometimes I think being the Adventurer's Guild's poster girl is a strange job~
+ときどき思うんだ。冒険者ギルドの看板娘って、不思議な仕事だな〜って。,Sometimes I think being the Adventurer Guild's poster girl is a strange job~
 "よく顔を出してくれる時のことも、しばらく姿を見せない時のことも、
 メイプルはぜーんぶ知ってるんだよ。","Whether it's the times you show up often or the times you don't appear for a while,
 Maple knows aaaall about it."
@@ -120101,7 +120101,7 @@ If it really is a lake god, surely it'll return more than whatever she throws in
 <color=#bd5576>(Includes 【Insight】 and 【Bond】 checks)</color>"
 しばらく観察しただけで、小玉は『不思議な匂いのする不審物』の強烈な匂いにやられ、星臨者の腕の中で気絶してしまった……,"After only a short observation, Xiaoyu was overwhelmed by the intense smell of the ""suspicious object with a strange odor"" and fainted in the Starborn's arms..."
 生活の場がゴミで埋め尽くされ、フログーレは我慢の限界に達していた。だれかが湖に物ものを投げ入れるたび、フログーレは2倍にして投げ返し、抵抗を続けていたのだった！,"With their home buried in garbage, the Froglee had reached the limit of their patience. Every time someone threw something into the lake, the Froglee threw back twice as much, determined to keep resisting!"
-小玉はみんなの要望に従い、患者たちをグループ分けしてそれぞれ異なるイベントを手配した。その翌日、冒険者ギルドには小玉を称える計72枚もの旗や横断幕が届けられたのだった。,"Following everyone's requests, Xiaoyu divided the patients into groups and arranged different events for each. The next day, the Adventurer's Guild received a total of 72 flags and banners praising Xiaoyu."
+小玉はみんなの要望に従い、患者たちをグループ分けしてそれぞれ異なるイベントを手配した。その翌日、冒険者ギルドには小玉を称える計72枚もの旗や横断幕が届けられたのだった。,"Following everyone's requests, Xiaoyu divided the patients into groups and arranged different events for each. The next day, the Adventurer Guild received a total of 72 flags and banners praising Xiaoyu."
 シンフォーリアは最近、食堂で何組かの奇妙な男女を見かけた。彼らの間にある複雑で不可解な感情のもつれを薄々感じ取っていたが、どう諭すべきか分からずにいた。そんなとき、この難問を解決するために、コムギが彼女に小玉を紹介した！,"Symphoria recently noticed several strange couples in the dining hall. She vaguely sensed the complicated, baffling tangles of emotion between them, but had no idea how to counsel them. Then, to solve this thorny problem, Komugi introduced her to Xiaoyu!"
 それは詐欺に違いない！傭兵が事態を悟り、ペテン師の祈祷師を捕まえようとしたとき――彼が炙り肉を頬張っている隙に、その祈祷師はとっくに姿を消していた……,"That has to be a scam! When the mercenary realized what was going on and tried to catch the fraudulent shaman, the shaman was long gone, having slipped away while he was busy stuffing his face with roast meat..."
 "凶獣ハンター大会の会場でデザートテーブルの準備を担当する女性。千代に助けられたことで、優勝のために力を貸してくれるようになった。
@@ -120193,7 +120193,7 @@ Complete the Day 7 quests to obtain ""Peipei: Whispering Bamboo Retreat."" It in
 <size=26><b>◆イベント報酬◆</b></size>
 <size=24>※イベントで異なるエンディングを解放すると、バージョン特典アニマ「凪いだ一日」と秘虹晶を獲得できます。
 ※イベントで「大会クエスト」を完了すると、アイテム報酬と「流光の欠片」を獲得できます。「流光の欠片」は「星灯り交換所」で豪華な報酬と交換できます。</size>","<size=26><b>◆Event Info◆</b></size>
-<size=24>The Adventurer's Guild is holding a ""Fiendbeast Hunter Tournament"" to commemorate the first lord. The winner receives a lavish prize of 1,000,000 Uni!
+<size=24>The Adventurer Guild is holding a ""Fiendbeast Hunter Tournament"" to commemorate the first lord. The winner receives a lavish prize of 1,000,000 Uni!
 Minamoto Chiyo, burdened with massive debt, desperately needs this prize money. However, having only recently succeeded in drawing ""Oborokage,"" she still cannot wield its power well...
 Master, help Chiyo with her training and lead her to victory so she can draw out the full power of ""Oborokage"" and win the tournament!</size>
 
@@ -123040,7 +123040,7 @@ A totem filled with mysterious energy. Legend has it that a heartfelt prayer can
 すごく恥ずかしいよう……うぅ……,This ​is ​sooo ​embarrassing... ​ugh...
 揺れながら踏みとどまる,Swaying ​but ​Still ​Standing
 むう……わ、わたし、クモノワタみたいにふわふわしてて頼りなさそうに見える？で、でも……！わたし、ほんとはすっごく粘り強いんだ！,"Ugh... ​d-do ​I ​look ​all ​soft ​and ​flimsy, ​like ​Cloud ​Cotton? ​B-but... ​I'm ​actually ​really ​persistent!"
-『冒険者ギルドの受付』と『キボファイト協会の案内人』を兼任している。,"Works ​as ​both ​the ​""Adventurers' ​Guild ​Receptionist"" ​and ​a ​""Kibo ​Duel ​Guild ​Guide""."
+『冒険者ギルドの受付』と『キボファイト協会の案内人』を兼任している。,"Works ​as ​both ​the ​""Adventurer ​Guild ​Receptionist"" ​and ​a ​""Kibo ​Duel ​Guild ​Guide""."
 役に立ててうれしいな！,I'm ​so ​glad ​I ​could ​help!
 だってメイプル、かわいいからにゃ！,"Because ​Maple's ​cute, ​meow!"
 すっごーい！こんなに胸が高鳴るひと、はじめて会ったよ。冒険者さん、だ～い好き！,"You're ​amaaazing! ​Nobody's ​ever ​made ​my ​heart ​race ​like ​this. ​I ​looove ​you, ​Adventurer!"
@@ -124711,7 +124711,7 @@ Especially if Nurse Anais is looking at you with a smile."
 依頼結果：解決済み
 ファイトの流れを説明してエールを送り、パートナーの影響を受けて緊張していたキボをなだめた。
 ファイトでは見事に勝利！帰るまえにわざわざお礼を言いに戻ってきてくれた。
-やっぱり応援って役に立つものなんだにゃ。","""Maple's Adventurers' Guild Work Log""
+やっぱり応援って役に立つものなんだにゃ。","""Maple's Adventurer Guild Work Log""
 Job Record No. 1327
 Client: Wells
 Request: Find a missing Kibo
@@ -128897,54 +128897,54 @@ jp菜鸡互啄队,Rookie Pecking Team
 jp灯光颜色,Light Color
 依頼-急熾の障壁Ⅴ,Request - Flashfire Barrier V
 依頼-急熾の障壁Ⅳ,Request - Flashfire Barrier IV
-依頼-丘陵の境界Ⅴ,Request - Hillside Boundary V
-依頼-丘陵の境界Ⅳ,Request - Hillside Boundary IV
-依頼-蒼雷の防護Ⅴ,Request - Azure Thunder Guard V
-依頼-蒼雷の防護Ⅳ,Request - Azure Thunder Guard IV
+依頼-丘陵の境界Ⅴ,Request - Hillside Borderland V
+依頼-丘陵の境界Ⅳ,Request - Hillside Borderland IV
+依頼-蒼雷の防護Ⅴ,Request - Azure Thunder Aegis V
+依頼-蒼雷の防護Ⅳ,Request - Azure Thunder Aegis IV
 依頼-大気の抱擁Ⅴ,Request - Skyward Embrace V
 依頼-大気の抱擁Ⅳ,Request - Skyward Embrace IV
-依頼-陽月の防衛Ⅴ,Request - Sunmoon Defense V
-依頼-陽月の防衛Ⅳ,Request - Sunmoon Defense IV
+依頼-陽月の防衛Ⅴ,Request - Sun and Moon Defense V
+依頼-陽月の防衛Ⅳ,Request - Sun and Moon Defense IV
 依頼-烈炎の加護Ⅴ,Request - Blazing Blessing V
 依頼-烈炎の加護Ⅳ,Request - Blazing Blessing IV
 依頼-急流の守護Ⅴ,Request - Rapids Guardian V
 依頼-急流の守護Ⅳ,Request - Rapids Guardian IV
 依頼-厳寒の防壁Ⅴ,Request - Bittercold Bulwark V
 依頼-厳寒の防壁Ⅳ,Request - Bittercold Bulwark IV
-蒼雷の防護,Azure Thunder Guard
+蒼雷の防護,Azure Thunder Aegis
 烈炎の加護,Blazing Blessing
 急流の守護,Rapids Guardian
-丘陵の境界,Hillside Boundary
+丘陵の境界,Hillside Borderland
 依頼-急流の守護Ⅲ,Request - Rapids Guardian III
 依頼-急流の守護Ⅱ,Request - Rapids Guardian II
 依頼-烈炎の加護Ⅲ,Request - Blazing Blessing III
 依頼-烈炎の加護Ⅱ,Request - Blazing Blessing II
-依頼-蒼雷の防護Ⅲ,Request - Azure Thunder Guard III
-依頼-蒼雷の防護Ⅱ,Request - Azure Thunder Guard II
-依頼-丘陵の境界Ⅲ,Request - Hillside Boundary III
-依頼-丘陵の境界Ⅱ,Request - Hillside Boundary II
-依頼-蒼雷の防護Ⅰ,Request - Azure Thunder Guard I
+依頼-蒼雷の防護Ⅲ,Request - Azure Thunder Aegis III
+依頼-蒼雷の防護Ⅱ,Request - Azure Thunder Aegis II
+依頼-丘陵の境界Ⅲ,Request - Hillside Borderland III
+依頼-丘陵の境界Ⅱ,Request - Hillside Borderland II
+依頼-蒼雷の防護Ⅰ,Request - Azure Thunder Aegis I
 依頼-烈炎の加護Ⅰ,Request - Blazing Blessing I
 エンディング「銃剣連携」達成後に解放,"Unlocks after reaching the ""Gun and Sword in Sync"" ending"
 大気の抱擁,Skyward Embrace
 厳寒の防壁,Bittercold Bulwark
-陽月の防衛,Sunmoon Defense
+陽月の防衛,Sun and Moon Defense
 急熾の障壁,Flashfire Barrier
 行くよ。,Here we go.
-よき友の<color={highlight}>好感度レベルが1以上</color>の時、確率でそのキャラクターの<color={highlight}>好感度サポート</color>が発生するよ！,A close friend at <color={highlight}>Bond Level 1 or higher</color> has a chance to provide <color={highlight}>Bond Support</color>!
-好感度サポートは、その回の<color={highlight}>修行効果</color>を<color={highlight}>大幅にアップ</color>させるの。,Bond Support gives that session a <color={highlight}>large boost</color> to its <color={highlight}>training results</color>.
-『カラフルパレード団』では<color={highlight}>絵具</color>、<color={highlight}>お守り</color>、<color={highlight}>素晴らしい物語</color>を販売してるの。,"The ""Colorful Parade Troupe"" sells <color={highlight}>paints</color>, <color={highlight}>charms</color>, and <color={highlight}>wonderful stories</color>."
+よき友の<color={highlight}>好感度レベルが1以上</color>の時、確率でそのキャラクターの<color={highlight}>好感度サポート</color>が発生するよ！,"When a close friend is at <color={highlight}>Bond Level 1 or higher</color>, that character may provide <color={highlight}>Bond Support</color>!"
+好感度サポートは、その回の<color={highlight}>修行効果</color>を<color={highlight}>大幅にアップ</color>させるの。,Bond Support gives that session's <color={highlight}>training results</color> a <color={highlight}>big boost</color>!
+『カラフルパレード団』では<color={highlight}>絵具</color>、<color={highlight}>お守り</color>、<color={highlight}>素晴らしい物語</color>を販売してるの。,"The ""Colorful Parade Troupe"" sells <color={highlight}>pigments</color>, <color={highlight}>charms</color>, and <color={highlight}>wonderful stories</color>."
 一緒に参りましょう。,Let's go together.
-ラッキー。,Lucky us.
-神秘の絵具・心眼,Mystic Paint: Mind's Eye
-神秘の絵具・制敵,Mystic Paint: Subdue Foes
-神秘の絵具・居合,Mystic Paint: Quick Draw
-神秘の絵具・返し刀,Mystic Paint: Counterstrike
-<color={highlight}>大道芸</color>を押してみて！,Press <color={highlight}>Street Performance</color>.
-<color={highlight}>狩猟パス</color>を押して確認！,Tap <color={highlight}>Hunting Pass</color> to check it!
-ここを押すと<color={highlight}>購入</color>できるにゃ！,"Tap here to <color={highlight}>buy</color>, meow!"
-危機討伐・難易度Ⅱのクリア,Clear Crisis Hunt: Difficulty II
-危機討伐・難易度Ⅲのクリア,Clear Crisis Hunt: Difficulty III
+ラッキー。,Lucky!
+神秘の絵具・心眼,Mystic Pigment: Mind's Eye
+神秘の絵具・制敵,Mystic Pigment: Subdue Foes
+神秘の絵具・居合,Mystic Pigment: Quick Draw
+神秘の絵具・返し刀,Mystic Pigment: Counterstrike
+<color={highlight}>大道芸</color>を押してみて！,Try pressing <color={highlight}>Street Performance</color>!
+<color={highlight}>狩猟パス</color>を押して確認！,Press <color={highlight}>Hunting Pass</color> to check it!
+ここを押すと<color={highlight}>購入</color>できるにゃ！,"Press here to <color={highlight}>buy</color>, meow!"
+危機討伐・難易度Ⅱのクリア,Clear Crisis Hunt Difficulty II
+危機討伐・難易度Ⅲのクリア,Clear Crisis Hunt Difficulty III
 "（麦畑にぽつんと立ってて、なんだか顔はしょんぼりしてるね。
 ……ってあのオータミット、ほかのキボたちが遊んでいる方を見てるね。
 もしかして、キボの友達が欲しいのかも）","(Autamit is standing all alone in the wheat field, looking sad.
@@ -128957,11 +128957,11 @@ Maybe it wants a Kibo friend.)"
 時が来た！,The time has come!
 決断のときだ！,Time to decide!
 邪魔をするな！,Stay out of my way!
-こっちの番だ！,My turn!
-はじめようか。,Here we go!
+こっちの番だ！,Our turn!
+はじめようか。,Shall we begin?
 出番だ。,I'm up.
 そこをどいてくれ。,Step aside.
-まだいけそう？,Think you can keep going a little longer?
+まだいけそう？,Still good to go?
 続けっ！,Keep going!
 いい判断だ！,Nice call!
 こっちも集中しなくちゃ。,I need to focus too.
@@ -128971,7 +128971,7 @@ Maybe it wants a Kibo friend.)"
 いったいなにが足りないんだ……,What could we possibly be missing...?
 僕がいく。,I'll go.
 うん、僕たちの勝ちだ！,"Yep, we won!"
-すこし休んだほうがいいよ。,Maybe we'd better rest for a bit.
+すこし休んだほうがいいよ。,You should rest for a bit.
 "あ、これ……！ねぇ、知ってる？これには魔法がかかってるんだよ！
 むっ。その顔は、信じてないね？じゃあ、『ペペアメどーこだ』を3回しよう。
 魔法の力であなたがずっと勝ち続けるよ！","Oh, this...! Did you know? It's enchanted!
@@ -128982,7 +128982,7 @@ The magic will make you win every time!"
 ikhantare laedor Elenu.","Oh... This is...!
 You prepared this for me? You honor me beyond measure...
 ikhantare laedor Elenu."
-この空が……翼の成長を見届けてくれる。,The sky will show me how far these wings have come.
+この空が……翼の成長を見届けてくれる。,This sky... will see how far my wings have grown.
 "ここここれを……！わ、わたしに！？
 あ、あああ……ありがとう！","Th-th-this is...! F-for me?!
 Oh, oh... thank you!"
@@ -128997,10 +128997,10 @@ I simply... Um... Ah, I'll repay you even if it takes my life!"
 I'll bring it home and keep it safe.
 That way Peipei can bring it out whenever you want to see it, Starborn!"
 銃剣連携,Gun and Sword in Sync
-冒険者ギルドが新しい狩猟クエストを発行したよ！<actionkey>UI/Submit</actionkey> で確認しに行こう！,The Adventurers' Guild has posted a new hunting quest. Press <actionkey>UI/Submit</actionkey> to take a look!
+冒険者ギルドが新しい狩猟クエストを発行したよ！<actionkey>UI/Submit</actionkey> で確認しに行こう！,The Adventurer Guild posted a new hunting quest! Press <actionkey>UI/Submit</actionkey> to go check it out!
 <actionkey>UI/Submit</actionkey> で<color={highlight}>狩猟パス</color>を確認！,Press <actionkey>UI/Submit</actionkey> to check the <color={highlight}>Hunting Pass</color>!
 <actionkey>UI/Submit</actionkey> で<color={highlight}>購入</color>できるにゃ！,"Press <actionkey>UI/Submit</actionkey> to <color={highlight}>buy</color>, meow!"
-危機討伐・難易度Ⅳのクリア,Clear Crisis Hunt: Difficulty IV
+危機討伐・難易度Ⅳのクリア,Clear Crisis Hunt Difficulty IV
 キャバード、勝負だ！,"Cabbird, I challenge you!"
 "《星臨者さまに贈るアビィの食事ガイド》
 著者：シンフォーリア、メーツァ
@@ -129020,7 +129020,7 @@ By Symphoria and Metsa
 4. Abby can eat all sorts of things and wants to try everything. Please don't feed Abby anything like Flamur or Stancia.
 5. Abby has an excellent stomach. If Abby does eat something strange, there's no need to worry too much.
 6. Abby wants to be friends with Kibo, so there's no need to worry about Abby eating them.
-7. Do not feed Abby fiendbeasts.
+7. Don't let Abby eat fiendbeasts.
 8. Keep plenty of shiny stones around, such as gems, crystals, and diamonds. These are Abby's favorites.
 ..."
 +{0}%,+{0}%
@@ -129103,7 +129103,7 @@ You mean it might rank above Curse Class?!"
 Must she invite just anyone to her estate?"
 "いつからそんな称号が？
 聞いたことないんだけど。","Since when do I have a title like that?
-I've never heard of it."
+Never heard of it."
 "新しい靴が入ってるんだが、何日経っても取りに来ないし、きっと忘れちまったんだろう。
 俺はちょいと立て込んでてな。悪いが、届けてきてくれないか？","There are new shoes inside. It's been days, and he still hasn't collected them. He must have forgotten.
 I've got my hands full. Sorry, but could you take them over?"
@@ -129113,7 +129113,7 @@ and someone to look after it. But..."
 "……報告を見たかぎり、最近の異変はどれもメルトレイクの近くで起きてるね。
 そして、アマルテイアが隠れ住んでいるとされるのもメルトレイク……","The recent reports all came from near Melt Lake...
 And that's where Amalteia is said to live in hiding..."
-『恩寵の甘露』なんだからね！,"""Nectar of Grace,"" after all!"
+『恩寵の甘露』なんだからね！,"""Nectar of Grace"", after all!"
 これは……！？,What's this...!?
 "たしか……領主邸の門の外にモーキュンがいたはずです……
 {playerName}さま、そのモーキュンに道案内を頼んでみてはどうでしょう？","If I recall, there's a Mokoon outside the gates of the lord's estate...
@@ -129122,11 +129122,11 @@ Why not ask that Mokoon for directions, {playerName}-sama?"
 それじゃあ、この子が逃げたのは……お腹が空いてたからなの？,So Aple Pie ran away... because it was hungry?
 宝玉が光ってるね……,That jewel is glowing...
 ……いつもきみが口にしてる『武器アート』がすこし理解できた……ような気がするよ。,"...I think I get what you mean by ""weapon art"" now. A little, anyway..."
-カスカード湖のほとりへ,Head to the shore of Cascade Lake
-エネルギーコアを見つける,Find the Energy Core
-エレキカッターにエネルギーコアを渡す,Give Electrocutter the Energy Core
-エネルギーコアをプレゼントする,Offer the Energy Core as a gift
-エネルギーコアをエレキカッターに渡す,Give the Energy Core to Electrocutter
+カスカード湖のほとりへ,Go to the shore of Cascade Lake
+エネルギーコアを見つける,Find the energy core
+エレキカッターにエネルギーコアを渡す,Give Electrocutter the energy core
+エネルギーコアをプレゼントする,Offer the energy core as a gift
+エネルギーコアをエレキカッターに渡す,Give the energy core to Electrocutter
 マンドラゴンを渡す,Hand in a Mandragon
 装備ダンジョン――大気の抱擁 難易度1,Skyward Embrace Lv. 1
 装備ダンジョン――大気の抱擁 難易度2,Skyward Embrace Lv. 2
