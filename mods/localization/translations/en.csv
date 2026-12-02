@@ -128940,17 +128940,17 @@ jp灯光颜色,Light Color
 神秘の絵具・制敵,Mystic Paint: Subdue Foes
 神秘の絵具・居合,Mystic Paint: Quick Draw
 神秘の絵具・返し刀,Mystic Paint: Counterstrike
-<color={highlight}>大道芸</color>を押してみて！,Try pressing <color={highlight}>Street Performance</color>!
+<color={highlight}>大道芸</color>を押してみて！,Tap <color={highlight}>Street Performance</color> to try it!
 <color={highlight}>狩猟パス</color>を押して確認！,Tap <color={highlight}>Hunting Pass</color> to check it!
 ここを押すと<color={highlight}>購入</color>できるにゃ！,"Tap here to <color={highlight}>buy</color>, meow!"
 危機討伐・難易度Ⅱのクリア,Clear Crisis Hunt: Difficulty II
 危機討伐・難易度Ⅲのクリア,Clear Crisis Hunt: Difficulty III
 "（麦畑にぽつんと立ってて、なんだか顔はしょんぼりしてるね。
 ……ってあのオータミット、ほかのキボたちが遊んでいる方を見てるね。
-もしかして、キボの友達が欲しいのかも）","(Standing alone in the wheat field, his face looks dejected...
+もしかして、キボの友達が欲しいのかも）","(It's standing all alone in the wheat field, looking kind of dejected...
 Wait, that Autamit is watching the other Kibo playing.
-Maybe he wants Kibo friends.)"
-ペイペイ、お手伝いします！,Peipei can help!
+Maybe it wants some Kibo friends.)"
+ペイペイ、お手伝いします！,Peipei's here to help!
 へーきですか？,Are you okay?
 最期の言葉をどうぞ。,Any last words?
 ふぅ、すこし楽になったよ。,"Phew, that's a bit better."
@@ -129026,8 +129026,8 @@ By Symphoria and Metsa
 +{0}%,+{0}%
 うん、ありがとう,"Yeah, thanks."
 "こんなふうに手紙をもらえるなんて思わなかったよ。
-メイプルは本当にあったかいんだね。それじゃあ、遠慮なく必要なときは声をかけるね！","I never expected to get a letter like this.
-You're really kind, Maple. In that case, I won't hold back. I'll call on you when I need help!"
+メイプルは本当にあったかいんだね。それじゃあ、遠慮なく必要なときは声をかけるね！","I wasn't expecting a letter like this.
+That was really sweet of you, Maple. I'll be sure to call on you whenever I need help!"
 気づいてたの？,You noticed me?
 "えっ？メイプルに気づかれてたなんて。
 もしかしてメイプルは、協会で見かけたひとをみんな覚えてるの？","Huh? I didn't know you'd noticed me, Maple.
@@ -129049,14 +129049,14 @@ By the way, I'm good at sorting out trouble with matters of fate. If you ever ne
 きたばかりで、きっとわからないことも多いよね。
 遠慮しないで、なんでも聞いてほしいにゃ！
 メイプルは冒険者ギルドの受付係で、キボファイト協会のガイド！
-新人さんを正しい道へ導くのが一番大事な仕事なんだにゃ！","Oh! You look familiar, meow.
-You're that super eager newcomer Maple's seen at the Adventurer Guild and the Kibo Duel Association, meow!
+新人さんを正しい道へ導くのが一番大事な仕事なんだにゃ！","Oh! You look familiar.
+Maple's seen you at the Adventurer Guild and the Kibo Duel Association. You're one eager newcomer, meow!
 You just got here, so there must be lots you don't know yet.
-Don't be shy. Ask Maple anything, meow!
+Don't be shy. Ask Maple anything!
 Maple's the receptionist at the Adventurer Guild and a guide at the Kibo Duel Association!
 Getting newcomers on the right track is the most important part of the job, meow!"
-限界を超える！この剣で、すべての束縛を断ち切る！,"Beyond ​my ​limits! ​With ​this ​sword, ​I ​will ​cut ​through ​every ​chain!"
-優れたハンターは、獲物を決して見失わない。,A ​good ​hunter ​never ​loses ​sight ​of ​their ​prey.
+限界を超える！この剣で、すべての束縛を断ち切る！,I'll ​push ​past ​my ​limits! ​This ​sword ​will ​cut ​through ​every ​restraint!
+優れたハンターは、獲物を決して見失わない。,A ​good ​hunter ​never ​loses ​sight ​of ​her ​prey.
 だれかを救えるのなら……この手がまだ届くなら！,If ​I ​can ​save ​someone... ​if ​I ​can ​still ​reach ​them!
 "放たれた矢は言葉にならない想いを乗せて
 清らかな風とともに飛んでゆく。
@@ -129066,22 +129066,22 @@ And the wish hidden in the girl's heart quietly comes true."
 "アマルテイアか……このまえ、火を消しに現れたときはけっこう格好よかったのだ。
 にしても、雨を降らせるだけじゃなく、作物を成長させる力まであるとは……","Amalteia, huh... That was pretty cool, showing up to put out the fire.
 And now it turns out Amalteia can make crops grow as well as bring rain..."
-この錆止め油2本をあげるの！,I'll give you these 2 bottles of rust-proofing oil!
+この錆止め油2本をあげるの！,And two bottles of rustproofing oil!
 あっ、いました！ほら、そこに！,"Oh, there it is! Look, right there!"
 "はあ……いつ話しかけられてもいいように、準備しておかないと。
 ……って、わあっ！えっと、こ、こんにちは、ようこそ……うぅ、やっぱりこんなんじゃ……","Sigh... I need to be ready in case someone talks to me.
-...Wha—! Um, h-hello, welcome... Ugh, this just won't do..."
+...Wha—! Um, h-hello, welcome... Ugh, I knew I'd mess it up..."
 "お姉ちゃん、わたしはここで、御霊さまと交感する儀式の準備をするから。
 星臨者さまと一緒に、この辺りを調べてきて。","Sis, I'm going to prepare the rite to commune with the Elder Spirit here.
 Could you look around nearby with the Starborn?"
 "そうだ。
 村長さんが頼んでいたものを受け取りに来たんだ。|そうそう。
-村長さんが頼んでいたものを受け取りに来たの。","That's right.
-I came to pick up what the Village Chief asked for.|That's right.
-I came to pick up what the Village Chief asked for."
+村長さんが頼んでいたものを受け取りに来たの。","Oh, right.
+I'm here to pick up what the Village Chief ordered.|Oh, right.
+I'm here to pick up what the Village Chief ordered."
 "まるで「不安だな、ルミィなんかちょっとした風ですぐ飛ばされそう」
-とでも言いたげだ！","You all look like you're thinking, ""Oh dear, one little gust and Lumi will blow away!""
-I can tell!"
+とでも言いたげだ！","You all look like you're thinking,
+""Oh dear, one little gust and Lumi will blow away!"""
 "元凶は鷹の連峰の<color=#fed196>凶獣</color>でしょう。
 翼人たちの獲物がシャルル村の縄張りに逃げたから、
 生きるために約束した境を越えるしかなかったのです。","The <color=#fed196>fiendbeasts</color> in the Hawk Range are likely to blame.
@@ -129093,8 +129093,8 @@ the only way to survive was to cross the agreed boundary."
 You have no idea how rough I've had it...
 Not that you'd understand if I told you!"
 "私は、恐怖や涙は弱さの証だと教わってきた。
-恐れを乗り越えねば、空を翔けることはできないと。","I was taught that fear and tears are signs of weakness.
-That unless I overcame my fear, I could never take to the skies."
+恐れを乗り越えねば、空を翔けることはできないと。","I was taught that fear and tears were signs of weakness.
+That we'd never take to the sky unless we overcame our fear."
 "あの巨大なカルマーナの水晶で封印された災獣だって？
 もしかして、『<ruby=カースクラス>厄位</ruby>』より上じゃないのか！？","A calamity beast sealed by that enormous Kalamana crystal?
 You mean it might rank above Curse Class?!"
