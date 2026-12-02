@@ -13409,7 +13409,7 @@ Born from the Star Vessel, this pure life bears the blessing of Dark and waits t
 大笑い,Laugh
 回転,Rotate
 通常,Normal
-称号「なし」,"Title ""None"""
+称号「なし」,Title: None
 "芽吹の谷キボファイト
 エリアレベル報酬","Sprout Valley Kibo Duel
 Area Level Reward"
@@ -50714,14 +50714,14 @@ Born from the Star Vessel, this pure life holds an unknown power of nature and w
 称号「みんなに愛されし」,Title: Beloved
 世界観説明5,Lore Text 5
 旅路の途上にある,Wayfaring
-称号「旅路の上にある」,"Title: ""On a Journey"""
+称号「旅路の上にある」,Title: On a Journey
 世界観説明6,Lore Text 6
 絶壁に立つ,Cliff-Edge
 称号「絶壁に立つ」,Title: Cliff-Edge
 大注目の,Spotlit
 称号「大注目の」,Title: Spotlit
 世界観説明7,Lore Text 7
-称号「冒険家」,"Title: ""Adventurer"""
+称号「冒険家」,Title: Adventurer
 世界観説明8,Lore Text 8
 名誉村民,Honorary Villager
 称号「名誉村民」,Title: Honorary Villager
@@ -50735,11 +50735,11 @@ Born from the Star Vessel, this pure life holds an unknown power of nature and w
 称号「旅人」,Title: Traveler
 世界観説明12,Lore Text 12
 称号「見習い」,Title: Apprentice
-称号「ルーキー」,"Title ""Rookie"""
-称号「エリート」,"Title ""Elite"""
+称号「ルーキー」,Title: Rookie
+称号「エリート」,Title: Elite
 称号「エキスパート」,Title: Expert
 称号「マスター」,Title: Master
-称号「レジェンド」,"Title ""Legend"""
+称号「レジェンド」,Title: Legend
 覇者,Champion
 称号「覇者」,Title: Champion
 ファイトアイドル,Fight Idol
@@ -128013,7 +128013,7 @@ RECEIVED,RECEIVED
 DOWN,DOWN
 削除したいマーカーを選択。,Select a marker to delete.
 休憩中,On Break
-～称号未獲得～,~Title Not Earned~
+～称号未獲得～,~No Title Set~
 "モーモは素直な性格で、正義感が強い。体は小さいが、ほかのキボが困っているのを見ると、ためらわずに駆けつけ、持ち前の力で助ける。頭上で燃え続ける炎は、尽きることのない情熱の表れだ。純粋でまっすぐ、誰に対しても無防備なため、多くの人やキボに愛されている。
 モーモの弱点は鼻。見た目はたくましいが、鼻をぶつけると痛さのあまり泣き出してしまう。","Honest and just, Moomo rushes to help Kibo in need and lends its strength despite its small size. The flame above Moomo's head shows its unending passion. Its open, trusting nature endears it to people and Kibo alike.
 Moomo looks tough, but its nose is sensitive. Bump it and the pain brings Moomo to tears."
