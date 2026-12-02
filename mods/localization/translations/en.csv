@@ -126240,7 +126240,7 @@ SEQUENCE,SEQUENCE
 コーデを非表示,Hide Outfit
 先天因子変異：昇格！,Innate Factor Mutation: Upgrade!
 時の流れを停止,Stop Time
-神獣·霊蝶のタイトル,Divine Beast\xB7Spirit Butterfly Title
+神獣·霊蝶のタイトル,Divine Beast: Spirit Butterfly Title
 孵化時に輝くキボが生まれる確率が上昇,Boosts the chance of hatching a Shiny Kibo.
 すべてのスキルポイントをリセットしますか？,Reset all skill points?
 キーワードを入力して心得ノードを検索,Search Mastery nodes by keyword
@@ -128574,7 +128574,7 @@ jp小鸡快跑！！,"Run, Chick!!"
 jp*当前商店兑换道具为星至测试期间限定，非正式版本,*Shop exchanges are for Star Arrival testing only and may change at launch.
 jp便携手工,Portable Crafting
 jp显示自己,Show Self
-jp完成主线任务 第一章\xB7后解锁,Unlocks after Main Quest Chapter 1\xB7
+jp完成主线任务 第一章\xB7后解锁,Unlocks after Main Quest Chapter 1
 jp低,Low
 jp完整观看剧情更有助于了解接故事发展，是否确认跳过?,Watching the full story helps you follow the plot. Skip?
 jp进入弗里地区后开启下一章节,Enter Fleece to unlock the next chapter.
@@ -128794,13 +128794,13 @@ jp自定义拍摄,Custom Photography
 jp天地万象,All Creation
 jp神话,Mythology
 "jp翻到星之手册\xB7其三,你已经逐渐习惯在这片大陆的生活这片大陆还有许多新鲜事等待探索
-但这片大陆还有许多新鲜事等待探索者去发现去发现和体会。","As you read Star Handbook\xB7Part 3, you're getting used to life here. There's much more to explore.
+但这片大陆还有许多新鲜事等待探索者去发现去发现和体会。","As you read Star Handbook: Part 3, you're getting used to life here. There's much more to explore.
 Adventurers still have much to discover and experience on this continent."
 jp需求：<color=#ff848a>0</color>/2,Required: <color=#ff848a>0</color>/2
-jp星赐\xB7菜鸡力,Star Gift\xB7Rookie Power
-jp锯木效率大师\xB7I,Lumber Efficiency Master\xB7I
+jp星赐\xB7菜鸡力,Star Gift: Rookie Power
+jp锯木效率大师\xB7I,Lumber Efficiency Master: I
 "jp水宝宝 ","Water Baby "
-jp副本名称\xB7其三,Dungeon Name\xB7Part 3
+jp副本名称\xB7其三,Dungeon Name: Part 3
 jp孵化台,Hatching Station
 jp游戏图标,Game Icon
 jp初始Ⅱ,Starting II
@@ -128851,9 +128851,9 @@ jp无敌霹雳火,Invincible Thunderfire
 "jp可继承携带者【娜娜米】全属性
 10%","Inherits all stats from the wearer [Nanami] at
 10%"
-jp南方山谷\xB7几把,Southern Valley\xB7A Few
+jp南方山谷\xB7几把,Southern Valley: A Few
 jp种植,Plant
-jp锯木效率大师\xB7II,Lumber Efficiency Master\xB7II
+jp锯木效率大师\xB7II,Lumber Efficiency Master: II
 jp元素祭坛还未建造,Elemental Altar not built.
 jp配方列表,Recipe List
 "jp放生
@@ -129150,3 +129150,59 @@ Why not ask that Mokoon for directions, {playerName}-sama?"
 装備ダンジョン――厳寒の防壁 難易度4,Bittercold Bulwark Lv. 4
 装備ダンジョン――厳寒の防壁 難易度5,Bittercold Bulwark Lv. 5
 じゃあ、新しく醸造された麦酒でもどうだ？,"How about some freshly brewed ale, then?"
+手作り·武器,Handcrafted Weapon
+\xA530,\xA530
+掃討機能·解放済み,Sweep Unlocked
+Up to seven characters,Up to seven characters
+エリート·モルフォーレ,Elite: Phantomfly
+エリート·未知,Elite: Unknown
+勢中刀·百斬一瞬,Shizhong Blade: Hundred Cuts in a Flash
+2セット：会心+15%\n2セット：会心+15%,2-Piece: CRIT +15%\n2-Piece: CRIT +15%
+旅はまだ終わらない。星々が紡ぐ物語は、これから新たな幕を開ける……旅はまだ終わらない。星々が紡ぐ物語は、これから新たな幕を開ける……,The journey isn't over. The tale the stars weave is about to begin a new act... The journey isn't over. The tale the stars weave is about to begin a new act...
+lv:,lv:
+討伐·フォーレ,Hunt: Fore
+Space\n\n\n,Space\n\n\n
+Q\n\n\n,Q\n\n\n
+ボス·紹介,Boss: Overview
+外出中\nあとで戻ります,Away\nBack later
+作業台·加速Ⅰ,Workbench: Speed I
+MAX\n\n\n,MAX\n\n\n
+- S E N T -,- S E N T -
+先天因子変異·昇格,Innate Factor Mutation: Upgrade
+·本日未解放·,- Locked Today -
+討伐·ギガンシャウラ,Hunt: Giganshaula
+星辞·星Ⅰ,Star Verse: Star I
+APPVER:,APPVER:
+職種·伐採,Job: Logging
+必修旅録·序,Required Travel Log: Prologue
+アンボソンの試練·上級,Amboson Trial: Advanced
+TIME:,TIME:
+火·雷神,Fire: Thunder God
+E\n\n\n,E\n\n\n
+祭器の詳細な説明。山林に由来し、パミー族が代々守ってきた宝物。\n山林に由来し、パミー族が代々守ってきた宝物。,"Ritual item details. From the woods, a treasure guarded by generations of Pammies.\nFrom the woods, a treasure guarded by generations of Pammies."
+装備·トップス,Gear: Tops
+霊の呼び声·蘇生,Spirit Call: Revive
+シャル·エンシス,Shalle: Ensis
+霹靂·一閃,Thunderclap: Flash
+難易度Ⅱ·宝箱プレビュー,Difficulty II: Chest Preview
+Lv.60\n\n\n,Lv.60\n\n\n
+·新しいクエスト！,- New Quest!
+星祝·攻撃·Ⅳ,Star Blessing: ATK IV
+霹靂·雷神,Thunderclap: Thunder God
+FOV:,FOV:
+固有·雷神,Innate: Thunder God
+メイン\nストーリー,Main\nStory
+討伐·ハリネズミの巨獣,Hunt: Giant Hedgehog
+あなたがキャバードと打ち解けたことで、キャバードたちは大喜び。そして、たくさんのタマゴを産み、さらにあなたに2つプレゼントした！\n50%の確率で欠片100個とランダムな★1～★3の聖物を2個獲得する。\n25%の確率で★3の聖物を1個失う。\n25%の確率でなにも起こらない。,"You befriended the Cabbird, and they were thrilled! They laid lots of eggs and gave you two gifts!\n50% chance to gain 100 shards and 2 random ★1-★3 Relics.\n25% chance to lose one ★3 Relic.\n25% chance nothing happens."
+農園内の建築·第Ⅰ段階,Farm Buildings: Tier I
+誘敵·パワー,Lure: Power
+·固有因子は入れ替え不可,- Innate factors can't be replaced
+討伐·キングラーガ,Hunt: King Raga
+討伐·スパイトホーン,Hunt: Spithorn
+- COMPLETED -,- COMPLETED -
+THE CHAPTER,THE CHAPTER
+幽光の炎核·勇気を5個製作する,Craft 5 Ghostlight Flame Cores: Courage
+UP\n\n\n,UP\n\n\n
+決闘·キボファイト,Kibo Duel
+異生類·翼形族,Unique Class: Feather Family
+消費アイテム,Consumables
