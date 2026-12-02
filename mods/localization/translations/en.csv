@@ -469,9 +469,9 @@ EX会心率,EX ​CRIT ​Rate
 無,None
 やっ！,Hup!
 ブルーダ,Bluda
-農園-工作工房,Farm - Workshop
+農園-工作工房,Farm - Craft Workshop
 一般的な食材。料理に使用できる。,A common ingredient used in cooking.
-農園-製粉所,Farm - Mill
+農園-製粉所,Farm - Flour Mill
 その他,Other
 餌やり場,Feeding Area
 ラクシャ,Raksha
@@ -3493,7 +3493,7 @@ First harvest after 48h. Harvest again every 24h."
 外皮は温かみのある淡金色。果肉は光にあたると金砂のようにほのかに輝く。焼いても煮てもホクホク甘く、腹もちも抜群。,"Its skin is a warm pale gold, and the flesh glitters faintly like golden sand in the light. Baked or boiled, it's fluffy, sweet, and wonderfully filling."
 加工すると人気の調味料になり、多くの料理に使われている。食材のくさみを抜くだけでなく香りづけにも使えるため、肉料理に合う。,"A popular seasoning once processed. It takes away strong odors and adds fragrance, so it goes especially well in meat dishes."
 キボ経験値の実,Kibo EXP Fruit
-星輝の再会,Starlight Reunion
+星輝の再会,Starglow Reunion
 ゴミ,Junk
 奇跡のステラカード,Miracle Stella Card
 無垢なステラカード,Pristine Stella Card
@@ -3599,7 +3599,7 @@ Log"
 現在、このノードは利用できません。,This node is currently unavailable.
 撮影,Photo Mode
 若鳥のブリトー,Tender Chicken Burrito
-クリーミーポテト,Creamy Potato
+クリーミーポテト,Creamy Potatoes
 ウルフリット,Wolf Frites
 金麦とハムのサンド,Golden Wheat and Ham Sandwich
 <color=#EF903D>{0}</color>回の観測で★4以上を必ず獲得,Guaranteed within <color=#EF903D>{0}</color> pulls: ★4 or higher
@@ -4962,7 +4962,7 @@ HPが継続的に減少する。,Drains ​HP ​over ​time.
 花,Flower
 カドゥリア,Kadulia
 繊維,Fiber
-農園-溶鉱炉,Farm - Smelter
+農園-溶鉱炉,Farm - Blast Furnace
 砂糖,Sugar
 ハチミツ,Honey
 農園で星満の果樹を育てると獲得できる。,Obtained by growing Starfilled Fruit trees on the farm.
@@ -5100,8 +5100,8 @@ Improve the straw targets used for practice cuts during Quick Draw training."
 返し刀修行に使うフルーツスリングを改良する。","Counterstrike training: +1 to all stat gains. Focus cost +1, Uni cost +200.
 Upgrade the Fruit Sling used for Counterstrike training."
 "制敵修行時の全ステータス獲得量が追加で+1。集中消費量+1、ユニ消費量+200。
-制敵修行に使うダミーを改良する。","All stat gains from Subdual training additionally +1. Focus cost +1, Uni cost +200.
-Improves the dummy used in Subdual training."
+制敵修行に使うダミーを改良する。","All stat gains from Subdue Foes training additionally +1. Focus cost +1, Uni cost +200.
+Improves the dummy used in Subdue Foes training."
 資金<cspace=-0.06em><color=#5d7bb0>10000</color></cspace>ユニ。,Starting funds: <cspace=-0.06em><color=#5d7bb0>10000</color></cspace> Uni.
 最初の出征後、基本の借金<cspace=-0.06em><color=#5d7bb0>20000</color></cspace>ユニの返済が必要。,"After the first Expedition, repay the base debt of <cspace=-0.06em><color=#5d7bb0>20000</color></cspace> Uni."
 二度目の出征後、基本の借金<cspace=-0.06em><color=#5d7bb0>40000</color></cspace>ユニの返済が必要。,"After the second Expedition, repay the base debt of <cspace=-0.06em><color=#5d7bb0>40000</color></cspace> Uni."
@@ -5533,7 +5533,7 @@ I can't leave this cauldron. Would you gather it for me?"
 未装備,Unequipped
 すべての小屋,All Huts
 装備変更,Change Gear
-行商人,Traveling Merchant
+行商人,Peddler
 プレゼントショップ,Gift Shop
 着替え,Change Outfit
 芽吹の谷のエリアレベルが2になり、クエスト「『星冠杯』大会」を受注してクリアすると解放,"Unlocks after reaching Area Lv. 2 in Sprout Valley and accepting and completing the quest ""Star Crown Cup""."
@@ -7520,16 +7520,16 @@ Break ​Efficiency ​+8%."
 繊維の買取,Fiber Purchase
 マダラキノコの買取,Speckled Mushroom Purchase
 エイプルの買取,Aple Purchase
-ムーンベリーの買取,Moonberry Buying
+ムーンベリーの買取,Moonberry Purchase
 ユースベリーの買取,Youth Berry Purchase
-リッチモモの買取,Rich Momo Buying
+リッチモモの買取,Rich Momo Purchase
 チシキの買取,Chishiki Nut Purchase
 獣肉の買取,Game Meat Purchase
 鳥肉の買取,Poultry Purchase
 破れた獣皮の買取,Torn Hide Purchase
 新鮮な卵の買取,Fresh Egg Purchase
 芳醇なミルクの買取,Rich Milk Purchase
-ハチミツの買取,Honey Buying
+ハチミツの買取,Honey Purchase
 月光麻の買取,Moonlight Hemp Purchase
 軟らかい木板の注文,Softwood Plank Order
 片塵石のブロックの注文,Shardstone Block Order
@@ -10871,7 +10871,7 @@ Each cycle, a new ring appears on a Scale Family Kibo's scales. Look closely at 
 荒い革,Rough Leather
 農園-製革所,Farm - Tannery
 なめし革,Tanned Leather
-農園-織物工房,Farm - Weaving Workshop
+農園-織物工房,Farm - Textile Workshop
 塩,Salt
 藍晶,Azure Crystal
 普通の星脈結晶,Plain Star Vessel Crystal
@@ -11822,12 +11822,12 @@ Upgrade the Fruit Sling used for Counterstrike training."
 フルーツスリング・最上級,Fruit Sling (Expert)
 ダミー・初級,Dummy · Beginner
 "制敵修行時の全ステータス獲得量が追加で+1。集中消費量+2、ユニ消費量+100。
-制敵修行に使うダミーを改良する。","All stat gains during Subdual training get an additional +1. Focus consumption +2, Uni cost +100.
-Improve the dummy used for Subdual training."
+制敵修行に使うダミーを改良する。","All stat gains during Subdue Foes training get an additional +1. Focus consumption +2, Uni cost +100.
+Improve the dummy used for Subdue Foes training."
 ダミー・中級,Intermediate Dummy
 "制敵修行時の全ステータス獲得量が追加で+1。集中消費量+1、ユニ消費量+100。
-制敵修行に使うダミーを改良する。","All stat gains during Subdual training get an additional +1. Focus consumption +1, Uni cost +100.
-Improve the dummy used for Subdual training."
+制敵修行に使うダミーを改良する。","All stat gains during Subdue Foes training get an additional +1. Focus consumption +1, Uni cost +100.
+Improve the dummy used for Subdue Foes training."
 ダミー・上級,Advanced Dummy
 ダミー・最上級,Top-Grade Dummy
 "遊歴時のステータス獲得量が追加で（修行回数×2）%上昇する。
@@ -12999,7 +12999,7 @@ BGM,BGM
 『アズールプロミリア』お子様向けプライバシーポリシー,"""Azur Promilia"" Privacy Policy for Children"
 『アズールプロミリア』第三者共有個人情報リスト,"""Azur Promilia"" Third-Party Data Sharing List"
 マウントを召喚,Summon Mount
-チーム編成変更時のキボ入れ替えを確認,Confirm Kibo Swap on Team Change
+チーム編成変更時のキボ入れ替えを確認,Confirm Kibo Swap on Party Change
 SSAA,SSAA
 DLSS,DLSS
 FSR,FSR
@@ -20522,7 +20522,7 @@ Oh、アズールプロミリアショー,"Oh, Azur Promilia Show!"
 フィールドでナイトフォールを無傷で倒す,Defeat Vespervamp in the field without taking damage
 神技・スパイトホーン,Divine Technique: Spithorn
 フィールドでスパイトホーンを無傷で倒す,Defeat Spithorn in the field without taking damage
-神技・セレーシャ,Divine Skill: Krisha
+神技・セレーシャ,Divine Technique: Krisha
 フィールドでセレーシャを無傷で倒す,Defeat Krisha in the field without taking damage
 神技・ライカウモ,Divine Technique: Striyak
 フィールドでライカウモを無傷で倒す,Defeat Striyak in the field without taking damage
@@ -27978,7 +27978,7 @@ Based on the number of <color=#02a0e9>Water Mark</color> consumed, deals 1 hit o
 "所持している<color=#d25556>火の刻印</color>の数に応じて、チーム全体の攻撃力がわずかに上昇する。
 消費した<color=#d25556>火の刻印</color>の数に応じて、ターゲットに火EXダメージを1回与える。さらに、1秒ごとに火EXダメージをわずかに追加で与える（効果時間：6秒）。","Holding <color=#d25556>Fire Mark</color> slightly boosts the party's ATK based on the number held.
 Based on the number of <color=#d25556>Fire Mark</color> consumed, deals 1 hit of Fire EX DMG. Also deals a small amount of extra Fire EX DMG every 1s for 6s."
-<color=#d58a6c>地の刻印</color>,<color=#d58a6c>Earth Sigil</color>
+<color=#d58a6c>地の刻印</color>,<color=#d58a6c>Earth Mark</color>
 "保持している<color=#d58a6c>地の刻印</color>の数に応じて、チーム全体のブレイク効率がわずかに上昇する。
 消費した<color=#d58a6c>地の刻印</color>の数に応じて、目標地点付近の敵に地EXダメージを1回与える。命中した敵に対するブレイク効率がわずかに上昇する（効果時間：15秒）。","Holding <color=#d58a6c>Earth Mark</color> slightly boosts the party's Break Efficiency based on the number held.
 Based on the number of <color=#d58a6c>Earth Mark</color> consumed, deals 1 hit of Earth EX DMG to enemies near the target point. Slightly increases Break Efficiency against enemies hit for 15s."
@@ -30862,12 +30862,12 @@ Chp.Ⅳ,Chp.Ⅳ
 レア星彩確率+,Rare Starlit Chance +
 レア星彩／異彩確定,Rare Starlit / Variant Guaranteed
 無属性,Non-elemental
-火属性,Fire Attribute
+火属性,Fire
 風属性,Wind
 地属性,Earth
-木属性,Wood Attribute
+木属性,Wood
 氷属性,Ice
-水属性,Water Attribute
+水属性,Water
 雷属性,Lightning
 光属性,Light
 闇属性,Dark
@@ -32431,7 +32431,7 @@ IDによる注文キー取得に失敗しました。,Couldn't retrieve the orde
 ポポクッキー（大）,Popo Cookies (Large)
 食事,Meal
 未定,TBD
-火の刻印支援,Fire Sigil Support
+火の刻印支援,Fire Mark Support
 火属性強化パートナー,Fire Boost Partner
 火属性強化支援,Fire Boost Support
 水の刻印支援,Water Mark Support
@@ -32449,7 +32449,7 @@ IDによる注文キー取得に失敗しました。,Couldn't retrieve the orde
 雷属性強化支援,Lightning Boost Support
 光の刻印支援,Light Mark Support
 光属性強化パートナー,Light Boost Partner
-闇の刻印支援,Dark Sigil Support
+闇の刻印支援,Dark Mark Support
 闇属性強化パートナー,Dark Boost Partner
 闇属性強化支援,Dark Boost Support
 汎用強化支援,General Boost Support
@@ -47854,7 +47854,7 @@ Lv.10拡張旅券,Lv. 10 Expansion Passport
 Lv.20見聞の証,Lv. 20 Explorer's Certificate
 Lv.20拡張旅券,Lv. 20 Expansion Passport
 Lv.30見聞の証,Lv. 30 Explorer's Certificate
-Lv.30拡張旅券,Lv.30 Expansion Pass
+Lv.30拡張旅券,Lv. 30 Expansion Passport
 Lv.40見聞の証,Lv. 40 Explorer's Certificate
 Lv.40拡張旅券,Lv. 40 Expansion Passport
 Lv.50見聞の証,Lv. 50 Explorer's Certificate
@@ -48142,7 +48142,7 @@ UIレイアウトの設定,UI Layout
 チャットを開く,Open chat
 マウスカーソルを表示,Show Mouse Cursor
 所持品画面を開く,Open inventory screen
-チーム編成画面を開く,Open Team Formation Screen
+チーム編成画面を開く,Open Party Setup
 マップを開く,Open map
 キャラクター画面を開く,Open Characters Screen
 メインメニューを開く,Open Main Menu
@@ -48159,7 +48159,7 @@ OFF|SMAA|TAA,OFF|SMAA|TAA
 解像度設定,Resolution
 活躍度クエスト画面を開く,Open Activity Quest Screen
 メールボックスを開く,Open Mailbox
-心得画面を開く,Open Insights Screen
+心得画面を開く,Open Mastery Screen
 星旅の記録を開く,Open Star Journey Logs
 キボを召喚/呼び戻す,Summon/Recall Kibo
 獲得したキボの詳細を表示,View Obtained Kibo Details
@@ -52386,7 +52386,7 @@ SSR,SSR
 疾る若葉,Darting ​Young ​Leaves
 花言葉,Language ​of ​Flowers
 森の残影,Forest ​Afterimage
-アビィダッシュ,Avi ​Dash
+アビィダッシュ,Abby ​Dash
 奔る槍閃,Flashing ​Spear
 灼熱の炎舞,Dance ​of ​Searing ​Flames
 兎のアウラ,Rabbit's ​Aura
@@ -66508,7 +66508,7 @@ but everyone works together for the good of the village."
 "みなさん、優しい方ばかりです。
 特に村長さんは、きっとあなたの力になってくれるでしょう。","Everyone here is kind.
 If anyone can help you, it's the Village Chief."
-じっちゃん、頼みがあるんだけど――,"Gramps, I've got a favor to ask—"
+じっちゃん、頼みがあるんだけど――,"Grandpa, I've got a favor to ask—"
 あれ？ウーチもいたのか。,"Huh? Uchi, you're here too?"
 おお、テララ。任務はもう終わったかの？,"Ah, Terara. Finished your mission already?"
 "とーぜん！ラル師匠の任務、カンタンだもん。
@@ -69825,7 +69825,7 @@ I'm so hungry. Have you got anything to eat...?"
 なにも覚えてないのに、食欲だけは……,"You don't remember a thing, but you've still got an appetite..."
 待って……思い出したわ！,Wait... I remember now!
 "アクリたちが森の奥の怪しい野営地を調べに行って戻らなかった……
-だから、彼女たちを助けに来たんだわ！","Accli and the others went to check out a suspicious camp deep in the forest and never came back...
+だから、彼女たちを助けに来たんだわ！","Akuri and the others went to check out a suspicious camp deep in the forest and never came back...
 That's why I came to find them!"
 みんなは無事なの……？,Are they all right...?
 ええ、無事ですよ。マルティナ、立てますか？,"They're all safe. Can you stand, Martina?"
@@ -73400,7 +73400,7 @@ this village wouldn't have stood a chance..."
 "だが、あやつらはそうしなかった……
 とすれば、その目的は村ではなく、禁域にあると考えるべきじゃ。","But they held back...
 Which means their real target is likely in the forbidden zone, somewhere beyond the village."
-じっちゃん、あの禁域にはいったいなにがあるんだ？,"Gramps, what in the world is in that Forbidden Zone?"
+じっちゃん、あの禁域にはいったいなにがあるんだ？,"Grandpa, what in the world is in that Forbidden Zone?"
 "おぬしが見たのは百朔前、この谷に降り注いだ厄災……
 カルマーナの力で封印された災獣の姿じゃろう……","A hundred cycles ago, a calamity descended on this valley...
 You likely saw the calamity beast that the power of the Kalamana sealed away..."
@@ -73987,7 +73987,7 @@ Go back to your village and get some rest."
 ""With the danger closing in, we Wingfolk will make sure we're ready to fight at any moment.
 If you need us, Windbreak Weir will come to your aid in full force."""
 ありがとう、すごく心強いよ。必ず伝える。,Thank you. That's a relief. I'll make sure they hear it.
-じっちゃん！ただいま！,Gramps! I'm back!
+じっちゃん！ただいま！,Grandpa! I'm back!
 おお、戻ったか。無事でなによりじゃ。,"Oh, you're back. Glad to see you safe."
 どうじゃ。わかったことはあるか？,"Well, then. What did you find out?"
 禁域の調査中にあったことを村長に伝えた。,I told the Village Chief what happened while we were investigating the forbidden zone.
@@ -76783,7 +76783,7 @@ their plans could bring a calamity beyond imagining to the whole continent."
 星臨者よ、進化教団の企みを阻止するために力を貸してもらいたいのだ。","That's why I asked Tana to bring you here.
 Starborn, I need your help to stop the Evolutionary Order."
 どうすればいい？|どうすればいいの？,What should I do?|What should I do?
-僕にできるかな？|私にできるかな？,Can I really do it?
+僕にできるかな？|私にできるかな？,Can I really do it?|Can I really do it?
 案ずるな。運命がそなたの道を指し示す。,Fear not. Fate shall show you the way.
 "そして、数多くの仲間と生命が
 その道をそなたとともに歩み、力となってくれるだろう。","Many companions and living beings
@@ -76953,7 +76953,7 @@ As Village Chief, I hereby task you with guarding the Starborn on their journey.
 "シャルル村を代表して同行するんじゃ。
 これは恩人への礼でもある。","You'll represent Charlulu Village on the road.
 It's our way of thanking someone who's done so much for us."
-じっちゃん……,Gramps...
+じっちゃん……,Grandpa...
 <ruby=お任せを>ウーナ</ruby>！絶対に使命を果たしてみせる！,<ruby=Leave it to me>Una</ruby>! I swear I'll see it through!
 お姉ちゃん、星臨者さまのこと、お願いね。,"Sis, please look after the Starborn."
 "星臨者さま……あの……
@@ -85323,7 +85323,7 @@ Could you come to the village gate?"
 これこれ！,"Here, here!"
 す、すごく大きい……！,I-it's huge...!
 運べそうにないですし、ここで開けましょう！,We won't be able to carry it. Let's open it here!
-みんなで小包を開けた……,Everyone opened the package together...
+みんなで小包を開けた……,Everyone opened the parcel together...
 "すごい、なんて大きなルビー……
 ノノ！私たち、ついにお金持ちになれるのよ！","Wow, what a huge ruby...
 Nono! We're finally going to be rich!"
@@ -96610,7 +96610,7 @@ You don't look hurt. That's a relief."
 なんだか、懐かしい感じがするなあ。,It feels familiar somehow.
 ププッ！プゥ！,Chirp-chirp! Chirp!
 こらこら、モモモ、悪戯はよさんか。,"Now, now, Momomo. No mischief."
-モモモ……,Momo...
+モモモ……,Momomo...
 "庭師さん！どこでモモモと出会ったのか
 覚えていないの？","Sir! You really don't remember
 where you met Momomo?"
@@ -99852,7 +99852,7 @@ Lv.MAX未満,Below Max Lv.
 小屋を編集,Edit Cabin
 星啓のチュートリアルを進めてください。,Please proceed with the Star Enlightenment tutorial.
 願いの家具ショップ,Wish Furniture Shop
-満腹度施設,Satiety Facility
+満腹度施設,Fullness Facility
 冒険手帳,Adventure Notebook
 レベル23で危機討伐解放,Crisis Hunt unlocked at Level 23
 星脈の巣穴,Star Vessel Burrow
@@ -100202,7 +100202,7 @@ NPCとインタラクトする,Interact with an NPC
 下級ギフトボックス,Basic Gift Box
 普通のギフトボックス。,An ordinary gift box.
 なかになにか入っているようだ。,There seems to be something inside.
-中級ギフトボックス,Mid-grade Gift Box
+中級ギフトボックス,Intermediate Gift Box
 精巧なギフトボックス。,An exquisitely made gift box.
 きっとなかになにか入っている。,There's bound to be something inside.
 上級ギフトボックス,High-grade Gift Box
@@ -103383,7 +103383,7 @@ The resulting Factor will be lower quality."
 荒れ果てた遺跡の部屋を調査する,Investigate the ruined chamber
 トーテムの上限：{0}/{1},Totem limit: {0}/{1}
 このキボは牧場に放牧されています。切り替えますか？,This Kibo is grazing in the pasture. Swap it?
-キャラクター満腹度+,Character Satiety+
+キャラクター満腹度+,Character Fullness +
 挑戦目標,Challenge Goal
 ふ化の状況に応じて農園へ移動するか判断されます.gif,Hatch status determines whether to go to the farm.gif
 対戦相手の公平モード有効化の確認を待っています（廃棄）,Waiting for your opponent to confirm enabling Fair Mode. (Unused)
@@ -103689,7 +103689,7 @@ KIBODUEL_DEBUG,KIBODUEL_DEBUG
 釣り竿がありません。,You don't have a fishing rod.
 先発のキボを選択してください。,Select your lead Kibo.
 百京,1 Quintillion
-生産設備,Production Facility
+生産設備,Production
 必要な素材を所持しています。,Required materials owned.
 スタイル6,Style 6
 現在のエリアではキボを配置できません。,You can't place Kibo in this area.
@@ -107326,7 +107326,7 @@ Have you visited the Harvest Garden? How about the airship landing?"
 ノノ！もうすぐ始まるよ！,Nono! It's starting soon!
 すごい賑わい……,It's so lively...
 やっとこの日が来た！,The day is finally here!
-ご先祖さまたちはソガタールから私たちを見守ってくれている……,Our ancestors watch over us from Sogataaru...
+ご先祖さまたちはソガタールから私たちを見守ってくれている……,Our ancestors watch over us from Sogatar...
 勝利！勝利！,Victory! Victory!
 俺たちの勇気を見届けろ！,Witness our courage!
 ソザンカが子どもたちを守ってくださいますように……,May Sozanka watch over the children...
@@ -108976,7 +108976,7 @@ gatesessionが消失しました。,gatesession has been lost.
 使用後、チーム全体のHP回復効率が15%増加する（350秒間）。,"After use, the whole team's HP Recovery efficiency increases by 15% (for 350 seconds)."
 使用後、チーム全体のHP回復効率が15%増加する（375秒間）。,"After use, the whole team's HP Recovery efficiency increases by 15% (for 375 seconds)."
 使用後、チーム全体のHP回復効率が15%増加する（400秒間）。,"After use, the entire team's HP Recovery efficiency increases by 15% (for 400 seconds)."
-火の刻印パートナー,Fire Sigil Partner
+火の刻印パートナー,Fire Mark Partner
 常設キャラクター,Standard Characters
 常設アニマ,Standard Anima
 「天道の余塵」に挑戦し、★4キャラクター「寒悠悠」を獲得しよう！,"Take on ""Heavenly Dust"" to earn the ★4 character ""Han Youyou""!"
@@ -110651,7 +110651,7 @@ Using Stella Cards of different qualities, reducing the Kibo's HP, and increasin
 リンクの力は、星識レベルの上昇や農園の心得などで上げることができます。","If your Link Power is insufficient, the level of a high-level Kibo you Star-Link with will temporarily decrease. When your Link Power improves, it will return to its original level.
 Link Power can be increased by raising your Star Sense level, through Farm insights, and other means."
 "特定のスキルを使用すると<color=#96f9ff>崩壊</color>効果が発動し、対応する刻印を消費します
-崩壊効果はターゲットに<color=#96f9ff>闇属性EXダメージ</color>を1回与え、同時に一定時間ターゲットの<color=#96f9ff>受ける全元素ダメージが少し増加</color>します","Using certain Skills triggers the <color=#96f9ff>Shatter</color> effect and consumes the corresponding Sigil.
+崩壊効果はターゲットに<color=#96f9ff>闇属性EXダメージ</color>を1回与え、同時に一定時間ターゲットの<color=#96f9ff>受ける全元素ダメージが少し増加</color>します","Using certain Skills triggers the <color=#96f9ff>Shatter</color> effect and consumes the corresponding Mark.
 The Shatter effect deals <color=#96f9ff>Dark EX Damage</color> to the target once, and at the same time <color=#96f9ff>slightly increases all Elemental Damage the target receives</color> for a certain duration."
 通常攻撃またはダッシュ攻撃が敵に命中すると、<color={highlight}>「風語」</color>効果を1スタック獲得します。10スタックに達すると、<color={highlight}>「風息」</color>効果を獲得します。,"When a Normal Attack or Dash Attack hits an enemy, gain 1 stack of the <color={highlight}>""Wind Whisper""</color> effect. Upon reaching 10 stacks, gain the <color={highlight}>""Wind Breath""</color> effect."
 <color={highlight}>「風息」</color>効果を獲得している間、チャージ攻撃が4回命中するたび、追加で1回の<color={highlight}>木属性範囲攻撃</color>を行います。,"While you have the <color={highlight}>""Wind Breath""</color> effect, every 4 hits from a Charged Attack will trigger an additional <color={highlight}>Wood Attribute AoE Attack</color>."
@@ -114303,7 +114303,7 @@ Skiil2 -【チャージ攻撃】追風の矢 Lv.1,Skill2 -【Charged Attack】Ta
 Skiil2 -【チャージ攻撃】start,Skill2 -【Charged Attack】start
 チャージ攻撃（小チャージ,Charged Attack (Light Charge)
 夜に棲む梟の囁き,Whisper of the Owl That Dwells in Night
-装着者が入場型の星閃スキルを発動した後6秒以内は、チャージ攻撃時のブレイク効率が<color=#4d92e7>{0}</color>上昇する。装着者が水の刻印または木の刻印を消費した時、チーム全体のチャージ攻撃ダメージが<color=#4d92e7>{1}</color>増加する（効果時間：24秒）。,"For 6 seconds after the equipper activates an entry-type Star Flash Skill, Charged Attack Break Efficiency increases by <color=#4d92e7>{0}</color>. When the equipper consumes a Water Sigil or Wood Sigil, the entire team's Charged Attack Damage increases by <color=#4d92e7>{1}</color> (duration: 24 seconds)."
+装着者が入場型の星閃スキルを発動した後6秒以内は、チャージ攻撃時のブレイク効率が<color=#4d92e7>{0}</color>上昇する。装着者が水の刻印または木の刻印を消費した時、チーム全体のチャージ攻撃ダメージが<color=#4d92e7>{1}</color>増加する（効果時間：24秒）。,"For 6 seconds after the equipper activates an entry-type Star Flash Skill, Charged Attack Break Efficiency increases by <color=#4d92e7>{0}</color>. When the equipper consumes a Water Mark or Wood Mark, the entire team's Charged Attack Damage increases by <color=#4d92e7>{1}</color> (duration: 24 seconds)."
 装着者が設置型の星閃スキルを発動した後、チーム全体のHPを装着者のHP上限の<color=#4d92e7>{0}</color>分回復し、攻撃力が<color=#4d92e7>{1}</color>上昇する（効果時間：24秒）。,"After the equipper activates a placement-type Star Flash Skill, restores the entire team's HP by <color=#4d92e7>{0}</color> of the equipper's Max HP, and increases ATK by <color=#4d92e7>{1}</color> (duration: 24 seconds)."
 徹底お掃除！,Thorough Cleanup!
 一進一退の勝負！,A Back-and-Forth Battle!
@@ -114505,7 +114505,7 @@ When dealing damage to an enemy, inflicts 1 stack of ""Corrosion"" on itself and
 味方キャラクタークターの攻撃に反応してエネミーのそばへ瞬間移動し、範囲内へ岩柱突きを放つ。命中したエネミーに攻撃力の{0}分の<color=#d58a6c>地属性ダメージ</color>を与える。,"In response to an ally Character's attack, teleports next to the enemy and unleashes a rock pillar strike within the area. Deals <color=#d58a6c>Earth DMG</color> equal to {0} of ATK to the enemy hit."
 風属性のパートナーのEX強度を{0}上昇させる。自身のEX強度が100あるごとに上昇量がさらに{1}増え、最大{2}まで上昇する（効果時間：16秒）。さらに旋風を放ってエネミーを攻撃し、攻撃力の{3}分の<color=#d2915d>風属性ダメージ</color>を与える。,"Increases the EX Strength of Wind-attribute Partners by {0}. For every 100 of its own EX Strength, the increase is raised by an additional {1}, up to a maximum of {2} (Duration: 16 seconds). Additionally, unleashes a whirlwind to attack enemies, dealing <color=#d2915d>Wind DMG</color> equal to {3} of ATK."
 風属性のパートナーのEX強度を{0}上昇させる。自身のEX強度が100あるごとに上昇量がさらに{1}増え、最大{2}まで上昇する（効果時間：16秒）。さらに旋風を放ってエネミーを攻撃し、最大で攻撃力の{3}分の<color=#d2915d>風属性ダメージ</color>を与える。,"Increases the EX Strength of Wind-attribute Partners by {0}. For every 100 of its own EX Strength, the increase is raised by an additional {1}, up to a maximum of {2} (Duration: 16 seconds). Additionally, unleashes a whirlwind to attack enemies, dealing up to <color=#d2915d>Wind DMG</color> equal to {3} of ATK."
-"雷の音色を奏で、自身以外の味方が与える雷属性ダメージを{0}増加させる。このキボのEX強度が100あるごとに増加量が{1}上乗せされ、最大{2}まで増加する（効果時間：16秒）。さらに味方全員に<img name=""tex_icon_skilldesc_thunder"" /><link=explain#7><color=#6f75d4>雷の刻印</color></link>を1つ付与する。","Plays a melody of thunder, increasing the Lightning DMG dealt by allies other than itself by {0}. For every 100 EX Strength this Kibo has, the increase is raised by an additional {1}, up to a maximum of {2} (Duration: 16 seconds). Additionally, grants all allies 1 <img name=""tex_icon_skilldesc_thunder"" /><link=explain#7><color=#6f75d4>Lightning Sigil</color></link>."
+"雷の音色を奏で、自身以外の味方が与える雷属性ダメージを{0}増加させる。このキボのEX強度が100あるごとに増加量が{1}上乗せされ、最大{2}まで増加する（効果時間：16秒）。さらに味方全員に<img name=""tex_icon_skilldesc_thunder"" /><link=explain#7><color=#6f75d4>雷の刻印</color></link>を1つ付与する。","Plays a melody of thunder, increasing the Lightning DMG dealt by allies other than itself by {0}. For every 100 EX Strength this Kibo has, the increase is raised by an additional {1}, up to a maximum of {2} (Duration: 16 seconds). Additionally, grants all allies 1 <img name=""tex_icon_skilldesc_thunder"" /><link=explain#7><color=#6f75d4>Lightning Mark</color></link>."
 綿毛が舞い上がり続ける風のエリアを作る（効果時間：10秒）。エリア内の味方が与える風属性ダメージを{0}増加させる。このキボのEX強度が100あるごとに増加量が{1}上乗せされ、最大{2}まで増加する。,"Creates a wind area where fluff keeps swirling upward (Duration: 10 seconds). Increases the Wind DMG dealt by allies within the area by {0}. For every 100 EX Strength this Kibo has, the increase is raised by an additional {1}, up to a maximum of {2}."
 綿毛が舞い上がり続ける風のエリアを作る（効果時間：8秒）。2秒ごとにエリア内の味方が与える風属性ダメージを{0}増加させる。このキボのEX強度が100あるごとに増加量が{1}上乗せされ、最大{2}まで増加する（最大3スタック、効果時間：4秒）。,"Creates a wind area where fluff keeps swirling upward (Duration: 8 seconds). Every 2 seconds, increases the Wind DMG dealt by allies within the area by {0}. For every 100 EX Strength this Kibo has, the increase is raised by an additional {1}, up to a maximum of {2} (Max 3 stacks, Duration: 4 seconds)."
 翼を広げて前方へ素早く体当たりし、命中したエネミーに攻撃力の{0}分の<color=#d58a6c>地属性ダメージ</color>を与える。,"Spreads its wings and quickly rams forward, dealing <color=#d58a6c>Earth DMG</color> equal to {0} of ATK to the enemy hit."
@@ -114522,28 +114522,28 @@ When dealing damage to an enemy, inflicts 1 stack of ""Corrosion"" on itself and
 体を丸めてエネミーへ転がり込み、攻撃力の{0}分の<color=#d25556>火属性ダメージ</color>を3回与える。さらに味方全員の防御力を{1}上昇させる。このキボの防御力が100あるごとに上昇量が{2}上乗せされ、最大{3}まで上昇する（効果時間：16秒）。続けて範囲を燃やし、エネミーに1秒ごとに攻撃力の{2}分の<color=#d25556>火属性ダメージ</color>を与える（効果時間：10秒）。,"Curls up and rolls into enemies, dealing <color=#d25556>Fire DMG</color> equal to {0} of ATK 3 times. Additionally, increases the DEF of all allies by {1}. For every 100 of this Kibo's DEF, the increase is boosted by an additional {2}, up to a maximum of {3} (Duration: 16 seconds). Then burns the area, dealing <color=#d25556>Fire DMG</color> equal to {2} of ATK to enemies every 1 second (Duration: 10 seconds)."
 エネミーへ素早く3回続けて突進し、1回につき攻撃力の{0}分の<color=#6f75d4>雷属性ダメージ</color>を与える。さらに味方全員が与える雷属性ダメージを{1}増加させる。このキボのEX強度が100あるごとに増加量が{2}上乗せされ、最大{3}まで増加する（効果時間：16秒）。,"Quickly charges at the enemy 3 times in a row, dealing {0} of ATK as <color=#6f75d4>Lightning DMG</color> per hit. Additionally increases the Lightning DMG dealt by all allies by {1}. For every 100 EX Strength this Kibo has, the increase is boosted by {2}, up to a maximum of {3} (Duration: 16 seconds)."
 舌を繰り返し伸ばしてエネミーを攻撃し、最大で攻撃力の{0}分の<color=#7d5bbc>闇属性ダメージ</color>を与える。さらにエネミーの闇属性被ダメージを{1}増加させる。このキボの攻撃力が100あるごとに増加量が{2}上乗せされ、最大{3}まで増加する（効果時間：16秒）。,"Repeatedly extends its tongue to attack the enemy, dealing up to {0} of ATK as <color=#7d5bbc>Dark DMG</color>. Additionally increases the enemy's Dark DMG taken by {1}. For every 100 ATK this Kibo has, the increase is boosted by {2}, up to a maximum of {3} (Duration: 16 seconds)."
-"前方へ体当たりし、命中したエネミーに最大で攻撃力の{0}分の<color=#02a0e9>水属性ダメージ</color>を与えて挑発する（効果時間：10秒）。さらに水属性の味方の防御力を{1}上昇させる。このキボの防御力が100あるごとに上昇量が{2}上乗せされ、最大{3}まで上昇する（効果時間：16秒）。味方全員に<img name=""tex_icon_skilldesc_water"" /><link=explain#2><color=#02a0e9>水の刻印</color></link>を1つ付与する。","Charges forward, dealing up to {0} of ATK as <color=#02a0e9>Water DMG</color> to enemies hit and taunting them (Duration: 10 seconds). Additionally increases the DEF of Water allies by {1}. For every 100 DEF this Kibo has, the increase is boosted by {2}, up to a maximum of {3} (Duration: 16 seconds). Grants all allies 1 <img name=""tex_icon_skilldesc_water"" /><link=explain#2><color=#02a0e9>Water Sigil</color></link>."
-"自身の周囲に援護エリアを展開し、範囲内の味方の防御力を{0}上昇させる。このキボの防御力が100あるごとに上昇量が{1}上乗せされ、最大{2}まで上昇する（効果時間：15秒）。さらに味方全員に<img name=""tex_icon_skilldesc_earth"" /><link=explain#4><color=#d58a6c>地の刻印</color></link>を1つ付与する。","Deploys a support area around itself, increasing the DEF of allies within range by {0}. For every 100 DEF this Kibo has, the increase is boosted by {1}, up to a maximum of {2} (Duration: 15 seconds). Additionally grants all allies 1 <img name=""tex_icon_skilldesc_earth"" /><link=explain#4><color=#d58a6c>Earth Sigil</color></link>."
+"前方へ体当たりし、命中したエネミーに最大で攻撃力の{0}分の<color=#02a0e9>水属性ダメージ</color>を与えて挑発する（効果時間：10秒）。さらに水属性の味方の防御力を{1}上昇させる。このキボの防御力が100あるごとに上昇量が{2}上乗せされ、最大{3}まで上昇する（効果時間：16秒）。味方全員に<img name=""tex_icon_skilldesc_water"" /><link=explain#2><color=#02a0e9>水の刻印</color></link>を1つ付与する。","Charges forward, dealing up to {0} of ATK as <color=#02a0e9>Water DMG</color> to enemies hit and taunting them (Duration: 10 seconds). Additionally increases the DEF of Water allies by {1}. For every 100 DEF this Kibo has, the increase is boosted by {2}, up to a maximum of {3} (Duration: 16 seconds). Grants all allies 1 <img name=""tex_icon_skilldesc_water"" /><link=explain#2><color=#02a0e9>Water Mark</color></link>."
+"自身の周囲に援護エリアを展開し、範囲内の味方の防御力を{0}上昇させる。このキボの防御力が100あるごとに上昇量が{1}上乗せされ、最大{2}まで上昇する（効果時間：15秒）。さらに味方全員に<img name=""tex_icon_skilldesc_earth"" /><link=explain#4><color=#d58a6c>地の刻印</color></link>を1つ付与する。","Deploys a support area around itself, increasing the DEF of allies within range by {0}. For every 100 DEF this Kibo has, the increase is boosted by {1}, up to a maximum of {2} (Duration: 15 seconds). Additionally grants all allies 1 <img name=""tex_icon_skilldesc_earth"" /><link=explain#4><color=#d58a6c>Earth Mark</color></link>."
 前方へ宝石の欠片を3個投げ、1個につきエネミーに攻撃力の{0}分の<color=#d25556>火属性ダメージ</color>を与える。さらに火属性の味方のEX強度を{1}上昇させる。このキボのHP上限が1000あるごとに上昇量が{2}上乗せされ、最大{3}まで上昇する（効果時間：16秒）。,"Throws 3 gem shards forward, dealing {0} of ATK as <color=#d25556>Fire DMG</color> to the enemy per shard. Additionally increases the EX Strength of Fire allies by {1}. For every 1000 Max HP this Kibo has, the increase is boosted by {2}, up to a maximum of {3} (Duration: 16 seconds)."
-"前方へ赤晶の欠片を6個投げ、1個につきエネミーに攻撃力の{0}分の<color=#d25556>火属性ダメージ</color>を与える。さらに火属性の味方のEX強度を{1}上昇させる。このキボのHP上限が1000あるごとに上昇量が{2}上乗せされ、最大{3}まで上昇する（効果時間：16秒）。味方全員に<img name=""tex_icon_skilldesc_fire"" /><link=explain#3><color=#d25556>火の刻印</color></link>を1つ付与する。","Throws 6 crimson crystal shards forward, dealing {0} of ATK as <color=#d25556>Fire DMG</color> to the enemy per shard. Additionally increases the EX Strength of Fire allies by {1}. For every 1000 Max HP this Kibo has, the increase is boosted by {2}, up to a maximum of {3} (Duration: 16 seconds). Grants all allies 1 <img name=""tex_icon_skilldesc_fire"" /><link=explain#3><color=#d25556>Fire Sigil</color></link>."
-"前方へ炎晶の欠片を12個投げ、1個につきエネミーに攻撃力の{0}分の<color=#d25556>火属性ダメージ</color>を与える。さらに火属性の味方のEX強度を{1}上昇させる。このキボのHP上限が1000あるごとに上昇量が{2}上乗せされ、最大{3}まで上昇する（効果時間：16秒）。味方全員に<img name=""tex_icon_skilldesc_fire"" /><link=explain#3><color=#d25556>火の刻印</color></link>を1つ付与する。","Throws 12 flame crystal shards forward, dealing {0} of ATK as <color=#d25556>Fire DMG</color> to the enemy per shard. Additionally increases the EX Strength of Fire allies by {1}. For every 1000 Max HP this Kibo has, the increase is boosted by {2}, up to a maximum of {3} (Duration: 16 seconds). Grants all allies 1 <img name=""tex_icon_skilldesc_fire"" /><link=explain#3><color=#d25556>Fire Sigil</color></link>."
-"音波を放ち、前方のエネミーに最大で攻撃力の{0}分の<color=#7d5bbc>闇属性ダメージ</color>を与える。さらに闇属性の味方の攻撃力を{1}上昇させる。このキボの攻撃力が100あるごとに上昇量が{2}上乗せされ、最大{3}まで上昇する（効果時間：16秒）。味方全員に<img name=""tex_icon_skilldesc_dark"" /><link=explain#9><color=#7d5bbc>闇の刻印</color></link>を1つ付与する。","Emits sound waves, dealing up to {0} of ATK as <color=#7d5bbc>Dark DMG</color> to enemies ahead. Additionally increases the ATK of Dark allies by {1}. For every 100 ATK this Kibo has, the increase is boosted by {2}, up to a maximum of {3} (Duration: 16 seconds). Grants all allies 1 <img name=""tex_icon_skilldesc_dark"" /><link=explain#9><color=#7d5bbc>Dark Sigil</color></link>."
-"花粉を放ち、風属性のパートナーのEX強度を{0}上昇させる。このキボのEX強度が100あるごとに上昇量が{1}上乗せされ、最大{2}まで上昇する（効果時間：16秒）。チームに<img name=""tex_icon_skilldesc_wind"" /><link=explain#1><color=#d2915d>風の刻印</color></link>を1つ付与する。その後、幻惑の風を2つ起こしてエネミーを攻撃し続け、最大で攻撃力の{3}分の<color=#d2915d>風属性ダメージ</color>を与える。","Releases pollen, increasing the EX Strength of Wind Attribute Partners by {0}. For every 100 EX Strength this Kibo has, the increase is boosted by an additional {1}, up to a maximum of {2} (duration: 16 seconds). Grants the team 1 <img name=""tex_icon_skilldesc_wind"" /><link=explain#1><color=#d2915d>Wind Sigil</color></link>. Afterwards, conjures 2 Bewildering Winds that continuously attack enemies, dealing up to {3} of ATK as <color=#d2915d>Wind DMG</color>."
-"地面を踏みつけ、周囲のエネミーに最大で攻撃力の{0}分の<color=#cfb55d>光属性ダメージ</color>を与える。さらに味方全員の攻撃力を{1}上昇させる。このキボのHP上限が1000あるごとに上昇量が{2}上乗せされ、最大{3}まで上昇する（効果時間：8秒）。味方全員に<img name=""tex_icon_skilldesc_light"" /><link=explain#8><color=#cfb55d>光の刻印</color></link>を1つ付与する。","Stomps the ground, dealing up to {0} of ATK as <color=#cfb55d>Light DMG</color> to nearby enemies. Additionally increases all allies' ATK by {1}. For every 1000 max HP this Kibo has, the increase is boosted by an additional {2}, up to a maximum of {3} (duration: 8 seconds). Grants all allies 1 <img name=""tex_icon_skilldesc_light"" /><link=explain#8><color=#cfb55d>Light Sigil</color></link>."
-"草むらを召喚し、伸びた茨の蔓でエネミーに攻撃力の{0}分の<color=#74bc74>木属性ダメージ</color>を2回与える。さらに木属性の味方の攻撃力を{1}上昇させる。このキボの攻撃力が100あるごとに上昇量が{2}上乗せされ、最大{3}まで上昇する（効果時間：8秒）。味方全員に<img name=""tex_icon_skilldesc_wood"" /><link=explain#5><color=#74bc74>木の刻印</color></link>を1つ付与する。","Summons a thicket, striking enemies with extended thorny vines to deal {0} of ATK as <color=#74bc74>Wood Attribute DMG</color> 2 times. Additionally increases the ATK of Wood Attribute allies by {1}. For every 100 ATK this Kibo has, the increase is boosted by an additional {2}, up to a maximum of {3} (duration: 8 seconds). Grants all allies 1 <img name=""tex_icon_skilldesc_wood"" /><link=explain#5><color=#74bc74>Wood Sigil</color></link>."
+"前方へ赤晶の欠片を6個投げ、1個につきエネミーに攻撃力の{0}分の<color=#d25556>火属性ダメージ</color>を与える。さらに火属性の味方のEX強度を{1}上昇させる。このキボのHP上限が1000あるごとに上昇量が{2}上乗せされ、最大{3}まで上昇する（効果時間：16秒）。味方全員に<img name=""tex_icon_skilldesc_fire"" /><link=explain#3><color=#d25556>火の刻印</color></link>を1つ付与する。","Throws 6 crimson crystal shards forward, dealing {0} of ATK as <color=#d25556>Fire DMG</color> to the enemy per shard. Additionally increases the EX Strength of Fire allies by {1}. For every 1000 Max HP this Kibo has, the increase is boosted by {2}, up to a maximum of {3} (Duration: 16 seconds). Grants all allies 1 <img name=""tex_icon_skilldesc_fire"" /><link=explain#3><color=#d25556>Fire Mark</color></link>."
+"前方へ炎晶の欠片を12個投げ、1個につきエネミーに攻撃力の{0}分の<color=#d25556>火属性ダメージ</color>を与える。さらに火属性の味方のEX強度を{1}上昇させる。このキボのHP上限が1000あるごとに上昇量が{2}上乗せされ、最大{3}まで上昇する（効果時間：16秒）。味方全員に<img name=""tex_icon_skilldesc_fire"" /><link=explain#3><color=#d25556>火の刻印</color></link>を1つ付与する。","Throws 12 flame crystal shards forward, dealing {0} of ATK as <color=#d25556>Fire DMG</color> to the enemy per shard. Additionally increases the EX Strength of Fire allies by {1}. For every 1000 Max HP this Kibo has, the increase is boosted by {2}, up to a maximum of {3} (Duration: 16 seconds). Grants all allies 1 <img name=""tex_icon_skilldesc_fire"" /><link=explain#3><color=#d25556>Fire Mark</color></link>."
+"音波を放ち、前方のエネミーに最大で攻撃力の{0}分の<color=#7d5bbc>闇属性ダメージ</color>を与える。さらに闇属性の味方の攻撃力を{1}上昇させる。このキボの攻撃力が100あるごとに上昇量が{2}上乗せされ、最大{3}まで上昇する（効果時間：16秒）。味方全員に<img name=""tex_icon_skilldesc_dark"" /><link=explain#9><color=#7d5bbc>闇の刻印</color></link>を1つ付与する。","Emits sound waves, dealing up to {0} of ATK as <color=#7d5bbc>Dark DMG</color> to enemies ahead. Additionally increases the ATK of Dark allies by {1}. For every 100 ATK this Kibo has, the increase is boosted by {2}, up to a maximum of {3} (Duration: 16 seconds). Grants all allies 1 <img name=""tex_icon_skilldesc_dark"" /><link=explain#9><color=#7d5bbc>Dark Mark</color></link>."
+"花粉を放ち、風属性のパートナーのEX強度を{0}上昇させる。このキボのEX強度が100あるごとに上昇量が{1}上乗せされ、最大{2}まで上昇する（効果時間：16秒）。チームに<img name=""tex_icon_skilldesc_wind"" /><link=explain#1><color=#d2915d>風の刻印</color></link>を1つ付与する。その後、幻惑の風を2つ起こしてエネミーを攻撃し続け、最大で攻撃力の{3}分の<color=#d2915d>風属性ダメージ</color>を与える。","Releases pollen, increasing the EX Strength of Wind Attribute Partners by {0}. For every 100 EX Strength this Kibo has, the increase is boosted by an additional {1}, up to a maximum of {2} (duration: 16 seconds). Grants the team 1 <img name=""tex_icon_skilldesc_wind"" /><link=explain#1><color=#d2915d>Wind Mark</color></link>. Afterwards, conjures 2 Bewildering Winds that continuously attack enemies, dealing up to {3} of ATK as <color=#d2915d>Wind DMG</color>."
+"地面を踏みつけ、周囲のエネミーに最大で攻撃力の{0}分の<color=#cfb55d>光属性ダメージ</color>を与える。さらに味方全員の攻撃力を{1}上昇させる。このキボのHP上限が1000あるごとに上昇量が{2}上乗せされ、最大{3}まで上昇する（効果時間：8秒）。味方全員に<img name=""tex_icon_skilldesc_light"" /><link=explain#8><color=#cfb55d>光の刻印</color></link>を1つ付与する。","Stomps the ground, dealing up to {0} of ATK as <color=#cfb55d>Light DMG</color> to nearby enemies. Additionally increases all allies' ATK by {1}. For every 1000 max HP this Kibo has, the increase is boosted by an additional {2}, up to a maximum of {3} (duration: 8 seconds). Grants all allies 1 <img name=""tex_icon_skilldesc_light"" /><link=explain#8><color=#cfb55d>Light Mark</color></link>."
+"草むらを召喚し、伸びた茨の蔓でエネミーに攻撃力の{0}分の<color=#74bc74>木属性ダメージ</color>を2回与える。さらに木属性の味方の攻撃力を{1}上昇させる。このキボの攻撃力が100あるごとに上昇量が{2}上乗せされ、最大{3}まで上昇する（効果時間：8秒）。味方全員に<img name=""tex_icon_skilldesc_wood"" /><link=explain#5><color=#74bc74>木の刻印</color></link>を1つ付与する。","Summons a thicket, striking enemies with extended thorny vines to deal {0} of ATK as <color=#74bc74>Wood Attribute DMG</color> 2 times. Additionally increases the ATK of Wood Attribute allies by {1}. For every 100 ATK this Kibo has, the increase is boosted by an additional {2}, up to a maximum of {3} (duration: 8 seconds). Grants all allies 1 <img name=""tex_icon_skilldesc_wood"" /><link=explain#5><color=#74bc74>Wood Mark</color></link>."
 "草むらを召喚し、伸びた茨の蔓でエネミーに攻撃力の{0}分の<color=#74bc74>木属性ダメージ</color>を2回与えて「束縛」を付与する（効果時間：5秒）。さらに木属性の味方の攻撃力を{1}上昇させる。このキボの攻撃力が100あるごとに上昇量が{2}上乗せされ、最大{3}まで上昇する（効果時間：8秒）。味方全員に<img name=""tex_icon_skilldesc_wood"" /><link=explain#5><color=#74bc74>木の刻印</color></link>を1つ付与する。
-「束縛」：対象は移動できなくなる。","Summons a thicket, striking enemies with extended thorny vines to deal {0} of ATK as <color=#74bc74>Wood Attribute DMG</color> 2 times and inflicting ""Bind"" (duration: 5 seconds). Additionally increases the ATK of Wood Attribute allies by {1}. For every 100 ATK this Kibo has, the increase is boosted by an additional {2}, up to a maximum of {3} (duration: 8 seconds). Grants all allies 1 <img name=""tex_icon_skilldesc_wood"" /><link=explain#5><color=#74bc74>Wood Sigil</color></link>.
+「束縛」：対象は移動できなくなる。","Summons a thicket, striking enemies with extended thorny vines to deal {0} of ATK as <color=#74bc74>Wood Attribute DMG</color> 2 times and inflicting ""Bind"" (duration: 5 seconds). Additionally increases the ATK of Wood Attribute allies by {1}. For every 100 ATK this Kibo has, the increase is boosted by an additional {2}, up to a maximum of {3} (duration: 8 seconds). Grants all allies 1 <img name=""tex_icon_skilldesc_wood"" /><link=explain#5><color=#74bc74>Wood Mark</color></link>.
 ""Bind"": The target cannot move."
-"地面を叩きつけ、近くのエネミーに攻撃力の{0}分の<color=#d25556>火属性ダメージ</color>を与える。攻撃を受け止めるシールドを展開し、エネミーが触れた時、爆発して範囲内のエネミーにこのキボの攻撃力の{1}分の<color=#d25556>火属性ダメージ</color>を与える。さらに味方全員に<img name=""tex_icon_skilldesc_fire"" /><link=explain#3><color=#d25556>火の刻印</color></link>を1つ付与する。","Slams the ground, dealing {0} of ATK as <color=#d25556>Fire DMG</color> to nearby enemies. Deploys a shield that blocks attacks; when an enemy touches it, it explodes, dealing {1} of this Kibo's ATK as <color=#d25556>Fire DMG</color> to enemies within range. Additionally grants all allies 1 <img name=""tex_icon_skilldesc_fire"" /><link=explain#3><color=#d25556>Fire Sigil</color></link>."
+"地面を叩きつけ、近くのエネミーに攻撃力の{0}分の<color=#d25556>火属性ダメージ</color>を与える。攻撃を受け止めるシールドを展開し、エネミーが触れた時、爆発して範囲内のエネミーにこのキボの攻撃力の{1}分の<color=#d25556>火属性ダメージ</color>を与える。さらに味方全員に<img name=""tex_icon_skilldesc_fire"" /><link=explain#3><color=#d25556>火の刻印</color></link>を1つ付与する。","Slams the ground, dealing {0} of ATK as <color=#d25556>Fire DMG</color> to nearby enemies. Deploys a shield that blocks attacks; when an enemy touches it, it explodes, dealing {1} of this Kibo's ATK as <color=#d25556>Fire DMG</color> to enemies within range. Additionally grants all allies 1 <img name=""tex_icon_skilldesc_fire"" /><link=explain#3><color=#d25556>Fire Mark</color></link>."
 周囲へガスを放ち、エネミーに攻撃力の{0}分の<color=#7d5bbc>闇属性ダメージ</color>を3回与える。さらにエネミーの移動速度を{1}低下させる（効果時間：5秒）。エネミーの闇属性被ダメージも{2}増加させる。このキボの攻撃力が100あるごとに増加量が{3}上乗せされ、最大{4}まで増加する（効果時間：16秒）。,"Releases gas around itself, dealing {0} of ATK as <color=#7d5bbc>Dark DMG</color> to enemies 3 times. Additionally decreases enemies' movement speed by {1} (duration: 5 seconds). Also increases enemies' Dark DMG taken by {2}. For every 100 ATK this Kibo has, the increase is boosted by an additional {3}, up to a maximum of {4} (duration: 16 seconds)."
 前方へ勢いよく爪を振り、エネミーに攻撃力の{0}分の<color=#d25556>火属性ダメージ</color>を与える。,"Swings its claws vigorously forward, dealing {0} of ATK as <color=#d25556>Fire DMG</color> to enemies."
 "星雲からミサイルを10発放ち、1発につきエネミーに攻撃力の{0}分の<color=#7d5bbc>闇属性ダメージ</color>を与える。続けて星雲を暗黒の渦に変えて前方へ放ち、エネミーに最大で攻撃力の{1}分の<color=#7d5bbc>闇属性ダメージ</color>を与えて「暗黒星雲」を付与する。最後に渦が爆発し、攻撃力の{2}分の<color=#7d5bbc>闇属性ダメージ</color>を与える。さらに闇属性の味方の攻撃力を{3}上昇させる。このキボの攻撃力が100あるごとに上昇量が{4}上乗せされ、最大{5}まで上昇する（効果時間：16秒）。
 「暗黒星雲」：1スタックにつき対象の闇属性被ダメージが{6}増加する（最大10スタック、効果時間：12秒）。","Fires 10 missiles from the nebula, each dealing {0} of ATK as <color=#7d5bbc>Dark DMG</color> to enemies. Then transforms the nebula into a dark vortex and launches it forward, dealing up to {1} of ATK as <color=#7d5bbc>Dark DMG</color> to enemies and inflicting ""Dark Nebula"". Finally, the vortex explodes, dealing {2} of ATK as <color=#7d5bbc>Dark DMG</color>. Additionally increases the ATK of Dark Attribute allies by {3}. For every 100 ATK this Kibo has, the increase is boosted by an additional {4}, up to a maximum of {5} (duration: 16 seconds).
 ""Dark Nebula"": Each stack increases the target's Dark DMG taken by {6} (max 10 stacks, duration: 12 seconds)."
 前方へ雷撃を1発放ち、攻撃力の{0}分の<color=#6f75d4>雷属性ダメージ</color>を与える。その後、全身に雷をまとって前方へ突進し、エネミーに最大で攻撃力の{1}分の<color=#6f75d4>雷属性ダメージ</color>を与える。さらに味方全員が与える雷属性ダメージを{2}増加させる。このキボのEX強度が100あるごとに増加量が{3}上乗せされ、最大{4}まで増加する（効果時間：16秒）。,"Fires 1 lightning bolt forward, dealing <color=#6f75d4>Lightning DMG</color> equal to {0} of ATK. Then, cloaked in lightning, charges forward, dealing up to {1} of ATK as <color=#6f75d4>Lightning DMG</color> to enemies. Additionally increases the Lightning DMG dealt by all allies by {2}. For every 100 EX Strength this Kibo has, the increase is boosted by {3}, up to a maximum of {4} (duration: 16 sec)."
-"木のエネルギーの光線で範囲攻撃し、エネミーに攻撃力の{0}分の<color=#74bc74>木属性ダメージ</color>を与える。さらに味方全員の会心率を{1}上昇させる。このキボの会心率が10%あるごとに上昇量が{2}上乗せされ、最大{3}まで上昇する（効果時間：16秒）。味方全員に<img name=""tex_icon_skilldesc_wood"" /><link=explain#5><color=#74bc74>木の刻印</color></link>を1つ付与する。","Attacks an area with a beam of wood energy, dealing <color=#74bc74>Wood Attribute DMG</color> equal to {0} of ATK to enemies. Additionally increases the Crit Rate of all allies by {1}. For every 10% Crit Rate this Kibo has, the increase is boosted by {2}, up to a maximum of {3} (duration: 16 sec). Grants 1 <img name=""tex_icon_skilldesc_wood"" /><link=explain#5><color=#74bc74>Wood Sigil</color></link> to all allies."
-"木のエネルギーの光線を前方の扇状範囲へ放ち、エネミーに攻撃力の{0}分の<color=#74bc74>木属性ダメージ</color>を与える。さらに味方全員の会心率を{1}上昇させる。このキボの会心率が10%あるごとに上昇量が{2}上乗せされ、最大{3}まで上昇する（効果時間：16秒）。味方全員に<img name=""tex_icon_skilldesc_wood"" /><link=explain#5><color=#74bc74>木の刻印</color></link>を1つ付与する。","Fires a beam of wood energy in a fan-shaped area forward, dealing <color=#74bc74>Wood Attribute DMG</color> equal to {0} of ATK to enemies. Additionally increases the Crit Rate of all allies by {1}. For every 10% Crit Rate this Kibo has, the increase is boosted by {2}, up to a maximum of {3} (duration: 16 sec). Grants 1 <img name=""tex_icon_skilldesc_wood"" /><link=explain#5><color=#74bc74>Wood Sigil</color></link> to all allies."
-"木のエネルギーの光線を自身の周囲へ放ち、エネミーに攻撃力の{0}分の<color=#74bc74>木属性ダメージ</color>を3回与える。さらに味方全員の会心率を{1}上昇させる。このキボの会心率が10%あるごとに上昇量が{2}上乗せされ、最大{3}まで上昇する（効果時間：16秒）。味方全員に<img name=""tex_icon_skilldesc_wood"" /><link=explain#5><color=#74bc74>木の刻印</color></link>を1つ付与する。","Fires a beam of wood energy around yourself, dealing <color=#74bc74>Wood Attribute DMG</color> equal to {0} of ATK to enemies 3 times. Additionally increases the Crit Rate of all allies by {1}. For every 10% Crit Rate this Kibo has, the increase is boosted by {2}, up to a maximum of {3} (duration: 16 sec). Grants 1 <img name=""tex_icon_skilldesc_wood"" /><link=explain#5><color=#74bc74>Wood Sigil</color></link> to all allies."
+"木のエネルギーの光線で範囲攻撃し、エネミーに攻撃力の{0}分の<color=#74bc74>木属性ダメージ</color>を与える。さらに味方全員の会心率を{1}上昇させる。このキボの会心率が10%あるごとに上昇量が{2}上乗せされ、最大{3}まで上昇する（効果時間：16秒）。味方全員に<img name=""tex_icon_skilldesc_wood"" /><link=explain#5><color=#74bc74>木の刻印</color></link>を1つ付与する。","Attacks an area with a beam of wood energy, dealing <color=#74bc74>Wood Attribute DMG</color> equal to {0} of ATK to enemies. Additionally increases the Crit Rate of all allies by {1}. For every 10% Crit Rate this Kibo has, the increase is boosted by {2}, up to a maximum of {3} (duration: 16 sec). Grants 1 <img name=""tex_icon_skilldesc_wood"" /><link=explain#5><color=#74bc74>Wood Mark</color></link> to all allies."
+"木のエネルギーの光線を前方の扇状範囲へ放ち、エネミーに攻撃力の{0}分の<color=#74bc74>木属性ダメージ</color>を与える。さらに味方全員の会心率を{1}上昇させる。このキボの会心率が10%あるごとに上昇量が{2}上乗せされ、最大{3}まで上昇する（効果時間：16秒）。味方全員に<img name=""tex_icon_skilldesc_wood"" /><link=explain#5><color=#74bc74>木の刻印</color></link>を1つ付与する。","Fires a beam of wood energy in a fan-shaped area forward, dealing <color=#74bc74>Wood Attribute DMG</color> equal to {0} of ATK to enemies. Additionally increases the Crit Rate of all allies by {1}. For every 10% Crit Rate this Kibo has, the increase is boosted by {2}, up to a maximum of {3} (duration: 16 sec). Grants 1 <img name=""tex_icon_skilldesc_wood"" /><link=explain#5><color=#74bc74>Wood Mark</color></link> to all allies."
+"木のエネルギーの光線を自身の周囲へ放ち、エネミーに攻撃力の{0}分の<color=#74bc74>木属性ダメージ</color>を3回与える。さらに味方全員の会心率を{1}上昇させる。このキボの会心率が10%あるごとに上昇量が{2}上乗せされ、最大{3}まで上昇する（効果時間：16秒）。味方全員に<img name=""tex_icon_skilldesc_wood"" /><link=explain#5><color=#74bc74>木の刻印</color></link>を1つ付与する。","Fires a beam of wood energy around yourself, dealing <color=#74bc74>Wood Attribute DMG</color> equal to {0} of ATK to enemies 3 times. Additionally increases the Crit Rate of all allies by {1}. For every 10% Crit Rate this Kibo has, the increase is boosted by {2}, up to a maximum of {3} (duration: 16 sec). Grants 1 <img name=""tex_icon_skilldesc_wood"" /><link=explain#5><color=#74bc74>Wood Mark</color></link> to all allies."
 力を溜めて前方へ拳を突き出し、エネミーに攻撃力の{0}分の<color=#d25556>火属性ダメージ</color>を与える。さらに自身とパートナーの攻撃力を{1}上昇させる。このキボの攻撃力が100あるごとに上昇量が{2}上乗せされ、最大{3}まで上昇する（効果時間：16秒）。,"Charges power and thrusts a fist forward, dealing <color=#d25556>Fire DMG</color> equal to {0} of ATK to enemies. Additionally increases the ATK of yourself and your Partner by {1}. For every 100 ATK this Kibo has, the increase is boosted by {2}, up to a maximum of {3} (duration: 16 sec)."
 嵐のエリアを作ってエネミーを引き寄せ続け、範囲内のエネミーに最大で攻撃力の{0}分の<color=#d2915d>風属性ダメージ</color>を与える。エリアが消える時、範囲内のエネミーに攻撃力の{1}分の<color=#d2915d>風属性ダメージ</color>を追加で与える。,"Creates a storm area that continuously pulls in enemies, dealing up to {0} of ATK as <color=#d2915d>Wind DMG</color> to enemies within the area. When the area disappears, deals an additional {1} of ATK as <color=#d2915d>Wind DMG</color> to enemies within the area."
 "嵐のエリアを作ってエネミーを引き寄せ続け、範囲内のエネミーに最大で攻撃力の{0}分の<color=#d2915d>風属性ダメージ</color>を与える。命中した後、自身が「風舞」を獲得する。エリアが消える時、範囲内のエネミーに攻撃力の{1}分の<color=#d2915d>風属性ダメージ</color>を追加で与える。
@@ -114561,8 +114561,8 @@ When dealing damage to an enemy, inflicts 1 stack of ""Corrosion"" on itself and
 澄んだ鳴き声を響かせ、味方全員が与える水・光属性ダメージを{0}増加させる。このキボのHP上限が1000あるごとに増加量が{1}上乗せされ、最大{2}まで増加する（効果時間：16秒）。さらに味方全員のHPを自身のHP上限の{3}分回復する。,"Lets out a clear cry, increasing Water and Light DMG dealt by all allies by {0}. For every 1000 Max HP this Kibo has, the increase is boosted by {1}, up to a maximum of {2} (Duration: 16s). Additionally restores all allies' HP by {3} of own Max HP."
 味方全員のHPをこのキボのHP上限の{0}分回復し、EX強度を{1}上昇させる。このキボのEX強度が100あるごとに上昇量が{2}上乗せされ、最大{3}まで上昇する（効果時間：16秒）。,"Restores all allies' HP by {0} of this Kibo's Max HP and increases EX Strength by {1}. For every 100 EX Strength this Kibo has, the increase is boosted by {2}, up to a maximum of {3} (Duration: 16s)."
 豊穣領域を展開する（効果時間：7.5秒）。0.5秒ごとに領域内の味方のHPをこのキボのHP上限の{0}分回復し、攻撃力を{1}上昇させる。このキボのHP上限が1000あるごとに攻撃力の上昇量が{2}上乗せされ、最大{3}まで上昇する。同時に防御力を{4}上昇させ、HP上限が1000あるごとに上昇量が{5}上乗せされ、最大{6}まで上昇する。,"Deploys a Fertile Domain (Duration: 7.5s). Every 0.5s, restores the HP of allies within the domain by {0} of this Kibo's Max HP and increases their ATK by {1}. For every 1000 Max HP this Kibo has, the ATK increase is boosted by {2}, up to a maximum of {3}. Simultaneously increases DEF by {4}, and for every 1000 Max HP the increase is boosted by {5}, up to a maximum of {6}."
-"エネミーから悪霊を吸い取り、攻撃力の{0}分の<color=#7d5bbc>闇属性ダメージ</color>を5回与える。さらに味方全員の会心ダメージを{1}増加させる。このキボの会心率が10%あるごとに増加量が{2}上乗せされ、最大{3}まで増加する（効果時間：12秒）。味方全員に<img name=""tex_icon_skilldesc_dark"" /><link=explain#9><color=#7d5bbc>闇の刻印</color></link>を1つ付与する。","Drains evil spirits from the enemy, dealing 5 hits of {0} of ATK as <color=#7d5bbc>Dark DMG</color>. Additionally increases all allies' CRIT DMG by {1}. For every 10% Crit Rate this Kibo has, the increase is boosted by {2}, up to a maximum of {3} (Duration: 12s). Grants all allies 1 <img name=""tex_icon_skilldesc_dark"" /><link=explain#9><color=#7d5bbc>Dark Sigil</color></link>."
-"エリアを展開し、範囲内のエネミーに最大で攻撃力の{0}分の<color=#7d5bbc>闇属性ダメージ</color>を与える。さらに味方全員の会心ダメージを{1}増加させる。このキボの会心率が10%あるごとに増加量が{2}上乗せされ、最大{3}まで増加する（効果時間：16秒）。味方全員に<img name=""tex_icon_skilldesc_dark"" /><link=explain#9><color=#7d5bbc>闇の刻印</color></link>を1つ付与する。","Deploys an area, dealing up to {0} of ATK as <color=#7d5bbc>Dark DMG</color> to enemies within range. Additionally increases all allies' CRIT DMG by {1}. For every 10% Crit Rate this Kibo has, the increase is boosted by {2}, up to a maximum of {3} (Duration: 16s). Grants all allies 1 <img name=""tex_icon_skilldesc_dark"" /><link=explain#9><color=#7d5bbc>Dark Sigil</color></link>."
+"エネミーから悪霊を吸い取り、攻撃力の{0}分の<color=#7d5bbc>闇属性ダメージ</color>を5回与える。さらに味方全員の会心ダメージを{1}増加させる。このキボの会心率が10%あるごとに増加量が{2}上乗せされ、最大{3}まで増加する（効果時間：12秒）。味方全員に<img name=""tex_icon_skilldesc_dark"" /><link=explain#9><color=#7d5bbc>闇の刻印</color></link>を1つ付与する。","Drains evil spirits from the enemy, dealing 5 hits of {0} of ATK as <color=#7d5bbc>Dark DMG</color>. Additionally increases all allies' CRIT DMG by {1}. For every 10% Crit Rate this Kibo has, the increase is boosted by {2}, up to a maximum of {3} (Duration: 12s). Grants all allies 1 <img name=""tex_icon_skilldesc_dark"" /><link=explain#9><color=#7d5bbc>Dark Mark</color></link>."
+"エリアを展開し、範囲内のエネミーに最大で攻撃力の{0}分の<color=#7d5bbc>闇属性ダメージ</color>を与える。さらに味方全員の会心ダメージを{1}増加させる。このキボの会心率が10%あるごとに増加量が{2}上乗せされ、最大{3}まで増加する（効果時間：16秒）。味方全員に<img name=""tex_icon_skilldesc_dark"" /><link=explain#9><color=#7d5bbc>闇の刻印</color></link>を1つ付与する。","Deploys an area, dealing up to {0} of ATK as <color=#7d5bbc>Dark DMG</color> to enemies within range. Additionally increases all allies' CRIT DMG by {1}. For every 10% Crit Rate this Kibo has, the increase is boosted by {2}, up to a maximum of {3} (Duration: 16s). Grants all allies 1 <img name=""tex_icon_skilldesc_dark"" /><link=explain#9><color=#7d5bbc>Dark Mark</color></link>."
 "前方へ5秒間続く霧を吹き出す。霧の中にいるエネミーに0.5秒ごとに攻撃力の{0}分の<color=#7d5bbc>闇属性ダメージ</color>を与え、闇属性被ダメージを{1}増加させる。このキボの攻撃力が100あるごとに増加量が{2}上乗せされ、最大{3}まで増加する。同時に「毒」を付与する。霧の中に3秒を超えてとどまったエネミーには、攻撃力の{4}分の<color=#7d5bbc>闇属性ダメージ</color>を1回追加で与える。
 「毒」：対象に1秒ごとに付与したキボの攻撃力の{5}分の無属性ダメージを、防御力を無視して与える（最大9スタック、効果時間：30秒）。","Breathes out a mist that lasts 5 seconds in front. Every 0.5 seconds, deals <color=#7d5bbc>Dark DMG</color> equal to {0} of ATK to enemies within the mist and increases their Dark DMG taken by {1}. For every 100 ATK this Kibo has, the increase is raised by {2}, up to a maximum of {3}. Also inflicts ""Poison"". Enemies that remain within the mist for more than 3 seconds take an additional <color=#7d5bbc>Dark DMG</color> equal to {4} of ATK once.
 ""Poison"": Every 1 second, deals Non-Attribute DMG equal to {5} of the inflicting Kibo's ATK to the target, ignoring DEF (max 9 stacks, duration: 30 seconds)."
@@ -114573,18 +114573,18 @@ When dealing damage to an enemy, inflicts 1 stack of ""Corrosion"" on itself and
 ""Interwoven Bonds"": Gained after ""Bond"" reaches 9 stacks; further increases Fire DMG dealt by {5}."
 "炎を3つ集めてエネミーを攻撃し、1つにつき命中したエネミーに攻撃力の{0}分の<color=#d25556>火属性ダメージ</color>を与える。味方全員に<img name=""tex_icon_skilldesc_fire"" /><link=explain#3><color=#d25556>火の刻印</color></link>を1つと「縁」を3スタック付与する。すでに「繋がる縁」がある場合、霊狐の炎を2つ、強化した霊狐の炎を1つ追加で放ち、1つにつき範囲内のエネミーに攻撃力の{1}分の<color=#d25556>火属性ダメージ</color>を与える。
 「縁」：1スタックにつき与える火属性ダメージが{2}増加する。付与したキボのEX強度が100あるごとに増加量が{3}上乗せされ、最大{4}まで増加する（効果時間：16秒）。
-「繋がる縁」：「縁」が9スタックに達した後、獲得し、与える火属性ダメージがさらに{5}増加する。","Gathers 3 flames and attacks an enemy; each deals <color=#d25556>Fire DMG</color> equal to {0} of ATK to the enemy hit. Grants all allies 1 <img name=""tex_icon_skilldesc_fire"" /><link=explain#3><color=#d25556>Fire Sigil</color></link> and 3 stacks of ""Bond"". If ""Interwoven Bonds"" is already active, releases 2 additional Spirit Fox Flames and 1 enhanced Spirit Fox Flame, each dealing <color=#d25556>Fire DMG</color> equal to {1} of ATK to enemies within range.
+「繋がる縁」：「縁」が9スタックに達した後、獲得し、与える火属性ダメージがさらに{5}増加する。","Gathers 3 flames and attacks an enemy; each deals <color=#d25556>Fire DMG</color> equal to {0} of ATK to the enemy hit. Grants all allies 1 <img name=""tex_icon_skilldesc_fire"" /><link=explain#3><color=#d25556>Fire Mark</color></link> and 3 stacks of ""Bond"". If ""Interwoven Bonds"" is already active, releases 2 additional Spirit Fox Flames and 1 enhanced Spirit Fox Flame, each dealing <color=#d25556>Fire DMG</color> equal to {1} of ATK to enemies within range.
 ""Bond"": Each stack increases Fire DMG dealt by {2}. For every 100 EX Strength of the inflicting Kibo, the increase is raised by {3}, up to a maximum of {4} (duration: 16 seconds).
 ""Interwoven Bonds"": Gained after ""Bond"" reaches 9 stacks; further increases Fire DMG dealt by {5}."
 "炎を9つ集めてエネミーを攻撃し、命中した時、攻撃力の{0}分の<color=#d25556>火属性ダメージ</color>を与える。味方全員に<img name=""tex_icon_skilldesc_fire"" /><link=explain#3><color=#d25556>火の刻印</color></link>を1つと「縁」を3スタック付与する。すでに「繋がる縁」がある場合、強化した霊狐の炎を3つ追加で放ち、1つにつき範囲内のエネミーに攻撃力の{1}分の<color=#d25556>火属性ダメージ</color>を与える。
 「縁」：1スタックにつき与える火属性ダメージが{2}増加する。付与したキボのEX強度が100あるごとに増加量が{3}上乗せされ、最大{4}まで増加する（効果時間：16秒）。
-「繋がる縁」：「縁」が9スタックに達した後、獲得し、与える火属性ダメージがさらに{5}増加する。","Gathers 9 flames and attacks an enemy; on hit, deals <color=#d25556>Fire DMG</color> equal to {0} of ATK. Grants all allies 1 <img name=""tex_icon_skilldesc_fire"" /><link=explain#3><color=#d25556>Fire Sigil</color></link> and 3 stacks of ""Bond"". If ""Interwoven Bonds"" is already active, releases 3 additional enhanced Spirit Fox Flames, each dealing <color=#d25556>Fire DMG</color> equal to {1} of ATK to enemies within range.
+「繋がる縁」：「縁」が9スタックに達した後、獲得し、与える火属性ダメージがさらに{5}増加する。","Gathers 9 flames and attacks an enemy; on hit, deals <color=#d25556>Fire DMG</color> equal to {0} of ATK. Grants all allies 1 <img name=""tex_icon_skilldesc_fire"" /><link=explain#3><color=#d25556>Fire Mark</color></link> and 3 stacks of ""Bond"". If ""Interwoven Bonds"" is already active, releases 3 additional enhanced Spirit Fox Flames, each dealing <color=#d25556>Fire DMG</color> equal to {1} of ATK to enemies within range.
 ""Bond"": Each stack increases Fire DMG dealt by {2}. For every 100 EX Strength of the inflicting Kibo, the increase is raised by {3}, up to a maximum of {4} (duration: 16 seconds).
 ""Interwoven Bonds"": Gained after ""Bond"" reaches 9 stacks; further increases Fire DMG dealt by {5}."
 ファイアボールを放ってエネミーを攻撃する。さらに自身もファイアボールに変わってエネミーへ突進し、<color=#d25556>火属性ダメージ</color>を与える。自身のHPが高い時は会心率が上昇する。,"Fires a Fireball at enemies, then becomes a Fireball and charges at enemies, dealing <color=#d25556>Fire DMG</color>. Gains CRIT Rate while this Kibo's HP is high."
 ファイアボールを放ってエネミーに攻撃力の{0}分の<color=#d25556>火属性ダメージ</color>を与える。さらに自身もファイアボールに変わってエネミーへ突進し、攻撃力の{1}分の<color=#d25556>火属性ダメージ</color>を与える。自身のHPが80%を超えている時、「会心率上昇・小」を獲得し、会心率が{2}上昇する（効果時間：16秒）。,"Launches a fireball to deal <color=#d25556>Fire DMG</color> equal to {0} of ATK to enemies. Then transforms itself into a fireball and charges at enemies, dealing <color=#d25556>Fire DMG</color> equal to {1} of ATK. When its own HP is above 80%, gains ""CRIT Rate Up (S)"", increasing CRIT Rate by {2} (Duration: 16s)."
 ファイアボールを放った後、敵に突進し、<color=#d25556>火属性ダメージ</color>を与える。,"After launching a fireball, charges at enemies and deals <color=#d25556>Fire DMG</color>."
-"味方全員に付与されている継続ダメージ効果をすぐに解除し、与える木属性ダメージを{0}増加させる。このキボのEX強度が100あるごとに増加量が{1}上乗せされ、最大{2}まで増加する（効果時間：16秒）。味方全員に<img name=""tex_icon_skilldesc_wood"" /><link=explain#5><color=#74bc74>木の刻印</color></link>を1つ付与する。","Immediately removes the Damage Over Time effects applied to all allies and increases Wood Attribute DMG dealt by {0}. For every 100 EX Strength this Kibo has, an additional {1} is added to the increase, up to a maximum of {2} (Duration: 16s). Grants 1 <img name=""tex_icon_skilldesc_wood"" /><link=explain#5><color=#74bc74>Wood Sigil</color></link> to all allies."
+"味方全員に付与されている継続ダメージ効果をすぐに解除し、与える木属性ダメージを{0}増加させる。このキボのEX強度が100あるごとに増加量が{1}上乗せされ、最大{2}まで増加する（効果時間：16秒）。味方全員に<img name=""tex_icon_skilldesc_wood"" /><link=explain#5><color=#74bc74>木の刻印</color></link>を1つ付与する。","Immediately removes the Damage Over Time effects applied to all allies and increases Wood Attribute DMG dealt by {0}. For every 100 EX Strength this Kibo has, an additional {1} is added to the increase, up to a maximum of {2} (Duration: 16s). Grants 1 <img name=""tex_icon_skilldesc_wood"" /><link=explain#5><color=#74bc74>Wood Mark</color></link> to all allies."
 炎で範囲を掃射し、エネミーに最大で攻撃力の{0}分の<color=#d25556>火属性ダメージ</color>を与える。炎が通った場所には残り火が残り、掃射が終わった後、爆発し、範囲内のエネミーに攻撃力の{1}分の<color=#d25556>火属性ダメージ</color>を追加で与える。,"Sprays flames over an area, dealing up to <color=#d25556>Fire DMG</color> equal to {0} of ATK to enemies. Embers remain where the flames passed, and after the spray ends, they explode, dealing additional <color=#d25556>Fire DMG</color> equal to {1} of ATK to enemies within the area."
 灼熱の竜の息を吐いて範囲を掃射し、エネミーに最大で攻撃力の{0}分の<color=#d25556>火属性ダメージ</color>を与える。炎が通った場所には残り火が残り、掃射が終わった後、爆発し、範囲内のエネミーに攻撃力の{1}分の<color=#d25556>火属性ダメージ</color>を追加で与える。,"Breathes the breath of a scorching dragon to spray an area, dealing up to <color=#d25556>Fire DMG</color> equal to {0} of ATK to enemies. Embers remain where the flames passed, and after the spray ends, they explode, dealing additional <color=#d25556>Fire DMG</color> equal to {1} of ATK to enemies within the area."
 自身と火属性のパートナーに「燎炎」を付与し、会心率を{0}上昇させ、会心ダメージを{1}増加させる（効果時間：16秒）。火竜が空から落下して対象範囲を叩きつけ、エネミーに攻撃力の{2}分の<color=#d25556>火属性ダメージ</color>を与える。その後、灼熱の竜の息を吐き、エネミーに最大で攻撃力の{3}分の<color=#d25556>火属性ダメージ</color>を与える。竜の息が通った場所には残り火が残り、2回目の掃射が終わると爆発して範囲内のエネミーに攻撃力の{4}分の<color=#d25556>火属性ダメージ</color>を追加で与える。,"Grants ""Blazing Flame"" to itself and Fire Attribute Partners, increasing CRIT Rate by {0} and CRIT DMG by {1} (Duration: 16s). A fire dragon falls from the sky and slams the target area, dealing <color=#d25556>Fire DMG</color> equal to {2} of ATK to enemies. Afterwards, it breathes the breath of a scorching dragon, dealing up to <color=#d25556>Fire DMG</color> equal to {3} of ATK to enemies. Embers remain where the dragon's breath passed, and when the second spray ends, they explode, dealing additional <color=#d25556>Fire DMG</color> equal to {4} of ATK to enemies within the area."
@@ -114592,7 +114592,7 @@ When dealing damage to an enemy, inflicts 1 stack of ""Corrosion"" on itself and
 「ブルークリスタル」：対象の攻撃力を{3}低下させる。付与したキボの攻撃力が100あるごとに低下量が{4}上乗せされ、最大{5}まで低下する（効果時間：16秒）。","Attacks while spinning forward and launches icicles. Deals up to <color=#69c0bd>Ice DMG</color> equal to {0} of ATK to enemies hit. After reaching the farthest point, releases its power, dealing <color=#69c0bd>Ice DMG</color> equal to {1} of ATK. The icicles remain on the ground for 5s, and when they hit an enemy, each deals <color=#69c0bd>Ice DMG</color> equal to {2} of ATK and applies ""Blue Crystal"".
 ""Blue Crystal"": Reduces the target's ATK by {3}. For every 100 ATK the applying Kibo has, an additional {4} is added to the reduction, up to a maximum of {5} (Duration: 16s)."
 短く咆哮して「ブレイク効率アップ・小」を獲得し、自身のブレイク効率を{0}上昇させる（効果時間：16秒）。その後、エネミーに体当たりして攻撃力の{1}分の<color=#d58a6c>地属性ダメージ</color>を与える。,"Lets out a short roar to gain ""Break Efficiency Up - Small"", increasing its own Break Efficiency by {0} (Duration: 16s). Then charges at enemies, dealing <color=#d58a6c>Earth DMG</color> equal to {1} of ATK."
-"短く咆哮して「ブレイク効率アップ・大」を獲得し、自身のブレイク効率を{0}上昇させる（効果時間：16秒）。その後、エネミーに体当たりして攻撃力の{1}分の<color=#d58a6c>地属性ダメージ</color>を与える。命中すると味方全員に<img name=""tex_icon_skilldesc_earth"" /><link=explain#4><color=#d58a6c>地の刻印</color></link>を1つ付与し、再び体当たりして前方のエネミーに攻撃力の{2}分の<color=#d58a6c>地属性ダメージ</color>を与える。","Lets out a short roar to gain ""Break Efficiency Up - Large"", increasing its own Break Efficiency by {0} (Duration: 16s). Then charges at enemies, dealing <color=#d58a6c>Earth DMG</color> equal to {1} of ATK. On hit, grants 1 <img name=""tex_icon_skilldesc_earth"" /><link=explain#4><color=#d58a6c>Earth Sigil</color></link> to all allies, then charges again, dealing <color=#d58a6c>Earth DMG</color> equal to {2} of ATK to enemies ahead."
+"短く咆哮して「ブレイク効率アップ・大」を獲得し、自身のブレイク効率を{0}上昇させる（効果時間：16秒）。その後、エネミーに体当たりして攻撃力の{1}分の<color=#d58a6c>地属性ダメージ</color>を与える。命中すると味方全員に<img name=""tex_icon_skilldesc_earth"" /><link=explain#4><color=#d58a6c>地の刻印</color></link>を1つ付与し、再び体当たりして前方のエネミーに攻撃力の{2}分の<color=#d58a6c>地属性ダメージ</color>を与える。","Lets out a short roar to gain ""Break Efficiency Up - Large"", increasing its own Break Efficiency by {0} (Duration: 16s). Then charges at enemies, dealing <color=#d58a6c>Earth DMG</color> equal to {1} of ATK. On hit, grants 1 <img name=""tex_icon_skilldesc_earth"" /><link=explain#4><color=#d58a6c>Earth Mark</color></link> to all allies, then charges again, dealing <color=#d58a6c>Earth DMG</color> equal to {2} of ATK to enemies ahead."
 ララティの種を放ってエネミーに付着させる。5秒ごとに攻撃力の{0}分の<color=#6f75d4>雷属性ダメージ</color>を1回与える（発動上限：4回）。エネミーの雷属性被ダメージを{1}増加させる。このキボの攻撃力が100あるごとに増加量が{2}上乗せされ、最大{3}まで増加する（効果時間：16秒）。,"Releases Larati's seed to attach to the enemy. Every 5 seconds, deals {0} of ATK as <color=#6f75d4>Lightning DMG</color> once (max triggers: 4). Increases the enemy's Lightning DMG taken by {1}. For every 100 ATK this Kibo has, the increase is raised by an additional {2}, up to a maximum of {3} (duration: 16 seconds)."
 ララッポの種を放ってエネミーに付着させる。4秒ごとに攻撃力の{0}分の<color=#6f75d4>雷属性ダメージ</color>を1回与える（発動上限：5回）。エネミーの雷属性被ダメージを{1}増加させる。このキボの攻撃力が100あるごとに増加量が{2}上乗せされ、最大{3}まで増加する（効果時間：16秒）。,"Releases Larappo's seed to attach to the enemy. Every 4 seconds, deals {0} of ATK as <color=#6f75d4>Lightning DMG</color> once (max triggers: 5). Increases the enemy's Lightning DMG taken by {1}. For every 100 ATK this Kibo has, the increase is raised by an additional {2}, up to a maximum of {3} (duration: 16 seconds)."
 領域を召喚する（効果時間：10秒）。領域内の味方の防御力を{0}上昇させ、このキボの防御力が100あるごとに上昇量が{1}上乗せされ、最大{2}まで上昇する。さらに領域内の味方に「被回復効果上昇・小」を付与し、被回復効果を{3}上昇させる。,"Summon a field (duration: 10 seconds). Increase the DEF of allies within the field by {0}; for every 100 DEF this Kibo has, the increase is raised by an additional {1}, up to a maximum of {2}. Additionally, grant allies within the field ""Healing Received Increase - Small"", increasing Healing Received by {3}."
@@ -114626,7 +114626,7 @@ When dealing damage to an enemy, inflicts 1 stack of ""Corrosion"" on itself and
 「腐食」：毎秒、所有者に最大HPの0.4%分の無属性ダメージを与える。そのうち20%は確定ダメージ。最大20スタックまで重ねがけ可能、10秒間持続。","Accumulate energy and detonate it, dealing <color=#7d5bbc>Dark DMG</color> equal to 287% of ATK to surrounding enemies. For each stack of ""Corrosion"" on yourself and the targeted enemy, this Kibo restores HP equal to 3% of its own ATK.
 ""Corrosion"": Deals Non-Attribute DMG equal to 0.4% of Max HP to the owner every second. 20% of this is True Damage. Can stack up to 20 times, lasting 10 seconds."
 前方に連続で5発の火の玉を発射し、それぞれ命中した敵に攻撃力の165%の<color=#d25556>火属性ダメージ</color>を与える。,"Fires 5 consecutive fireballs forward, each dealing <color=#d25556>Fire DMG</color> equal to 165% of ATK to the enemy hit."
-"自身の周囲の味方に、このキボの防御力の{0}分のシールドを付与する。味方全員に<img name=""tex_icon_skilldesc_earth"" /><link=explain#4><color=#d58a6c>地の刻印</color></link>を1つ付与する。","Grants nearby allies a Shield equal to {0} of this Kibo's DEF. Grants all allies 1 <img name=""tex_icon_skilldesc_earth"" /><link=explain#4><color=#d58a6c>Earth Sigil</color></link>."
+"自身の周囲の味方に、このキボの防御力の{0}分のシールドを付与する。味方全員に<img name=""tex_icon_skilldesc_earth"" /><link=explain#4><color=#d58a6c>地の刻印</color></link>を1つ付与する。","Grants nearby allies a Shield equal to {0} of this Kibo's DEF. Grants all allies 1 <img name=""tex_icon_skilldesc_earth"" /><link=explain#4><color=#d58a6c>Earth Mark</color></link>."
 強化チャージ攻撃・地属性ダメージ,Enhanced Charged Attack: Earth DMG
 強化チャージ攻撃・光属性ダメージ,Enhanced Charged Attack: Light DMG
 ペペの侠気は天を衝き、その一挙手一投足に敵は震え上がる！,"Pepe's chivalrous spirit pierces the heavens, and enemies tremble at her every move!"
@@ -114681,8 +114681,8 @@ When arrows hit an enemy with a Normal Attack, Dash Attack, or Counter, gain 1 s
 <img name=""tex_icon_skilldesc_wood"" /><link=explain#5><color=#74bc74>木の刻印</color></link>と<img name=""tex_icon_skilldesc_wind"" /><link=explain#1><color=#d2915d>風の刻印</color></link>を各1つ獲得する。
 <img name=""tex_icon_skilldesc_wood"" /><link=explain#5><color=#74bc74>木の刻印</color></link>または<img name=""tex_icon_skilldesc_wind"" /><link=explain#1><color=#d2915d>風の刻印</color></link>を1つ消費した場合、その属性のEXダメージを1回与え、チーム全体の与える風属性ダメージと木属性ダメージが16%増加する。メーツァのHP上限が1000あるごとに増加量がさらに1%上乗せされ、最大32%まで増加する（効果時間：24秒）。","【Star Apex Ultimate】Deal {0} of ATK as <color=#74bc74>Wood Attribute DMG</color> to enemies and restore the entire team's HP up to 5 times. Each time restores {1} of Metsa's Max HP.
 After activating the Star Apex Ultimate, create 3 ""Butterfly Seed"" and 3 ""Spirit Tree Seed"" each. These do not count toward the simultaneous existence limit.
-Gain 1 <img name=""tex_icon_skilldesc_wood"" /><link=explain#5><color=#74bc74>Wood Sigil</color></link> and 1 <img name=""tex_icon_skilldesc_wind"" /><link=explain#1><color=#d2915d>Wind Sigil</color></link> each.
-When 1 <img name=""tex_icon_skilldesc_wood"" /><link=explain#5><color=#74bc74>Wood Sigil</color></link> or <img name=""tex_icon_skilldesc_wind"" /><link=explain#1><color=#d2915d>Wind Sigil</color></link> is consumed, deal EX DMG of that attribute once, and increase the Wind DMG and Wood Attribute DMG dealt by the entire team by 16%. For every 1000 of Metsa's Max HP, the increase is further raised by 1%, up to a maximum of 32% (duration: 24s)."
+Gain 1 <img name=""tex_icon_skilldesc_wood"" /><link=explain#5><color=#74bc74>Wood Mark</color></link> and 1 <img name=""tex_icon_skilldesc_wind"" /><link=explain#1><color=#d2915d>Wind Mark</color></link> each.
+When 1 <img name=""tex_icon_skilldesc_wood"" /><link=explain#5><color=#74bc74>Wood Mark</color></link> or <img name=""tex_icon_skilldesc_wind"" /><link=explain#1><color=#d2915d>Wind Mark</color></link> is consumed, deal EX DMG of that attribute once, and increase the Wind DMG and Wood Attribute DMG dealt by the entire team by 16%. For every 1000 of Metsa's Max HP, the increase is further raised by 1%, up to a maximum of 32% (duration: 24s)."
 「蝶生の種」または「霊木の種」を拾った後は毎回、チーム全体の与える<color=#74bc74>木属性ダメージ</color>と<color=#d2915d>風属性ダメージ</color>が4%増加する。メーツァのHP上限が4000あるごとに増加量がさらに1%上乗せされ、最大8%まで増加する（最大4スタック、効果時間：24秒）。,"Each time a ""Butterfly Seed"" or ""Spirit Tree Seed"" is picked up, increase the <color=#74bc74>Wood Attribute DMG</color> and <color=#d2915d>Wind DMG</color> dealt by the entire team by 4%. For every 4000 of Metsa's Max HP, the increase is further raised by 1%, up to a maximum of 8% (max 4 stacks, duration: 24s)."
 『悪いやつら」をみんなやっつけよう！,"Let's take down all the ""bad guys""!"
 シャルル村最強の狩人、登場！,Charlulu Village's strongest hunter has arrived!
@@ -114702,7 +114702,7 @@ Holding the attack button after the 3rd hit increases the Charge speed of the Ch
 【Charged Attack】Deal <color=#02a0e9>Water DMG</color> to enemies. Can be charged up to 3 stages; during charging and attacking, your own stagger resistance increases by 1 stage.
 Upon reaching stage 1, deal up to {1} of ATK as <color=#02a0e9>Water DMG</color> with 3 hits.
 Upon reaching stage 2, deal up to {2} of ATK as <color=#02a0e9>Water DMG</color> with 4 hits.
-Upon reaching stage 3, deal up to {3} of ATK as <color=#02a0e9>Water DMG</color> with 9 hits. When the 5th hit of stage 3 lands, reduce the enemy's DEF by {4} (duration: 24s). Additionally gain 1 <img name=""tex_icon_skilldesc_water"" /><link=explain#2><color=#02a0e9>Water Sigil</color></link>.
+Upon reaching stage 3, deal up to {3} of ATK as <color=#02a0e9>Water DMG</color> with 9 hits. When the 5th hit of stage 3 lands, reduce the enemy's DEF by {4} (duration: 24s). Additionally gain 1 <img name=""tex_icon_skilldesc_water"" /><link=explain#2><color=#02a0e9>Water Mark</color></link>.
 
 【Dash Attack】Deal {5} of ATK as <color=#02a0e9>Water DMG</color>.
 
@@ -114765,7 +114765,7 @@ She is invincible during the counterattack, and the skill is not interrupted by 
 [Jump Attack] Deals <color=#d25556>Fire DMG</color> equal to {4} of ATK."
 乱れた足取りだろうと構わない――前へ進み続ければ、必ず理想に辿りつける。,"Even if my steps falter, it doesn't matter. As long as I keep moving forward, I will surely reach my ideal."
 "【星極スキル】エネミーに防御力の{0}分の<color=#d58a6c>地属性ダメージ</color>を与える。命中した後、<img name=""tex_icon_skilldesc_earth"" /><link=explain#4><color=#d58a6c>地の刻印</color></link>を1つ獲得し、自身の防御力の400%分のシールドを獲得する（効果時間：24秒）。
-シールドは操作キャラクターを切り替えた時も引き継がれ、ほかのシールドと併用できる。","【Star Apex Ultimate】Deals <color=#d58a6c>Earth DMG</color> equal to {0} of DEF to enemies. After hitting, gain 1 <img name=""tex_icon_skilldesc_earth"" /><link=explain#4><color=#d58a6c>Earth Sigil</color></link> and a shield equal to 400% of your DEF (Duration: 24s).
+シールドは操作キャラクターを切り替えた時も引き継がれ、ほかのシールドと併用できる。","【Star Apex Ultimate】Deals <color=#d58a6c>Earth DMG</color> equal to {0} of DEF to enemies. After hitting, gain 1 <img name=""tex_icon_skilldesc_earth"" /><link=explain#4><color=#d58a6c>Earth Mark</color></link> and a shield equal to 400% of your DEF (Duration: 24s).
 The shield is carried over when switching characters and can be used with other shields."
 "【星閃スキル】退場時に発動。
 エネミーに防御力の{0}分の<color=#d58a6c>地属性ダメージ</color>を与える。チャージ攻撃、ジャストガードまたは星極スキルで得たシールドがある場合、操作キャラクターの攻撃力がカタルの防御力の20%分上昇する（効果時間：24秒）。操作キャラクターを切り替えた時も効果は引き継がれる。
@@ -114792,7 +114792,7 @@ After hitting an enemy, follows up with a thrust dealing <color=#83959d>Non-Attr
 This skill is not interrupted when switching characters.
 
 【Star Link Attack】Deals <color=#83959d>Non-Attribute DMG</color> equal to {2} of ATK."
-【星極スキル】周囲のエネミーに攻撃力の{0}分の<color=#83959d>無属性ダメージ</color>を与える。チーム全体が最後に獲得した属性の刻印を1つ追加で獲得する。その属性の刻印が上限に達している場合は、別の属性の刻印をランダムで1つ獲得する。,"【Star Apex Ultimate】Deals <color=#83959d>Non-Attribute DMG</color> equal to {0} of ATK to surrounding enemies. The entire team gains 1 additional Sigil of the last attribute obtained. If that attribute's Sigil is at max, gain 1 random Sigil of a different attribute."
+【星極スキル】周囲のエネミーに攻撃力の{0}分の<color=#83959d>無属性ダメージ</color>を与える。チーム全体が最後に獲得した属性の刻印を1つ追加で獲得する。その属性の刻印が上限に達している場合は、別の属性の刻印をランダムで1つ獲得する。,"【Star Apex Ultimate】Deals <color=#83959d>Non-Attribute DMG</color> equal to {0} of ATK to surrounding enemies. The entire team gains 1 additional Mark of the last attribute obtained. If that attribute's Mark is at max, gain 1 random Mark of a different attribute."
 星々の力を見せてあげる！,I'll show you the power of the stars!
 相手の望みを的確に見抜き、すばやく切り込む。,Accurately discern the opponent's desire and strike swiftly.
 まだ手を貸す機会がある限り……まだ、間に合うのなら……,As long as I still have a chance to lend a hand... as long as it's not too late...
@@ -114803,7 +114803,7 @@ This skill is not interrupted when switching characters.
 敵に命中した時、最大3つの<img name=""tex_icon_skilldesc_earth"" /><link=explain#4><color=#d58a6c>地の刻印</color></link>を消費してEXダメージを1回与え、今回の星極スキルの体勢ブレイク効率を上昇させる。印を1つ消費するたび、敵に「追撃」を1スタック付与する：敵の体勢がブレイクされている間、受ける非EXダメージが10%増加し（最大6スタック）、敵の体勢ゲージが回復するまで持続する。
 このスキルを発動している間は移動可能。","【Star Apex Ultimate】Deals multiple hits of <color=#d58a6c>Earth DMG</color> equal to {0} of ATK to enemies.
 If you press the attack key shortly after activation, you can follow up with the Charged Attack of the 2nd Charged Attack stage.
-When hitting an enemy, consume up to 3 <img name=""tex_icon_skilldesc_earth"" /><link=explain#4><color=#d58a6c>Earth Sigils</color></link> to deal 1 instance of EX DMG and increase the Stance Break Efficiency of this Star Apex Ultimate. For each Sigil consumed, apply 1 stack of ""Follow-up Attack"" to the enemy: while the enemy's Stance is broken, non-EX DMG taken increases by 10% (max 6 stacks), lasting until the enemy's Stance Gauge recovers.
+When hitting an enemy, consume up to 3 <img name=""tex_icon_skilldesc_earth"" /><link=explain#4><color=#d58a6c>Earth Marks</color></link> to deal 1 instance of EX DMG and increase the Stance Break Efficiency of this Star Apex Ultimate. For each Mark consumed, apply 1 stack of ""Follow-up Attack"" to the enemy: while the enemy's Stance is broken, non-EX DMG taken increases by 10% (max 6 stacks), lasting until the enemy's Stance Gauge recovers.
 You can move while this skill is active."
 カンカンカン！　敵がその音を聞いた頃には、もう大槌が頭に落ちているよ。,"Clang clang clang! By the time the enemy hears that sound, the great hammer has already landed on their head."
 "
@@ -116316,7 +116316,7 @@ I'm already starving over here~!"
 "ほう、あの老翁の弟子か。道理でどうりで……
 だが、まだまだ成長途中のようじゃな。このまま精進なさい。","Oh, that old man's disciple. No wonder, no wonder...
 But it seems you're still growing. Keep up your training."
-も〜！じっちゃん、まーた話をでっかくして！,"Mou~! Gramps, you're exaggerating the story again!"
+も〜！じっちゃん、まーた話をでっかくして！,"Mou~! Grandpa, you're exaggerating the story again!"
 "うんうん！シフォンに任せておけばだいじょーぶ。
 ハイガーデンの言うこと聞かない魔法植物だってお手のもの！タンタロマなんてすぐなのだ〜！","Yeah yeah! Leave it to Chiffon and it'll be fine.
 Even magic plants that won't listen to Highgarden are no problem for her! Tantaloma will be done in no time~!"
