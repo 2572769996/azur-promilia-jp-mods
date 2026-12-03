@@ -20,6 +20,8 @@
 //     when unset), staged like everything else. Its `simple` list adds a Simple / Advanced
 //     switch to the section heading: one checkbox per group, each covering every row of the
 //     group's cols — the same value as the table;
+//   - a mod's own setting type, drawn by the page script it lists in mod.json "page" (e.g. the
+//     Reskinner's character / outfit lists); see customField();
 //   - a line above the game version with each mod's short status (e.g. "Text: English").
 // All actions go through window.lukMods (page-bridge.js).
 (() => {
@@ -139,6 +141,7 @@
 .lukmods-note:empty { display:none; }
 .lukmods-progress { height:3px; margin-top:5px; border-radius:2px; background:var(--line); overflow:hidden; }
 .lukmods-progress span { display:block; height:100%; width:0; background:var(--accent); transition:width .2s; }
+.lukmods-progress-text { margin-top:4px; font-size:12px; color:var(--dim); }
 .lukmods-error-text { color:#fca5a5; }
 .lukmods-warn-text { color:#fcd34d; }
 .lukmods-badge.lukmods-working { animation:lukmods-breathe 1.4s ease-in-out infinite; }
@@ -361,12 +364,26 @@
     } catch {}
   };
 
+  // Values are compared as JSON: a custom setting's value may be a list or an object.
+  const sameValue = (a, b) => a === b || JSON.stringify(a) === JSON.stringify(b);
+
   function stage(mod, setting, value) {
     const k = pendingKey(mod, setting);
-    if (value === setting.value) pending.delete(k);
+    if (sameValue(value, setting.value)) pending.delete(k);
     else pending.set(k, value);
     renderPopup(true);
   }
+
+  /**
+   * A setting type a mod's page script registered (mod.json "page"):
+   *   window.lukModsFields[type] = ({ mod, setting, value, busy, labelled, stage, call }) => element
+   * `stage(value)` stages a new value (built with Apply changes like any other), `call(name, ...args)`
+   * runs the mod's calls.<name> in the launcher.
+   */
+  const customField = (type) => {
+    const f = window.lukModsFields && window.lukModsFields[type];
+    return typeof f === 'function' ? f : null;
+  };
 
   /** A warning dialog before a toggle that asks for an explicit opt-in. Not remembered. */
   function askConfirm(message, confirmLabel, onConfirm) {
@@ -414,6 +431,14 @@
   function fieldOf(mod, setting, labelled, busy) {
     const shown = shownValue(mod, setting);
     const label = setting.label || mod.name;
+    const custom = customField(setting.type);
+    if (custom) {
+      try {
+        return custom({ mod, setting, value: shown, busy, labelled, stage: (v) => stage(mod, setting, v), call: (name, ...a) => api.modCall(mod.id, name, ...a) });
+      } catch (e) {
+        return el('div', 'lukmods-error-text', `${mod.name}: ${e.message}`);
+      }
+    }
     if (setting.type === 'toggle') {
       const row = el('label', 'lukmods-field');
       const input = el('input');
@@ -697,7 +722,7 @@
       remove.disabled = s.busy;
       remove.addEventListener('click', () => {
         const ok = window.confirm(
-          'Remove all mods?\n\nThe launcher closes, the original game files are put back, the Mods button is removed from the launcher and the mod folder (with its settings and backups) is deleted. A window shows each step. To use the mods again, run windows-install-azuprojp-mods.bat.',
+          'Remove all mods?\n\nThe launcher closes, the original game files are put back, the Mods button is removed from the launcher and the mod folder (with its settings and backups) is deleted. Your custom outfits are kept (moved to the folder azur-promilia-jp-kept next to it) and come back when you install the mods again. A window shows each step. To use the mods again, run windows-install-azuprojp-mods.bat.',
         );
         if (ok) api.revertAll();
       });
@@ -707,11 +732,12 @@
   }
 
   const DRAWN = ['toggle', 'choice', 'range', 'matrix'];
+  const drawn = (type) => DRAWN.includes(type) || Boolean(customField(type));
   /** The section a setting is drawn in: its own "section", else its mod's. */
   const sectionOf = (mod, setting) => setting.section || mod.section;
   /** The { mod, setting } pairs drawn in one section, in mod.json "order". */
   const settingsIn = (s, name) =>
-    [...s.mods].sort((a, b) => a.order - b.order).flatMap((mod) => mod.settings.filter((x) => DRAWN.includes(x.type) && sectionOf(mod, x) === name).map((setting) => ({ mod, setting })));
+    [...s.mods].sort((a, b) => a.order - b.order).flatMap((mod) => mod.settings.filter((x) => drawn(x.type) && sectionOf(mod, x) === name).map((setting) => ({ mod, setting })));
 
   /** The mods' sections, in their mod.json order; a collapsed one shows its mods' brief state. */
   function modSections(s) {
@@ -719,7 +745,7 @@
     for (const mod of s.mods) {
       for (const setting of mod.settings) {
         const name = sectionOf(mod, setting);
-        if (!DRAWN.includes(setting.type) || name === 'General') continue; // General draws its own
+        if (!drawn(setting.type) || name === 'General') continue; // General draws its own
         if (!groups.has(name)) groups.set(name, { order: mod.order, mods: [] });
         const g = groups.get(name);
         g.order = Math.min(g.order, mod.order);
@@ -761,11 +787,13 @@
         fill.style.width = `${Math.round((s.frac || 0) * 100)}%`;
         bar.appendChild(fill);
         row.appendChild(bar);
+        if (s.text) row.appendChild(el('div', 'lukmods-progress-text', s.text)); // what is being done
         box.appendChild(row);
       }
       return;
     }
     if (s.error) line('lukmods-error-text', s.error);
+    if (s.gameLog) line('lukmods-warn-text', s.gameLog.text);
     for (const w of s.warnings || []) line('lukmods-warn-text', w);
   }
 
@@ -793,7 +821,7 @@
     if (!popup || popup.hidden || !status || dragging) return;
     const s = status;
     // a staged value the settings now hold is no longer a change
-    for (const mod of s.mods) for (const setting of mod.settings) if (pending.get(pendingKey(mod, setting)) === setting.value) pending.delete(pendingKey(mod, setting));
+    for (const mod of s.mods) for (const setting of mod.settings) if (pending.has(pendingKey(mod, setting)) && sameValue(pending.get(pendingKey(mod, setting)), setting.value)) pending.delete(pendingKey(mod, setting));
 
     popup.querySelector('.lukmods-version').textContent = s.version ? `— v${s.version}` : '';
     for (const a of popup.querySelectorAll('.lukmods-site-link')) {
@@ -840,8 +868,9 @@
     const popupOpen = popup && !popup.hidden;
     let text = s.mods.map((m) => m.badge).filter(Boolean).join(', ');
     let state = '';
-    if (working(s) && (!popupOpen || s.activity === 'background')) [text, state] = [LABELS[s.activity] || 'Working…', 'lukmods-working'];
+    if (working(s) && (!popupOpen || s.activity === 'background')) [text, state] = [`${LABELS[s.activity] || 'Working…'}${s.frac ? ` ${Math.round(s.frac * 100)}%` : ''}`, 'lukmods-working'];
     else if (!s.busy && s.error && s.activity === 'background') [text, state] = ["Couldn't update game files (open Mods)", 'lukmods-failed'];
+    else if (!s.busy && s.gameLog) [text, state] = ['The game could not load some mod files (open Mods)', 'lukmods-failed'];
     line.textContent = text;
     line.classList.toggle('lukmods-working', state === 'lukmods-working');
     line.classList.toggle('lukmods-failed', state === 'lukmods-failed');

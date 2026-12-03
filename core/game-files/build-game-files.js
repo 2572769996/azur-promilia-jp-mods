@@ -9,11 +9,15 @@
 //   'string-pool'         raw_base_package: every text in the game (story, quests, items, menus)
 //   'static-text-config'  default_package: the fixed interface labels (buttons, toggles)
 //   'camera-config'      default_package: the camera prefabs (fade fields and the pitch clamp)
+//   'asset-packs'         whole packs a mod staged (the Reskinner's unit table):
+//                         each pack replaces its original in the download cache, or is
+//                         added there under a new name (never StreamingAssets), and the staged
+//                         manifest's bundle and asset records are merged into the core's manifest
 //   'dll-loader-config'  default_package: the hotfix trigger on the world camera's camera-live
 //                        event; the hotfix package itself is written by dll-package.js
 // When the rebuilt label bundle no longer fits in its old place it is added at the end of its
 // pack, and its entry in default_package's manifest (+ .hash) is pointed at it.
-// The table file (raw_streaming_package) is only read.
+// The core only reads the table file (raw_streaming_package); a staged pack may replace it.
 const fs = require('fs');
 const path = require('path');
 const crypto = require('crypto');
@@ -30,7 +34,9 @@ const { crc32 } = require('../formats/crc32');
 const files = require('./locate-game-files');
 const originals = require('./originals-and-backups');
 
-const EDITABLE = ['string-pool', 'static-text-config', 'camera-config', 'dll-loader-config', 'hud-controls-config'];
+const EDITABLE = ['string-pool', 'static-text-config', 'camera-config', 'dll-loader-config', 'hud-controls-config', 'asset-packs'];
+const STAGED = 'asset-pack'; // the state.json role of a pack written from staged files
+const ADDED = 'asset-pack-added'; // a staged pack the game did not have (no original; deleted to restore)
 
 // ---------------------------------------------------------------- opening the game
 
@@ -38,7 +44,7 @@ const EDITABLE = ['string-pool', 'static-text-config', 'camera-config', 'dll-loa
 async function openGame({ gameDir, dataDir, state, log }) {
   const poolT = originals.packTarget(files.findPool(gameDir));
   const tableT = files.findTables(gameDir);
-  const tablesRaw = await originals.readOnlyOriginal(tableT, fs.readFileSync(tableT.file), log);
+  const tablesRaw = await originals.readOnlyOriginal(tableT, fs.readFileSync(tableT.file), log, { dataDir, state });
   const poolOriginal = await originals.originalOf(poolT, dataDir, state, log);
   const { seed: poolSeed, data: poolPlain } = mmap.decode(poolOriginal);
   const info = pool.parse(poolPlain);
@@ -132,7 +138,7 @@ function cameraPacksDamaged(g, state) {
       if (!fs.existsSync(target.file)) continue;
       const buf = fs.readFileSync(target.file);
       const rec = state.files[target.file];
-      if (!target.isOriginal(buf) && !(rec && rec.builtSha === files.sha256(buf))) return true;
+      if (!target.isOriginal(buf) && !originals.isOurs(rec, files.sha256(buf))) return true;
     }
   } catch {
     return false;
@@ -183,10 +189,124 @@ function replaceBundle(manifestTarget, outputs, target, rebuilt) {
   return { moved };
 }
 
+// ---------------------------------------------------------------- staged packs ('asset-packs')
+
+/** The output of a package's manifest, added (from its original) when the build has none yet. */
+async function manifestOutput(outputs, pkg, { gameDir, dataDir, state, log }) {
+  const found = outputs.find(([t]) => t.role === 'manifest' && t.pkg === pkg);
+  if (found) return found;
+  const target = originals.manifestTarget(gameDir, pkg);
+  const original = await originals.originalOf(target, dataDir, state, log);
+  const out = [target, original, original, false];
+  outputs.push(out);
+  return out;
+}
+
+/**
+ * Put one staged folder into the build: { dir } holds plan.json ({ files: [{ path, sha256_original,
+ * sha256_new }] }, paths relative to the game folder) and the files at those paths, as
+ * the Reskinner stages them. Every file must have been built from the originals the core keeps.
+ * Optional stringAppends: [{ id, text, hash?, fixed? }]. The IDs start at the original pool count.
+ * They are local to this stage and may be used in its appended manifest asset records.
+ * For an opaque pack containing a string ID, fixed requires the allocator to keep that ID.
+ * Fixed IDs reserve a contiguous prefix before the remappable strings are allocated.
+ */
+function readStage(stageDir, originalStringCount) {
+  let plan;
+  try {
+    plan = JSON.parse(fs.readFileSync(path.join(stageDir, 'plan.json'), 'utf8'));
+  } catch (e) {
+    throw new Error(`The staged models in ${stageDir} are missing or damaged (${e.message}). Apply changes again.`);
+  }
+  for (const [i, { id, text }] of (plan.stringAppends || []).entries()) {
+    if (id !== originalStringCount + i || typeof text !== 'string' || !text) throw new Error('Invalid staged string address.');
+  }
+  return { stageDir, plan };
+}
+
+async function applyStage({ stageDir, plan }, outputs, ctx) {
+  const { gameDir } = ctx;
+  const res = files.resDir(gameDir);
+  const stale = (name) => new Error(`${name} was built from different game files than the ones the mods keep as originals. Apply changes again; if that does not help, the game updated since the models were built.`);
+  const stringIds = new Map();
+  for (const { id, text, hash } of (plan.stringAppends || [])) stringIds.set(id, ctx.pool.append(text, hash));
+  // manifests first: a pack is checked against its package's original manifest
+  const list = (plan.files || []).map((f) => {
+    const file = path.resolve(gameDir, f.path);
+    const rel = path.relative(res, file).split(path.sep);
+    if (rel[0] === '..' || path.isAbsolute(rel[0]) || rel.length !== 3) throw new Error(`The staged file ${f.path} is not in the game's download cache.`);
+    return { ...f, file, pkg: rel[0], folder: rel[1], name: rel[2] };
+  });
+  list.sort((a, b) => (b.folder === 'ManifestFiles') - (a.folder === 'ManifestFiles'));
+  let packCount = 0;
+  let records = 0;
+  for (const f of list) {
+    if (f.folder === 'ManifestFiles' && f.name.endsWith('.hash')) continue; // written with its manifest
+    const source = path.join(stageDir, f.path);
+    const damaged = () => new Error(`The staged file ${f.name} is damaged. Apply changes again.`);
+    if (f.folder === 'ManifestFiles' && f.name.endsWith('.bytes')) {
+      const data = fs.readFileSync(source);
+      if (files.sha256(data) !== f.sha256_new) throw damaged();
+      const out = await manifestOutput(outputs, f.pkg, ctx);
+      if (out[0].file !== f.file || files.sha256(out[2]) !== f.sha256_original) throw stale(f.name);
+      const staged = manifest.parse(data);
+      const base = manifest.parse(out[2]);
+      for (let i = base.assets.count; i < staged.assets.count; i++) {
+        const id = manifest.record(staged, 'assets', i).readUInt32LE(4);
+        if (id >= ctx.pool.baseCount && !stringIds.has(id)) throw new Error('A staged asset is missing its string address.');
+      }
+      for (let i = base.packs.count; i < staged.packs.count; i++) {
+        const name = manifest.pack(staged, i).name + '.r';
+        if (!list.some(p => p.pkg === f.pkg && p.folder === 'BundleFiles' && p.name === name && p.added)) {
+          throw new Error(`The staged manifest is missing its added pack ${name}.`);
+        }
+      }
+      const merged = manifest.withChangesOf(out[1], out[2], data, stringIds);
+      out[1] = merged.buf;
+      out[3] = true;
+      records += merged.records;
+    } else if (f.folder === 'BundleFiles' && f.name.endsWith('.r')) {
+      if (files.sha256File(source) !== f.sha256_new) throw damaged();
+      const data = { source, sha256: f.sha256_new };
+      if (outputs.some(([t]) => t.file === f.file)) throw new Error(`${f.name} is changed by two mods at once (a staged model and another edit).`);
+      if (f.added) {
+        // a new pack (a changed copy of one the game installed in StreamingAssets, which the
+        // official launcher checks): it goes in the download cache under its own name, which the
+        // staged manifest gives the pack. It is deleted when no build uses it any more.
+        const rec = ctx.state.files[f.file];
+        let curSha = null;
+        try {
+          curSha = files.sha256File(f.file);
+        } catch {}
+        if (curSha && curSha !== f.sha256_new && !(rec && rec.added && originals.isOurs(rec, curSha))) throw new Error(`${f.name} is already in the game's download cache, so the mods cannot add it.`);
+        const merged = manifest.parse((await manifestOutput(outputs, f.pkg, ctx))[1]);
+        if (!manifest.packs(merged).some((x) => `${x.name}.r` === f.name)) throw stale(f.name);
+        outputs.push([{ file: f.file, pkg: f.pkg, name: f.name, role: ADDED, added: true, replaces: typeof f.replaces === 'string' ? f.replaces : null }, data, null, true]);
+        packCount++;
+        continue;
+      }
+      const m = manifest.parse((await manifestOutput(outputs, f.pkg, ctx))[2]);
+      const p = manifest.packs(m).find((x) => `${x.name}.r` === f.name);
+      if (!p) throw stale(f.name);
+      const target = originals.packTarget({ ...p, file: f.file, pkg: f.pkg, role: STAGED });
+      const original = await originals.originalOf(target, ctx.dataDir, ctx.state, ctx.log);
+      const originalSha = files.sha256(original);
+      if (originalSha !== f.sha256_original) throw stale(f.name);
+      outputs.push([target, data, originalSha, true]);
+      packCount++;
+    } else {
+      throw new Error(`The staged file ${f.path} is not a pack or manifest the mods can write.`);
+    }
+  }
+  ctx.log(`Staged models: ${packCount} packs, ${records} manifest records.`);
+  return { packs: packCount, records };
+}
+
 // ---------------------------------------------------------------- editors given to the mods
 
 /**
- * String pool editor. IDs stay the same; changed strings are added at the end of the pool.
+ * Existing string IDs stay fixed. append(text, hash?) returns a new ID, shared by
+ * stages appending identical text. A native hash is optional for ID-only strings.
  *   count          number of string IDs
  *   bytes(id)      the original UTF-8 bytes (fast; null for a null string)
  *   text(id)       the current text (with earlier mods' changes)
@@ -194,15 +314,35 @@ function replaceBundle(manifestTarget, outputs, target, rebuilt) {
  */
 function poolEditor(g) {
   const changes = new Map();
+  const appended = [];
+  const byText = new Map();
+  const get = (id) => appended[id - g.info.count];
   return {
-    count: g.info.count,
-    bytes: (id) => pool.bytes(g.poolPlain, g.info, id),
-    text: (id) => (changes.has(id) ? changes.get(id) : pool.get(g.poolPlain, g.info, id)),
+    baseCount: g.info.count,
+    get count() { return g.info.count + appended.length; },
+    bytes: (id) => get(id) ? Buffer.from(get(id).text) : pool.bytes(g.poolPlain, g.info, id),
+    text: (id) => get(id)?.text ?? (changes.has(id) ? changes.get(id) : pool.get(g.poolPlain, g.info, id)),
+    append: (text, hash) => {
+      if (typeof text !== 'string') throw new Error('A new pool string must be text.');
+      if (hash !== undefined) hash = String(hash);
+      if (byText.has(text)) {
+        const id = byText.get(text);
+        if (hash !== get(id).hash) throw new Error('Conflicting staged string hash.');
+        return id;
+      }
+      if (pool.find(g.poolPlain, g.info, text) >= 0) throw new Error('A staged string already exists in the original pool.');
+      const id = g.info.count + appended.length;
+      byText.set(text, id);
+      appended.push({ text, hash });
+      return id;
+    },
     set: (id, text) => {
+      if (id <= 0 || id >= g.info.count) throw new Error('Only original pool strings can be replaced.');
       if (text === pool.get(g.poolPlain, g.info, id)) changes.delete(id);
       else changes.set(id, String(text));
     },
     changes,
+    appended,
   };
 }
 
@@ -346,7 +486,7 @@ async function build(opts) {
     plans.push({ mod, edits });
   }
 
-  // [target, bytes, original, built]
+  // [target, bytes or file source, original bytes or SHA-256, built]
   const outputs = [[g.poolT, g.poolOriginal, g.poolOriginal, false]];
   if (g.labelsT) outputs.push([g.labelsT, g.labelsOriginal, g.labelsOriginal, false], [g.manifestT, g.manifestOriginal, g.manifestOriginal, false]);
 
@@ -367,6 +507,34 @@ async function build(opts) {
     if (!outputs.some(([t]) => t.file === g.manifestT.file)) outputs.push([g.manifestT, g.manifestOriginal, g.manifestOriginal, false]);
   }
 
+  // Staged packs (after the cameras, so a pack two mods change is caught).
+  const editor = poolEditor(g);
+  const stageUsers = plans.filter((p) => p.edits['asset-packs']);
+  if (stageUsers.length) {
+    progress(0.2, 'Adding the replaced models');
+    const ctx = { gameDir, dataDir, state, log, pool: editor };
+    const staged = [];
+    for (const { mod, edits } of stageUsers) {
+      const dirs = [];
+      await edits['asset-packs']({ add: (dir) => dirs.push(String(dir)) });
+      staged.push({ mod, stages: dirs.map(dir => readStage(dir, g.info.count)) });
+    }
+    const fixed = staged.flatMap(({ stages }) => stages.flatMap(({ plan }) =>
+      (plan.stringAppends || []).filter(row => row.fixed)));
+    for (const { id, text, hash } of fixed.sort((a, b) => a.id - b.id)) {
+      if (editor.append(text, hash) !== id) throw new Error(`Staged packs cannot reserve string ID ${id}.`);
+    }
+    for (const { mod, stages } of staged) {
+      const stats = { packs: 0, records: 0 };
+      for (const stage of stages) {
+        const r = await applyStage(stage, outputs, ctx);
+        stats.packs += r.packs;
+        stats.records += r.records;
+      }
+      modStats[mod.id]['asset-packs'] = stages.length ? stats : null;
+    }
+  }
+
   const hudUsers = plans.filter((p) => p.edits['hud-controls-config']);
   const hadHud = Object.values(state.mods || {}).some((m) => m.stats && m.stats['hud-controls-config']) ||
     Object.values(state.files).some((r) => r.role === 'hud');
@@ -381,16 +549,15 @@ async function build(opts) {
   }
 
   const poolUsers = plans.filter((p) => p.edits['string-pool']);
-  if (poolUsers.length) {
+  if (poolUsers.length || editor.appended.length) {
     progress(0.3, 'Editing the game text');
-    const editor = poolEditor(g);
     for (const { mod, edits } of poolUsers) modStats[mod.id]['string-pool'] = (await edits['string-pool'](editor)) || null;
-    if (editor.changes.size) {
+    if (editor.changes.size || editor.appended.length) {
       progress(0.5, 'Building the game text');
-      const patched = pool.patch(g.poolPlain, g.info, editor.changes);
+      const patched = pool.patch(g.poolPlain, g.info, editor.changes, editor.appended);
       mmap.encode(patched, g.poolSeed);
       outputs[0] = [g.poolT, patched, g.poolOriginal, true];
-      log(`String pool: ${editor.changes.size} strings changed.`);
+      log(`String pool: ${editor.changes.size} strings changed, ${editor.appended.length} appended.`);
     }
   }
 
@@ -475,11 +642,36 @@ async function build(opts) {
     state.dllPackage = dllPackage.deploy({ gameDir, dataDir, features, log });
   }
 
+  // Staged packs and manifests an earlier build wrote that this one does not: back to their originals.
+  for (const [file, rec] of Object.entries(state.files)) {
+    if ((rec.role !== STAGED && rec.role !== 'manifest') || outputs.some(([t]) => t.file === file)) continue;
+    const back = originals.earlierBuilt(dataDir, file, rec);
+    if (back) outputs.push([back[0], back[1], null, false]);
+  }
+
   progress(0.85, 'Writing the game files');
+  // Journal first: every file this build writes is recorded before any is written, so a build that
+  // stops part-way is recognised as ours (and its originals are never taken from it).
   for (const [target, data, original, built] of outputs) {
+    if (!built) continue;
+    const builtSha = Buffer.isBuffer(data) ? files.sha256(data) : data.sha256;
+    const originalSha = Buffer.isBuffer(original) ? files.sha256(original) : original;
+    originals.recordBuilt(state, target, builtSha, originalSha, { pending: true });
+  }
+  originals.saveState(dataDir, state);
+  // packs before manifests: a manifest never names a pack that is not written yet
+  const order = [...outputs].sort((a, b) => (a[0].role === 'manifest') - (b[0].role === 'manifest'));
+  for (const [target, data, , built] of order) {
     originals.writeGameFile(target, data, log, gameDir);
-    if (built) originals.recordBuilt(state, target, data, original);
-    else delete state.files[target.file];
+    if (built) {
+      const { builtSha, originalSha } = state.files[target.file];
+      originals.recordBuilt(state, target, builtSha, originalSha);
+    } else delete state.files[target.file];
+  }
+  // Packs an earlier build added that this one does not use: deleted, now that the manifests
+  // written above no longer name them (one that changed since is left alone).
+  for (const [file, rec] of Object.entries(state.files)) {
+    if (rec.added && !outputs.some(([t]) => t.file === file)) originals.removeAdded(file, rec, log, gameDir);
   }
   // The other way round for taking the package out: the game files are already the originals
   // again, so a failure here cannot leave the hook pointing at a half-removed package.
