@@ -4,16 +4,16 @@ const [cameraSetting] = require('./mod.json').settings;
 // Camera options, one checkbox each, on the game's two cameras: pre_worldVirtualCamera
 // (normal gameplay) and pre_photoCamera (photo mode). Each checked option writes "never"
 // values, confirmed in-game: the pitch fade only fully kicks in at void_max_angle, so moving
-// the whole band to -90 puts it past any pitch the camera can reach; void_distance 0 never
+// the whole band to -90 puts it past any pitch the camera can reach; void_distance -1 never
 // fades by distance; while mounted the fade uses its own angle band; the pitch is clamped by
 // the Cinemachine vertical axis (m_VerticalAxis.m_MinValue / m_MaxValue, ±70 in the game).
 // The fade that appears while zooming in on a mount is not in any prefab — it is driven by
 // the game's code, and out of reach for a data-only mod.
 const OPTIONS = {
   noPlayerPitchFade: { void_start_angle: -90, void_max_angle: -90 },
-  noPlayerDistanceFade: { void_distance: 0 },
+  noPlayerDistanceFade: { void_distance: -1 },
   noMountFade: { void_start_angle_mount: -90, void_max_angle_mount: -90 },
-  noNpcFade: { void_npc_angle: -90, void_npc_distance: 0 },
+  noNpcFade: { void_npc_angle: -90, void_npc_distance: -1 },
   noPitchClamp: { 'm_VerticalAxis.m_MinValue': -90, 'm_VerticalAxis.m_MaxValue': 90 },
 };
 
