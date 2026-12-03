@@ -35,9 +35,9 @@ function wanted(cells) {
 
 function edits({ settings }) {
   const on = wanted(settings.cells);
-  if (!on.length) return {};
-  return {
-    'camera-config': (editor) => {
+  const edits = {};
+  if (on.length) {
+    edits['camera-config'] = (editor) => {
       const stats = {};
       for (const [camera, option] of on) {
         const cam = editor.cameras[camera];
@@ -51,15 +51,22 @@ function edits({ settings }) {
         }
       }
       return stats;
-    },
-  };
+    };
+  }
+  // hides the key hints next to icons (the circle with the key inside): a data patch on
+  // their prefabs (hud-controls-config), independent of the camera options
+  if (settings.hideHudControls === true) edits['hud-controls-config'] = (editor) => editor.patch();
+  return edits;
 }
 
 const count = ({ settings }) => wanted(settings.cells).length;
 const plural = (n) => `option${n === 1 ? '' : 's'}`;
 const summary = (ctx) => {
   const n = count(ctx);
-  return n ? `${n} camera ${plural(n)} on.` : 'The game\'s original camera.';
+  const parts = [];
+  if (n) parts.push(`${n} camera ${plural(n)} on.`);
+  if (ctx.settings.hideHudControls === true) parts.push('Key hints hidden.');
+  return parts.join(' ') || 'The game\'s original camera.';
 };
 
 function brief({ settings }) {
