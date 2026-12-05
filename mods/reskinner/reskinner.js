@@ -19,8 +19,8 @@ const childProcess = require('child_process');
 
 const APPEARANCE = /^[A-Za-z0-9_.-]{1,120}$/;
 const OUTFIT = /^(?:v:[A-Za-z0-9_.-]{1,120}|e:[A-Za-z0-9_.-]{1,120}#\d{1,4})$/; // e: a custom version, <variant>#<n>
-const CATALOG_VERSION = 5; // bump when catalog.js changes what it lists (5: outfits that borrow a unit)
-const MODEL_VERSION = 2; // bump when models.js changes the previews (2: 256 px textures)
+const CATALOG_VERSION = 7; // bump when catalog.js changes what it lists (5: outfits that borrow a unit, 6: the Starborn is wardrobe-dressed, 7: the Starborn's default face for previews)
+const MODEL_VERSION = 6; // bump when models.js changes the previews (2: 256 px textures, 3: the game's runtime face maps and colours, 4: hair not cut out, outfit dyes, the Starborn's face, 5: coded eye colours, 6: resting face, eye highlights, evenly lit faces)
 const MODELS_CAP = 100 * 1024 * 1024; // preview files kept (least recently shown removed first)
 const PREVIEW_IDLE = 60 * 1000; // preview workers close this long after the last request
 
@@ -149,8 +149,11 @@ async function prepare({ settings, dir, log, progress = () => {} }) {
   if (!chosen.length) return {};
   const catalog = await catalogOf(dir, log);
   const rows = labelled(dir, catalog).appearances;
-  const list = chosen.filter(({ outfit }) => !HIDDEN.test(rows.find((row) => row.variant === outfit.slice(2).split('#')[0])?.kind || ''));
-  if (list.length < chosen.length) log(`Reskinner: skipped ${chosen.length - list.length} reskin${chosen.length - list.length > 1 ? 's' : ''} to pajamas (hidden for now).`);
+  const pajamas = chosen.filter(({ outfit }) => !HIDDEN.test(rows.find((row) => row.variant === outfit.slice(2).split('#')[0])?.kind || ''));
+  if (pajamas.length < chosen.length) log(`Reskinner: skipped ${chosen.length - pajamas.length} reskin${chosen.length - pajamas.length > 1 ? 's' : ''} to pajamas (hidden for now).`);
+  // the Starborn is dressed from the in-game wardrobe (catalog.js): a reskin of them cannot show
+  const list = pajamas.filter(({ character }) => !rows.find((row) => row.variant === character)?.wardrobe);
+  if (list.length < pajamas.length) log('Reskinner: skipped the reskin of the Starborn (they are dressed from the in-game wardrobe).');
   if (!list.length) return {};
   const customDirs = customExports(dir, list); // the saved custom outfits the reskins show
   const fieldOutfits = new Map();
@@ -241,7 +244,7 @@ async function prepare({ settings, dir, log, progress = () => {} }) {
   return result(stage.dir, [field, stage.cutin, ...custom].filter(Boolean));
 }
 
-const STAGE_VERSION = 21; // 21: outfits without a unit row (the Starborn's wardrobe)
+const STAGE_VERSION = 22; // 21: outfits without a unit row (the Starborn's wardrobe), 22: their icons
 // 20: an alternate outfit keeps its own field animation setup (its hair)
 const MODBUILD_VERSION = 4; // bump when modbuild.js changes what it builds
 
@@ -496,7 +499,7 @@ async function unpacked(dir, variant, log) {
     }
     // the newest request wins: requests not started yet are dropped (the page moved on)
     for (const j of previews.queue.splice(0)) for (const [, no] of j.waiters) no(new Error('Skipped for a newer preview.'));
-    previews.queue.push({ out: file, parts: row.parts, waiters: [[resolve, reject]] });
+    previews.queue.push({ out: file, parts: row.parts.concat(row.faceParts || []), prefab: row.prefab, waiters: [[resolve, reject]] });
     pump(dir, log);
   });
 }
@@ -541,7 +544,7 @@ function pump(dir, log) {
   for (const w of previews.workers) {
     if (!w.ready || w.job || !previews.queue.length) continue;
     w.job = previews.queue.shift();
-    w.worker.postMessage({ parts: w.job.parts, out: w.job.out });
+    w.worker.postMessage({ parts: w.job.parts, prefab: w.job.prefab, out: w.job.out });
   }
   // close the workers a minute after the last request (each holds the game's file list)
   if (!previews.queue.length && previews.workers.every((w) => !w.job)) {
@@ -1185,18 +1188,18 @@ const calls = {
     const custom = customs(dir);
     return {
       language, // the game text language of the names
-      appearances: appearances.filter(({ kind }) => !HIDDEN.test(kind || '')).map(({ variant, id, name, label, sub, kind, skin, targets }) => ({ variant, id, name, label, sub, kind, skin, targets, customs: custom[variant] || [] })),
+      appearances: appearances.filter(({ kind }) => !HIDDEN.test(kind || '')).map(({ variant, id, name, label, sub, kind, skin, wardrobe, targets }) => ({ variant, id, name, label, sub, kind, skin, wardrobe, targets, customs: custom[variant] || [] })),
     };
   },
 
   /** Character icons (face close-ups) as PNG bytes, { <character id>: bytes | null }, made once from the game. */
   async icons({ dir, log }, ids) {
     const { own } = where(dir);
-    const out = path.join(own, 'faces');
+    const out = path.join(own, 'faces4'); // 4: the face close-up picked by eye
     const wanted = (Array.isArray(ids) ? ids : []).map(String).filter((id) => /^\d{1,12}$/.test(id));
     const missing = wanted.filter((id) => !fs.existsSync(path.join(out, `${id}.png`)) && !fs.existsSync(path.join(out, `${id}.none`)));
     if (missing.length) {
-      fs.rmSync(path.join(own, 'icons'), { recursive: true, force: true }); // the earlier bust icons
+      for (const old of ['icons', 'faces', 'faces2', 'faces3']) fs.rmSync(path.join(own, old), { recursive: true, force: true }); // earlier icons
       await work(dir, 'icons', { ids: missing, out }, log);
     }
     const result = {};

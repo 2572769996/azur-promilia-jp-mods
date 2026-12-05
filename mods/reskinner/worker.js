@@ -16,10 +16,11 @@ const iconCandidates = (id) => [
   ...ICON_ROOTS.map((r) => ({ path: `${r}HeroM/tex_icon_hero_m_${id}.png`, face: false })),
 ];
 // The square of a face icon shown in the round frame (a share of the texture, from its top): the
-// face sits in the upper middle of the texture, which fades out toward its edges.
-const FACE = { size: 0.78, top: 0.06 };
+// face sits in the upper middle of the texture, which fades out toward its edges: its middle half
+// (2x), 35% down from the top, as picked by eye across all characters.
+const FACE = { size: 0.5, top: 0.35 };
 
-/** Character icons (64 px PNGs) into `out`: <id>.png, or <id>.none when the game has none. */
+/** Character icons (128 px PNGs) into `out`: <id>.png, or <id>.none when the game has none. */
 function icons(A, ids, out) {
   const textures = require('./textures');
   fs.mkdirSync(out, { recursive: true });
@@ -48,7 +49,7 @@ function icons(A, ids, out) {
         const side = Math.round(Math.min(image.w, image.h) * FACE.size);
         r = { x: Math.round((image.w - side) / 2), y: Math.max(0, image.h - side - Math.round(image.h * FACE.top)), width: side, height: side };
       }
-      fs.writeFileSync(path.join(out, `${id}.png`), textures.png(crop(image, r, 64)));
+      fs.writeFileSync(path.join(out, `${id}.png`), textures.png(crop(image, r, 128)));
       made++;
     } catch (e) {
       fs.writeFileSync(path.join(out, `${id}.none`), String(e.message));
@@ -88,21 +89,21 @@ function crop({ rgba, w }, rect, size) {
   return { rgba: out, w: ow, h: oh };
 }
 
-/** A preview model into `out` (written whole, then renamed). */
-function writeModel(A, parts, out) {
-  const glb = require('./models').exportGlb(A, parts);
+/** A preview model into `out` (written whole, then renamed); `prefab` adds the game's runtime face maps and colours. */
+function writeModel(A, parts, out, prefab) {
+  const glb = require('./models').exportGlb(A, parts, { prefab });
   fs.mkdirSync(path.dirname(out), { recursive: true });
   fs.writeFileSync(`${out}.writing`, glb);
   fs.renameSync(`${out}.writing`, out);
 }
 
 // A preview worker of the unpacking pool: it stays open and exports one model per message
-// ({ parts, out } -> { made: out } or { failed, error }), so the launcher decides the order.
+// ({ parts, prefab, out } -> { made: out } or { failed, error }), so the launcher decides the order.
 if (workerData.job === 'previews') {
   const A = require('./game-assets').open({ modDir: workerData.modDir, gameDir: workerData.gameDir, light: true });
   parentPort.on('message', (m) => {
     try {
-      writeModel(A, m.parts, m.out);
+      writeModel(A, m.parts, m.out, m.prefab);
       parentPort.postMessage({ made: m.out });
     } catch (e) {
       parentPort.postMessage({ failed: m.out, error: e.message });
@@ -125,7 +126,7 @@ if (workerData.job === 'previews') {
   } else if (d.job === 'icons') {
     result = icons(A, d.ids, d.out);
   } else if (d.job === 'model') {
-    writeModel(A, d.parts, d.out);
+    writeModel(A, d.parts, d.out, d.prefab);
     result = { file: d.out };
   } else if (d.job === 'rigged') {
     // a custom version's edit project: skeleton and skin weights (models.js exportRigged)

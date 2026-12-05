@@ -24,12 +24,12 @@
 .rsk-head, .rsk-row, .rsk-add-row { display:grid; grid-template-columns:minmax(0,1fr) 16px minmax(0,1.15fr) 38px; align-items:center; gap:6px; }
 .rsk-head span { color:var(--rsk-dim); font-size:11px; }
 .rsk-arrow { color:var(--rsk-dim); text-align:center; }
-.rsk-remove { display:flex; align-items:center; justify-content:center; width:38px; height:38px; padding:0; border-radius:6px; color:var(--rsk-dim);
-  background:var(--rsk-control); border:1px solid rgba(255,255,255,.06); cursor:pointer; }
+.rsk-remove { display:flex; align-items:center; justify-content:center; width:38px; height:50px; padding:0; color:var(--rsk-dim);
+  background:none; border:none; cursor:pointer; }
 .rsk-remove svg { width:16px; height:16px; }
-.rsk-remove:hover:not([disabled]) { color:#fecaca; background:rgba(248,113,113,.14); }
+.rsk-remove:hover:not([disabled]) { color:#fecaca; }
 .rsk-remove[disabled] { opacity:.5; cursor:default; }
-.rsk-pick { display:flex; align-items:center; gap:7px; width:100%; min-width:0; height:38px; padding:3px 8px 3px 4px; border-radius:6px;
+.rsk-pick { display:flex; align-items:center; gap:7px; width:100%; min-width:0; height:50px; padding:0 8px 0 0; box-sizing:border-box; overflow:hidden; border-radius:6px;
   color:var(--rsk-text); background:var(--rsk-control); border:1px solid rgba(255,255,255,.06); cursor:pointer; text-align:left; }
 .rsk-pick:hover:not([disabled]) { background:var(--rsk-hover); }
 .rsk-pick[disabled] { opacity:.6; cursor:default; }
@@ -39,10 +39,10 @@
 .rsk-name, .rsk-sub { overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
 .rsk-sub { color:var(--rsk-dim); font-size:10.5px; font-weight:500; }
 .rsk-caret { width:14px; height:14px; color:var(--rsk-dim); flex:none; }
-.rsk-icon { width:30px; height:30px; flex:none; border-radius:50%; background:#16171b; overflow:hidden; display:flex; align-items:center;
+.rsk-icon { width:48px; height:48px; flex:none; overflow:hidden; display:flex; align-items:center;
   justify-content:center; color:var(--rsk-dim); font-size:12px; }
-.rsk-icon canvas { width:30px; height:30px; display:block; }
-.rsk-add { width:100%; height:38px; padding:0 10px; border-radius:6px; border:1px dashed rgba(255,255,255,.16); background:none; color:var(--rsk-dim);
+.rsk-icon canvas { width:100%; height:100%; display:block; }
+.rsk-add { width:100%; height:50px; padding:0 10px; border-radius:6px; border:1px dashed rgba(255,255,255,.16); background:none; color:var(--rsk-dim);
   text-align:left; cursor:pointer; }
 .rsk-add:hover:not([disabled]) { color:var(--rsk-text); border-color:rgba(255,255,255,.25); background:var(--rsk-line); }
 .rsk-add[disabled] { opacity:.5; cursor:default; }
@@ -61,13 +61,11 @@
 .rsk-search:focus { border-color:#7cc4ff; }
 .rsk-options { overflow-y:auto; padding:0 4px 4px; }
 .rsk-options::-webkit-scrollbar { width:6px; } .rsk-options::-webkit-scrollbar-thumb { background:#2f3138; border-radius:3px; }
-.rsk-option { display:flex; align-items:center; gap:8px; padding:4px 6px; border-radius:6px; cursor:pointer; }
+.rsk-option { display:flex; align-items:center; gap:8px; padding:0 6px 0 0; border-radius:6px; overflow:hidden; cursor:pointer; }
 .rsk-option.rsk-active { background:#34363e; }
 .rsk-option.rsk-chosen .rsk-name { color:#7cc4ff; }
 .rsk-option.rsk-off { opacity:.45; cursor:default; }
 .rsk-option.rsk-custom { padding-left:20px; }
-.rsk-option .rsk-icon { width:30px; height:30px; }
-.rsk-option .rsk-icon canvas { width:30px; height:30px; }
 .rsk-nothing { padding:10px; color:var(--rsk-dim); font-weight:450; }
 
 .rsk-viewer { width:280px; display:grid; grid-template-rows:1fr auto; }
@@ -101,6 +99,7 @@
 .rsk-blender[disabled] { opacity:.5; cursor:default; }
 `;
   const CARET = '<svg class="rsk-caret" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m7 10l5 5l5-5"/></svg>';
+  const WARDROBE = 'The Starborn is dressed from the in-game wardrobe, so a reskin cannot change their outfit (it is skipped). Change it in the wardrobe instead.';
   const CROSS = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="2" d="m7 7l10 10M17 7L7 17"/></svg>';
 
   // The launcher's own area (.app-container, which clips what leaves it): the lists and the
@@ -220,7 +219,7 @@
   }
 
   /** A character icon (letter until the picture is there). */
-  function icon(row, size = 26) {
+  function icon(row, size = 48) {
     const box = el('span', 'rsk-icon');
     const bitmap = row && S.icons.get(row.id);
     if (bitmap) {
@@ -246,7 +245,9 @@
   const subOf = (r) => r.sub || (r.kind === 'default' ? 'Default outfit' : '');
 
   /** Outfits that can be replaced (those with a compatible replacement). */
-  const outfitSources = () => (S.rows || []).filter((r) => r.targets && r.targets.length).sort(byName).map((r) => ({ value: r.variant, row: r, name: r.name, sub: subOf(r), label: r.label }));
+  // the Starborn is listed but greyed out: the in-game wardrobe dresses them (catalog.js)
+  const outfitSources = () => (S.rows || []).filter((r) => (r.targets && r.targets.length) || (r.wardrobe && r.kind === 'default')).sort(byName)
+    .map((r) => ({ value: r.variant, row: r, name: r.name, sub: r.wardrobe ? `${subOf(r)} · change it in the in-game wardrobe` : subOf(r), label: r.label, off: !!r.wardrobe, title: r.wardrobe ? WARDROBE : '' }));
 
   /** Replace with: the outfit itself (no change), every compatible outfit, and their custom
    *  versions right below them ("Custom 1"). A custom version can be previewed, edited and
@@ -315,10 +316,11 @@
         label: source ? source.name : item.from || (item.character ? item.character : 'Choose an outfit'),
         sub: source ? subOf(source) : '',
         empty: !item.character,
-        missing: ready && item.character && !source,
+        missing: ready && item.character && (!source || source.wardrobe),
+        why: source && source.wardrobe ? WARDROBE : '',
         choices: () => {
           const used = usedBy(item.character);
-          return outfitSources().map((c) => ({ ...c, off: used.has(c.value), sub: used.has(c.value) ? `${c.sub} · already replaced` : c.sub }));
+          return outfitSources().map((c) => (c.off ? c : { ...c, off: used.has(c.value), sub: used.has(c.value) ? `${c.sub} · already replaced` : c.sub }));
         },
         current: item.character,
         onPick: (c) => {
@@ -403,6 +405,8 @@
       note.appendChild(again);
     } else if (S.loading && !S.rows) {
       note.textContent = 'Reading the characters from the game…';
+    } else if (ready && value.some((r) => (S.byVariant.get(r.character) || {}).wardrobe)) {
+      note.textContent = `${WARDROBE} Remove that reskin.`;
     } else if (ready && value.some((r) => !S.byVariant.get(r.character))) {
       note.textContent = 'A reskin names an outfit the game no longer has (it may have updated). Choose it again or remove it.';
     } else if (ready && !value.length && !S.drafts.length) {
@@ -425,7 +429,7 @@
     if (o.sub) text.appendChild(el('span', 'rsk-sub', o.sub));
     btn.append(icon(o.row), text);
     btn.insertAdjacentHTML('beforeend', CARET);
-    btn.title = o.missing ? 'The game no longer has this outfit' : [o.label, o.sub].filter(Boolean).join(' · ');
+    btn.title = o.missing ? o.why || 'The game no longer has this outfit' : [o.label, o.sub].filter(Boolean).join(' · ');
     btn.addEventListener('click', (e) => {
       e.stopPropagation();
       if (openList && openList.button === btn) return closeList();
@@ -533,12 +537,13 @@
       shown.forEach((c, i) => {
         const row = el('div', 'rsk-option');
         if (c.off) row.classList.add('rsk-off');
+        if (c.title) row.title = c.title;
         if (c.custom) row.classList.add('rsk-custom');
         if (c.value === o.current) row.classList.add('rsk-chosen');
         const text = el('span', 'rsk-text');
         text.appendChild(el('span', 'rsk-name', c.name || c.label));
         if (c.sub) text.appendChild(el('span', 'rsk-sub', c.sub));
-        row.append(icon(c.row, 30), text);
+        row.append(icon(c.row), text);
         row.addEventListener('mouseenter', () => setActive(i));
         row.addEventListener('mousedown', (e) => e.preventDefault()); // keep the search focused
         row.addEventListener('click', () => pick(c));
@@ -602,7 +607,11 @@
     let model = null; // the GPU model on screen
     const gpu = new Map(); // key -> GPU model (a few kept)
     const files = new Map(); // key -> Promise<parsed model>
-    const view = { yaw: 0.5, pitch: 0.12, zoom: 1, spin: true, last: 0 };
+    // facing the camera, still; drag turns it, right-drag moves it (pan: share of the model's
+    // height, up to PAN_LIMIT), double-click faces it front again
+    const FRONT = { yaw: 0, pitch: 0.06, zoom: 1, panX: 0, panY: 0 };
+    const PAN_LIMIT = 0.6;
+    const view = { ...FRONT, spin: false, last: 0, perPixel: 0 };
     let raf = 0; // the requested animation frame
 
     function build() {
@@ -611,7 +620,7 @@
       const stage = el('div', 'rsk-stage');
       const canvas = el('canvas');
       const status = el('div', 'rsk-status');
-      const hint = el('div', 'rsk-hint', 'Drag to turn · scroll to zoom');
+      const hint = el('div', 'rsk-hint', 'Drag to turn · right-drag to move · scroll to zoom · double-click to reset');
       stage.append(canvas, hint, status);
       const foot = el('div', 'rsk-viewer-foot');
       const blender = el('button', 'rsk-blender', 'Edit in Blender');
@@ -633,18 +642,27 @@
       remove.addEventListener('click', () => deleteCustom());
       locate.addEventListener('click', () => locateBlender());
 
-      // drag to turn, wheel to zoom
+      // drag to turn, right-drag to move, wheel to zoom
       let drag = null;
+      stage.addEventListener('contextmenu', (e) => e.preventDefault());
       stage.addEventListener('pointerdown', (e) => {
-        drag = { x: e.clientX, y: e.clientY, yaw: view.yaw, pitch: view.pitch };
+        if (e.button !== 0 && e.button !== 2) return;
+        drag = { x: e.clientX, y: e.clientY, yaw: view.yaw, pitch: view.pitch, pan: e.button === 2, panX: view.panX, panY: view.panY };
         view.spin = false;
         stage.setPointerCapture(e.pointerId);
         stage.classList.add('rsk-grabbing');
       });
       stage.addEventListener('pointermove', (e) => {
         if (!drag) return;
-        view.yaw = drag.yaw + (e.clientX - drag.x) * 0.01;
-        view.pitch = Math.max(-1.2, Math.min(1.2, drag.pitch + (e.clientY - drag.y) * 0.008));
+        if (drag.pan) {
+          // the model follows the pointer
+          const limit = (v) => Math.max(-PAN_LIMIT, Math.min(PAN_LIMIT, v));
+          view.panX = limit(drag.panX - (e.clientX - drag.x) * view.perPixel);
+          view.panY = limit(drag.panY + (e.clientY - drag.y) * view.perPixel);
+        } else {
+          view.yaw = drag.yaw - (e.clientX - drag.x) * 0.01; // the camera orbits: the model turns with the drag
+          view.pitch = Math.max(-1.2, Math.min(1.2, drag.pitch + (e.clientY - drag.y) * 0.008));
+        }
         kick();
       });
       const up = () => {
@@ -653,6 +671,10 @@
       };
       stage.addEventListener('pointerup', up);
       stage.addEventListener('pointercancel', up);
+      stage.addEventListener('dblclick', () => {
+        Object.assign(view, FRONT);
+        kick();
+      });
       stage.addEventListener('wheel', (e) => {
         e.preventDefault();
         view.zoom = Math.max(0.25, Math.min(2.5, view.zoom * Math.exp(e.deltaY * 0.0012)));
@@ -792,8 +814,7 @@
 
     function use(m, key) {
       model = m;
-      view.zoom = 1;
-      view.spin = true;
+      Object.assign(view, FRONT);
       status('');
       remember(key, m);
       buttons(); // the outfit is unpacked: Edit in Blender can export it
@@ -1067,6 +1088,7 @@
         image: tex && tex.source !== undefined ? tex.source : -1,
         cutoff: m.alphaMode === 'MASK' ? (m.alphaCutoff === undefined ? 0.5 : m.alphaCutoff) : m.alphaMode === 'BLEND' ? 0.02 : -1,
         blend: m.alphaMode === 'BLEND',
+        shade: (m.extras && m.extras.shade) || SHADE, // the toon shadow tone
       };
     };
 
@@ -1210,6 +1232,7 @@
 
   // ------------------------------------------------------------------ WebGL 2
 
+  const SHADE = [0.78, 0.74, 0.78]; // the shadow tone of a material with no shading ramp
   const VERTEX = `#version 300 es
 in vec3 aPos; in vec3 aNormal; in vec2 aUv;
 uniform mat4 uMvp;
@@ -1218,14 +1241,16 @@ void main() { vNormal = aNormal; vUv = aUv; gl_Position = uMvp * vec4(aPos, 1.0)
   const FRAGMENT = `#version 300 es
 precision mediump float;
 in vec3 vNormal; in vec2 vUv;
-uniform sampler2D uTex; uniform vec4 uColor; uniform float uUseTex; uniform float uCutoff; uniform float uBlend; uniform vec3 uLight;
+uniform sampler2D uTex; uniform vec4 uColor; uniform float uUseTex; uniform float uCutoff; uniform float uBlend; uniform vec3 uLight; uniform vec3 uShade;
 out vec4 outColor;
 void main() {
   vec4 c = uColor;
   if (uUseTex > 0.5) c *= texture(uTex, vUv);
   if (uCutoff >= 0.0 && c.a < uCutoff) discard;
   vec3 n = normalize(gl_FrontFacing ? vNormal : -vNormal);
-  float light = 0.62 + 0.5 * max(dot(n, uLight), 0.0) - 0.12 * max(-dot(n, uLight), 0.0);
+  // toon shading as in the game: lit parts keep their colour, the rest take the ramp's shadow tone
+  float lit = smoothstep(-0.05, 0.2, dot(n, uLight));
+  vec3 light = mix(uShade, vec3(1.0), lit) * (0.94 + 0.06 * lit);
   // an opaque material's alpha is often a mask (not transparency): only BLEND keeps it
   outColor = vec4(c.rgb * light, uBlend > 0.5 ? c.a : 1.0);
 }`;
@@ -1247,7 +1272,7 @@ void main() {
     gl.linkProgram(p);
     if (!gl.getProgramParameter(p, gl.LINK_STATUS)) throw new Error(gl.getProgramInfoLog(p));
     const u = (name) => gl.getUniformLocation(p, name);
-    return { p, mvp: u('uMvp'), tex: u('uTex'), color: u('uColor'), useTex: u('uUseTex'), cutoff: u('uCutoff'), blend: u('uBlend'), light: u('uLight') };
+    return { p, mvp: u('uMvp'), tex: u('uTex'), color: u('uColor'), useTex: u('uUseTex'), cutoff: u('uCutoff'), blend: u('uBlend'), light: u('uLight'), shade: u('uShade') };
   }
 
   /** Buffers and textures of a parsed model. */
@@ -1295,12 +1320,12 @@ void main() {
       gl.bufferData(gl.ELEMENT_ARRAY_BUFFER, part.indices, gl.STATIC_DRAW);
       gl.bindVertexArray(null);
       const mat = part.material;
-      return { vao, buffers, count: part.indices.length, color: mat.color, texture: textures[mat.image] || null, cutoff: mat.cutoff, blend: mat.blend };
+      return { vao, buffers, count: part.indices.length, color: mat.color, texture: textures[mat.image] || null, cutoff: mat.cutoff, blend: mat.blend, shade: mat.shade };
     });
     draws.sort((a, b) => a.blend - b.blend); // see-through parts last
     const center = [0, 1, 2].map((k) => (m.min[k] + m.max[k]) / 2);
     const size = [0, 1, 2].map((k) => m.max[k] - m.min[k]);
-    return { draws, textures: textures.filter(Boolean), center, height: size[1], radius: Math.hypot(...size) / 2 };
+    return { draws, textures: textures.filter(Boolean), center, size, height: size[1], radius: Math.hypot(...size) / 2 };
   }
 
   function release(gl, model) {
@@ -1314,9 +1339,14 @@ void main() {
 
   function drawModel(gl, prog, model, view, aspect) {
     const fov = 0.6;
-    const fit = Math.max(model.height / 2 / Math.tan(fov / 2), (model.radius / Math.tan(fov / 2)) * 0.75 / Math.max(aspect, 0.4));
-    const dist = fit * 1.12 * view.zoom;
-    const t = model.center;
+    // framed from the front: its height or its width fills most of the view, whichever is tighter
+    const [sx, sy, sz] = model.size;
+    const fit = Math.max(sy / 2 / Math.tan(fov / 2), sx / 2 / (Math.tan(fov / 2) * aspect)) + sz / 2;
+    const dist = fit * 1.08 * view.zoom;
+    // the point looked at, moved in the view's plane by the pan (a share of the model's height)
+    const c = model.center;
+    const t = [c[0] + Math.cos(view.yaw) * view.panX * sy, c[1] + view.panY * sy, c[2] - Math.sin(view.yaw) * view.panX * sy];
+    view.perPixel = (2 * dist * Math.tan(fov / 2)) / (gl.canvas.getBoundingClientRect().height || 1) / (sy || 1); // pointer px -> pan
     const eye = [t[0] + dist * Math.cos(view.pitch) * Math.sin(view.yaw), t[1] + dist * Math.sin(view.pitch), t[2] + dist * Math.cos(view.pitch) * Math.cos(view.yaw)];
     const mvp = mul(perspective(fov, aspect, dist / 100, dist * 10), lookAt(eye, t));
     const light = norm3([eye[0] - t[0] + model.radius * 0.6, eye[1] - t[1] + model.radius * 1.2, eye[2] - t[2]]);
@@ -1338,6 +1368,7 @@ void main() {
       gl.uniform1f(prog.useTex, d.texture ? 1 : 0);
       gl.uniform1f(prog.cutoff, d.cutoff);
       gl.uniform1f(prog.blend, d.blend ? 1 : 0);
+      gl.uniform3fv(prog.shade, d.shade);
       gl.bindTexture(gl.TEXTURE_2D, d.texture);
       gl.bindVertexArray(d.vao);
       gl.drawElements(gl.TRIANGLES, d.count, gl.UNSIGNED_INT, 0);

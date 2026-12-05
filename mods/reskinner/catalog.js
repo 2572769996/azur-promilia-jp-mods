@@ -74,6 +74,9 @@ function appearance(A, prefab) {
     const parts = [...new Set(entries.map((e) => String(e.partName || '')).filter((n) => /^1_\d{2}_[a-z]+_\d{3}$/.test(n) && !n.includes('_shadowproxy_')).map((n) => n.slice(2)))].sort();
     const cloth = parts.filter((p) => p.includes('_cloth_'));
     if (cloth.length !== 1) throw new Error('Prefab has no unique outfit part');
+    // the default face of a player-made character (the Starborn: "1_06_000_eyelash_003", its
+    // mouth): shown in previews only, never part of an outfit build
+    const faceParts = [...new Set(entries.map((e) => String(e.partName || '')).filter((n) => /^1_\d{2}_\d{3}_[a-z]+_\d{3}$/.test(n)))].sort().map((n) => partAsset(A, n.slice(2))).filter(Boolean);
     const assets = {};
     const missing = [];
     let rig = {};
@@ -121,6 +124,7 @@ function appearance(A, prefab) {
       skin: cloth[0],
       parts,
       partAssets: Object.values(assets),
+      faceParts,
       hasClothPhysics: A.paths.has(clothPhysicsAsset(assets[cloth[0]])),
       model: match[2],
       body: match[1],
@@ -274,14 +278,19 @@ function build(A, { log = () => {} }) {
     const d = rows.find((x) => x.id === r.id && x.kind === 'default' && x.units.length && x.body === r.body && x.animation === r.animation);
     if (d) r.borrows = d.variant;
   }
+  // The Starborn (the characters clothing_item dresses) is put together from the player's wardrobe
+  // item and looks, not from the unit table: a model swapped there does not show on them, and their
+  // character screen no longer finds its setup. Their outfits can still be worn by others.
+  const wardrobe = new Set(['199001', '199002']);
+  for (const r of rows) if (wardrobe.has(r.id)) r.wardrobe = true;
   // what can replace what (both need a unit row: the swap is made in the unit table)
-  for (const s of rows) s.targets = s.units.length ? rows.filter((t) => (t.units.length || t.borrows) && compatible(s, t)).map((t) => t.variant) : [];
+  for (const s of rows) s.targets = s.units.length && !s.wardrobe ? rows.filter((t) => (t.units.length || t.borrows) && compatible(s, t)).map((t) => t.variant) : [];
   log(`Reskinner catalog: ${names.size} characters, ${rows.length} complete appearances (${skipped} incomplete prefabs left out).`);
   for (const u of unavailable) log(`  left out: ${u.name} ${u.outfit || u.kind} (${u.variant}): ${u.reason}`);
   return {
     schema: SCHEMA,
     unavailable,
-    appearances: rows.map((r) => ({ variant: r.variant, id: r.id, name: r.name, outfit: r.outfit, kind: r.kind, skin: r.skin, prefab: r.prefab, parts: r.partAssets, hasClothPhysics: r.hasClothPhysics, units: r.units, ...(r.borrows ? { borrows: r.borrows } : {}), targets: r.targets })),
+    appearances: rows.map((r) => ({ variant: r.variant, id: r.id, name: r.name, outfit: r.outfit, kind: r.kind, skin: r.skin, prefab: r.prefab, parts: r.partAssets, hasClothPhysics: r.hasClothPhysics, units: r.units, ...(r.borrows ? { borrows: r.borrows } : {}), ...(r.wardrobe ? { wardrobe: true } : {}), ...(r.faceParts && r.faceParts.length ? { faceParts: r.faceParts } : {}), targets: r.targets })),
   };
 }
 
