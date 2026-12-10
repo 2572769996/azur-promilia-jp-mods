@@ -241,7 +241,12 @@ const needsRestartFor = (rel) => rel.startsWith('core/');
  * install has, plus the files downloaded here (mods that were turned on, picked translations).
  * Mods never turned on are not tracked; they download when they are.
  */
-let checking = false; // an update check is running (the popup's header shows "Checking…")
+let checking = false; // an update check is running (the popup's header shows "Checking for updates…")
+// The launcher-start update check (and the update it installs): a game start waits for it, from
+// launcher start on (the check itself begins a few seconds later).
+let startupUpdatedDone = () => {};
+const startupUpdated = new Promise((resolve) => (startupUpdatedDone = resolve));
+const STARTUP_WAIT_MS = 60 * 1000;
 
 async function checkForUpdates() {
   checking = true;
@@ -510,6 +515,8 @@ function applyAll(opts = {}) {
 async function beforeGameStart(dataPath) {
   // The launcher passes the game folder it is about to start; that is the most reliable source.
   if (dataPath && dataPath !== settings().gameDir && isGameDir(dataPath)) saveSettings({ gameDir: dataPath });
+  // Not with mods that are about to change: wait for the launcher-start update (at most a minute).
+  await Promise.race([startupUpdated, new Promise((r) => setTimeout(r, STARTUP_WAIT_MS))]);
   try {
     await applyAll({ reason: 'game start' });
     return true;
@@ -749,9 +756,12 @@ function injectWindow(win) {
 }
 
 /**
- * On launcher start: make the game files current, then check for updates. With Auto-update on (the default),
- * found updates are installed right away (core updates then ask for a launcher restart);
- * otherwise the Mods button says "Updates available". Later checks (hourly, and when the popup
+ * On launcher start: check for updates first (one quick request), then make the game files current.
+ * With Auto-update on (the default), found updates are installed right away and the game files are
+ * built once, with them (core updates then ask for a launcher restart); otherwise the Mods button
+ * says "Updates available" and the game files are built as they are. The check comes first because
+ * the build can take minutes (downloading an original from the game's server), and a player who
+ * starts the game right away may close the launcher before a check that waited for it. Later checks (hourly, and when the popup
  * opens) install mod-only updates with Auto-update on, and only notify about core updates.
  */
 /**
@@ -790,17 +800,25 @@ async function startupCheck() {
     log(`First-start defaults failed: ${e.message}`);
   }
   checkGameLog(); // before a build moves state.updated past the session it ran with
+  let built = false;
   try {
-    await applyAll({ reason: 'launcher start' });
-  } catch {}
-  syncModWindows();
-  await checkForUpdates();
-  if (settings().autoUpdate !== false && available.files.length) {
-    log('Auto-update: installing the available updates.');
+    await checkForUpdates();
+    if (settings().autoUpdate !== false && available.files.length) {
+      log('Auto-update: installing the available updates.');
+      try {
+        await applyUpdates(); // builds the game files with the updated mods
+        built = true;
+      } catch {}
+    }
+  } finally {
+    startupUpdatedDone(); // a waiting game start goes ahead
+  }
+  if (!built) {
     try {
-      await applyUpdates();
+      await applyAll({ reason: 'launcher start' });
     } catch {}
   }
+  syncModWindows();
   setInterval(() => checkForUpdates().then(autoApplyModUpdates), CHECK_EVERY_MS).unref();
 }
 

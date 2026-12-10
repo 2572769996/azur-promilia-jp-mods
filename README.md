@@ -22,8 +22,14 @@ If the Mods button disappears after a launcher update, re-run the installation .
 ### "Couldn't check" for updates (installs older than v0.6.0)
 Installs from before v0.6.0 can no longer update themselves. Download and run [`windows-install-azuprojp-mods.bat`](windows-install-azuprojp-mods.bat) again; your settings are kept.
 
+### Game text didn't change after an update
+Start the game from the launcher, so the mods can rebuild the game files first. If the text is still old, set the language to 日本語, Apply changes, then set it back.
+
 ### Mods stopped working or the launcher UI shows a warning/error
-Try checking for updates, otherwise try removing all mods with [`windows-remove-azuprojp-mods.bat`](windows-remove-azuprojp-mods.bat) and then reinstalling them. If that doesn't work, contact us on [discord](https://discord.gg/luk-gg) and include `log.txt` from `%LOCALAPPDATA%\luk-mods\azur-promilia-jp` (Open mods folder in the Mods window).
+Try checking for updates, otherwise try removing all mods with [`windows-remove-azuprojp-mods.bat`](windows-remove-azuprojp-mods.bat) and then reinstalling them. If that doesn't work, contact us on [discord](https://discord.gg/luk-gg) and include the log file (below).
+
+### Log file
+Everything the mods do is written to `%LOCALAPPDATA%\luk-mods\azur-promilia-jp\log.txt` (or click Open mods folder in the Mods window). Include it when you ask for help.
 
 ## How it works
 - Since the launcher is made with Electron, we can modify the launcher and execute our own JavaScript with it to modify and repack game bundles.

@@ -31,6 +31,8 @@
   if (!api) return;
 
   const CSS = `
+/* while mod updates are checked or installed, the game's Start button waits */
+.lukmods-checking .game-control-container { opacity:.45; filter:grayscale(.4); pointer-events:none; }
 .lukmods-launch { position:absolute; left:20px; bottom:48px; width:264px; height:72px; z-index:30; cursor:pointer; user-select:none; }
 .lukmods-launch img { position:absolute; inset:0; width:264px; height:72px; pointer-events:none; }
 .lukmods-launch .lukmods-frame-hover { display:none; }
@@ -318,9 +320,9 @@
     if (s.needsRestart) return { text: 'Restart to finish', cls: 'lukmods-blue', action: () => api.restart(), title: 'Restart the launcher to load the updated mods.' };
     if (s.busy && s.activity === 'update') return { text: `Installing… ${Math.round((s.frac || 0) * 100)}%`, cls: 'lukmods-blue', action: null, title: '' };
     if (u.count) return { text: 'Update available', cls: 'lukmods-blue', action: s.busy ? null : () => run(() => api.applyUpdates()), title: 'Install the update.' };
-    if (checking || u.checking) return { text: 'Checking…', cls: '', action: null, title: '' };
+    if (checking || u.checking || !u.checked) return { text: 'Checking for updates…', cls: '', action: null, title: 'The game can start once this is done.' };
     if (u.error) return { text: "Couldn't check", cls: 'lukmods-warn', action: checkNow, title: `${u.error}\nClick to try again.` };
-    const when = u.checked ? `Checked ${ago(u.checked)}. ` : '';
+    const when = `Checked ${ago(u.checked)}. `;
     return { text: 'Up to date', cls: '', action: checkNow, title: `${u.held ? `${u.held}\n` : ''}${when}Click to check again.` };
   }
 
@@ -882,8 +884,20 @@
 
   // ------------------------------------------------------------ wiring
 
+  /**
+   * While mod updates are checked (and until the first check at launcher start is done) or
+   * installed, the game's Start button is dimmed and does not take clicks, so the game never
+   * starts with mods that are about to change. The launcher also holds a game start for it.
+   */
+  function gateStart(s) {
+    const u = (s && s.updates) || {};
+    const blocked = checking || u.checking || !u.checked || (s && s.busy && s.activity === 'update');
+    document.documentElement.classList.toggle('lukmods-checking', Boolean(blocked));
+  }
+
   function setStatus(s) {
     status = s;
+    gateStart(s);
     renderButton();
     renderPopup();
     renderBadge();
